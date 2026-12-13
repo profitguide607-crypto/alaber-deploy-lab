@@ -48,8 +48,10 @@ jobs:
       #  — يُثبَّت جنباً إلى جنب مع التطبيق الرسمي على نفس الجهاز.
       - name: Build lite customer APK (arm64, obfuscated, co-installable)
         env:
+          # بلا pin — نفس إعدادات البناء الرسمي الناجح b2036؛ مسار libnode
+          # غير مُفعَّل (pin فارغ) فلا يُشترط cmake/libnode.so الغائب.
           ALABER_OFFLINE_REVIEW: 'true'
-          ALABER_MOBILE_HOST_MANIFEST_SHA256: '0000000000000000000000000000000000000000000000000000000000000000'
+          ALABER_MOBILE_HOST_MANIFEST_SHA256: ''
         run: |
           set -euo pipefail
           cd app
