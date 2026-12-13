@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-10",
+  "round": "R32 contextual assistant",
+  "web_candidate": "3.1.0+49",
+  "compiled_source_commit": "e2c2ac05d501381f95ecb294f9cbdf66938029fa",
+  "web": {
+    "url": "https://alaber-v25.surge.sh/",
+    "source_commit": "e2c2ac05d501381f95ecb294f9cbdf66938029fa",
+    "main_js_sha256": "85be4093fa5395ec09e2c3ad1e1500632dca967947e795a2c99cd8764dd1c151",
+    "remote_compiled_hash_verified": true,
+    "backend_deployed": false,
+    "production_ready": false,
+    "old_v24_modified": false
+  },
+  "android": {
+    "success": false,
+    "status": "in_progress",
+    "run_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42727004834",
+    "collection": "not complete; transient polling disconnect; do not redispatch",
+    "latest_delivered_android": "3.1.0+47"
+  },
+  "flutter_tests_passed": 207,
+  "web_contracts_passed": 11,
+  "analysis": "clean",
+  "source_embeds_trial_data": false,
+  "device_and_printer_acceptance": "owner deferred, not claimed tested",
+  "assistant_completed": [
+    "route-context suggestions fill composer, never auto-send",
+    "white chat, colored user/assistant bubbles, source cards, copy and explicit refresh",
+    "session-only opt-in interest categories with <=15 minute expiry, no disk/network/query-text profiling",
+    "fresh published product projections, no first-1000 cutoff, exact SKU and single-card follow-up",
+    "reviewed operating guides for inventory/purchasing/reports/privacy/knowledge; not LLM training",
+    "live product/payment/delivery/private answers excluded from shared FAQ suggestions",
+    "source-card navigation confirmed against authorized existing detail UI"
+  ],
+  "ui": {
+    "success": true,
+    "checks": [
+      "cart_context_chip_inserts_without_sending_answer_requires_explicit_send",
+      "explicit_session_personalization_defaults_off_and_resets_on_close",
+      "inventory_purchasing_knowledge_screens_context_and_curated_guides_real_UI",
+      "published_product_followup_and_refresh_offline_no_stale_price_FAQ_and_zero_query_requests",
+      "published_product_card_explicit_confirmation_opens_existing_scoped_detail"
+    ],
+    "errors": [],
+    "production_ready": false,
+    "accepted_scope": "desktop real UI plus mobile visual preview only",
+    "all_requested_UI_checks_passed": false,
+    "mobile_visual_preview": true,
+    "mobile_typing_acceptance": "pending: browser automation input remained empty after viewport resize; no actual-device acceptance claimed",
+    "original_floating_setting_restored": false,
+    "query_network_requests": 0,
+    "financial_transactions_created": false,
+    "direct_db_access": false,
+    "previous_probe_failure": "AssertionError()"
+  },
+  "backup": {
+    "file": "V25-B49-Trial-Workspace.alabersqlite",
+    "bytes": 23978251,
+    "sha256": "591f2e241af6cf23de637664837fca7ada5e982fd4f1f4e40fd531894a4bab98",
+    "export_saved_and_reselected_via_UI": true,
+    "restore_performed_this_round": false,
+    "restore_issue": "preflight assertion failed before RESTORE confirmation; no reset or restore was performed",
+    "last_full_verified_restore": "B46 four-company workspace; not upgraded to B49 acceptance"
+  },
+  "all_tasks_closed": false,
+  "production_ready": false,
+  "backend_deployed": false,
+  "remaining_in_order": [
+    "Resolve narrow/mobile composer input acceptance: browser automation typed value remained empty after resizing; visual preview only, not accepted typing",
+    "Complete current B49 UI restore preflight, explicitly confirm restore only after valid saved-backup verification; then verify 53/40/0/0 and FAQ/quarantine",
+    "Collect existing Android run and locally verify signing/version/source; never relabel prior APK or redispatch blindly",
+    "Actual bound-customer statement and configured payment/fee successful-data UI acceptance",
+    "Production domain/server/TLS/live headers and authz checks remain open",
+    "Optional model/cloud connectors and durable consent-based preferences/indexing are not enabled"
+  ],
+  "resume": {
+    "project_root": "/home/user/proj/extracted/Alaber-A26.20.206-main",
+    "source_checkpoint": "docs/quality-round21-production-closeout/assistant-context-r32/B49-FINAL-CHECKPOINT.json",
+    "task_register": "docs/quality-round21-production-closeout/TASK-REGISTER.json",
+    "ui_evidence": "/home/user/r32-contextual-assistant/ui",
+    "android_run_id": 42727004834,
+    "restore_log": "/home/user/r32-contextual-assistant/restore-ui.txt",
+    "mobile_probe": "/home/user/r32-contextual-assistant/ui/49-MOBILE-REMAINING.json",
+    "preserve": "No data reset, no raw DB write, no clearing sync quarantine, no trial records in source; UI-only commercial paths; no source archive upload until final handoff"
+  }
+}

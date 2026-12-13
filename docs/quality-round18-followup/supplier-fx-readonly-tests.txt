@@ -1,0 +1,19 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart
+00:00 +0: empty history changes nothing
+00:00 +1: legacy partial payment allocates signed loss; foreign=false
+00:00 +2: full payment releases exact residual; foreign=false
+00:00 +3: legacy partial payment allocates signed loss; foreign=true
+00:00 +4: full payment releases exact residual; foreign=true
+00:00 +5: negative gain allocation never changes sign through rounding
+00:00 +6: already versioned payment never requests another correction
+00:00 +7: zero rounded allocation emits no synthetic correction
+00:00 +8: return releases the already allocated residual only
+00:00 +9: reject duplicate sequence without writes
+00:00 +10: reject duplicate id without writes
+00:00 +11: reject unknown event without writes
+00:00 +12: reject unsafe amount without writes
+00:00 +13: reject negative payment without writes
+00:00 +14: reject negative residual without writes
+00:00 +15: reject mismatched release basis without writes
+00:00 +16: reject legacy return with orphan FX without writes
+00:00 +17: All tests passed!

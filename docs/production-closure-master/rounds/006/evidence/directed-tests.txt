@@ -1,0 +1,68 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: pull label StoreRefreshState.local Arabic=true is explicit
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: pull label StoreRefreshState.offline Arabic=true is explicit
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: pull label StoreRefreshState.blocked Arabic=true is explicit
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: pull label StoreRefreshState.failed Arabic=true is explicit
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: pull label StoreRefreshState.conflict Arabic=true is explicit
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: pull label StoreRefreshState.updated Arabic=true is explicit
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: pull label StoreRefreshState.local Arabic=false is explicit
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: pull label StoreRefreshState.offline Arabic=false is explicit
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: pull label StoreRefreshState.blocked Arabic=false is explicit
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: pull label StoreRefreshState.failed Arabic=false is explicit
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: pull label StoreRefreshState.conflict Arabic=false is explicit
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: pull label StoreRefreshState.updated Arabic=false is explicit
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: standalone icon does not initialize status transport
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: shell-owned first status initializes and async readiness updates icon callback
+00:01 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: foreign-company status never opens configured assistant
+00:01 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: retained callback cannot open assistant after company switch
+00:01 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_final_storefront_readonly_test.dart: retained callback cannot open assistant after logout
+00:01 +17: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart
+00:02 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: drag moves the icon diagonally and keeps the free position
+00:02 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: down-right drag is kept too, with no forced corner
+00:02 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: a control beside the icon still receives its tap
+00:02 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: a nudge under the threshold is not persisted as a move
+00:02 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: long press offers hiding the icon for the session
+00:03 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: each persona maps to its own commerce glyph
+00:03 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: every glyph label exists in both languages
+00:03 +24: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart
+00:03 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 320.0 TextDirection.rtl drag clamps to safe bands and never opens chat
+00:04 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 390.0 TextDirection.rtl drag clamps to safe bands and never opens chat
+00:04 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 900.0 TextDirection.rtl drag clamps to safe bands and never opens chat
+00:04 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 1300.0 TextDirection.rtl drag clamps to safe bands and never opens chat
+00:04 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 320.0 TextDirection.ltr drag clamps to safe bands and never opens chat
+00:04 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 390.0 TextDirection.ltr drag clamps to safe bands and never opens chat
+00:04 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 900.0 TextDirection.ltr drag clamps to safe bands and never opens chat
+00:04 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 1300.0 TextDirection.ltr drag clamps to safe bands and never opens chat
+00:04 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: keyboard and cutouts constrain the target without rewriting stored fractions
+00:04 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: too-short keyboard viewport hides only the dock not application content
+00:04 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: long-press options minimize with a 48px touch target and reset
+00:05 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: failed persistence returns to original position without claiming saved
+00:05 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar sales:idle respects reduced motion
+00:05 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar sales:speaking respects reduced motion
+00:05 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar sales:thinking respects reduced motion
+00:05 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar sales:alert respects reduced motion
+00:05 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar sales:success respects reduced motion
+00:05 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar customerService:idle respects reduced motion
+00:05 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar customerService:speaking respects reduced motion
+00:05 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar customerService:thinking respects reduced motion
+00:05 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar customerService:alert respects reduced motion
+00:05 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar customerService:success respects reduced motion
+00:05 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar personal:idle respects reduced motion
+00:05 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar personal:speaking respects reduced motion
+00:05 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar personal:thinking respects reduced motion
+00:05 +49: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar personal:alert respects reduced motion
+00:05 +50: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar personal:success respects reduced motion
+00:05 +51: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar merchant:idle respects reduced motion
+00:05 +52: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar merchant:speaking respects reduced motion
+00:05 +53: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar merchant:thinking respects reduced motion
+00:05 +54: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar merchant:alert respects reduced motion
+00:05 +55: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar merchant:success respects reduced motion
+00:05 +56: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart
+00:06 +56: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: (setUpAll)
+00:06 +56: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: merchant is selected from four real options and persisted without granting reports permission
+00:08 +57: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: header persona resets for another account without sharing previous local choice
+00:08 +58: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: local overlay uses one shared floating entry and preserves floating-disabled gate
+00:08 +59: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: source read changes expression without claiming business operation success
+00:08 +60: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: actual four-persona bundled widget evidence at 390px has no overflow
+00:08 +61: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: (tearDownAll)
+00:08 +61: All tests passed!

@@ -1,0 +1,15 @@
+{
+  "baseline_commit": "87ccbdb52bc3ab3f25b81535d8b21386544e03cd",
+  "owner_device_policy": "devices/printers deferred to after build; explicitly nonblocking for this round; not tested or certified",
+  "initial_assistant_scope": [
+    "sales",
+    "customer_service",
+    "personal_assistant"
+  ],
+  "authority": "personality never changes company/user permissions; execution limited to trusted navigation; financial mutations and approvals remain existing guarded UI with explicit confirmation",
+  "offline_first": true,
+  "online": "optional only after explicit endpoint and data-consent approval; no browser API secret",
+  "server": "implement hardened deployable edge and test locally; do not claim actual production VPS/TLS/CORS acceptance without host deployment evidence",
+  "plan": "source gates then clean review web then visual/manual UI and adversarial tests then backup/restore",
+  "production_ready": false
+}

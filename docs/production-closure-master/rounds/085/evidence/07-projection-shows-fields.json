@@ -1,0 +1,67 @@
+{
+  "round": 85,
+  "step": 7,
+  "method": "GET",
+  "path": "/v1/orders/r85e-order-b",
+  "actor": "customer owner (JWT)",
+  "status": 200,
+  "fields": {
+    "sales_return_number": "SR-COMPANY1-202611-000001",
+    "refund_state": "requested",
+    "owner_account_id": "ff9b1985-478e-4c4f-bce5-5972ba7e6f19",
+    "customer_received_at": "2026-11-24T00:00:00.000Z"
+  },
+  "full_projection": {
+    "owner_account_id": "ff9b1985-478e-4c4f-bce5-5972ba7e6f19",
+    "customer_received_at": "2026-11-24T00:00:00.000Z",
+    "customer_return_policy": null,
+    "sales_return_number": "SR-COMPANY1-202611-000001",
+    "refund_state": "requested"
+  },
+  "refund_summary": {
+    "companyId": "company-1",
+    "orderId": "r85e-order-b",
+    "invoiceId": "r85e-invoice-b",
+    "warehouseId": "warehouse-company1-main",
+    "currency": "YER",
+    "totalMinor": 1000,
+    "paidMinor": 1000,
+    "orderStatus": "delivered",
+    "awaitingReceipt": false,
+    "balance": {
+      "invoice_id": "r85e-invoice-b",
+      "company_id": "company-1",
+      "currency": "YER",
+      "outstanding_minor": 0,
+      "credit_created_minor": 500,
+      "refunded_minor": 0,
+      "reserved_minor": 400,
+      "failure_closure_id": null,
+      "available_minor": 100
+    },
+    "requests": [
+      {
+        "id": "b1780676-d1bd-476b-b6f7-8ea4cada0724",
+        "amount_minor": 400,
+        "currency": "YER",
+        "asset_account_id": "company-1:1100",
+        "reason": "استرداد رصيد العميل بعد مرتجع معتمد وموثق",
+        "actor_id": "fd435c00-c14f-4eba-b5ab-47b4922c1853",
+        "created_at": "2026-11-24T23:02:46.756Z",
+        "status": "reserved",
+        "linked_return_id": null
+      }
+    ],
+    "events": [],
+    "assetAccounts": [
+      {
+        "id": "company-1:1100",
+        "code": "1100",
+        "name_ar": "النقدية والصندوق",
+        "kind": "cash"
+      }
+    ],
+    "payoutMode": "manual_evidence_recording_only",
+    "providerTransferInitiated": false
+  }
+}

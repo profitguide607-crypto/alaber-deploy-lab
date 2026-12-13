@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-15",
+  "base_commit": "2f004a25b7e465e939c8236259afc9b8ee9dac08",
+  "existing_tasks": [
+    "SMART-ID-P1",
+    "P0-AUTHORITY"
+  ],
+  "new_duplicate_tasks": 0,
+  "scope": "Explicit compare-and-swap restoration of individually selected original imported permission bindings on a nonempty target; NOT arbitrary new grants, changed-source credentials, foreign-role repair or definition-v1 upgrades.",
+  "steps": [
+    "Reuse sealed native endpoint, original identity manifest validator, frozen permission plan and existing owner action. Require fresh local owner password, explicit targets with no default selection, read-only preview then independent commit approval.",
+    "Check original identity/definition/permission hashes and current canonical identity/credential/status, private role/permission contents and absence of foreign roles. Fail closed on conflict instead of modifying credentials/source/history or unioning permissions.",
+    "Bind preview to selected targets, actual target state plus audit checkpoint, fresh challenge and short server deadline; authenticate preview with launch-secret HMAC. Recompute inside BEGIN IMMEDIATE; no preview writes.",
+    "Append immutable reconciliation receipt with atomic binding/access restoration and audit. Same operation replay returns a historical receipt only and never regrants after subsequent revocation.",
+    "Keep existing first-import receipts/migrations untouched. No new screen, endpoint, global authority, cost access, financial transaction or release; only one append-only receipt migration if required.",
+    "Verify actual sealed HTTP, Dart/native-entry and existing-panel Widget paths, denial/rollback/stale consent/replay/ABA; retain all previous selected regressions."
+  ],
+  "production_ready": false,
+  "only_deferred_task": "R23-CHAT-REFERRAL-REWARDS"
+}

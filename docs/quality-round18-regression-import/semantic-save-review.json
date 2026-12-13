@@ -1,0 +1,43 @@
+{
+  "source_commit": "db06ad480f3c5e51efacd31b13d940decd1809f6",
+  "reviewed_paths": [
+    "app/lib/features/catalog/catalog_admin_operations.dart",
+    "app/lib/features/catalog/catalog_admin_repository.dart",
+    "app/lib/features/catalog/catalog_admin_screen.dart",
+    "app/lib/features/catalog/catalog_admin_screen_view.dart",
+    "app/lib/features/catalog/catalog_batch_import.dart",
+    "app/lib/features/catalog/catalog_import_export.dart",
+    "app/lib/features/catalog/catalog_import_export_panel.dart",
+    "app/lib/features/catalog/catalog_local_identity_guard.dart",
+    "app/test/features/catalog/r18_batch_identity_readonly_test.dart",
+    "app/test/features/catalog/r18_import_exchange_readonly_test.dart",
+    "app/test/features/catalog/r18_import_panel_readonly_test.dart"
+  ],
+  "source_implemented": [
+    "Whole-file product-command preflight before first create, duplicate SKU/slug/variant rejection and detached plan.",
+    "Sequential import waits for each original product/image reply; uncertainty stops the batch, retaining confirmed prefix without automatic retry.",
+    "Parent busy/stale screen disables starting import/export; pinned company/session/DB/network/client/base checked around asynchronous boundaries.",
+    "CSV and XLSX now export every variant and merge only consistent product rows on import; duplicate variants and conflicting product metadata fail explicitly.",
+    "Local create/update identity checks reject conflicting SKU/slug/variant projections; a foreign-company row at the target global ID cannot be overwritten.",
+    "All retained 702 components and 55 new components completed together on final source; no DB, server or actual business requests used."
+  ],
+  "component_only": true,
+  "no_financial_or_stock_transaction_executed": true,
+  "not_closed": [
+    "FR08.5B",
+    "FR08.5C",
+    "FR08.5",
+    "R18",
+    "G3"
+  ],
+  "import_atomicity": false,
+  "durable_import_latch": false,
+  "lost_product_reply_does_not_auto_retry": true,
+  "imported_prices_use_existing_explicit_product_command": true,
+  "new_image_transport_implemented": false,
+  "existing_image_pending_path_unmodified": true,
+  "local_publication_remains_blocked": true,
+  "full_save_candidate_review_completed": false,
+  "UI_runtime_acceptance": false,
+  "release_allowed": false
+}

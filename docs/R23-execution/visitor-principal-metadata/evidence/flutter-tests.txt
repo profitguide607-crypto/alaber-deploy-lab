@@ -1,0 +1,56 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: fresh principals are independent, stable and not device credentials
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: legacy device identity preserved with schema marker false
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: legacy device identity preserved with schema marker true
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: principal survives physical SQLite close and reopen unchanged
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: reopen refuses missing migrated identity without replacement
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: reopen refuses corrupt migrated identity without replacement
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: reopen refuses future_version migrated identity without replacement
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: metadata API refuses identity rebinding even in maintenance
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: missing or corrupt principal fails closed, never guesses device identity
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: reset preserves visitor principal and restore-review quarantine
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: JSON backup cannot transfer source visitor identity to another workspace
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: SQLite snapshot excludes visitor metadata and retains target identity
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart: VisitorIdentity reuses principal without creating an account or outbox
+00:00 +13: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart
+00:01 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: guest restore requires exact principal match true
+00:01 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: guest restore requires exact principal match false
+00:01 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: stale cloud tokens never select the first cached local admin implicitly
+00:01 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: new installations default to offline with the configured API URL
+00:01 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: restores and authenticates a saved user entirely offline
+00:02 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: local admin password change remains offline and device-scoped
+00:02 +19: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart
+00:03 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart: upgrades only missing outbox columns after inspecting the existing schema
+00:03 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart: local-first returns cached data when a background refresh fails
+00:03 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart: local schema registry declares the shared online/offline entity contract
+00:03 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart: catalog cache persists in SQLite and reports TTL state
+00:03 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart: catalog cache and entity prices survive opening an existing database
+00:03 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart: sync outbox is durable, idempotent, and tracks local entities
+00:03 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart: network settings persist across database reopen
+00:03 +26: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart
+00:04 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart: model preserves unique login phone separately from shared contact
+00:04 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart: offline phone alias uses only the bound existing credential and never the shared contact
+00:05 +28: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart
+00:06 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: exact scheme, host, port and API-path boundary, never arbitrary absolute URL
+00:06 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: unbound legacy online tokens are retained but never transmitted
+00:06 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: another issuer cannot receive access token or trigger refresh
+00:06 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: absolute URL override cannot bypass base URL authority
+00:06 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: matching authority attaches one bearer and disables redirects
+00:06 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: login never forwards a former bearer or follows redirects
+00:06 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: delayed response from former authority is rejected without erasing tokens
+00:06 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: logout body with former refresh token cannot cross authority
+00:06 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: secure storage writes issuer and token pair as one versioned record
+00:06 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: legacy storage is not guessed, silently rebound or erased
+00:06 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: ephemeral session retains issuer but persists no online credentials
+00:06 +39: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart
+00:07 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: (setUpAll)
+00:07 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: anonymous sign-in never reads the company directory
+00:08 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: customer never sees managed company selection even if directory provider has other companies
+00:08 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: verified manager sees only authorized IDs and equal names do not collapse distinct companies
+00:08 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: narrow sign-in is readable in ar without horizontal overflow
+00:08 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: narrow sign-in is readable in en without horizontal overflow
+00:08 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: (tearDownAll)
+00:08 +44: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_screen_test.dart
+00:09 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_screen_test.dart: successful sign-in navigates to the registered catalog route
+00:10 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_screen_test.dart: portal offers guest entry without a create-account action
+00:11 +46: All tests passed!

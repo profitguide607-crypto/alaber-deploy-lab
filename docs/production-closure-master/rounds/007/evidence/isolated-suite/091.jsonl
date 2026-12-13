@@ -1,0 +1,39 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":26336,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":6,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1954}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":16,"line":null,"column":null,"url":null},"type":"group","time":1956}
+{"test":{"id":3,"name":"each queued operation keeps its own version after later local edits","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":52,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":1957}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2031}
+{"test":{"id":4,"name":"two queued technical commands are delivered in immutable version order","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2032}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2056}
+{"test":{"id":5,"name":"retrying the first command does not replace the second local projection","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":81,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2056}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2070}
+{"test":{"id":6,"name":"identical caller hash cannot disguise changed payload on retry","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":97,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2071}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2086}
+{"test":{"id":7,"name":"equivalent map key order is an idempotent retry, not a new version","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":109,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2087}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2101}
+{"test":{"id":8,"name":"public entity writes cannot replace reserved version evidence","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":120,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2101}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2113}
+{"test":{"id":9,"name":"remote projection cannot supply operation version evidence","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":144,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2114}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2122}
+{"test":{"id":10,"name":"legacy queue without evidence is held even if latest entity has a version","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":158,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2122}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2143}
+{"test":{"id":11,"name":"tampered queued payload fails closed instead of borrowing latest version","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":189,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2143}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2158}
+{"test":{"id":12,"name":"failed enqueue rolls back projection and evidence together","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":210,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2159}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2169}
+{"test":{"id":13,"name":"JSON technical backup preserves evidence and leaves reconnect quarantined","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":223,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2169}
+{"testID":13,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2198}
+{"test":{"id":14,"name":"SQLite technical snapshot restores evidence without changing schema validation","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":244,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2199}
+{"testID":14,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2297}
+{"test":{"id":15,"name":"version classifier leaves canonical envelopes unchanged but pins generic events","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":275,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2298}
+{"testID":15,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2305}
+{"test":{"id":16,"name":"exhausted technical operation keeps its local projection until review","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":303,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2306}
+{"testID":16,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2315}
+{"test":{"id":17,"name":"a later version waits while an earlier send is backed off","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":330,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2316}
+{"testID":17,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2329}
+{"test":{"id":18,"name":"clock rollback cannot reverse durable insertion order","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":353,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart"},"type":"testStart","time":2329}
+{"testID":18,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2337}
+{"success":true,"type":"done","time":2353}

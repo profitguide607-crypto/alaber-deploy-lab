@@ -1,0 +1,1435 @@
+openapi: 3.1.0
+info:
+  title: AlABER API
+  version: 0.2.0
+  description: API متجر AlABER. تظل SQLite المركزية على الخادم مصدر الحقيقة الوحيد.
+servers:
+  - url: http://localhost:3000/v1
+paths:
+  /health:
+    get:
+      summary: فحص جاهزية API وقاعدة البيانات
+      responses:
+        '200': { description: الخدمة وقاعدة SQLite سليمتان }
+  /auth/register:
+    post:
+      summary: تسجيل حساب عميل
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, displayName, password]
+              properties:
+                email: { type: string, format: email, maxLength: 254 }
+                phone: { type: string, maxLength: 32 }
+                displayName: { type: string, minLength: 2, maxLength: 120 }
+                password: { type: string, minLength: 12, maxLength: 256 }
+      responses:
+        '201': { description: الحساب أُنشئ بدور customer ورموز وصول وتجديد }
+        '409': { description: البريد أو الهاتف مستخدم مسبقاً }
+  /auth/login:
+    post:
+      summary: تسجيل الدخول بالبريد أو الهاتف وكلمة المرور
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [identifier, password]
+              properties:
+                identifier: { type: string }
+                password: { type: string }
+      responses:
+        '201': { description: رموز وصول وتجديد }
+        '401': { description: بيانات غير صالحة }
+  /auth/refresh:
+    post:
+      summary: تدوير رمز التجديد وإبطال السابق
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [refreshToken]
+              properties:
+                refreshToken: { type: string }
+      responses:
+        '201': { description: زوج رموز جديد }
+        '401': { description: رمز منتهي أو مستخدم سابقاً }
+  /auth/logout:
+    post:
+      summary: إبطال رمز التجديد
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [refreshToken]
+              properties:
+                refreshToken: { type: string }
+      responses:
+        '201': { description: تم إبطال الجلسة }
+  /auth/change-password:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: تغيير كلمة مرور المستخدم الحالي والتحقق من كلمة المرور الحالية
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [currentPassword, newPassword]
+              properties:
+                currentPassword: { type: string, minLength: 1, maxLength: 256 }
+                newPassword: { type: string, minLength: 12, maxLength: 256 }
+      responses:
+        '201': { description: تم تغيير كلمة المرور؛ تبقى الجلسة الحالية فعالة وتُبطل جلسات التجديد الأخرى }
+        '400': { description: كلمة المرور الجديدة لا تطابق سياسة الطول }
+        '401': { description: جلسة غير صالحة أو كلمة المرور الحالية غير صحيحة }
+  /auth/me:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: الملف الشخصي والأدوار والصلاحيات
+      responses:
+        '200': { description: الملف الشخصي الحالي }
+        '401': { description: جلسة غير صالحة }
+  /catalog/categories:
+    get:
+      summary: قائمة الفئات النشطة
+      responses:
+        '200': { description: قائمة الفئات }
+  /catalog/companies:
+    get:
+      summary: شركات البيع النشطة المهيأة في السوق الموحد
+      responses:
+        '200': { description: الشركات مع رمزها والعملة الوظيفية }
+  /catalog/brands:
+    get:
+      summary: العلامات النشطة المتاحة كمرشح في المتجر
+      responses:
+        '200': { description: قائمة slug/name للعلامات النشطة }
+  /catalog/products:
+    get:
+      summary: قائمة المنتجات المنشورة فقط مع سعر الشركة المحددة
+      parameters:
+        - { name: q, in: query, schema: { type: string, maxLength: 120 } }
+        - { name: category, in: query, schema: { type: string } }
+        - { name: brand, in: query, schema: { type: string } }
+        - { name: companyId, in: query, schema: { type: string } }
+        - { name: warehouseId, in: query, schema: { type: string }, description: يتطلب companyId }
+        - { name: minPrice, in: query, schema: { type: integer, minimum: 0 } }
+        - { name: maxPrice, in: query, schema: { type: integer, minimum: 0 } }
+        - { name: sort, in: query, schema: { type: string, enum: [newest, price_asc, price_desc, name], default: newest } }
+        - { name: inStockOnly, in: query, schema: { type: boolean, default: false } }
+        - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 100, default: 30 } }
+        - { name: offset, in: query, schema: { type: integer, minimum: 0, default: 0 } }
+      responses:
+        '200': { description: المنتجات مع السعر النافذ للشركة المحددة ومؤشر التوفر }
+  /catalog/products/{idOrSlug}:
+    get:
+      summary: تفاصيل منتج منشور ومتغيراته وصوره
+      parameters:
+        - { name: idOrSlug, in: path, required: true, schema: { type: string } }
+        - { name: companyId, in: query, schema: { type: string } }
+        - { name: warehouseId, in: query, schema: { type: string }, description: يتطلب companyId }
+      responses:
+        '200': { description: تفاصيل المنتج }
+        '404': { description: المنتج غير موجود }
+  /catalog/companies/{companyId}/categories:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء فئة كتالوج مع صلاحية catalog:write للشركة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [slug, nameAr]
+              properties:
+                slug: { type: string, pattern: '^[a-z0-9]+(?:-[a-z0-9]+)*$', maxLength: 80 }
+                nameAr: { type: string, minLength: 2, maxLength: 120 }
+                nameEn: { type: string, maxLength: 120 }
+      responses:
+        '201': { description: الفئة المنشأة }
+        '409': { description: معرّف الفئة مستخدم }
+  /catalog/companies/{companyId}/products:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء منتج مسودة بمتغيراته وأسعار الشركة المحددة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [categoryId, sku, slug, nameAr, variants]
+              properties:
+                categoryId: { type: string }
+                sku: { type: string }
+                slug: { type: string }
+                nameAr: { type: string }
+                nameEn: { type: string }
+                variants:
+                  type: array
+                  minItems: 1
+                  maxItems: 100
+                  items:
+                    type: object
+                    required: [sku, name, priceMinor]
+                    properties:
+                      sku: { type: string }
+                      name: { type: string }
+                      priceMinor: { type: integer, minimum: 0 }
+                      itemKind: { type: string, enum: [stock, service, bundle] }
+      responses:
+        '201': { description: المنتج المسودة ومتغيراته }
+        '403': { description: غياب صلاحية الشركة }
+  /catalog/companies/{companyId}/drafts:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: قائمة مسودات الكتالوج ضمن صلاحية catalog:write
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: المسودات مع عدد المتغيرات والوصفات الناقصة }
+        '403': { description: غياب صلاحية الشركة }
+  /catalog/companies/{companyId}/recipes:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: قائمة وصفات المنتجات المركبة ضمن صلاحية catalog:write
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: productId, in: query, schema: { type: string } }
+      responses:
+        '200': { description: الوصفات ومكوناتها المخزنية }
+        '403': { description: غياب صلاحية الشركة }
+  /catalog/companies/{companyId}/variants/{variantId}/prices:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إضافة سعر نافذ جديد للشركة دون تعديل تاريخ الأسعار السابق
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: variantId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [amountMinor]
+              properties:
+                amountMinor: { type: integer, minimum: 0 }
+      responses:
+        '201': { description: السعر النافذ والعملة الوظيفية للشركة }
+  /catalog/companies/{companyId}/products/{productId}/images:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: قراءة صور منتج ضمن صلاحية catalog:write
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: productId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: الصور مرتبة حسب الصورة الأساسية ثم ترتيب العرض }
+        '403': { description: غياب الصلاحية أو نطاق الشركة }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: تسجيل صورة منتج بعد رفعها إلى تخزين ملفات معتمد
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: productId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [url]
+              properties:
+                url: { type: string, format: uri, description: رابط HTTPS للملف المخزن }
+                altText: { type: string, maxLength: 240 }
+                storageKey: { type: string, maxLength: 255 }
+                mimeType: { type: string, enum: [image/avif, image/webp, image/jpeg, image/png] }
+                byteSize: { type: integer, minimum: 1, maximum: 25000000 }
+                width: { type: integer, minimum: 1, maximum: 20000 }
+                height: { type: integer, minimum: 1, maximum: 20000 }
+                sortOrder: { type: integer, minimum: 0 }
+                isPrimary: { type: boolean }
+      responses:
+        '201': { description: الصورة المسجلة وبياناتها الوصفية }
+        '400': { description: رابط أو بيانات صورة غير صالحة }
+  /catalog/companies/{companyId}/products/{productId}/images/{imageId}:
+    patch:
+      security: [{ bearerAuth: [] }]
+      summary: تعديل بيانات صورة منتج
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: productId, in: path, required: true, schema: { type: string } }
+        - { name: imageId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: الصورة بعد التعديل }
+        '404': { description: الصورة غير موجودة }
+    delete:
+      security: [{ bearerAuth: [] }]
+      summary: حذف سجل صورة المنتج وإرجاع مفتاح التخزين للتنظيف
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: productId, in: path, required: true, schema: { type: string } }
+        - { name: imageId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: تأكيد الحذف ومفتاح التخزين }
+        '404': { description: الصورة غير موجودة }
+  /catalog/companies/{companyId}/products/{productId}/images/upload-session:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء جلسة رفع مباشرة قصيرة العمر إلى مخزن الملفات
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: productId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [fileName, mimeType, byteSize]
+              properties:
+                fileName: { type: string, pattern: '^[A-Za-z0-9._-]{1,160}$' }
+                mimeType: { type: string, enum: [image/avif, image/webp, image/jpeg, image/png] }
+                byteSize: { type: integer, minimum: 1, maximum: 25000000 }
+                width: { type: integer, minimum: 1, maximum: 20000 }
+                height: { type: integer, minimum: 1, maximum: 20000 }
+      responses:
+        '201': { description: رابط PUT ومفتاح تخزين ووقت انتهاء الجلسة }
+        '409': { description: مخزن الملفات غير مهيأ أو الملف يتجاوز القيود }
+  /catalog/companies/{companyId}/products/{productId}/publish:
+    patch:
+      security: [{ bearerAuth: [] }]
+      summary: نشر المنتج بعد التحقق من السعر النافذ لكل شركة وامتلاك كل حزمة لوصفة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: productId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { type: object }
+      responses:
+        '200': { description: المنتج منشور }
+        '409': { description: لا يوجد سعر نافذ لكل شركة أو وصفة لازمة مفقودة }
+  /catalog/companies/{companyId}/variants/{variantId}/composition:
+    put:
+      security: [{ bearerAuth: [] }]
+      summary: تعريف نوع الصنف أو وصفة باقة من أصناف مخزنية نشطة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: variantId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [itemKind]
+              properties:
+                itemKind: { type: string, enum: [stock, service, bundle] }
+                components:
+                  type: array
+                  maxItems: 100
+                  items:
+                    type: object
+                    required: [componentVariantId, quantity]
+                    properties:
+                      componentVariantId: { type: string }
+                      quantity: { type: integer, minimum: 1, maximum: 100000 }
+      responses:
+        '200': { description: نوع الصنف والوصفة الجديدة }
+        '400': { description: وصفة غير صحيحة أو مكوّن غير مخزني }
+  /addresses:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: عناوين المستخدم الحالي
+      responses:
+        '200': { description: قائمة عناوين المستخدم }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء عنوان توصيل
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [recipient, phone, countryCode, city, addressLine]
+              properties:
+                recipient: { type: string, minLength: 2, maxLength: 120 }
+                phone: { type: string, pattern: '^\+?[1-9]\d{6,14}$' }
+                countryCode: { type: string, pattern: '^[A-Za-z]{2}$' }
+                city: { type: string, minLength: 2, maxLength: 100 }
+                addressLine: { type: string, minLength: 5, maxLength: 500 }
+      responses:
+        '201': { description: العنوان المنشأ }
+  /cart:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: قراءة سلة المستخدم الحالي وأسعارها الحالية
+      responses:
+        '200': { description: عناصر السلة }
+  /cart/items:
+    put:
+      security: [{ bearerAuth: [] }]
+      summary: إضافة/تحديث كمية صنف في السلة
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [variantId, quantity, companyId, warehouseId]
+              properties:
+                variantId: { type: string, maxLength: 80 }
+                quantity: { type: integer, minimum: 1, maximum: 100 }
+                companyId: { type: string, maxLength: 80 }
+                warehouseId: { type: string, maxLength: 80 }
+      responses:
+        '200': { description: السلة المحدثة }
+        '409': { description: الكمية تتجاوز التوفر الحالي }
+  /cart/items/{variantId}:
+    delete:
+      security: [{ bearerAuth: [] }]
+      summary: حذف صنف من سلة المستخدم الحالي
+      parameters:
+        - { name: variantId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: تم حذف الصنف }
+  /orders:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: طلبات المستخدم الحالي
+      responses:
+        '200': { description: قائمة الطلبات }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء طلب مع التحقق المركزي من السعر والمخزون
+      parameters:
+        - name: Idempotency-Key
+          in: header
+          required: true
+          schema: { type: string, minLength: 16, maxLength: 128 }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [addressId, companyId, warehouseId]
+              properties:
+                addressId: { type: string }
+                companyId: { type: string }
+                warehouseId: { type: string }
+                quoteCurrency: { type: string, pattern: '^[A-Z]{3}$', description: عملة عرض اختيارية؛ الطلب والفاتورة والقيد يبقون بالعملة الوظيفية، والاقتباس لا يثبت الدفع }
+                couponCode: { type: string, maxLength: 80, description: قسيمة اختيارية؛ يتحقق الخادم من سريانها واحتساب الخصم عند إنشاء الطلب }
+      responses:
+        '201': { description: الطلب المنشأ أو نتيجة الطلب السابق المطابق }
+        '409': { description: تغير السعر أو المخزون أو تعارض مفتاح التكرار }
+  /orders/{orderId}:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: تفاصيل طلب المستخدم أو طلب يصرح الدور بإدارته
+      parameters:
+        - { name: orderId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: تفاصيل الطلب تشمل quoted_currency وquoted_total_minor وسعر/وقت الاقتباس منفصلة عن currency وtotal_minor؛ الاقتباس استرشادي ولا يثبت الدفع }
+        '403': { description: لا توجد صلاحية لقراءة طلب عميل آخر }
+        '404': { description: الطلب غير موجود }
+  /orders/{orderId}/status:
+    patch:
+      security: [{ bearerAuth: [] }]
+      summary: تغيير حالة الطلب وفق انتقال مسموح وصلاحية orders:write
+      parameters:
+        - { name: orderId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [status]
+              properties:
+                status: { type: string, enum: [confirmed, processing, shipped, delivered, cancelled, returned] }
+      responses:
+        '200': { description: حالة الطلب الجديدة }
+        '403': { description: الصلاحية مفقودة }
+        '400': { description: انتقال حالة غير مسموح }
+  /catalog/companies/{companyId}/warehouses:
+    get:
+      summary: المستودعات النشطة المسموح باختيارها للمتجر
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: مستودعات الشركة الظاهرة للمتجر }
+  /guest/sessions:
+    post:
+      summary: إنشاء جلسة زائر مؤقتة بلا حساب مستخدم دائم
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [companyId, warehouseId]
+              properties:
+                companyId: { type: string }
+                warehouseId: { type: string }
+      responses:
+        '201': { description: جلسة زائر ورمز خام يعرض مرة واحدة ويخزن خادماً كبصمة }
+  /guest/cart:
+    get:
+      parameters:
+        - { name: x-guest-session, in: header, required: true, schema: { type: string } }
+      summary: سلة الزائر المؤقتة
+      responses:
+        '200': { description: سلة الزائر }
+        '403': { description: رمز جلسة غير صالح أو منتهٍ }
+  /guest/cart/items:
+    put:
+      parameters:
+        - { name: x-guest-session, in: header, required: true, schema: { type: string } }
+      summary: تعيين كمية عنصر في سلة الزائر
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [variantId, quantity]
+              properties:
+                variantId: { type: string }
+                quantity: { type: integer, minimum: 1, maximum: 100 }
+      responses:
+        '200': { description: عناصر السلة وأسعار SQLite المركزية }
+        '409': { description: الكمية تتجاوز المتوفر في مستودع الجلسة }
+  /guest/cart/items/{variantId}:
+    delete:
+      parameters:
+        - { name: x-guest-session, in: header, required: true, schema: { type: string } }
+        - { name: variantId, in: path, required: true, schema: { type: string } }
+      summary: إزالة عنصر من سلة الزائر
+      responses:
+        '204': { description: تمت الإزالة }
+  /guest/orders:
+    post:
+      summary: إتمام طلب زائر وإنشاء فاتورة وقيد ومخزون مركزي ذرياً
+      parameters:
+        - { name: x-guest-session, in: header, required: true, schema: { type: string } }
+        - { name: Idempotency-Key, in: header, required: true, schema: { type: string, minLength: 16, maxLength: 128 } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [recipient, phone, countryCode, city, addressLine]
+              properties:
+                recipient: { type: string, minLength: 2, maxLength: 120 }
+                phone: { type: string }
+                countryCode: { type: string, pattern: '^[A-Z]{2}$' }
+                city: { type: string }
+                addressLine: { type: string }
+                quoteCurrency: { type: string, pattern: '^[A-Z]{3}$', description: عملة عرض اختيارية لا تعد إثبات دفع }
+      responses:
+        '201': { description: طلب زائر مسجل على الحساب الموحد للزوار }
+        '409': { description: المخزون أو السعر تغير قبل الإصدار }
+  /guest/orders/{orderId}:
+    get:
+      parameters:
+        - { name: x-guest-session, in: header, required: true, schema: { type: string } }
+        - { name: orderId, in: path, required: true, schema: { type: string } }
+      summary: عرض طلب الجلسة الزائرة المالكة له فقط
+      responses:
+        '200': { description: تفاصيل الطلب والفاتورة }
+        '403': { description: الجلسة لا تملك هذا الطلب }
+  /companies:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: الشركات التي يملك المستخدم نطاق وصول إليها أو يمكنه التسوق منها
+      responses:
+        '200': { description: قائمة الشركات }
+  /companies/{companyId}/currency:
+    patch:
+      security: [{ bearerAuth: [] }]
+      summary: إعداد العملة الوظيفية للشركة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: تم إعداد عملة ISO-4217 }
+  /currencies:
+    get:
+      summary: دليل العملات النشطة
+      responses:
+        '200': { description: الرموز ووحدات العملة الصغرى }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إضافة عملة جديدة بصلاحية users:manage
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [code, nameAr, nameEn, minorUnit]
+              properties:
+                code: { type: string, pattern: '^[A-Z]{3}$' }
+                nameAr: { type: string, minLength: 2, maxLength: 100 }
+                nameEn: { type: string, minLength: 2, maxLength: 100 }
+                minorUnit: { type: integer, minimum: 0, maximum: 4 }
+      responses:
+        '201': { description: العملة المسجلة }
+        '403': { description: يتطلب users:manage }
+  /companies/{companyId}/currencies:
+    get:
+      summary: العملات النشطة التي لها سعر صرف صالح للشركة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: العملات المتاحة مع وحدات العملة الصغرى }
+  /companies/{companyId}/currencies/quote:
+    post:
+      summary: تحويل مبلغ بدقة صحيحة وفق سعر صرف نافذ تاريخياً
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [fromCurrency, toCurrency, amountMinor]
+              properties:
+                fromCurrency: { type: string, pattern: '^[A-Z]{3}$' }
+                toCurrency: { type: string, pattern: '^[A-Z]{3}$' }
+                amountMinor: { type: integer, minimum: 0 }
+                asOf: { type: string, format: date-time }
+      responses:
+        '201': { description: القيمة المحولة ومعدل نسبي ومصدر السعر النافذ }
+        '409': { description: لا يوجد سعر صرف نافذ لإحدى العملتين }
+  /companies/{companyId}/currencies/rates:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إضافة سعر صرف تاريخي جديد بصلاحية companies:manage دون تعديل التاريخ السابق
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [currency, numerator, denominator]
+              properties:
+                currency: { type: string, pattern: '^[A-Z]{3}$' }
+                numerator: { type: integer, minimum: 1 }
+                denominator: { type: integer, minimum: 1 }
+                validFrom: { type: string, format: date-time }
+      responses:
+        '201': { description: سعر صرف محفوظ وغير قابل للتعديل }
+        '403': { description: يتطلب صلاحية companies:manage }
+  /companies/{companyId}/accounts:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: شجرة الحسابات النشطة للشركة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: دليل الحسابات }
+  /companies/{companyId}/journals:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: قائمة القيود المحاسبية ضمن نطاق زمني
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: القيود المرحلة والمسودات ضمن صلاحية التقارير }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء قيد يدوي متوازن وترحيله داخل معاملة ذرية
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '201': { description: قيد مرحّل؛ لا يقبل التعديل أو الحذف }
+        '400': { description: القيد غير متوازن أو الفترة مغلقة }
+  /companies/{companyId}/journals/{entryId}/reversal:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء قيد عكسي مرحّل مرتبط بالقيد الأصلي
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: entryId, in: path, required: true, schema: { type: string } }
+      responses:
+        '201': { description: القيد العكسي }
+        '409': { description: القيد مغلق الفترة أو سبق عكسه }
+  /companies/{companyId}/reports/trial-balance:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: ميزان مراجعة من القيود المرحلة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: إجماليات الحسابات المدين والدائن }
+  /companies/{companyId}/reports/profit-and-loss:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: تقرير الأرباح والخسائر
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: الإيرادات والمصروفات وصافي النتيجة }
+  /companies/{companyId}/reports/balance-sheet:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: تقرير المركز المالي حتى تاريخ محدد
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: asOf, in: query, required: true, schema: { type: string, format: date } }
+      responses:
+        '200': { description: الأصول والخصوم وحقوق الملكية }
+  /companies/{companyId}/reports/inventory-valuation:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: تقييم المخزون حسب المستودع ومتوسط التكلفة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: الرصيد والقيمة والحساب المرتبط }
+  /companies/{companyId}/inventory/variants:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: أصناف المخزون النشطة القابلة للاختيار في حركات المستودع
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: q, in: query, required: false, schema: { type: string, maxLength: 80 } }
+      responses:
+        '200': { description: حتى 100 متغير مخزني مطابق للبحث }
+        '403': { description: يتطلب inventory:write ونطاق شركة مسموح }
+  /companies/{companyId}/warehouses:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: مستودعات الشركة وحساب المخزون الخاص بكل مستودع
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: قائمة المستودعات }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء مستودع وحساب أستاذ مستقل تلقائياً
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '201': { description: المستودع وحساب المخزون }
+  /companies/{companyId}/warehouses/{warehouseId}/inventory/receipts:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: تسجيل استلام افتتاحي أو شراء بمصدر مرجعي وقيد مالي
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: warehouseId, in: path, required: true, schema: { type: string } }
+        - { name: Idempotency-Key, in: header, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [type, reference, lines]
+              properties:
+                type: { type: string, enum: [opening, purchase] }
+                reference: { type: string, minLength: 3, maxLength: 200 }
+                lines:
+                  type: array
+                  minItems: 1
+                  maxItems: 200
+                  items:
+                    type: object
+                    required: [variantId, quantity]
+                    properties:
+                      variantId: { type: string, maxLength: 80 }
+                      quantity: { type: integer, minimum: 1, maximum: 100000 }
+                      unitCostMinor: { type: integer, minimum: 1, maximum: 1000000000000 }
+      responses:
+        '201': { description: حركة مخزون ورصيد متوسط التكلفة والقيد المتوازن }
+        '403': { description: صلاحية المخزون أو نطاق المستودع غير متاح }
+        '409': { description: مفتاح idempotency متعارض أو إعداد محاسبي غير مكتمل }
+  /companies/{companyId}/warehouses/{warehouseId}/inventory/adjustments/{variantId}:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: تسوية مخزون مرجعية لا تسمح بالصرف تحت الصفر
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: warehouseId, in: path, required: true, schema: { type: string } }
+        - { name: variantId, in: path, required: true, schema: { type: string } }
+        - { name: Idempotency-Key, in: header, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [direction, reference, quantity]
+              properties:
+                direction: { type: string, enum: [increase, decrease] }
+                reference: { type: string, minLength: 3, maxLength: 200 }
+                quantity: { type: integer, minimum: 1, maximum: 100000 }
+                unitCostMinor: { type: integer, minimum: 1, maximum: 1000000000000, description: مطلوب للزيادة؛ النقص يستخدم متوسط التكلفة الخادمي }
+      responses:
+        '201': { description: حركة التسوية والقيد المالي }
+        '409': { description: الرصيد غير كافٍ }
+  /companies/{companyId}/warehouses/{warehouseId}/inventory/movements:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: سجل حركات المخزون غير القابل للتعديل للمستودع
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: warehouseId, in: path, required: true, schema: { type: string } }
+        - { name: limit, in: query, required: false, schema: { type: integer, minimum: 1, maximum: 200, default: 100 } }
+      responses:
+        '200': { description: الحركات والأصناف والمراجع والقيود والمستخدم المنشئ }
+        '403': { description: يتطلب inventory:write ونطاق المستودع }
+  /companies/{companyId}/warehouses/{warehouseId}/inventory/audit:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: أحداث التدقيق الخاصة باستلام وتسوية وإنشاء هذا المستودع
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: warehouseId, in: path, required: true, schema: { type: string } }
+        - { name: limit, in: query, required: false, schema: { type: integer, minimum: 1, maximum: 200, default: 100 } }
+      responses:
+        '200': { description: الفاعل والتاريخ والفعل والمرجع وبيانات التدقيق }
+        '403': { description: يتطلب inventory:write ونطاق المستودع }
+  /companies/{companyId}/customers/{customerId}/statement:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: كشف حساب العميل التحليلي
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: customerId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: فواتير ومقبوضات وإشعارات دائنة وأرصدة }
+  /companies/{companyId}/credit-applications:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: تقديم طلب اعتماد ائتمان لنشاط تجاري
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '201': { description: طلب قيد المراجعة }
+        '409': { description: يوجد طلب ائتمان سابق قيد المراجعة }
+  /companies/{companyId}/credit-applications/{applicationId}/decision:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: قبول أو رفض طلب ائتمان وتعيين السقف والأجل
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: applicationId, in: path, required: true, schema: { type: string } }
+      responses:
+        '201': { description: قرار الاعتماد }
+        '403': { description: يتطلب customers:credit:approve }
+  /companies/{companyId}/bank-accounts:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: قائمة حسابات البنك للشركة دون إرجاع رقم الحساب الكامل
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: الحسابات مع آخر أربعة أرقام وحساب الأستاذ وحالة التفعيل }
+        '403': { description: يتطلب accounting:read }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء حساب بنك وربطه بأصل مرحّل بدفتر الأستاذ
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [code, nameAr, nameEn, bankName, accountLast4]
+              properties:
+                code: { type: string, pattern: '^[0-9A-Z_-]{2,20}$' }
+                nameAr: { type: string, minLength: 2, maxLength: 120 }
+                nameEn: { type: string, minLength: 2, maxLength: 120 }
+                bankName: { type: string, minLength: 2, maxLength: 120 }
+                accountLast4: { type: string, pattern: '^\d{4}$', description: لا يخزن النظام إلا آخر أربعة أرقام }
+      responses:
+        '201': { description: حساب البنك وحساب الأصل المرتبط }
+        '403': { description: يتطلب companies:manage }
+  /companies/{companyId}/bank-accounts/{bankAccountId}:
+    patch:
+      security: [{ bearerAuth: [] }]
+      summary: تفعيل أو تعطيل حساب بنكي دون حذف سجل التدقيق
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: bankAccountId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [isActive]
+              properties:
+                isActive: { type: boolean }
+      responses:
+        '200': { description: الحساب المصرفي بعد تغيير الحالة }
+        '403': { description: يتطلب companies:manage }
+  /companies/{companyId}/receipts:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: تسجيل تحصيل فعلي وإطفاء ذمم فاتورة مفتوحة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: Idempotency-Key, in: header, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [invoiceId, amountMinor, method]
+              properties:
+                invoiceId: { type: string }
+                amountMinor: { type: integer, minimum: 1, description: مبلغ العملة الموردة فعلياً بوحداتها الصغرى }
+                currency: { type: string, pattern: '^[A-Z]{3}$', description: العملة الموردة؛ إذا حذفت تستخدم عملة الفاتورة }
+                method: { type: string, enum: [cash, bank_transfer, card, online, other] }
+                bankAccountId: { type: string, description: مطلوب لكل وسيلة غير نقدية؛ يجب أن يكون الحساب نشطاً وينتمي للشركة. لا ترسل مع cash }
+      responses:
+        '201': { description: سند بعملة القبض مع القيمة المحولة والقيد بالعملة الوظيفية }
+        '409': { description: السند يتجاوز الرصيد المتبقي أو لا يتوفر سعر صرف أو المفتاح متعارض }
+  /companies/{companyId}/invoices:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: فهرس الفواتير ذات الأرصدة المفتوحة لاستخدام شاشة التحصيل
+      description: يتطلب payments:write؛ نتائج المستودعات خارج نطاق مراكز تكلفة المستخدم تُستبعد قبل تطبيق limit، والبحث لا يعامل % و_ كـwildcards.
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: q, in: query, schema: { type: string, maxLength: 100 }, description: بحث برقم الفاتورة أو الطلب أو اسم العميل }
+        - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 200, default: 100 } }
+      responses:
+        '200': { description: فواتير صادرة أو مدفوعة جزئياً مع المجموع والمدفوع والمتبقي بعملة الفاتورة }
+        '403': { description: غياب صلاحية payments:write أو تجاوز نطاق الشركة }
+  /companies/{companyId}/invoices/{invoiceId}:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: قراءة الفاتورة الصادرة وسطورها التاريخية
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: invoiceId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: رأس الفاتورة والسطور وتكلفة المكونات }
+  /companies/{companyId}/invoices/{invoiceId}/returns:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إصدار إشعار مرتجع جزئي أو كامل بعكس الإيراد والتكلفة والمخزون
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: invoiceId, in: path, required: true, schema: { type: string } }
+        - { name: Idempotency-Key, in: header, required: true, schema: { type: string } }
+      responses:
+        '201': { description: إشعار دائن وحركة مرتجع وقيد عكسي }
+        '409': { description: كمية مرتجعة تتجاوز الكمية المباعة أو الفترة مغلقة }
+  /companies/{companyId}/invoices/{invoiceId}/print.pdf:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: تنزيل نسخة PDF عربية للفاتورة الصادرة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: invoiceId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: مستند PDF يتضمن خطاً عربياً مضمنًا, content: { application/pdf: { schema: { type: string, format: binary } } } }
+  /companies/{companyId}/invoices/{invoiceId}/print.escpos:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: إيصال نصّي ESC/POS لممر الطباعة الحرارية
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: invoiceId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: بيانات UTF-8 خام؛ يتطلب طابعة تقبل UTF-8 واتجاه العربية }
+  /companies/{companyId}/periods/close:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إغلاق فترة محاسبية لمنع الترحيل بأثر رجعي
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '201': { description: الفترة أغلقت }
+        '409': { description: توجد قيود أو عمليات غير مكتملة في الفترة }
+  /companies/{companyId}/cost-centers:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: عرض مراكز التكلفة المتاحة ضمن نطاق المستخدم في الشركة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: قائمة مراكز التكلفة والعدد المرتبط من المستودعات }
+        '403': { description: لا يملك المستخدم accounting:read أو نطاق الشركة }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء مركز تكلفة هرمي ثابت الهوية داخل شركة واحدة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [code, nameAr, nameEn, centerType]
+              properties:
+                code: { type: string, pattern: '^[A-Z0-9_-]{2,32}$' }
+                nameAr: { type: string, minLength: 2, maxLength: 120 }
+                nameEn: { type: string, minLength: 2, maxLength: 120 }
+                centerType: { type: string, enum: [branch, department, project, other] }
+                parentId: { type: string }
+      responses:
+        '201': { description: مركز التكلفة أُنشئ وسُجل في التدقيق }
+        '403': { description: يتطلب companies:manage ونطاق شركة كامل }
+  /companies/{companyId}/warehouses/{warehouseId}/cost-center:
+    patch:
+      security: [{ bearerAuth: [] }]
+      summary: ربط مستودع بمركز فرع فعال من الشركة نفسها أو فك الربط
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: warehouseId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [costCenterId]
+              properties:
+                costCenterId: { type: [string, 'null'] }
+      responses:
+        '200': { description: تم تحديث الإسناد مع تسجيل التدقيق }
+        '400': { description: المركز ليس فرعاً فعالاً تابعاً للشركة }
+  /companies/{companyId}/cost-centers/{centerId}/access/{userId}:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: منح مستخدم وصولاً إلى مركز تكلفة وشجرته التابعة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: centerId, in: path, required: true, schema: { type: string } }
+        - { name: userId, in: path, required: true, schema: { type: string } }
+      responses:
+        '201': { description: تم منح النطاق وتسجيله في التدقيق }
+        '403': { description: يتطلب companies:manage ونطاق شركة كامل }
+    delete:
+      security: [{ bearerAuth: [] }]
+      summary: سحب منحة الوصول إلى مركز التكلفة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: centerId, in: path, required: true, schema: { type: string } }
+        - { name: userId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: سُحبت المنحة وسُجلت العملية }
+        '404': { description: المنحة غير موجودة }
+  /companies/{companyId}/reports/cost-centers/{centerId}/trial-balance:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: ميزان مراجعة لمركز تكلفة وشجرته مع تحويل بعملة عرض
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: centerId, in: path, required: true, schema: { type: string } }
+        - { name: from, in: query, required: true, schema: { type: string, format: date } }
+        - { name: to, in: query, required: true, schema: { type: string, format: date } }
+        - { name: reportCurrency, in: query, required: true, schema: { type: string, pattern: '^[A-Z]{3}$' } }
+      responses:
+        '200': { description: صفوف الأرصدة تتضمن code وnameAr وnameEn؛ مع معدل التحويل وبيانات الشركة }
+  /companies/{companyId}/reports/cost-centers/{centerId}/profit-and-loss:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: تقرير الإيرادات والمصروفات حسب مركز تكلفة وعملة العرض
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: centerId, in: path, required: true, schema: { type: string } }
+        - { name: from, in: query, required: true, schema: { type: string, format: date } }
+        - { name: to, in: query, required: true, schema: { type: string, format: date } }
+        - { name: reportCurrency, in: query, required: true, schema: { type: string, pattern: '^[A-Z]{3}$' } }
+      responses:
+        '200': { description: الأرباح والخسائر وصفوف الحسابات ثنائية اللغة وأسعار التحويل التاريخية }
+  /companies/{companyId}/reports/cost-centers/{centerId}/balance-sheet:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: ميزانية مركز تكلفة مترجمة بسعر نهاية تاريخ التقرير
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: centerId, in: path, required: true, schema: { type: string } }
+        - { name: asOf, in: query, required: true, schema: { type: string, format: date } }
+        - { name: reportCurrency, in: query, required: true, schema: { type: string, pattern: '^[A-Z]{3}$' } }
+      responses:
+        '200': { description: الأصول والخصوم وحقوق الملكية وصفوف الحسابات ثنائية اللغة وتسوية ترجمة العملات }
+  /reports/consolidated/trial-balance:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: ميزان مراجعة مجمع للشركات المصرح بها مع تحويل لكل شركة حسب تاريخ الحركة
+      parameters:
+        - { name: companies, in: query, required: true, schema: { type: string, description: قائمة 1–20 معرف شركة مفصولة بفواصل } }
+        - { name: from, in: query, required: true, schema: { type: string, format: date } }
+        - { name: to, in: query, required: true, schema: { type: string, format: date } }
+        - { name: reportCurrency, in: query, required: true, schema: { type: string, pattern: '^[A-Z]{3}$' } }
+      responses:
+        '200': { description: ميزان موحد بصفوف حسابات ثنائية اللغة، إجماليات الشركات، معدلات التحويل المستخدمة وحالة التوازن }
+  /reports/consolidated/profit-and-loss:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: أرباح وخسائر موحدة مع ترجمة التدفقات بسعر الحركة
+      parameters:
+        - { name: companies, in: query, required: true, schema: { type: string } }
+        - { name: from, in: query, required: true, schema: { type: string, format: date } }
+        - { name: to, in: query, required: true, schema: { type: string, format: date } }
+        - { name: reportCurrency, in: query, required: true, schema: { type: string, pattern: '^[A-Z]{3}$' } }
+        - { name: costCenterId, in: query, schema: { type: string, description: صالح لتقرير شركة واحدة فقط } }
+      responses:
+        '200': { description: صفوف إيرادات ومصروفات ثنائية اللغة والإجماليات الموحدة لكل شركة وإجمالي المجموعة }
+  /reports/consolidated/balance-sheet:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: ميزانية موحدة بسعر نهاية التاريخ مع إظهار فروق ترجمة العملة
+      parameters:
+        - { name: companies, in: query, required: true, schema: { type: string } }
+        - { name: asOf, in: query, required: true, schema: { type: string, format: date } }
+        - { name: reportCurrency, in: query, required: true, schema: { type: string, pattern: '^[A-Z]{3}$' } }
+        - { name: costCenterId, in: query, schema: { type: string, description: صالح لتقرير شركة واحدة فقط } }
+      responses:
+        '200': { description: صفوف حسابات ثنائية اللغة للأصول والخصوم وحقوق الملكية وأثر الترجمة لكل شركة والمجموعة }
+  /marketplace/companies/{companyId}/sources:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: قائمة مصادر السوق وقدراتها وحالة مزامنتها
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: مصادر السوق مع عدد القوائم والشركاء }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء مصدر سوق داخلي
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [code, name, sourceType]
+              properties:
+                code: { type: string, maxLength: 80 }
+                name: { type: string, maxLength: 160 }
+                sourceType: { type: string, enum: [direct_supplier, marketplace, b2b_wholesale, dropship, brand_wholesale, broker_network] }
+                baseUrl: { type: string, format: uri }
+                countryCode: { type: string, pattern: '^[A-Za-z]{2}$' }
+      responses:
+        '201': { description: مصدر السوق المنشأ }
+  /marketplace/companies/{companyId}/partners:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: دليل الموردين والعلامات والوكلاء والوسطاء وأصحاب التصريف
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: قائمة الشركاء مع حالة الاعتماد ونطاق المصدر }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء شريك سوق بانتظار الاعتماد
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '201': { description: الشريك المنشأ }
+  /marketplace/companies/{companyId}/listings:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: مستكشف القوائم مع فلاتر المصدر والتنفيذ وMOQ
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: sourceId, in: query, schema: { type: string } }
+        - { name: partnerType, in: query, schema: { type: string } }
+        - { name: listingMode, in: query, schema: { type: string } }
+        - { name: fulfillmentMode, in: query, schema: { type: string } }
+        - { name: minUnits, in: query, schema: { type: integer, minimum: 1 } }
+        - { name: maxUnits, in: query, schema: { type: integer, minimum: 0 } }
+        - { name: status, in: query, schema: { type: string } }
+        - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 100, default: 50 } }
+        - { name: offset, in: query, schema: { type: integer, minimum: 0, default: 0 } }
+      responses:
+        '200': { description: قوائم مع حقائق المصدر واسم الشريك وحالة الاعتماد }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء قائمة مصدر مع MOQ وسياسة الصلاحية
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      responses:
+        '201': { description: القائمة المنشأة }
+  /marketplace/companies/{companyId}/approvals:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: طابور موافقات الشركاء والقوائم والعروض
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: status, in: query, schema: { type: string, default: submitted } }
+      responses:
+        '200': { description: حالات الموافقة والأدلة والتواريخ }
+  /marketplace/companies/{companyId}/approvals/{entityType}/{entityId}:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إرسال كيان للموافقة مع دليل المصدر
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: entityType, in: path, required: true, schema: { type: string } }
+        - { name: entityId, in: path, required: true, schema: { type: string } }
+      responses:
+        '201': { description: حالة الموافقة المرسلة }
+  /marketplace/companies/{companyId}/offers:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: قائمة عروض الشركة وحالاتها وقواعد تمويلها
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: status, in: query, schema: { type: string } }
+        - { name: listingId, in: query, schema: { type: string } }
+        - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 100, default: 50 } }
+      responses:
+        '200': { description: عروض مع النطاق والأهلية ومصدر التمويل وقابلية الجمع }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء عرض مسودة قبل الاعتماد
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [offerType, fundingParty]
+              properties:
+                listingId: { type: string }
+                offerType: { type: string, enum: [percent, fixed, bogo, bundle, quantity_tier, coupon, time_deal, free_shipping, price_match, make_an_offer] }
+                valueMinor: { type: integer, minimum: 0 }
+                valueBps: { type: integer, minimum: 1, maximum: 10000 }
+                currency: { type: string, pattern: '^[A-Z]{3}$' }
+                scope: { type: object, description: نطاقات المتغير أو القائمة أو الفئة وtiers عند الحاجة }
+                eligibility: { type: object, description: رمز القسيمة والحد الأدنى والأهلية }
+                fundingParty: { type: string, enum: [retailer, supplier, platform, shared, unknown] }
+                stackable: { type: boolean, default: false }
+                maxRedemptions: { type: integer, minimum: 1 }
+                startsAt: { type: string, format: date-time }
+                endsAt: { type: string, format: date-time }
+      responses:
+        '201': { description: العرض المسودة }
+  /marketplace/companies/{companyId}/offers/{offerId}/activate:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: تفعيل عرض بعد وجود حالة موافقة approved
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: offerId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: العرض active أو scheduled }
+        '409': { description: لا توجد موافقة معتمدة أو يوجد تعارض في السياسة }
+  /marketplace/companies/{companyId}/offers/evaluate:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: محاكاة صافي السلة بعد تطبيق أفضل عروض قابلة للجمع
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [currency, subtotalMinor, lines]
+              properties:
+                currency: { type: string, pattern: '^[A-Z]{3}$' }
+                subtotalMinor: { type: integer, minimum: 0 }
+                customerId: { type: string }
+                couponCode: { type: string }
+                asOf: { type: string, format: date-time }
+                lines: { type: array, minItems: 1, items: { type: object } }
+      responses:
+        '200': { description: الخصم المختار والمرفوض وأسباب الرفض ومصدر تمويل كل خصم }
+  /marketplace/companies/{companyId}/commission-rules:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: قائمة قواعد العمولات النافذة والمسودات
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: status, in: query, schema: { type: string } }
+        - { name: partnerId, in: query, schema: { type: string } }
+      responses:
+        '200': { description: قواعد العمولة مع الشريك والمصدر والفترة }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء قاعدة عمولة مسودة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [commissionType, basis, currency, validFrom]
+              properties:
+                sourceId: { type: string }
+                partnerId: { type: string }
+                commissionType: { type: string }
+                basis: { type: string, enum: [gross_order, net_order, line, unit, fixed] }
+                rateBps: { type: integer, minimum: 0, maximum: 10000 }
+                fixedAmountMinor: { type: integer, minimum: 0 }
+                minimumAmountMinor: { type: integer, minimum: 0 }
+                currency: { type: string, pattern: '^[A-Z]{3}$' }
+                eligibility: { type: object }
+                validFrom: { type: string, format: date-time }
+                validUntil: { type: string, format: date-time }
+      responses:
+        '201': { description: قاعدة العمولة المسودة }
+  /marketplace/companies/{companyId}/commission-rules/{ruleId}/activate:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: تفعيل قاعدة عمولة بعد اعتمادها
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: ruleId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: القاعدة الفعالة }
+        '409': { description: القاعدة تحتاج حالة موافقة approved }
+  /marketplace/companies/{companyId}/commission-rules/simulate/{orderId}:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: محاكاة عمولات طلب قبل التسوية
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: orderId, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: أسس الحساب وقيم العمولات والعملة }
+  /purchasing/companies/{companyId}/purchase-orders:
+    get:
+      security: [{ bearerAuth: [] }]
+      summary: قائمة أوامر الشراء
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: status, in: query, schema: { type: string } }
+      responses: { '200': { description: قائمة أوامر الشراء حسب الشركة والحالة } }
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إنشاء أمر شراء مسودة
+      parameters: [{ name: companyId, in: path, required: true, schema: { type: string } }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [supplierPartnerId, currency, idempotencyKey, lines]
+              properties:
+                supplierPartnerId: { type: string }
+                currency: { type: string, pattern: '^[A-Z]{3}$' }
+                idempotencyKey: { type: string, minLength: 16 }
+                lines: { type: array, items: { type: object } }
+      responses: { '201': { description: أمر شراء مسودة } }
+  /purchasing/companies/{companyId}/purchase-orders/{orderId}/submit:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: إرسال أمر الشراء للموافقة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: orderId, in: path, required: true, schema: { type: string } }
+      responses: { '200': { description: أمر بانتظار الموافقة } }
+  /purchasing/companies/{companyId}/purchase-orders/{orderId}/approve:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: اعتماد أمر الشراء
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: orderId, in: path, required: true, schema: { type: string } }
+      responses: { '200': { description: أمر شراء معتمد } }
+  /purchasing/companies/{companyId}/purchase-orders/{orderId}/receive:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: استلام أمر شراء وتحديث المخزون وقيد المحاسبة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: orderId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [warehouseId, reference, idempotencyKey, lines]
+              properties:
+                warehouseId: { type: string }
+                reference: { type: string }
+                idempotencyKey: { type: string, minLength: 16 }
+                lines: { type: array, items: { type: object, properties: { variantId: { type: string }, quantity: { type: integer }, unitCostMinor: { type: integer }, lotNumber: { type: string }, expiresAt: { type: string, format: date-time } } } }
+      responses: { '200': { description: استلام جزئي أو كامل مع lot/expiry } }
+  /purchasing/companies/{companyId}/purchase-orders/{orderId}/return:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: مرتجع مشتريات يعكس المخزون والذمم الدائنة
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: orderId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [warehouseId, reference, idempotencyKey, lines]
+              properties:
+                warehouseId: { type: string }
+                reference: { type: string, minLength: 3, maxLength: 200 }
+                idempotencyKey: { type: string, minLength: 16, maxLength: 128 }
+                lines: { type: array, minItems: 1, items: { type: object, required: [variantId, quantity] } }
+      responses: { '201': { description: مستند مرتجع وقيد عكس المخزون } }
+  /purchasing/companies/{companyId}/purchase-orders/{orderId}/pay:
+    post:
+      security: [{ bearerAuth: [] }]
+      summary: دفع مورد جزئي أو كامل وتخصيصه لأمر شراء
+      parameters:
+        - { name: companyId, in: path, required: true, schema: { type: string } }
+        - { name: orderId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [reference, paymentAccountId, amountMinor, idempotencyKey]
+              properties:
+                reference: { type: string, minLength: 3, maxLength: 200 }
+                paymentAccountId: { type: string }
+                amountMinor: { type: integer, minimum: 1 }
+                idempotencyKey: { type: string, minLength: 16, maxLength: 128 }
+      responses:
+        '201': { description: سند دفع مورد مرحل ومخصص جزئياً أو بالكامل }
+        '409': { description: المبلغ يتجاوز رصيد المورد أو المفتاح مستخدم بحمولة مختلفة }
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT

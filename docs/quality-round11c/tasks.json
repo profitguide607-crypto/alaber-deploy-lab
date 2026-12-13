@@ -1,0 +1,97 @@
+{
+  "phase": "R11-C",
+  "inherited_register": "../quality-round11b/tasks.json",
+  "inherited_tasks_preserved": true,
+  "tasks": [
+    {
+      "id": "R11C-01",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "قفل Web Locks حصري قبل فتح IndexedDB، تبويب واحد لكل origin وبلا steal أو fallback DB"
+    },
+    {
+      "id": "R11C-02",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "منع اتصال ويب موازٍ وحاجز flush/close قبل إعادة الفتح وعدم إخفاء خطأ الحفظ"
+    },
+    {
+      "id": "R11C-03",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "تدوير generation عند بدء/انتهاء الصيانة والإغلاق ورفض الردود القديمة بعد انتهاء الصيانة"
+    },
+    {
+      "id": "R11C-04",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "حماية عميل تجديد الدخول المستقل وانتظار عمليات المصادقة قبل الاستعادة بلا اعتبار إلغاء الصيانة انتهاء جلسة"
+    },
+    {
+      "id": "R11C-05",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "تحقق مستقل بعد push/pull حتى للنواقل المخصصة، وإبقاء معرّف العملية عند عدم تأكد الإقرار"
+    },
+    {
+      "id": "R11C-06",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "إغلاق الاتصال إذا اكتمل الفتح بعد إلغاء provider؛ مهلة 45 ثانية قبل أي عملية صيانة"
+    },
+    {
+      "id": "R11C-07",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "مراجعة حظر المزامنة داخل الشاشة الحالية للمالك فقط، بلا اتصال أو إزالة حظر أو كشف أسرار الوجهة"
+    },
+    {
+      "id": "R11C-08",
+      "priority": "P0",
+      "status": "blocked_pending_reconciliation_design",
+      "title": "اعتماد إعادة الاتصال الفعلي: هوية المصدر والشركات والعملات ومصالحة الطلبات المحتمل استلامها بالخادم؛ لا زر تجاوز"
+    },
+    {
+      "id": "R11C-09",
+      "priority": "P0",
+      "status": "deferred_ui_acceptance_after_plan",
+      "title": "قبول حقيقي للويب وAndroid، تبويبين، غياب Web Locks، انقطاع الحفظ ومرحلة refresh، دون تجارب خلفية"
+    },
+    {
+      "id": "R11C-10",
+      "priority": "P0",
+      "status": "pending_review",
+      "title": "إغلاق تبويبات الإصدارات القديمة قبل ترقية مستقبلية؛ القفل التعاوني لا يتحكم في كود قديم لا يطلبه"
+    },
+    {
+      "id": "R11C-11",
+      "priority": "P0",
+      "status": "pending_review",
+      "title": "تعدد نوافذ/عمليات native والكتابات المحلية المؤجلة بعد رد سبق قبوله؛ لا ادعاء تغطية شاملة"
+    },
+    {
+      "id": "R11C-12",
+      "priority": "P0",
+      "status": "pending_existing_plan",
+      "title": "R10 فشل التوصيل والاسترداد قبل الاعتراف بالإيراد وعرض معرف الدخول الثانوي"
+    },
+    {
+      "id": "R11C-13",
+      "priority": "P1",
+      "status": "pending_existing_plan",
+      "title": "جولة الدليل الديناميكي والشركات والبنوك والمحافظ والعملاء والعملات دون حدود ثابتة أو جمع عملات"
+    },
+    {
+      "id": "R11C-14",
+      "priority": "P1",
+      "status": "pending_existing_plan",
+      "title": "فلاتر التوصيل ومصدر السعر الواحد والإجمالي ثم توسيع الدفع عبر البنك والمحفظة"
+    },
+    {
+      "id": "R11C-15",
+      "priority": "P2",
+      "status": "pending_existing_plan",
+      "title": "الكتالوج والحقول الإضافية والإشعارات والمستندات والطباعة والواتساب والمساعد، مع عدم تكرار البحث القائم"
+    }
+  ]
+}

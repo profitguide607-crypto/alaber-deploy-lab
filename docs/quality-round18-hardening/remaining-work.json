@@ -1,0 +1,81 @@
+{
+  "G3": {
+    "state": "open",
+    "internal": [
+      "Independent reviewer login remains unresolved; bounded previous attempt timed out, no repeat in this batch",
+      "225 YER refund remains reserved; independent approval, disbursement and reconciliation not executed",
+      "Full bank/wallet/credit acceptance, cancel/release concurrency and return condition/cost reconciliation remain incomplete",
+      "New QR/required-field/service-area contracts require full-app scenario acceptance; cloud extensions fail closed rather than fabricate server support"
+    ],
+    "external": [
+      "Approved financial arrival evidence and authorized independent accounting reviewer"
+    ]
+  },
+  "G1": {
+    "state": "open",
+    "internal": [
+      "Actual close/open UI acceptance and year sequence/duplicate-entry/closed-period runtime checks not executed",
+      "Foreign-currency carryforward not accepted and remains blocked"
+    ],
+    "external": [
+      "Ended and reconciled fiscal period; documented balances and currency evidence"
+    ]
+  },
+  "G2": {
+    "state": "open",
+    "internal": [
+      "No new bounded historical evidence search executed in this batch; no historical correction posted"
+    ],
+    "external": [
+      "Valid missing historical settlement/revaluation documents"
+    ]
+  },
+  "G4": {
+    "state": "open",
+    "internal": [
+      "Aging, sales, all export formats and server-balance final reconciliation not accepted"
+    ],
+    "external": [
+      "Comparable approved period/currency data and server availability"
+    ]
+  },
+  "G5": {
+    "state": "open",
+    "internal": [
+      "Upload scope fence implemented; runtime cross-company/session interruption not tested",
+      "Push/pull/conflict/retry/cross-year final acceptance, object finalization and orphan cleanup incomplete",
+      "G5.2 retained accepted; not rerun"
+    ],
+    "external": [
+      "Approved HTTPS API and storage integration endpoint"
+    ]
+  },
+  "G6": {
+    "state": "open",
+    "internal": [
+      "Local O0 preview compiled, not signed production build or cloud deployment",
+      "Desktop/platform build and distribution acceptance remain incomplete"
+    ],
+    "external": [
+      "Production signing keys, store accounts, build agents, physical devices"
+    ]
+  },
+  "security": {
+    "state": "requires_owner_action",
+    "external": [
+      "Rotate credential embedded in local Git remote configuration; no credential values included in this report or archive; automated tracked-content signature scan found no matching token/private-key signature. This is not a comprehensive secret audit."
+    ]
+  },
+  "ui": {
+    "state": "observation_not_fixed",
+    "internal": [
+      "Fresh login screenshot still uses product-specific imagery; review against general multi-company branding requirement. Existing assets preserved, not replaced."
+    ]
+  },
+  "environment": {
+    "state": "resource_constraint",
+    "external": [
+      "Filesystem free space approximately 310 MiB before packaging; no prior source or delivery deleted."
+    ]
+  }
+}

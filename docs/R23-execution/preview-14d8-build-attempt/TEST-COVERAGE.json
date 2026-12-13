@@ -1,0 +1,19 @@
+{
+  "actually_done": [
+    "Detached worktree verified at full approved source SHA.",
+    "All 21 accepted-source file hashes and aggregate verified equal in main repo and build worktree.",
+    "Offline dependency resolution succeeded; pubspec.yaml and pubspec.lock unchanged.",
+    "Web compiler invoked using approved offline switch and localhost API target; compiler failed before runnable app.",
+    "Flutter doctor inspected actual toolchain; Android SDK unavailable.",
+    "83 server migration files byte-identical. No app/user databases opened."
+  ],
+  "not_done": [
+    "Successful web compilation or preview UI/browser acceptance.",
+    "Successful APK build, signing, certificate fingerprint or install.",
+    "Real Android Keystore/device test.",
+    "Visible gap notices in either compiled application.",
+    "Live server CAS/transport acceptance, actual deployed host permission test.",
+    "Windows/Web secure-storage acceptance and physical power-loss acceptance."
+  ],
+  "previous_scope_tests": "Prior 122 server/45 Flutter results remain historical; not relabelled as preview binary tests or rerun during this failed build round."
+}

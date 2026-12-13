@@ -1,0 +1,98 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: remote account preserves issuer scopes but can never become local owner
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects is_local_admin privilege claim nested=true
+00:00 +1 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects is_local_admin privilege claim nested=true [E]
+  type 'bool' is not a subtype of type 'String' of 'value'
+  dart:_compact_hash                                                   _LinkedHashMapMixin.[]=
+  test/features/auth/remote_profile_boundary_readonly_test.dart 72:48  main.<fn>
+  
+00:00 +1 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects is_local_admin privilege claim nested=false
+00:00 +2 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects local_only privilege claim nested=true
+00:00 +2 -2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects local_only privilege claim nested=true [E]
+  type 'bool' is not a subtype of type 'String' of 'value'
+  dart:_compact_hash                                                   _LinkedHashMapMixin.[]=
+  test/features/auth/remote_profile_boundary_readonly_test.dart 72:48  main.<fn>
+  
+00:00 +2 -2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects local_only privilege claim nested=false
+00:00 +3 -2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects is_guest privilege claim nested=true
+00:00 +3 -3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects is_guest privilege claim nested=true [E]
+  type 'bool' is not a subtype of type 'String' of 'value'
+  dart:_compact_hash                                                   _LinkedHashMapMixin.[]=
+  test/features/auth/remote_profile_boundary_readonly_test.dart 72:48  main.<fn>
+  
+00:00 +3 -3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects is_guest privilege claim nested=false
+00:00 +4 -3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects non-active status inactive
+00:00 +5 -3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects non-active status disabled
+00:00 +6 -3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects non-active status banned
+00:00 +7 -3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects non-active status 1
+00:00 +7 -4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects non-active status 1 [E]
+  type 'int' is not a subtype of type 'String' of 'value'
+  dart:_compact_hash                                                   _LinkedHashMapMixin.[]=
+  test/features/auth/remote_profile_boundary_readonly_test.dart 80:29  main.<fn>
+  
+00:00 +7 -4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects non-active status false
+00:00 +7 -5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects non-active status false [E]
+  type 'bool' is not a subtype of type 'String' of 'value'
+  dart:_compact_hash                                                   _LinkedHashMapMixin.[]=
+  test/features/auth/remote_profile_boundary_readonly_test.dart 80:29  main.<fn>
+  
+00:00 +7 -5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal 
+00:00 +8 -5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal ../owner
+00:00 +9 -5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal remote user
+00:00 +10 -5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal null
+00:00 +10 -6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal null [E]
+  type 'Null' is not a subtype of type 'String' of 'value'
+  dart:_compact_hash                                                   _LinkedHashMapMixin.[]=
+  test/features/auth/remote_profile_boundary_readonly_test.dart 87:29  main.<fn>
+  
+00:00 +10 -6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal 7
+00:00 +10 -7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal 7 [E]
+  type 'int' is not a subtype of type 'String' of 'value'
+  dart:_compact_hash                                                   _LinkedHashMapMixin.[]=
+  test/features/auth/remote_profile_boundary_readonly_test.dart 87:29  main.<fn>
+  
+00:00 +10 -7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects malformed/duplicate scope "owner"
+00:00 +11 -7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects malformed/duplicate scope [{}]
+00:00 +12 -7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects malformed/duplicate scope [{"companyId":"company-1","roles":[7]}]
+00:00 +13 -7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects malformed/duplicate scope [{"companyId":"company-1","permissions":[""]}]
+00:00 +14 -7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects malformed/duplicate scope [{"companyId":"company-1"},{"companyId":"company-1"}]
+00:00 +15 -7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: local owner restoration remains a separate existing decoder
+00:00 +16 -7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: actual repository currentUser rejects remote local-owner injection
+00:00 +16 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: actual repository currentUser rejects remote local-owner injection [E]
+  type 'bool' is not a subtype of type 'String' of 'value'
+  dart:_compact_hash                                                    _LinkedHashMapMixin.[]=
+  test/features/auth/remote_profile_boundary_readonly_test.dart 128:29  main.<fn>
+  
+00:00 +16 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: registration rejects malformed token  before persistence
+00:00 +17 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: registration rejects malformed token contains space before persistence
+00:00 +18 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: registration rejects malformed token has
+newline before persistence
+00:00 +19 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: registration rejects malformed token null before persistence
+00:00 +20 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: registration rejects malformed token 17 before persistence
+00:00 +21 -8: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/auth_repository_test.dart
+00:00 +21 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/auth_repository_test.dart: phone registration omits email and preserves server identity aliases
+00:00 +22 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/auth_repository_test.dart: cloud password changes are sent to the auth API
+00:00 +23 -8: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart
+00:01 +23 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: exact scheme, host, port and API-path boundary, never arbitrary absolute URL
+00:01 +24 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: unbound legacy online tokens are retained but never transmitted
+00:01 +25 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: another issuer cannot receive access token or trigger refresh
+00:01 +26 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: absolute URL override cannot bypass base URL authority
+00:01 +27 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: matching authority attaches one bearer and disables redirects
+00:01 +28 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: login never forwards a former bearer or follows redirects
+00:01 +29 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: delayed response from former authority is rejected without erasing tokens
+00:01 +30 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: logout body with former refresh token cannot cross authority
+00:01 +31 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: secure storage writes issuer and token pair as one versioned record
+00:01 +32 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: legacy storage is not guessed, silently rebound or erased
+00:01 +33 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: ephemeral session retains issuer but persists no online credentials
+00:01 +34 -8: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart
+00:02 +34 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: parallel unauthorized requests share one refresh rotation and replay with new access token
+00:02 +35 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: authenticated auth endpoints retain the bearer token
+00:02 +36 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: expired refresh clears tokens and notifies the session exactly once
+00:02 +37 -8: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: actual repository currentUser rejects remote local-owner injection
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal 7
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal null
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects is_guest privilege claim nested=true
+  ... and 4 more

@@ -1,0 +1,124 @@
+{
+  "passed": true,
+  "static_only": true,
+  "runtime_business_transactions_executed": 0,
+  "financial_acceptance": false,
+  "checks": [
+    {
+      "name": "Trace contains original request and staged validation",
+      "passed": true
+    },
+    {
+      "name": "Preview begins with explicit no-write evidence",
+      "passed": true
+    },
+    {
+      "name": "Root insufficient-funds check remains enforced",
+      "passed": true
+    },
+    {
+      "name": "Diagnostic distinguishes ledger, reserved carrying and residual",
+      "passed": true
+    },
+    {
+      "name": "Diagnostic records quantity and contributing event identifiers",
+      "passed": true
+    },
+    {
+      "name": "Diagnostic extraction is read-only",
+      "passed": true
+    },
+    {
+      "name": "Diagnostic does not synthesize balances",
+      "passed": true
+    },
+    {
+      "name": "Preview rejects inconsistent functional residual",
+      "passed": true
+    },
+    {
+      "name": "Trace retains frozen approved quote",
+      "passed": true
+    },
+    {
+      "name": "Preview fingerprint excludes observational trace",
+      "passed": true
+    },
+    {
+      "name": "Posting excludes diagnostic from immutable event payload",
+      "passed": true
+    },
+    {
+      "name": "UI separates insufficient funds and numeric overflow",
+      "passed": true
+    },
+    {
+      "name": "UI presents a read-only copyable request/result",
+      "passed": true
+    },
+    {
+      "name": "UI invalidates trace on input changes",
+      "passed": true
+    },
+    {
+      "name": "UI submits intact reviewed plan through scoped posting repository",
+      "passed": true
+    },
+    {
+      "name": "Currency definitions contain explicit precision",
+      "passed": true
+    },
+    {
+      "name": "Approval registers missing metadata within its transaction",
+      "passed": true
+    },
+    {
+      "name": "Existing user precision is never rewritten",
+      "passed": true
+    },
+    {
+      "name": "Invalid or inactive currency definitions are rejected",
+      "passed": true
+    },
+    {
+      "name": "Pending currency synchronization blocks conflicting registration",
+      "passed": true
+    },
+    {
+      "name": "Metadata evidence identifies explicit approval and actor",
+      "passed": true
+    },
+    {
+      "name": "Receipt options use actual analytic account codes",
+      "passed": true
+    },
+    {
+      "name": "Receipt submits selected code to existing service",
+      "passed": true
+    },
+    {
+      "name": "Selected receipt code still requires unique eligible account",
+      "passed": true
+    },
+    {
+      "name": "Receipt retry checks selected account identity",
+      "passed": true
+    },
+    {
+      "name": "Actual credit account is persisted with actual role",
+      "passed": true
+    },
+    {
+      "name": "General disbursement excludes supplier, stock and dedicated purposes",
+      "passed": true
+    },
+    {
+      "name": "Report asset and expense balances share debit-normal presentation",
+      "passed": true
+    },
+    {
+      "name": "No new funding, cash or business data generator in diagnostics",
+      "passed": true
+    }
+  ]
+}

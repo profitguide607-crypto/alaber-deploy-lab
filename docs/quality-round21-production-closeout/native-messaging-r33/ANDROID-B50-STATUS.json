@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "source_commit": "086d481fff49143a7f45a1b08524b7cc2265d1d9",
+  "version": "3.1.0+50",
+  "run_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42737644299",
+  "apks": [
+    {
+      "name": "app-arm64-v8a-release.apk",
+      "bytes": 36170483,
+      "sha256": "de80749890206d565a9bc1a97806f33ed7ebe9e33336900f2d014a463d29c5ca",
+      "owner_signature_verified_locally": true,
+      "base_build_number": 50
+    },
+    {
+      "name": "app-armeabi-v7a-release.apk",
+      "bytes": 34959239,
+      "sha256": "4a1a1c0a049a318ccfd8fba0a0ee8a622b8e45b370af2ac0157089ae1851852f",
+      "owner_signature_verified_locally": true,
+      "base_build_number": 50
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "Alaber-v25-owner-android-candidates",
+      "sha256": "27459b44ddc1e01d1795298caf8034235dd6f8ae574606d7a5bc4245baf6cde3",
+      "github_digest_verified": true
+    }
+  ],
+  "device_acceptance": "deferred_nonblocking_by_owner_not_tested",
+  "production_ready": false
+}

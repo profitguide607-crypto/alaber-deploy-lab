@@ -1,0 +1,49 @@
+{
+  "baseline_commit": "7418e7c77fe038332a8c559a41e60fb2445e609f",
+  "inherits": "../quality-round16-revaluation-acceptance/tasks.json",
+  "prior_task_logs_preserved": true,
+  "tasks": [
+    {
+      "id": "SL01",
+      "task": "قيد مشترك للسداد والنقد مع سلسلة أدلة متبادلة",
+      "status": "DONE_UI_DOCUMENTS_AND_LEDGER"
+    },
+    {
+      "id": "SL02",
+      "task": "ثبات بيانات نموذج الفاتورة أثناء اختيار المورد والمخزن والصنف",
+      "status": "FIXED_REBUILT_UI_RETESTED"
+    },
+    {
+      "id": "SL03",
+      "task": "سداد5+5USD ومطابقة المورد والمخزون والتقارير",
+      "status": "DONE_LIMITED_SCOPE"
+    },
+    {
+      "id": "SL04",
+      "task": "تحويل عملتين أجنبيتين",
+      "status": "FAILED_ACCOUNT_CURRENCY_CONFIGURATION"
+    },
+    {
+      "id": "SL05",
+      "task": "مردود بعد السداد وإعادة التقييم",
+      "status": "SOFTWARE_OPEN"
+    },
+    {
+      "id": "SL06",
+      "task": "الجرد وفروق التكلفة والتقريب",
+      "status": "ACCEPTANCE_OPEN"
+    },
+    {
+      "id": "SL07",
+      "task": "انتقال السنوات والأقفال",
+      "status": "SOFTWARE_OPEN"
+    },
+    {
+      "id": "SL08",
+      "task": "البناء النهائي والتسليم",
+      "status": "BLOCKED_PREVIOUS_GATES"
+    }
+  ],
+  "S06_closed": false,
+  "S07_closed": false
+}

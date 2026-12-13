@@ -1,0 +1,23 @@
+تقرير الاستمرارية المحدث — مصالحة الصلاحيات والتحليل الشامل المجزأ
+
+التنفيذ الوظيفي: 3650a5b3dbba0fcc74a5b1af5c12664f2ff9cfd4
+التنفيذ التحليلي: ec262423449112d256cdf19f3a87b0a73f9cb34f
+
+أولاً: أغلقت مصالحة مجموعات الصلاحيات المتغيرة المختارة بالموافقة المستقلة، ومعاينة قبل/بعد والإضافات والمسحوبات، والأدوار ذات الإصدارات الثابتة. حماية آخر مدير فعلي وعدم استعادة المسحوب من إيصال قديم وتثبيت الهوية والاعتمادات والتعريفات قائمة. النتائج: 700 اختبار Flutter و161 اختبار خادم دون فشل أو تخطٍّ. تعديل عقد اختبار واحد موثق: v2 أصبح مدعوماً، واستمر رفض v3 والتعيين العام للأدوار الخاصة. لا تكرر هذه الدفعة كإنجاز جديد.
+
+ثانياً: تم تجاوز توقف التحليل الشامل السابق باستراتيجية قابلة لإعادة التشغيل، لا بتخفيف القواعد. جردت 981 ملف Dart؛ استبعد 57 وفق الإعدادات الموجودة دون تغيير، وحللت جميع الملفات الـ924 المشمولة في 12 عملية مستقلة. لكل ملف حدث تشخيص موثق ولكل عملية اكتمال وخروج صفر، والنتيجة النهائية صفر أخطاء أو تحذيرات أو ملاحظات. بصمات الملفات والإعدادات محققة بعد التنفيذ.
+
+أصلحت ثماني تعليمات شرطية بإضافة أقواس في ملف اختبار خصوصية المساعد فقط؛ لم تتغير التأكيدات أو الرموز غير الأقواس والفراغات، ولا كود التشغيل أو الترحيلات أو الاعتمادات. أعيد تشغيل اختبارات الخصوصية الـ26 ونجحت كلها؛ هي مجموعة جزئية من الـ700 وليست 26 اختباراً جديداً يضاف إلى العدد.
+
+حدود الإثبات: هذا فحص Dart Analysis Server كامل التغطية ضمن الاستثناءات الأصلية، وليس نجاح أمر flutter analyze الموحد ولا فحص كود ميت/تكرار شامل ولا قبول أجهزة أو تجربة أعمال أو اعتماد إنتاجي. القيود الحقيقية محفوظة دون تضخيم نسب الجاهزية.
+
+السجل متزامن JSON/CSV: 48 بنداً دون مهام جديدة مكررة. الترحيلات الـ81 سليمة دون تعديل، ولا بناء إصدار ولا تحديث ويب ولا نشر ولا تغيير توقيع.
+
+الأولويات التالية:
+1. Highest functional priority: explicit changed identity/login/contact/credential and committed-definition reconciliation, including v1-to-v2 and foreign/manual-role conflict policy. Selected changed permission-set policy is already verified; do not repeat it.
+2. Accounting system-key mapping, policies/profile/media/original history and atomic original-ID business/history/media/outbox reconciliation.
+3. Secure enrollment/device ownership keys, biometric/passkey, revocation/recovery, chat share/forward/voice and full cross-app dead-code/duplicate audit.
+4. Standard flutter analyze on a sufficiently provisioned runner remains unpassed. Reproducible diagnostic coverage is now COMPLETE for 924 in-scope tracked/nonignored Dart files; do not repeat failed memory-bound root scans or report CLI success from partition results.
+5. Ready-app UI business cycle only after dependencies are complete; physical signed native, LAN/TLS/multidevice sync, real SQLite+images restore, license/server/domain/deployment/store/owner-environment gates. No generated business acceptance.
+
+جميع الفجوات لم تغلق، والجاهزية الإنتاجية بنسبة 95% غير مثبتة. الإحالة وحدها مؤجلة بقرار المالك.

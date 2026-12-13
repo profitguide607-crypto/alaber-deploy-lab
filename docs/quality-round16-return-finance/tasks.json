@@ -1,0 +1,84 @@
+{
+  "baseline_commit": "b1873ed1d469bb78046af4f5ccdd54795c2712dc",
+  "source_commit": "6917822b0137a02b6f45e54903ae6f9b0767330d",
+  "prior_task_logs_preserved": true,
+  "tasks": [
+    {
+      "id": "RF01",
+      "requirement": "مردود المورد قبل السداد",
+      "status": "NOT_EXECUTED",
+      "reason_and_impact": "المسار الجديد لم يجتز تجربة مستند فعلي لهذه الحالة."
+    },
+    {
+      "id": "RF02",
+      "requirement": "مردود بعد السداد الجزئي",
+      "status": "NOT_EXECUTED",
+      "reason_and_impact": "التحرير النسبي للذمة موجود بالمصدر؛ لا يُعد قبولاً دون مستند ومصالحة."
+    },
+    {
+      "id": "RF03",
+      "requirement": "مردود بعد السداد الكامل",
+      "status": "LIMITED_DOCUMENT_AND_LEDGER_ACCEPTED",
+      "reason_and_impact": "PR-1793728926795000: وحدة واحدة، استرداد1USD بدفترية12، إخراج مخزون13، فرق تكلفة مدين1؛ الذمة0."
+    },
+    {
+      "id": "RF04",
+      "requirement": "مردود بعد إعادة التقييم",
+      "status": "SOFTWARE_BLOCKER",
+      "reason_and_impact": "بقي الحارس فعالاً: لم تُنفذ إعادة تصنيف غير المحقق للمردود، ولا يجوز قيده ثانية كمحقق."
+    },
+    {
+      "id": "RF05",
+      "requirement": "استرداد شراء نقدي أجنبي مرتبط",
+      "status": "LIMITED_DOCUMENT_AND_LEDGER_ACCEPTED",
+      "reason_and_impact": "PR-1793728994443000: وحدة واحدة، استرداد1EUR بدفترية16، إخراج مخزون13، فرق تكلفة دائن3؛ لا ذمة جديدة."
+    },
+    {
+      "id": "RF06",
+      "requirement": "منع تكرار مرجع استرداد المورد",
+      "status": "PASSED_UI_NEGATIVE",
+      "reason_and_impact": "رفض purchase_actual_refund_reference_already_used دون اعتماد."
+    },
+    {
+      "id": "RF07",
+      "requirement": "منع تجاوز كمية الفاتورة",
+      "status": "PASSED_UI_NEGATIVE",
+      "reason_and_impact": "اختبار999وحدة رُفض، دون اعتماد أو مستند."
+    },
+    {
+      "id": "RF08",
+      "requirement": "منع تكرار استرداد النقد الأجنبي عند التنقل",
+      "status": "FAILED_UI_STATE",
+      "reason_and_impact": "احتفظ نموذج المردود بعملةUSD عند التنقل إلى فاتورةEUR في نفس الحالة؛ رُفض تطابق الأصل قبل الوصول لحارس المرجع. هذا عيب واجهة برمجي، وليس عائقاً خارجياً."
+    },
+    {
+      "id": "RF09",
+      "requirement": "الجرد والمتوسط المرجح والتقريب",
+      "status": "PARTIAL_ONLY",
+      "reason_and_impact": "أُثبت متوسط الإخراج وفروق التكلفة في المردودين. الجرد حتى الترحيل وفروق التقريب غير الصفرية غير مقبولة بعد. رُبط حساب5341بالعملةYERمن الواجهة، وربط5342/5343لم يكتمل."
+    },
+    {
+      "id": "RF10",
+      "requirement": "السنوات والأقفال والأرصدة الافتتاحية",
+      "status": "SOFTWARE_OPEN_NOT_ACCEPTED",
+      "reason_and_impact": "ترحيل غير المحقق بين السنوات والإقفال غير منفذ؛ لم يُغيّر الوقت أو تُتجاوز الأقفال."
+    },
+    {
+      "id": "RF11",
+      "requirement": "S08 تشغيل وأجهزة ومزامنة",
+      "status": "PARTIAL_UI_ONLY",
+      "reason_and_impact": "أُعيد فتح التطبيق وقراءة18قيداً والتقارير دونpageerrors؛ جهازLinuxفقط متصل. المزامنة والانقطاع والتعارض والتكاملات الميدانية لم تُختبر."
+    },
+    {
+      "id": "RF12",
+      "requirement": "S09 بناء ونشر وتسليم",
+      "status": "BLOCKED_NOT_RELEASED",
+      "reason_and_impact": "O2ثمO1فشلا بخروجdart2js -9؛ O0نجح للاختبار فقط. لم يُبنAPK/IPAنهائي، ولم يُنشرSurgeV24أو تُنشأSQLiteمشفرة أو يُختبر الاسترداد. ZIPهذهلقطةمصدرمرحليةلا إصدار إنتاجي."
+    }
+  ],
+  "S06_closed": false,
+  "S07_closed": false,
+  "S08_closed": false,
+  "S09_closed": false,
+  "release_allowed": false
+}

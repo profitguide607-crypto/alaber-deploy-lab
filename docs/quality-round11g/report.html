@@ -1,0 +1,77 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>R11-G — إدارة الشركات ومسارات العناوين والطلبات</title><style>body{font-family:Arial,sans-serif;max-width:1150px;margin:32px auto;padding:0 20px;line-height:1.85;color:#203747}h1{border:1px solid #abc;border-radius:14px;padding:18px}.notice{background:#fff1d6;padding:16px;border-radius:12px}td,th{border:1px solid #ccd;padding:9px;text-align:right}table{border-collapse:collapse;width:100%}pre{white-space:pre-wrap;direction:ltr;text-align:left}code{direction:ltr;display:inline-block}</style><h1>الجولة R11-G: تحصين الشركات والعناوين والطلبات</h1><p>2026-11-02 — متابعة الالتزام <code>9d8f3e5b6465ebde335a9d59fc4a5dbf995bb967</code></p><p class="notice"><strong>فحص ساكن فقط؛ ليس قبولاً تشغيلياً.</strong> لا فتح قواعد بيانات أو معاملات تجريبية أو بناء أو نشر. لم تُنشأ بيانات اصطناعية أو نسخة SQLite فعلية. المنتج ليس جاهزاً للإنتاج من نتائج هذه الجولة.</p><h2>التنفيذ المحدد</h2><p>يُلتقط سياق المستخدم والشركة قبل انتظار قاعدة البيانات في الحارس المشترك. واجهة إدارة الشركات الحالية تمر بحد صلاحيات موحد؛ تغييرات العضويات تتطلب الصلاحيتين اللتين يطلبهما الخادم. يتحقق إنشاء/تعديل الشركة المحلية من الحساب المحفوظ، وتُحفظ الشركة وصلاحيات المالك ضمن معاملة واحدة. لا حد ثابت لعدد الشركات، ولا إنشاء بنوك أو عملاء تجريبيين.</p><p>تُرفض الكتابة المحلية المتنكرة كتحديث شركة سحابية، وتُتحقق أسماء الشركة وعملتها. تغيير عملة الأساس عند وجود تبعيات مالية معروفة يتطلب ترحيلاً معتمداً؛ لم تُجمع عملات أو تُحول أرصدة ولم يكتمل دليل العملات المتعددة.</p><p>تغلف المسارات المحددة للعناوين والطلبات وتحديثاتها الصامتة وملفات الفواتير وتغييرات الحالات سياق المستخدم والشركة والمستودع والقاعدة. تُفحص هوية رد العنوان/الطلب قبل الإسقاط؛ لا يُرسل id المخبأ في DTO تعديل العنوان. تُجمع كتابة الإقرار واستبدال العنوان المؤقت في معاملة واحدة، ويحافظ التحديث على التعديلات المعلقة وتفاصيل الطلب. معرّف الشحنة لا يستبدل معرف الطلب. الإلغاء وخطأ الشهادة لا يتحولان إلى fallback أو dead_letter في المسارات المعدلة.</p><p>قُسم التنفيذ إلى parts ضمن المكتبة نفسها مع إبقاء استدعاء checkout عاماً وتنفيذ واحد. التقسيم ليس إعادة تصميم أو شاشة جديدة ولا يعني أن checkout وبقية عمليات السلة أصبحت محروسة بالكامل.</p><h2>مانع إصدار معلن</h2><p class="notice">إنشاء العنوان المباشر يستخدم معرف خادم جديداً بينما يستخدم outbox المعرف المحلي. فقد تأكيد POST أو سباق المرسل قد يكرر العنوان. لم يُغلق عقد إعادة الإرسال في هذه الجولة؛ المهمة R11G-09 مانعة قبل اعتماد المزامنة. منع إعادة إضافة نفس الحالة محلياً ليس ضمان exactly-once موزعاً. يبقى restore_review_required فعالاً.</p><h2>التحقق</h2><p>اجتازت 9 خطوات فحص ساكن؛ 66 عقد مصدر (40 موروثة و26 جديدة). تحليل Flutter بلا ملاحظات وTypeScript بلا أخطاء؛ 16 تحذيراً غير مانع لطول الملفات، وجميع ملفات المصدر أقل من 500 سطر. فحوص العقود نصية وليست اختبارات سلوك.</p><h2>سجل المهام</h2><table><thead><tr><th>المهمة</th><th>النطاق</th><th>الحالة</th></tr></thead><tbody><tr><td>R11G-01</td><td>التقاط المستخدم والشركة قبل انتظار قاعدة البيانات في runRepositoryWork؛ إبقاء حواجز الجيل والقاعدة والسياق الموروث</td><td>implemented_source_static_verified</td></tr><tr><td>R11G-02</td><td>واجهة إدارة شركات واحدة محروسة؛ قراءة المستخدمين بصلاحية companies:manage وتغييرات العضويات والأدوار بصلاحيتي companies:manage وusers:manage وفق الخادم</td><td>implemented_source_static_verified</td></tr><tr><td>R11G-03</td><td>التحقق من الحساب المحلي المحفوظ قبل إنشاء/تعديل الشركات وجمع إنشاء الشركة وصلاحيات المالك في معاملة واحدة؛ قائمة شركات مرتبطة بجلسة المستخدم</td><td>implemented_source_static_verified</td></tr><tr><td>R11G-04</td><td>أسماء وعملة تأسيسية متحققة بلا سقف ثابت للشركات؛ رفض تحديث شركة سحابية محلياً أو تغيير عملة الأساس عند وجود تبعيات مالية دون ترحيل معتمد؛ لا تحويل أرصدة</td><td>implemented_source_static_verified</td></tr><tr><td>R11G-05</td><td>تغليف العناوين والطلبات وتحديثاتها الصامتة والملفات وتغييرات الحالات بنطاق المستخدم والشركة والمستودع والقاعدة مع بقاء توقيعات الاستدعاء العامة</td><td>implemented_source_static_verified</td></tr><tr><td>R11G-06</td><td>التحقق من معرف/مالك الرد قبل إسقاطه، عدم إدخال id في DTO تعديل العنوان، وذرية تأكيد العنوان واستبدال معرفه المؤقت دون تعديل معرف عملية قائمة</td><td>implemented_source_static_verified</td></tr><tr><td>R11G-07</td><td>حماية العناوين والطلبات ذات العمليات المعلقة من تحديثات القراءة، الحفاظ على تفاصيل الطلب وسياسة الاستلام عند دمج ملخص القائمة، وفصل معرف الشحنة عن الطلب</td><td>implemented_source_static_verified</td></tr><tr><td>R11G-08</td><td>التحقق من شركة الطلب المحمل قبل تغيير حالته، عدم إعادة إضافة نفس الحالة المعلقة، وعدم تحويل الإلغاء/الشهادة إلى fallback أو dead_letter في المسارات المعدلة</td><td>implemented_source_static_verified</td></tr><tr><td>R11G-09</td><td>منع إعادة إنشاء العنوان بين POST المباشر وoutbox عند ضياع التأكيد أو سباق المرسل؛ توحيد عقد الإرسال والمعرف الثابت مع حفظ العمليات القائمة؛ لا ادعاء exactly-once</td><td>pending_release_blocker</td></tr><tr><td>R11G-10</td><td>تغليف بقية عمليات السلة checkout/add/remove/setQuantity وLocalUserAdminRepository ومسارات الحفظ المباشر الأخرى؛ تقسيم الملفات وحده لا يعني حمايتها</td><td>pending_next_source_round</td></tr><tr><td>R11G-11</td><td>مصالحة العمليات غير المؤكدة وفق R11-D بلا اعتماد ذاتي، تفويض التخزين وتنظيف الرفع غير المؤكد وCORS وفق R11-F، وقبول الأقفال والنسخ والاستعادة الفعلي</td><td>pending_existing_plan</td></tr><tr><td>R11G-12</td><td>إغلاق R10 فشل التوصيل والاسترداد ومعرف الدخول الثانوي؛ جولة دليل الحسابات الديناميكي والعملات المستقلة لكل حساب ثم التوصيل والدفع والكتالوج والبحث العام وواتساب والطباعة</td><td>pending_existing_plan</td></tr><tr><td>R11G-13</td><td>إصدار v23 نظيف وتجربة اصطناعية واحدة من الواجهة ثم حفظ SQLite مع الصور والتحقق منها؛ لم يحدث بناء أو تجربة أو نسخ بيانات أو نشر في هذه الجولة</td><td>deferred_until_overall_approval</td></tr></tbody></table><h2>استمرارية</h2><p>أغلق بروتوكول العنوان المزدوج أولاً، ثم حراسة بقية السلة وcheckout وLocalUserAdminRepository. لا تُعد تنفيذ وحدات النسخ والرفع. تبقى مراجعة المصالحة والتخزين وفشل التسليم والاسترداد ودليل الحسابات والعملات والفلاتر والحقول والبحث وواتساب والطباعة في الخطة الموروثة دون إسقاط. البناء النظيف والتجربة الوحيدة وSQLite مع الصور والنشر مؤجلة حتى اعتماد الخطة كاملة.</p><h2>دليل التحقق</h2><pre>{
+  &quot;phase&quot;: &quot;R11-G&quot;,
+  &quot;date&quot;: &quot;2026-11-02&quot;,
+  &quot;base_commit&quot;: &quot;9d8f3e5b6465ebde335a9d59fc4a5dbf995bb967&quot;,
+  &quot;mode&quot;: &quot;static_source_only&quot;,
+  &quot;checks&quot;: [
+    {
+      &quot;name&quot;: &quot;dart-format&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;dart-format.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;flutter-analyze&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;flutter-analyze.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;typescript&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;typescript.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;clean-source&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;clean-source.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;inherited-source-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;inherited-source-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;company-commerce-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;company-commerce-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;company-commerce-syntax&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;company-commerce-syntax.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;line-limits&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;line-limits.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;diff-check&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;diff-check.log&quot;
+    }
+  ],
+  &quot;static_checks_passed&quot;: true,
+  &quot;inherited_source_contracts&quot;: 40,
+  &quot;new_source_contracts&quot;: 26,
+  &quot;source_contracts_total&quot;: 66,
+  &quot;line_limit_warnings&quot;: 16,
+  &quot;opened_database&quot;: false,
+  &quot;behavioral_tests_executed&quot;: false,
+  &quot;ui_acceptance_executed&quot;: false,
+  &quot;executed_business_transactions&quot;: false,
+  &quot;sqlite_data_backup_created&quot;: false,
+  &quot;demo_data_created&quot;: false,
+  &quot;builds_executed&quot;: false,
+  &quot;deployed&quot;: false,
+  &quot;all_deferred_paths_guarded&quot;: false,
+  &quot;replay_protocol_approved&quot;: false
+}</pre></html>

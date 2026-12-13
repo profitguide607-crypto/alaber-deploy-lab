@@ -1,0 +1,6 @@
+per task: rounds/ext-<N>/evidence/<TASK-ID>/{command.txt, exit_code.txt, output.log}
+per task: acceptance_basis.json {task_id, baseline_sha, commit_sha, command, exit_code, captured_at, environment}
+PCM-BUILD-01: build/web/main.dart.js + main.dart.js.sha256 + env.json{peak_rss_kb}
+PCM-AST-02a : before.log (فاشل) + after.log (ناجح) + fix-diff.patch
+PCM-SEC-01  : pii-logger-audit.md + test يثبت غياب phone/email/token من السجل
+PCM-QA-01   : 26 صف نقر، لكل صف لقطة PNG + aria snapshot + exit code

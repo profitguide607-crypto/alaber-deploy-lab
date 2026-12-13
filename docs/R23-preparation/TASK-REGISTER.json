@@ -1,0 +1,1641 @@
+{
+  "prepared_after_current_phase_closeout": true,
+  "execution_started": true,
+  "source_commit": "c25e1794078cb7b4e5cbffae6822036904a5232c",
+  "tasks": [
+    {
+      "id": "R23-01",
+      "description": "قبول واجهة المساعد وحسابي وعزل العميل بعد الاستلام على مرشح حديث",
+      "priority": "P0",
+      "execution_order": 1,
+      "requirements": "LOCAL_CANDIDATE",
+      "dependencies": [],
+      "status": "B60_CURRENCY_LOCAL_ASSISTANT_UI_VERIFIED_CUSTOMER_AND_BUSINESS_ACCEPTANCE_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "ترحيب باسم الحساب، تغيير الشخصية والأيقونة، تحجيم 320/390/900، تغيير كلمة المرور، سحب الصلاحية وإعادة الدخول؛ تصوير وتنفيذ من الواجهة",
+      "actual_completion_evidence": [
+        "../R23-execution/final-b56/UI-ACCEPTANCE.json",
+        "../R23-execution/review-b59-retention/UI-ACCEPTANCE.json",
+        "../R23-execution/currency-assistant-signed-candidates/STATUS.json",
+        "../R23-execution/owner-r23-android-closeout/evidence/targeted-flutter-tests.txt"
+      ],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "قبول حقيقي لإضافة وتعديل أسماء العملات ورفض التكرار وللمساعد المحلي والخصوصية ورفض تجاوز الصلاحيات؛ قبول حساب العميل المحدود والصلاحيات في كل الأوضاع ودورة الأعمال ما زال مفتوحاً.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-02",
+      "description": "قبول دورة الموافقة والتعيين والتجهيز والشحن والتحصيل من شاشاتها الأصلية",
+      "priority": "P0",
+      "execution_order": 2,
+      "requirements": "OWNER_UI_DATA",
+      "dependencies": [
+        "R23-01"
+      ],
+      "status": "BLOCKED_BY_DEPENDENCY",
+      "execution_started": false,
+      "verification_and_acceptance": "دورة واحدة حقيقية من الواجهة، سند صحيح ومنع التكرار وانتظار تأكيد العميل ونص منع التحصيل بلا تصريح",
+      "actual_completion_evidence": [],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "يتطلب بيانات تجربة مالك ومرشحاً معتمداً؛ يمنع توليد معاملات من سكربت أو API",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-04",
+      "description": "تثبيت معنى مهلة الإرجاع ومصدر السياسة قبل أي تعديل 24 ساعة",
+      "priority": "P0",
+      "execution_order": 3,
+      "requirements": "POLICY_CONFIRMATION",
+      "dependencies": [],
+      "status": "POLICY_CONTRACT_VERIFIED_BUSINESS_ACCEPTANCE_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "توثيق مصدر النافذة وبدايتها والاستثناءات؛ مراجعة حدود الزمن فقط بعد ثبوت أنها سياسة مرتجعات",
+      "actual_completion_evidence": [
+        "../R23-execution/SOURCE-GATE.json",
+        "../R23-execution/evidence-source/"
+      ],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "سياسة مستقلة مثبتة للاستلام الجديد واختبارات حدود ناجحة؛ لا قبول واجهة لدورة إرجاع مالية كاملة",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-03",
+      "description": "إكمال عقد طلب إرجاع موحد للخادم وربط المراجعة بمستند المرتجع القائم",
+      "priority": "P0",
+      "execution_order": 4,
+      "requirements": "LOCAL_SOFTWARE_THEN_OWNER_UI",
+      "dependencies": [
+        "R23-02",
+        "R23-04"
+      ],
+      "status": "SOURCE_VERIFIED_ACCEPTANCE_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "ملكية الطلب وعزل الشركة وإعادة المحاولة؛ قبول/رفض موثق من الإدارة وربط الفحص والاسترداد دون تكرار",
+      "actual_completion_evidence": [
+        "../R23-execution/SOURCE-GATE.json",
+        "../R23-execution/evidence-source/"
+      ],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "قبول الوظيفة الكاملة ما زال مفتوحاً؛ لا تعني أدلة المصدر والاختبارات قبول دورة تجارية أو أجهزة",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-05",
+      "description": "إكمال عضوية العميل وهوية الحساب الآمنة وإشعار الحسابين ومشغل اعتماد التحصيل",
+      "priority": "P0",
+      "execution_order": 5,
+      "requirements": "LOCAL_SOFTWARE_THEN_OWNER_UI",
+      "dependencies": [
+        "R23-02"
+      ],
+      "status": "SOURCE_VERIFIED_ACCEPTANCE_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "طلب معتمد/سند مثبت، موافقة إدارة، اختيار النوع القائم، ربط هوية موثق، لا كلمة افتراضية، إشعار صحيح بلا تسريب",
+      "actual_completion_evidence": [
+        "../R23-execution/SOURCE-GATE.json",
+        "../R23-execution/evidence-source/"
+      ],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "قبول الوظيفة الكاملة ما زال مفتوحاً؛ لا تعني أدلة المصدر والاختبارات قبول دورة تجارية أو أجهزة",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-06",
+      "description": "إكمال دورة إدارة العملاء العامة والحظر والأرشفة والمزايا وتقارير العميل المحدد",
+      "priority": "P0",
+      "execution_order": 6,
+      "requirements": "LOCAL_SOFTWARE",
+      "dependencies": [
+        "R23-05"
+      ],
+      "status": "SOURCE_VERIFIED_ACCEPTANCE_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "أرشفة واستعادة دون حذف السجل، منع دخول فعلي عند الإيقاف/الحظر، مزايا عبر سياسة قائمة، كشف محدد ضمن الصلاحيات وبدون جمع العملات",
+      "actual_completion_evidence": [
+        "../R23-execution/SOURCE-GATE.json",
+        "../R23-execution/evidence-source/"
+      ],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "قبول الوظيفة الكاملة ما زال مفتوحاً؛ لا تعني أدلة المصدر والاختبارات قبول دورة تجارية أو أجهزة",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-07",
+      "description": "قبول منح وسحب الدورين المحدودين وإكمال مسار الزائر عبر الخادم",
+      "priority": "P0",
+      "execution_order": 7,
+      "requirements": "LOCAL_SOFTWARE",
+      "dependencies": [
+        "R23-01"
+      ],
+      "status": "BLOCKED_BY_DEPENDENCY",
+      "execution_started": false,
+      "verification_and_acceptance": "رفض مباشر HTTP/WS وفتح غرفة مساعد بعد سحب الصلاحية، السماح لزائر موثق فقط وفق السياسة، لا صلاحية إدارة للدورين",
+      "actual_completion_evidence": [],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "عقد هوية الزائر المحلي لا يثبت ملكية SIM؛ المساعد المحلي الكامل للزائر مجهول الهوية غير منفذ",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-08",
+      "description": "استكمال ربط Server/Client/Standalone/Sync من السورس الواحد دون إعادة تصميم المعمارية",
+      "priority": "P0",
+      "execution_order": 8,
+      "requirements": "LOCAL_SOFTWARE",
+      "dependencies": [
+        "R23-03",
+        "R23-05",
+        "R23-06",
+        "R23-07"
+      ],
+      "status": "SYNC_ATOMIC_METADATA_CRASH_VERIFIED_AUTHORITY_AND_DOMAIN_UI_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "إعداد وضع موثق واختبارات تبديل بلا فقد بيانات ولا تطبيقين ولا قواعد متوازية غير مربوطة",
+      "actual_completion_evidence": [],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "تأثير المجال المتزامن والحدث والإقرار ضمن غلاف ذري على الاتصال الواحد؛ قبول مجالات الأعمال من الواجهة وسلطة الهوية/البيانات والتغذية الشاملة ما زال مفتوحاً.",
+      "checkpoint_source_commit": "57020ebde4b00d0d6afab9a513090ce1b3ce5e97",
+      "partial_source_evidence": [
+        "../R23-execution/embedded-host-checkpoint/STATUS.json",
+        "../R23-execution/native-host-b58/STATUS.json",
+        "../R23-execution/sync-authority-checkpoint/STATUS.json",
+        "../R23-execution/android-node24-checkpoint/STATUS.json",
+        "../R23-execution/sync-scope-checkpoint/STATUS.json",
+        "../R23-execution/new-account-atomic-recovery/STATUS.json"
+      ],
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-09",
+      "description": "تغليف ودمج الخادم المحلي المجاني ومعرفه وربط الأطراف",
+      "priority": "P0",
+      "execution_order": 9,
+      "requirements": "LOCAL_BUILD",
+      "dependencies": [
+        "R23-08"
+      ],
+      "status": "ANDROID_X64_INSTRUMENTATION_VERIFIED_PHYSICAL_AND_AUTHORITY_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "تشغيل محلي وإيقاف منضبط، تخزين ونسخ، تحقق عنوان آمن ومصادقة وعزل شركات",
+      "actual_completion_evidence": [],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "الحساب الجديد نفذ الفحوص والبناء فعلياً. نتيجة اختبار Android بالمصدر المثبت محفوظة؛ لا قبول أجهزة فعلية أو ARM أو iOS أو سلطة بيانات بناءً على x86_64 وحده.",
+      "checkpoint_source_commit": "57020ebde4b00d0d6afab9a513090ce1b3ce5e97",
+      "partial_source_evidence": [
+        "../R23-execution/embedded-host-checkpoint/STATUS.json",
+        "../R23-execution/native-host-b58/STATUS.json",
+        "../R23-execution/android-node24-checkpoint/STATUS.json",
+        "../R23-execution/new-account-atomic-recovery/STATUS.json"
+      ],
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-10",
+      "description": "فرض صلاحيات الجهاز والمستخدم من سلطة الخادم مع نفس نسخة التطبيق للمالك والأطراف",
+      "priority": "P0",
+      "execution_order": 10,
+      "requirements": "LOCAL_SOFTWARE",
+      "dependencies": [
+        "R23-08"
+      ],
+      "status": "SCOPED_CONFLICT_AND_CART_METADATA_VERIFIED_DEVICE_UI_ACCEPTANCE_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "نفس نسخة المنتج؛ رفض عمل الطرف المحدود خارج صلاحياته بطلب مباشر أو بتغيير الواجهة، وعدم تضمين أسرار الإدارة أو منح دور المالك من نوع الجهاز وحده",
+      "actual_completion_evidence": [],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "عزل الحساب/الجهاز/الشركة ورفض سحب الجهاز مثبت على metadata؛ قبول صلاحيات الواجهة وجهازين وسلطة الأعمال غير مثبت.",
+      "checkpoint_source_commit": "df3790f1e18b5b87d2b4ee4ae6952e53ac35d412",
+      "partial_source_evidence": [
+        "../R23-execution/native-host-b58/STATUS.json",
+        "../R23-execution/sync-authority-checkpoint/STATUS.json",
+        "../R23-execution/android-node24-checkpoint/STATUS.json",
+        "../R23-execution/sync-scope-checkpoint/STATUS.json"
+      ],
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-11",
+      "description": "اختبار تكامل محلي تقني متعدد الجلسات والتعارض والعودة دون إنترنت",
+      "priority": "P0",
+      "execution_order": 11,
+      "requirements": "LOCAL_SANDBOX",
+      "dependencies": [
+        "R23-09",
+        "R23-10"
+      ],
+      "status": "GUARDED_CHANGE_HINTS_AND_RECONNECT_TESTS_PASS_MULTIDEVICE_UI_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "تزامن جلسات مخولة وعزل الشركة ورفض إعادة التشغيل غير المصرح وحفظ الحالة عند قطع الشبكة؛ دون توليد معاملات مالية من الطرفية",
+      "actual_completion_evidence": [],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "47 اختبار خادم (منها 20 جديدة) و65 Flutter ناجحة +2 متخطية و12 تغليف. اختبارات SIGKILL على metadata معزولة؛ ليست دورة تجارية أو إثبات جهازين.",
+      "checkpoint_source_commit": "57020ebde4b00d0d6afab9a513090ce1b3ce5e97",
+      "partial_source_evidence": [
+        "../R23-execution/embedded-host-checkpoint/STATUS.json",
+        "../R23-execution/native-host-b58/STATUS.json",
+        "../R23-execution/sync-authority-checkpoint/STATUS.json",
+        "../R23-execution/android-node24-checkpoint/STATUS.json",
+        "../R23-execution/sync-scope-checkpoint/STATUS.json",
+        "../R23-execution/new-account-atomic-recovery/STATUS.json"
+      ],
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-12",
+      "description": "اعتماد اتصال الويب HTTPS بخادم المالك المحلي واختيار الاستضافة عملياً",
+      "priority": "P0",
+      "execution_order": 12,
+      "requirements": "OWNER_LAN_TLS",
+      "dependencies": [
+        "R23-11"
+      ],
+      "status": "AWAITING_OWNER_ENVIRONMENT",
+      "execution_started": false,
+      "verification_and_acceptance": "متصفح خارج الجهاز يصل عبر مسار TLS مصرح ويختبر CORS/WSS وتغيير الشبكة؛ لا mixed content أو localhost وهمي",
+      "actual_completion_evidence": [],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "يتطلب شبكة المالك ونطاق/مسار وصول وTLS وتفويض؛ لا منصة معتمدة سلفاً",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-13",
+      "description": "اختبار شراء فعلي من العميل ووصوله للخادم وانعكاس التغيير والمزامنة",
+      "priority": "P0",
+      "execution_order": 13,
+      "requirements": "OWNER_TWO_DEVICES",
+      "dependencies": [
+        "R23-12",
+        "R23-02"
+      ],
+      "status": "AWAITING_OWNER_ENVIRONMENT",
+      "execution_started": false,
+      "verification_and_acceptance": "شراء من الواجهة فقط يصل مرة واحدة، تغيير بالخادم يظهر على العميل، تعدد مستخدمين وعزل فعلي وتصدير نسخة SQLite وصور متحققة",
+      "actual_completion_evidence": [],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "لا جهازان أو شبكة مالك ولا مرشح موحد معتمد بعد",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-14",
+      "description": "بناء مرشحي V26 وعميل خفيف ونشرهما دون المساس بـ V25",
+      "priority": "P1",
+      "execution_order": 14,
+      "requirements": "AUTHORIZED_DEPLOYMENT",
+      "dependencies": [
+        "R23-13"
+      ],
+      "status": "OWNER_REPORTED_WEB_PUBLICATION_PUBLISHING_AND_RETIREMENT_STOPPED_BY_OWNER",
+      "execution_started": true,
+      "verification_and_acceptance": "Web/APK من SHA واحد، توقيع المالك وبصمات، اختيار Surge/Netlify بعد التحقق، احتفاظ V25 وrollback واختبار cache",
+      "actual_completion_evidence": [
+        "../R23-execution/final-b56/DEPLOYMENT.json",
+        "../R23-execution/final-b56/ANDROID-B56-STATUS.json",
+        "../R23-execution/final-b56/CI-STATUS.json",
+        "../R23-execution/review-b59-retention/VERIFIED-RELEASE.json",
+        "../R23-execution/review-b59-retention/CI-STATUS.json",
+        "../R23-execution/review-b59-retention/DEPLOYMENT.json",
+        "../R23-execution/currency-assistant-signed-candidates/STATUS.json",
+        "../R23-execution/yemen-fast-v26-display-review/STATUS.json"
+      ],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "أفاد المالك بإتمام الدخول والنشر ثم أوقف كل عمليات النشر. لم ينفذ المساعد نشراً أو حذفاً في المتابعة. العنوان المنشور الفعلي غير مقدم/غير متحقق هنا؛ لا إعادة نشر أو حذف للقديم دون توجيه جديد.",
+      "delivery_closeout_subtasks": [
+        {
+          "id": "REL-01",
+          "description": "حصر الإصدارات والاحتفاظ بآخر ثلاثة منشورة بعد التحقق من البديل",
+          "status": "VERIFIED",
+          "evidence": "RELEASE-RETENTION-RESULT.json"
+        },
+        {
+          "id": "REL-02",
+          "description": "اختبار رفع Actions وتجاوز حاجز Artifacts بمسار Releases دون اشتراك مدفوع",
+          "status": "DELIVERY_UNBLOCKED_QUOTA_STILL_REPORTED",
+          "evidence": "VERIFY-STEPS-OBSERVED.json"
+        },
+        {
+          "id": "REL-03",
+          "description": "اشتقاق رقم الإصدار من السورس وتشغيل workflow من tag ثابت",
+          "status": "VERIFIED",
+          "evidence": "CI-STATUS.json"
+        },
+        {
+          "id": "REL-04",
+          "description": "تجميع Web وAndroid وLinux من نفس المصدر والتحقق من توقيع ونسخ APK",
+          "status": "VERIFIED",
+          "evidence": "VERIFIED-RELEASE.json"
+        },
+        {
+          "id": "REL-05",
+          "description": "منع نشر مسودة ناقصة وتثبيت release_id بين وظائف الرفع المتوازية",
+          "status": "VERIFIED",
+          "evidence": "CI-STATUS.json"
+        },
+        {
+          "id": "REL-06",
+          "description": "رفع V26 ومطابقة بصمة JavaScript البعيد والحفاظ على V25",
+          "status": "VERIFIED",
+          "evidence": "DEPLOYMENT.json"
+        },
+        {
+          "id": "REL-07",
+          "description": "قبول واجهة محايدة معزولة: تغيير كلمة المرور والإعدادات وحدود الهوية والتجاوب",
+          "status": "VERIFIED_LIMITED_UI_NOT_BUSINESS_CYCLE",
+          "evidence": "UI-ACCEPTANCE.json"
+        }
+      ],
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false,
+      "partial_source_evidence": [
+        "../R23-execution/new-account-atomic-recovery/STATUS.json"
+      ],
+      "checkpoint_source_commit": "57020ebde4b00d0d6afab9a513090ce1b3ce5e97",
+      "display_review_checkpoint": {
+        "source_commit": "7db2e115a858052e4f863821b4b84f21ab33f1de",
+        "version": "3.1.0+64",
+        "web_build_succeeded": true,
+        "local_browser_verified": true,
+        "web_deployed": false,
+        "previous_sites_removed": false,
+        "production_ready": false,
+        "owner_approvals_required": 1
+      },
+      "publishing_stopped_by_owner": true
+    },
+    {
+      "id": "R23-15",
+      "description": "قياس الأداء والمتزامن وقبول أجهزة ووسائط وإشعارات ونسخ وطباعة",
+      "priority": "P1",
+      "execution_order": 15,
+      "requirements": "REAL_DEVICES",
+      "dependencies": [
+        "R23-14"
+      ],
+      "status": "AWAITING_OWNER_ENVIRONMENT",
+      "execution_started": false,
+      "verification_and_acceptance": "قياسات فعلية لزمن الفتح والحمل؛ ميكروفون/GPS/إشعارات وخلفية، استعادة وسائط، PDF عربي وطابعة دون شهادة وهمية",
+      "actual_completion_evidence": [],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "يتطلب أجهزة وشبكة وطابعة وبيانات نسخ معتمدة؛ القياسات لم تنفذ",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-16",
+      "description": "تقرير جاهزية إنتاجية نهائي قائم على الأدلة والمانعات",
+      "priority": "P0",
+      "execution_order": 16,
+      "requirements": "FINAL_EVIDENCE",
+      "dependencies": [
+        "R23-15"
+      ],
+      "status": "NOT_APPROVED_P0_INTEGRATION_AND_OWNER_ACCEPTANCE_OPEN",
+      "execution_started": false,
+      "verification_and_acceptance": "إجابات موثقة: الربط والشراء والمزامنة والتحديثات والمتزامن وعزل العميل والاستضافة؛ production_ready لا يصير true مع مانع P0",
+      "actual_completion_evidence": [],
+      "current_gap_evidence": [
+        "../pre-r23-closeout/REQUIREMENT-MATRIX.json",
+        "../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json"
+      ],
+      "blockers": "تبقى بوابات سلطة الهوية والبيانات وLAN والمزامنة الشاملة ودورة الأعمال والنسخ والاستعادة والنشر مفتوحة؛ لا اعتماد إنتاجي من اختبارات المصدر أو التوقيع فقط.",
+      "partial_source_evidence": [
+        "../R23-execution/sync-scope-checkpoint/STATUS.json",
+        "../R23-execution/new-account-atomic-recovery/STATUS.json"
+      ],
+      "checkpoint_source_commit": "57020ebde4b00d0d6afab9a513090ce1b3ce5e97",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "SMART-ID-P0",
+      "description": "فحص نقاط ربط الهوية ومخاطر تداخل الحسابات والزوار والجلسات",
+      "priority": "P1",
+      "execution_order": 17,
+      "requirements": "EXISTING_IDENTITY_NO_REPLACEMENT",
+      "dependencies": [],
+      "status": "SCOPED_SOURCE_AUDIT_COMPLETE",
+      "execution_started": true,
+      "verification_and_acceptance": "معايير المالك الإحدى عشرة؛ لا قبول من واجهات شكلية.",
+      "actual_completion_evidence": [
+        "../R23-execution/smart-identity-phone-foundation/STATUS.json"
+      ],
+      "current_gap_evidence": [
+        "../R23-execution/smart-identity-phone-foundation/ACCEPTANCE-MATRIX.json"
+      ],
+      "blockers": "الفحص ساكن وعقود هوية محددة؛ لا يمثل قبول دورة الأعمال أو الأجهزة.",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "SMART-ID-P1",
+      "description": "Identity Bridge عبر العقود القائمة: الهاتف دون بريد، عزل أرقام التواصل ومعرفات الدخول",
+      "priority": "P0",
+      "execution_order": 18,
+      "requirements": "EXISTING_IDENTITY_NO_REPLACEMENT",
+      "dependencies": [
+        "SMART-ID-P0"
+      ],
+      "status": "OWNER_SIGNED_ANDROID_B64_EXACT_SOURCE_BUILT_VERIFIED_REAL_DEVICE_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "معايير المالك الإحدى عشرة؛ لا قبول من واجهات شكلية.",
+      "actual_completion_evidence": [
+        "../R23-execution/smart-identity-phone-foundation/STATUS.json",
+        "../R23-execution/guest-account-ownership-bridge/STATUS.json",
+        "../R23-execution/unified-identity-entry-audit/STATUS.json",
+        "../R23-execution/visitor-principal-metadata/STATUS.json",
+        "../R23-execution/guest-authority-transport/STATUS.json",
+        "../R23-execution/guest-link-canonical-queue/STATUS.json",
+        "../R23-execution/guest-link-owner-contract/STATUS.json",
+        "../R23-execution/guest-link-review-lifecycle/STATUS.json",
+        "../R23-execution/workspace-identity-scope-review/STATUS.json",
+        "../R23-execution/native-identity-import/STATUS.json",
+        "../R23-execution/native-definition-import/STATUS.json",
+        "../R23-execution/native-permission-import/STATUS.json",
+        "../R23-execution/native-role-revocation/STATUS.json",
+        "../R23-execution/native-cost-center-definitions/STATUS.json",
+        "../R23-execution/native-permission-reconciliation/STATUS.json",
+        "../R23-execution/native-changed-permission-policy/STATUS.json",
+        "../R23-execution/native-identity-reconciliation/STATUS.json",
+        "../R23-execution/native-definition-reconciliation/STATUS.json",
+        "../R23-execution/native-account-key-adoption/STATUS.json",
+        "../R23-execution/native-account-key-integration/STATUS.json",
+        "../R23-execution/native-definition-v82-journal/STATUS.json",
+        "../R23-execution/native-company-policy-reconciliation/STATUS.json",
+        "../R23-execution/native-company-settings-reconciliation/STATUS.json",
+        "../R23-execution/private-media-boundary/STATUS.json",
+        "../R23-execution/local-first-private-media/STATUS.json",
+        "../R23-execution/data-only-commitment-witness/STATUS.json",
+        "../R23-execution/witness-required-anchor/STATUS.json",
+        "../R23-execution/durable-data-witness/STATUS.json",
+        "../R23-execution/existing-host-live-acceptance/STATUS.json",
+        "../R23-execution/preview-14d8-build-attempt/STATUS.json",
+        "../R23-execution/preview-release-14d8/STATUS.json",
+        "../R23-execution/owner-r23-android-closeout/STATUS.json",
+        "../R23-execution/final-production-reconciliation/STATUS.json",
+        "../R23-execution/android-b64-device-candidate/STATUS.json"
+      ],
+      "current_gap_evidence": [
+        "../R23-execution/smart-identity-phone-foundation/ACCEPTANCE-MATRIX.json"
+      ],
+      "blockers": "بُني b64 ووقع بمفتاح المالك؛ قبول الهاتف والترقية والإنتاج ما زال مفتوحا.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false,
+      "account_key_review_checkpoint": {
+        "status": "ITEM1_SOURCE_AND_FULL_APP_METADATA_ACCEPTANCE_VERIFIED_ITEM2_POLICY_RECONCILIATION_OPEN",
+        "evidence": "../R23-execution/native-definition-v82-journal/STATUS.json",
+        "item_closed": false,
+        "owner_approvals": 1,
+        "independent_reviews": 0,
+        "server_metadata_tests": 106,
+        "reproduced_provenance_finding": "AK-SELF-01",
+        "source_changes_this_continuation": true,
+        "unapplied_proposal": {
+          "status_file": "../R23-execution/native-account-key-review/proposal/STATUS.json",
+          "tests": 71,
+          "applied_to_main": true,
+          "owner_approved": false,
+          "superseded_by": "26488fbb1e8ec59bd36968814ce6873a8ec4addf"
+        },
+        "implementation_commit": "26488fbb1e8ec59bd36968814ce6873a8ec4addf",
+        "source_engine_adopted": true,
+        "account_key_http_enabled": true,
+        "migration_083_executed": false,
+        "account_key_owner_ui_integrated": true,
+        "flutter_selected_passed": 203,
+        "server_selected_passed": 190,
+        "full_flutter_analyze_passed": true,
+        "integration_commit": "e5cee345d52ef8a5ba057a62217e22b1301a1c6f",
+        "item_1_source_metadata_path_closed": true,
+        "full_AppModule_bootstrap_verified": true
+      },
+      "company_policy_reconciliation_checkpoint": {
+        "implementation_commit": "8f921a419980e3a8feaf594bc543669196c5a7f5",
+        "evidence": "../R23-execution/native-company-policy-reconciliation/STATUS.json",
+        "accounting_fiscal_cost_branch_accepted": true,
+        "whole_item_2_closed": false,
+        "owner_confirmations_required": 1,
+        "server_passed": 257,
+        "flutter_passed": 228,
+        "full_flutter_analyze_passed": true,
+        "migration_083_executed": false,
+        "production_ready": false
+      },
+      "company_settings_reconciliation_checkpoint": {
+        "implementation_commit": "05e06e8032bcbcbe6df376bc1f8ab8813ecc4045",
+        "evidence": "../R23-execution/native-company-settings-reconciliation/STATUS.json",
+        "item_2_all_metadata_source_and_automated_acceptance_closed": true,
+        "item_2_final_production_acceptance": false,
+        "server_passed": 323,
+        "flutter_passed": 261,
+        "full_flutter_analyze_passed": true,
+        "production_ready": false
+      },
+      "private_media_checkpoint": {
+        "implementation_commit": "acb6e8fabce6f6f3185d2f91a26a382285b47b20",
+        "evidence": "../R23-execution/private-media-boundary/STATUS.json",
+        "guards_accepted": true,
+        "private_binding_complete": false,
+        "server_passed": 350,
+        "flutter_passed": 343,
+        "post_review_media_rerun_passed": 82,
+        "full_flutter_analyze_passed": true,
+        "production_ready": false
+      },
+      "local_first_media_checkpoint": {
+        "implementation_commit": "67a386ef74b147f1d8210b34a31f3ebba628c3d1",
+        "evidence": "../R23-execution/local-first-private-media/STATUS.json",
+        "inactive_candidate": true,
+        "independent_reviews_completed": 0,
+        "critical_open": "LF-MEDIA-ROLLBACK-01",
+        "server_passed": 350,
+        "flutter_passed": 396,
+        "full_flutter_analyze_passed": true,
+        "production_ready": false
+      },
+      "data_witness_checkpoint": {
+        "implementation_commit": "55ffd53e93f54f4bf80ca244e9cd08a283ffe087",
+        "evidence": "../R23-execution/data-only-commitment-witness/STATUS.json",
+        "tests_passed": 64,
+        "inactive": true,
+        "no_build": true,
+        "no_migrations": true,
+        "independent_reviews_completed": 0,
+        "production_ready": false,
+        "next_session": "../R23-execution/data-only-commitment-witness/NEXT-SESSION.json"
+      },
+      "witness_anchor_checkpoint": {
+        "implementation_commit": "8564029a86dcca9ec7567d9c106c0d4d7c5dcad0",
+        "evidence": "../R23-execution/witness-required-anchor/STATUS.json",
+        "tests_passed": 91,
+        "hardware_attested": false,
+        "priority_1_closed": false,
+        "inactive": true,
+        "independent_reviews_completed": 0,
+        "production_ready": false,
+        "next_session": "../R23-execution/witness-required-anchor/NEXT-SESSION.json"
+      },
+      "durable_data_witness_checkpoint": {
+        "implementation_commit": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+        "evidence": "../R23-execution/durable-data-witness/STATUS.json",
+        "P0_status": "MITIGATED_NOT_CLOSED",
+        "server_passed": 115,
+        "flutter_passed": 45,
+        "runtime_activated": false,
+        "independent_reviews_completed": 0,
+        "next_session": "../R23-execution/durable-data-witness/NEXT-SESSION.json"
+      },
+      "existing_host_acceptance_checkpoint": {
+        "accepted_source": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+        "accepted_source_sha256": "918ed74865a95aa17d071d58bbbfee031aff571fb4cb528ca41aa199ed0b6b6c",
+        "owner_acceptance_recorded": true,
+        "actual_server_CAS_proved": false,
+        "real_secure_storage_accepted": false,
+        "evidence": "../R23-execution/existing-host-live-acceptance/STATUS.json"
+      },
+      "preview_build_checkpoint": {
+        "source": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+        "preview_authorized": true,
+        "status": "PREVIEW_BASIC_WEB_BUILD_FAILED_ANDROID_SDK_UNAVAILABLE_NO_DELIVERABLES",
+        "evidence": "../R23-execution/preview-14d8-build-attempt/STATUS.json",
+        "web_artifact_produced": false,
+        "apk_produced": false,
+        "production_ready": false
+      },
+      "preview_release_checkpoint": {
+        "base_source": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+        "preview_source": "dddf1b46d70cc24df5670fa5aa24fe748aeb2c14",
+        "evidence": "../R23-execution/preview-release-14d8/STATUS.json",
+        "release_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/preview-not-production-20261117-14d8e57e",
+        "web_sha256": "855b69d78e37a07fbf39a663f59b4f89e4f2ba78ff6aee93cc7c8342709cf771",
+        "apk_sha256": "9f805480724297544a26e49c6938a2ccdc59561408c154ea99de93d239cbf1f8",
+        "production_ready": false,
+        "await_owner_signatures": true
+      },
+      "latest_verified_subscope": {
+        "source_built": "bc05a25116e36f83c170a19c279aec4cb7da47d1",
+        "remote_profile_cannot_grant_local_owner": true,
+        "malformed_tokens_rejected_before_storage": true,
+        "banner_free_b62_built": true,
+        "full_identity_or_production_accepted": false
+      }
+    },
+    {
+      "id": "SMART-ID-P2",
+      "description": "مفاتيح أجهزة محمية بواجهات Android/iOS البيومترية وتوقيع تحديات خادمية",
+      "priority": "P0",
+      "execution_order": 19,
+      "requirements": "EXISTING_IDENTITY_NO_REPLACEMENT",
+      "dependencies": [
+        "SMART-ID-P1"
+      ],
+      "status": "ANDROID_KEYSTORE_SIGNED_CHALLENGES_IMPLEMENTED_SERVER_ENROLLMENT_AND_HARDWARE_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "معايير المالك الإحدى عشرة؛ لا قبول من واجهات شكلية.",
+      "actual_completion_evidence": [
+        "../R23-execution/local-device-registration/STATUS.json",
+        "../R23-execution/login-platform-acceptance/STATUS.json"
+      ],
+      "current_gap_evidence": [
+        "../R23-execution/smart-identity-phone-foundation/ACCEPTANCE-MATRIX.json"
+      ],
+      "blockers": "نُفذ AndroidKeyStore وتوقيع P-256 ببصمة قوية مع تحقق حقيقي وتحديات محلية؛ تحديات/تسجيل الخادم وiOS والقبول العتادي الفعلي ما زالت مفتوحة.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false,
+      "software_execution_owner_authorized": true,
+      "platform_login_checkpoint": {
+        "source_commit": "d22231b23ebb512b02b73c4a84d9e4f5baabe86e",
+        "flutter_tests_passed": 139,
+        "compiled_browser_with_virtual_authenticator_accepted": true,
+        "physical_hardware_accepted": false,
+        "full_gap_closed": false
+      }
+    },
+    {
+      "id": "SMART-ID-P3",
+      "description": "ربط الأجهزة والجلسات والمزامنة وإلغاء الثقة",
+      "priority": "P0",
+      "execution_order": 20,
+      "requirements": "EXISTING_IDENTITY_NO_REPLACEMENT",
+      "dependencies": [
+        "SMART-ID-P2"
+      ],
+      "status": "PINNED_AUTOMATIC_SAME_DEVICE_NATIVE_KEY_REPAIR_CRASH_TESTS_VERIFIED_CROSS_DEVICE_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "معايير المالك الإحدى عشرة؛ لا قبول من واجهات شكلية.",
+      "actual_completion_evidence": [
+        "../R23-execution/local-device-registration/STATUS.json",
+        "../R23-execution/simple-account-entry/STATUS.json",
+        "../R23-execution/android-b64-device-candidate/STATUS.json"
+      ],
+      "current_gap_evidence": [
+        "../R23-execution/smart-identity-phone-foundation/ACCEPTANCE-MATRIX.json"
+      ],
+      "blockers": "إصلاح الجهاز نفسه من السر المخزن مع توقيع جديد مثبت مصدريا؛ لا استرداد قديم بلا سر أو عبر جهاز آخر ولا قبول عتاد فعلي.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false,
+      "software_execution_owner_authorized": true
+    },
+    {
+      "id": "SMART-ID-P4",
+      "description": "الموافقات الموقعة على الطلب والتفاصيل والاستلام والإجراءات الحساسة",
+      "priority": "P0",
+      "execution_order": 21,
+      "requirements": "EXISTING_IDENTITY_NO_REPLACEMENT",
+      "dependencies": [
+        "SMART-ID-P3"
+      ],
+      "status": "NOT_STARTED_PREDECESSOR_NOT_ACCEPTED",
+      "execution_started": false,
+      "verification_and_acceptance": "معايير المالك الإحدى عشرة؛ لا قبول من واجهات شكلية.",
+      "actual_completion_evidence": [],
+      "current_gap_evidence": [
+        "../R23-execution/smart-identity-phone-foundation/ACCEPTANCE-MATRIX.json"
+      ],
+      "blockers": "لا سجل موافقات بيومترية منفذ؛ البصمة لا تعتمد دفعاً ولا تثبت التسليم الفعلي ولا تمنح صلاحية إدارية.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "SMART-ID-P5",
+      "description": "Passkeys واستعادة الحساب متعدد الأجهزة",
+      "priority": "P0",
+      "execution_order": 22,
+      "requirements": "EXISTING_IDENTITY_NO_REPLACEMENT",
+      "dependencies": [
+        "SMART-ID-P4"
+      ],
+      "status": "SAME_DEVICE_RECOVERY_IMPLEMENTED_PASSKEYS_AND_CROSS_DEVICE_RECOVERY_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "معايير المالك الإحدى عشرة؛ لا قبول من واجهات شكلية.",
+      "actual_completion_evidence": [
+        "../R23-execution/local-device-registration/STATUS.json",
+        "../R23-execution/login-platform-acceptance/STATUS.json"
+      ],
+      "current_gap_evidence": [
+        "../R23-execution/smart-identity-phone-foundation/ACCEPTANCE-MATRIX.json"
+      ],
+      "blockers": "استرداد نفس الجهاز منفذ ومختبر؛ Passkeys ومراسم الخادم وRP ID/origin والاسترداد متعدد الأجهزة ليست منفذة ولا توصف بمجرد نقص جهاز.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false,
+      "software_execution_owner_authorized": true,
+      "platform_login_checkpoint": {
+        "source_commit": "d22231b23ebb512b02b73c4a84d9e4f5baabe86e",
+        "flutter_tests_passed": 139,
+        "compiled_browser_with_virtual_authenticator_accepted": true,
+        "physical_hardware_accepted": false,
+        "full_gap_closed": false
+      }
+    },
+    {
+      "id": "UENTRY-LOGIN",
+      "description": "توحيد الدخول وطلب التسجيل والاسترداد دون كشف دليل الشركات",
+      "priority": "P0",
+      "execution_order": 23,
+      "requirements": "UNIFIED_IDENTITY_EXISTING_ENGINES_ONLY",
+      "dependencies": [
+        "SMART-ID-P1"
+      ],
+      "status": "LOCAL_COMPILED_UI_VERIFIED_B66_OWNER_NATIVE_CODE_VERIFIED_DEVICE_LIVE_SYNC_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "قبول واجهة فعلي لعناصر طلب المالك؛ لا يكفي SQL/API وحده.",
+      "actual_completion_evidence": [
+        "../R23-execution/unified-identity-entry-audit/STATUS.json",
+        "../R23-execution/owner-r23-android-closeout/evidence/targeted-flutter-tests.txt",
+        "../R23-execution/final-production-reconciliation/STATUS.json",
+        "../R23-execution/local-device-registration/STATUS.json",
+        "../R23-execution/customer-login-simplification/STATUS.json",
+        "../R23-execution/login-platform-acceptance/STATUS.json",
+        "../R23-execution/simple-account-entry/STATUS.json",
+        "../R23-execution/android-b64-device-candidate/STATUS.json",
+        "../R23-execution/login-verification-b66/STATUS.json"
+      ],
+      "current_gap_evidence": [
+        "../R23-execution/unified-identity-entry-audit/INVENTORY.json"
+      ],
+      "blockers": "إغلاق نطاق الدخول والتسجيل المحلي المثبت؛ بقي قبول بصمة الهاتف الفعلية وربط حساب/مفتاح الجهاز بالخادم القائم والمزامنة الحية. لا إغلاق شامل ولا صلاحيات إدارة للعميل.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false,
+      "latest_verified_subscope": {
+        "runtime_source": "5fab3f0442ebbeebae4540d6d462ee40ec62e047",
+        "version": "3.1.0+66",
+        "flutter_tests": 149,
+        "compiled_browser_checks": 12,
+        "local_ui_verified": true,
+        "physical_hardware_verified": false,
+        "live_sync_verified": false,
+        "full_gap_closed": false
+      },
+      "software_execution_owner_authorized": true,
+      "customer_login_checkpoint": {
+        "source_commit": "6ceaba68b3c84f7a4928e870d5d13eba2570221f",
+        "tests_passed": 112,
+        "physical_hardware_verified": false,
+        "full_gap_closed": false
+      },
+      "platform_login_checkpoint": {
+        "source_commit": "d22231b23ebb512b02b73c4a84d9e4f5baabe86e",
+        "flutter_tests_passed": 139,
+        "compiled_browser_with_virtual_authenticator_accepted": true,
+        "physical_hardware_accepted": false,
+        "full_gap_closed": false
+      }
+    },
+    {
+      "id": "UENTRY-REGISTRATION",
+      "description": "تسجيل العميل وطلبات تاجر/وكيل بمستندات وموافقة دون منح دور من الواجهة",
+      "priority": "P0",
+      "execution_order": 24,
+      "requirements": "UNIFIED_IDENTITY_EXISTING_ENGINES_ONLY",
+      "dependencies": [
+        "SMART-ID-P1"
+      ],
+      "status": "LOCAL_COMPILED_UI_VERIFIED_B66_OWNER_NATIVE_CODE_VERIFIED_DEVICE_LIVE_SYNC_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "قبول واجهة فعلي لعناصر طلب المالك؛ لا يكفي SQL/API وحده.",
+      "actual_completion_evidence": [
+        "../R23-execution/unified-identity-entry-audit/STATUS.json",
+        "../R23-execution/local-device-registration/STATUS.json",
+        "../R23-execution/customer-login-simplification/STATUS.json",
+        "../R23-execution/login-platform-acceptance/STATUS.json",
+        "../R23-execution/simple-account-entry/STATUS.json",
+        "../R23-execution/login-verification-b66/STATUS.json"
+      ],
+      "current_gap_evidence": [
+        "../R23-execution/unified-identity-entry-audit/INVENTORY.json"
+      ],
+      "blockers": "إغلاق نطاق الدخول والتسجيل المحلي المثبت؛ بقي قبول بصمة الهاتف الفعلية وربط حساب/مفتاح الجهاز بالخادم القائم والمزامنة الحية. لا إغلاق شامل ولا صلاحيات إدارة للعميل.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false,
+      "software_execution_owner_authorized": true,
+      "customer_login_checkpoint": {
+        "source_commit": "6ceaba68b3c84f7a4928e870d5d13eba2570221f",
+        "tests_passed": 112,
+        "physical_hardware_verified": false,
+        "full_gap_closed": false
+      },
+      "platform_login_checkpoint": {
+        "source_commit": "d22231b23ebb512b02b73c4a84d9e4f5baabe86e",
+        "flutter_tests_passed": 139,
+        "compiled_browser_with_virtual_authenticator_accepted": true,
+        "physical_hardware_accepted": false,
+        "full_gap_closed": false
+      },
+      "latest_verified_subscope": {
+        "runtime_source": "5fab3f0442ebbeebae4540d6d462ee40ec62e047",
+        "version": "3.1.0+66",
+        "flutter_tests": 149,
+        "compiled_browser_checks": 12,
+        "local_ui_verified": true,
+        "physical_hardware_verified": false,
+        "live_sync_verified": false,
+        "full_gap_closed": false
+      }
+    },
+    {
+      "id": "UENTRY-ASSISTANT",
+      "description": "أربع شخصيات محلية وحالاتها وزر عائم مرن محفوظ لكل مستخدم/جهاز",
+      "priority": "P0",
+      "execution_order": 25,
+      "requirements": "UNIFIED_IDENTITY_EXISTING_ENGINES_ONLY",
+      "dependencies": [
+        "UENTRY-REGISTRATION"
+      ],
+      "status": "SOURCE_WIDGET_PRIVACY_AND_SCOPE_199_TESTS_VERIFIED_REAL_BUSINESS_ACCEPTANCE_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "قبول واجهة فعلي لعناصر طلب المالك؛ لا يكفي SQL/API وحده.",
+      "actual_completion_evidence": [
+        "../R23-execution/unified-identity-entry-audit/STATUS.json",
+        "../R23-execution/assistant-personas-scoped-dock/STATUS.json",
+        "../R23-execution/production-supplement-2026-11-14/execution/STATUS.json",
+        "../R23-execution/owner-r23-android-closeout/evidence/targeted-flutter-tests.txt",
+        "../R23-execution/android-b64-device-candidate/STATUS.json"
+      ],
+      "current_gap_evidence": [
+        "../R23-execution/unified-identity-entry-audit/INVENTORY.json"
+      ],
+      "blockers": "نجحت 199 حالة دردشة/مساعد؛ العزل في التطبيق النهائي ودورة الأعمال والربط الحي لا يزالان مفتوحين.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false,
+      "verified_subcriteria": [
+        "4_NATIVE_PERSONAS",
+        "5_SUPPORTED_EXPRESSIONS_NO_VOICE_CLAIM",
+        "SCOPED_PRIVATE_UI_SETTINGS",
+        "DRAG_MINIMIZE_RESET_WIDGET_VERIFIED",
+        "EXISTING_MERCHANT_AGENT_PERMISSION_GATE",
+        "CONNECTED_MODAL_SCOPE_EXPIRY"
+      ],
+      "supplementary_work_items": [
+        {
+          "id": "ASSISTANT-PRIVACY-NO-AUTOSEND",
+          "priority": "P0",
+          "status": "SOURCE_TARGETED_TESTS_VERIFIED_BACKEND_NOT_DEPLOYED",
+          "acceptance": "فشل الشبكة لا يحفظ نص المحادثة أو ينشئ طابور إرسال؛ السجلات القديمة تبقى محفوظة دون إرسال آلي أو حذف.",
+          "evidence": "../R23-execution/production-supplement-2026-11-14/execution/STATUS.json"
+        },
+        {
+          "id": "ASSISTANT-REFERENCE-ART",
+          "priority": "P1",
+          "status": "PENDING_IDENTITY_AND_MEDIA_CONSENT",
+          "acceptance": "أربع شخصيات أصلية مستوحاة من مرجع SF9DP1w7: مبيعات بسلة، خدمة عملاء أنثى بسماعة، شخصي بلوحة، تاجر بمتجر. لا استنساخ ولا ادعاء مطابقة رموز Material للمرجع؛ توليد الوسائط يحتاج موافقة منفصلة."
+        },
+        {
+          "id": "ASSISTANT-GREETINGS",
+          "priority": "P1",
+          "status": "PENDING_PREDECESSORS",
+          "acceptance": "ترحيب حسب الشخصية واقتراحات بصيغة هل تريد؛ لا ترسل الأسئلة أو تغير البيانات تلقائياً."
+        }
+      ]
+    },
+    {
+      "id": "UENTRY-WEB-ACCEPTANCE",
+      "description": "قبول الرحلة الفعلية ثم تحديث الويب دون بناء إنتاجي أو نشر متاجر قبل موافقة مستقلة",
+      "priority": "P0",
+      "execution_order": 26,
+      "requirements": "UNIFIED_IDENTITY_EXISTING_ENGINES_ONLY",
+      "dependencies": [
+        "SMART-ID-P1",
+        "UENTRY-LOGIN",
+        "UENTRY-REGISTRATION",
+        "UENTRY-ASSISTANT"
+      ],
+      "status": "V26_B63_TEST_PREVIEW_VERIFIED_PRODUCTION_ACCEPTANCE_OPEN",
+      "execution_started": true,
+      "verification_and_acceptance": "قبول واجهة فعلي لعناصر طلب المالك؛ لا يكفي SQL/API وحده.",
+      "actual_completion_evidence": [
+        "../R23-execution/unified-identity-entry-audit/STATUS.json",
+        "../R23-execution/production-supplement-2026-11-14/execution/STATUS.json"
+      ],
+      "current_gap_evidence": [
+        "../R23-execution/unified-identity-entry-audit/INVENTORY.json"
+      ],
+      "blockers": "v26 منشورة للمعاينة فقط، والدخول فُحص على متصفح جديد بعرضين. الهوية والتسجيل والبصمة والأعمال والشبكة والأجهزة والتحليل الشامل ما زالت مفتوحة؛ الخادم لم ينشر.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false,
+      "supplementary_work_items": [
+        {
+          "id": "V26-TEST-PREVIEW",
+          "priority": "P1",
+          "status": "TEST_PREVIEW_DEPLOYED_PINNED_HASH_AND_LOGIN_VERIFIED",
+          "acceptance": "مصدر نظيف محدد، بناء Web تجريبي فقط، تحديث v26 وحده بعد التحقق، حفظ المواقع والبيانات والأقفال، production_ready=false. لا رفع APK أو حزم إصدار.",
+          "source_commit": "bc9a873247886b9c0d45f89f8f7b9e1e825d8004",
+          "version": "3.1.0+63",
+          "evidence": "../R23-execution/production-supplement-2026-11-14/execution/STATUS.json"
+        }
+      ]
+    },
+    {
+      "id": "R23-PRODUCT-COPY",
+      "description": "تنظيف النصوص المرئية والشروح البرمجية من الواجهات دون تغيير الصلاحيات أو إخفاء التحذيرات المهمة",
+      "priority": "P0",
+      "execution_order": 27,
+      "dependencies": [],
+      "verification_and_acceptance": "فحص نصوص Dart المرئية لا التعليقات، اختبار الواجهات العربية والإنجليزية، غياب عبارة لا تغير الصلاحيات والنصوص الداخلية من الأسماء؛ تبقى رسائل الفشل صادقة ومفهومة.",
+      "requirements": "R23_COMPLEMENTARY_OWNER_REQUEST_2026_11_14",
+      "status": "PARTIAL_ASSISTANT_VISIT_STARTUP_COPY_VERIFIED_CROSS_APP_AUDIT_OPEN",
+      "execution_started": true,
+      "actual_completion_evidence": [
+        "../R23-execution/production-supplement-2026-11-14/execution/STATUS.json",
+        "../R23-execution/native-role-revocation/STATUS.json"
+      ],
+      "current_gap_evidence": [
+        "../R23-execution/production-supplement-2026-11-14/PLAN.json"
+      ],
+      "blockers": "اكتمل نطاق المساعد وربط الزيارة وأخطاء بدء الويب فقط؛ فحص كل الشاشات والنصوص المترجمة والبيانات الديناميكية لم يكتمل.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "R23-SOURCE-HYGIENE",
+      "description": "تنظيف مخلفات البناء ومراجعة الكود الميت والتكرار وحدود الملفات بتغييرات قابلة للتحقق",
+      "priority": "P1",
+      "execution_order": 28,
+      "dependencies": [],
+      "verification_and_acceptance": "حذف cache مولد مثبت فقط؛ لا حذف بيانات أو أسرار أو حزم محفوظة. لا حذف كود لديناميكية المسارات بلا فحص المراجع. تحليل نظيف وحد أقصى 499 سطراً وفحص عدم التكرار.",
+      "requirements": "R23_COMPLEMENTARY_OWNER_REQUEST_2026_11_14",
+      "status": "PARTIAL_UNIFIED_FLUTTER_ANALYZE_PASSED_DEAD_CODE_DUPLICATION_AUDIT_OPEN",
+      "execution_started": true,
+      "actual_completion_evidence": [
+        "../R23-execution/production-supplement-2026-11-14/execution/STATUS.json",
+        "../R23-execution/source-analysis-coverage/STATUS.json",
+        "../R23-execution/native-identity-reconciliation/STATUS.json",
+        "../R23-execution/native-definition-reconciliation/STATUS.json",
+        "../R23-execution/native-account-key-review/proposal/STATUS.json",
+        "../R23-execution/native-account-key-integration/STATUS.json",
+        "../R23-execution/native-definition-v82-journal/STATUS.json",
+        "../R23-execution/native-company-policy-reconciliation/STATUS.json",
+        "../R23-execution/native-company-settings-reconciliation/STATUS.json",
+        "../R23-execution/private-media-boundary/STATUS.json",
+        "../R23-execution/local-first-private-media/STATUS.json",
+        "../R23-execution/data-only-commitment-witness/STATUS.json",
+        "../R23-execution/witness-required-anchor/STATUS.json",
+        "../R23-execution/durable-data-witness/STATUS.json",
+        "../R23-execution/existing-host-live-acceptance/STATUS.json",
+        "../R23-execution/preview-14d8-build-attempt/STATUS.json",
+        "../R23-execution/preview-release-14d8/STATUS.json",
+        "../R23-execution/owner-r23-android-closeout/evidence/targeted-flutter-tests.txt"
+      ],
+      "current_gap_evidence": [
+        "../R23-execution/production-supplement-2026-11-14/PLAN.json",
+        "../R23-execution/native-changed-permission-policy/STATUS.json"
+      ],
+      "blockers": "نجح flutter analyze --no-pub الموحد على المصدر النهائي الحالي، exit 0، دون تعديل قواعد التحليل أو الاستثناءات. يبقى تدقيق الكود الميت والتكرار الشامل مفتوحاً؛ ليس إغلاقاً للمهمة أو شهادة إنتاج.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false,
+      "full_flutter_analyze_passed": true,
+      "previous_unified_flutter_analyze_passed": true,
+      "current_display_review_analyze_passed": true
+    },
+    {
+      "id": "R23-CHAT-REFERRAL-REWARDS",
+      "description": "مكافآت إحالة وتسويق عبر الدردشة برصيد خصم من سياسة إدارية مؤرخة قابلة للتعطيل",
+      "priority": "P1",
+      "execution_order": 29,
+      "dependencies": [
+        "SMART-ID-P1",
+        "UENTRY-REGISTRATION",
+        "P0-AUTHORITY",
+        "P0-BUSINESS-UI"
+      ],
+      "verification_and_acceptance": "قرار تأجيل نطاق فقط؛ لا يمثل نجاح تنفيذ أو قبول منتج.",
+      "requirements": "R23_COMPLEMENTARY_OWNER_REQUEST_2026_11_14",
+      "status": "DEFERRED_BY_OWNER_NOT_IMPLEMENTED_EXCLUDED_FROM_CURRENT_RELEASE_SCOPE",
+      "execution_started": false,
+      "actual_completion_evidence": [],
+      "current_gap_evidence": [
+        "../R23-execution/production-supplement-2026-11-14/PLAN.json"
+      ],
+      "blockers": "مؤجلة بتوجيه المالك الأحدث؛ لا رصيد ولا عداد ولا نسبة مفعلة أو واجهة إعدادات شكلية. ليست منفذة، ويلزم لاحقاً عقد استحقاق وتسويات وصلاحيات ونسبة مؤرخة وتحقق منع الاحتيال.",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    }
+  ],
+  "authorization": "أمر المستخدم: استمر حتى تصل إلى الجاهزية الإنتاجية المعتمدة",
+  "baseline_commit": "f6c2908bfefc8f8a939e816fabf317f8ec23e001",
+  "latest_candidate": "3.1.0+66",
+  "latest_partial_source_commit": "760c0acc0c8cb4249df411d2a4ed1c54258950de",
+  "production_ready": false,
+  "latest_review_source_commit": "5fab3f0442ebbeebae4540d6d462ee40ec62e047",
+  "latest_review_version": "3.1.0+66",
+  "latest_review_verified": true,
+  "all_project_gaps_closed": false,
+  "release_retention_policy": {
+    "keep_latest_published": 3,
+    "deletion_after_verified_replacement": true,
+    "source_history_tags_preserved": true
+  },
+  "latest_source_checkpoint": "c25e1794078cb7b4e5cbffae6822036904a5232c",
+  "latest_subtask_checkpoint": "../R23-execution/new-account-atomic-recovery/STATUS.json",
+  "integration_subtasks": [
+    {
+      "id": "SCOPE-01",
+      "description": "عزل تغذية السلة بالحساب والشركة",
+      "priority": "P0",
+      "execution_order": 1,
+      "requirements": "SOURCE_METADATA_TESTS",
+      "dependencies": [],
+      "status": "VERIFIED_SOURCE_ONLY",
+      "verification_and_acceptance": "اختبار SQL على بيانات نقل وصفية فقط؛ لا قبول سلة من جهازين",
+      "actual_completion_evidence": [
+        "../R23-execution/sync-scope-checkpoint/STATUS.json"
+      ],
+      "blockers": "",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "SCOPE-02",
+      "description": "عزل النسخ القديمة غير المثبتة للشركة ونسخ السلال الشخصية",
+      "priority": "P0",
+      "execution_order": 2,
+      "requirements": "SOURCE_METADATA_TESTS",
+      "dependencies": [],
+      "status": "VERIFIED_SOURCE_ONLY",
+      "verification_and_acceptance": "عدم قراءة company_id=NULL كتغذية شركة وعدم كشف نسخة سلة مستخدم آخر؛ لا حذف للقديم",
+      "actual_completion_evidence": [
+        "../R23-execution/sync-scope-checkpoint/STATUS.json"
+      ],
+      "blockers": "",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "SCOPE-03",
+      "description": "عزل قرار حل التعارض بالحساب والجهاز والشركة والعملية",
+      "priority": "P0",
+      "execution_order": 3,
+      "requirements": "SOURCE_METADATA_TESTS",
+      "dependencies": [],
+      "status": "VERIFIED_SOURCE_ONLY",
+      "verification_and_acceptance": "حفظ metadata بمفتاح محصور؛ رفض الالتباس والسحب والسجل المقبول؛ القرار recorded وليس تطبيق أعمال",
+      "actual_completion_evidence": [
+        "../R23-execution/sync-scope-checkpoint/STATUS.json"
+      ],
+      "blockers": "",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "SCOPE-04",
+      "description": "التحقق من المؤشر وحد صفحة السحب قبل الوصول للقاعدة",
+      "priority": "P0",
+      "execution_order": 4,
+      "requirements": "SOURCE_METADATA_TESTS",
+      "dependencies": [],
+      "status": "VERIFIED_SOURCE_ONLY",
+      "verification_and_acceptance": "رفض الكسور والسالب والأعداد غير الآمنة وحدود خارج 1..500",
+      "actual_completion_evidence": [
+        "../R23-execution/sync-scope-checkpoint/STATUS.json"
+      ],
+      "blockers": "",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "P0-SYNC-RECOVERY",
+      "description": "تعافي انقطاع العملية بين تطبيق الأعمال وتسجيل الحدث والإقرار",
+      "priority": "P0",
+      "execution_order": 5,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [],
+      "status": "ATOMIC_METADATA_AND_SIGKILL_VERIFIED_REAL_DOMAIN_UI_OPEN",
+      "verification_and_acceptance": "20 اختباراً جديداً منها 4 SIGKILL حقيقي و4 لمنسق push الوصفي؛ نجاح تأثير/حدث/إقرار معاً أو التراجع معاً. لا API أعمال أو مجال مالي فعلي.",
+      "actual_completion_evidence": [
+        "../R23-execution/new-account-atomic-recovery/STATUS.json"
+      ],
+      "blockers": "المجالات غير المتزامنة لا تدخل الغلاف وتحتاج endpoints الأصلية؛ قبول كل مجال والمزامنة الشاملة من الواجهة لم يثبت.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "P0-NATIVE-ANDROID",
+      "description": "قبول تشغيل JNI وSQLite والخدمة الأصلية على Android",
+      "priority": "P0",
+      "execution_order": 6,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [],
+      "status": "X64_EMULATOR_INSTRUMENTATION_VERIFIED_PHYSICAL_ARM_OPEN",
+      "verification_and_acceptance": "ربط NDK وتشغيل الاختبار على محاكي ثم جهاز فعلي",
+      "actual_completion_evidence": [
+        "../R23-execution/new-account-atomic-recovery/STATUS.json"
+      ],
+      "blockers": "نجاح x86_64 سابق موثق؛ بناء ARM الموقّع منفصل عن قبول التشغيل والخلفية على جهاز فعلي. حالة الحزم الحالية محفوظة في STATUS.json؛ لا بوابة فوترة معلنة تمنع حساب الوجهة.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "P0-NATIVE-IOS",
+      "description": "تكامل مشغل iOS وقبول دورة حياته ضمن نطاق iOS السابق",
+      "priority": "P0",
+      "execution_order": 7,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [],
+      "status": "OPEN_SOURCE_GAP",
+      "verification_and_acceptance": "دمج أصلي وفحص على بيئة Apple ثم جهاز فعلي",
+      "actual_completion_evidence": [],
+      "blockers": "المصدر الأصلي لـ iOS غير مدمج؛ Android لا يثبت iOS.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "P0-AUTHORITY",
+      "description": "ربط هوية Argon2 والبيانات المحلية الحالية بسلطة الخادم",
+      "priority": "P0",
+      "execution_order": 8,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [],
+      "status": "MAXIMUM_OWNER_SIGNED_ANDROID_RC_BUILT_VERIFIED_NOT_PRODUCTION_ACCEPTED",
+      "verification_and_acceptance": "حفظ الحسابات والبيانات والصلاحيات والتراجع الآمن بلا قاعدة بديلة أو ترحيل صامت",
+      "actual_completion_evidence": [
+        "../R23-execution/local-credential-authority-bridge/STATUS.json",
+        "../R23-execution/workspace-identity-scope-review/STATUS.json",
+        "../R23-execution/native-identity-import/STATUS.json",
+        "../R23-execution/native-definition-import/STATUS.json",
+        "../R23-execution/native-permission-import/STATUS.json",
+        "../R23-execution/native-role-revocation/STATUS.json",
+        "../R23-execution/native-cost-center-definitions/STATUS.json",
+        "../R23-execution/native-permission-reconciliation/STATUS.json",
+        "../R23-execution/native-changed-permission-policy/STATUS.json",
+        "../R23-execution/native-identity-reconciliation/STATUS.json",
+        "../R23-execution/native-definition-reconciliation/STATUS.json",
+        "../R23-execution/native-account-key-adoption/STATUS.json",
+        "../R23-execution/native-account-key-integration/STATUS.json",
+        "../R23-execution/native-definition-v82-journal/STATUS.json",
+        "../R23-execution/native-company-policy-reconciliation/STATUS.json",
+        "../R23-execution/native-company-settings-reconciliation/STATUS.json",
+        "../R23-execution/private-media-boundary/STATUS.json",
+        "../R23-execution/local-first-private-media/STATUS.json",
+        "../R23-execution/data-only-commitment-witness/STATUS.json",
+        "../R23-execution/witness-required-anchor/STATUS.json",
+        "../R23-execution/durable-data-witness/STATUS.json",
+        "../R23-execution/existing-host-live-acceptance/STATUS.json",
+        "../R23-execution/preview-14d8-build-attempt/STATUS.json",
+        "../R23-execution/preview-release-14d8/STATUS.json",
+        "../R23-execution/owner-r23-android-closeout/STATUS.json",
+        "../R23-execution/final-production-reconciliation/STATUS.json"
+      ],
+      "blockers": "حزمة ARM64 release موقّعة بمفتاح المالك ومتحققة؛ لا نشر. التسجيل الموحد وسلطة البيانات وإعداد الإنتاج وقبول الأجهزة/الأعمال مفتوحة بالدليل؛ لا تأجيل لدفع التغييرات المكتملة.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false,
+      "account_key_review_checkpoint": {
+        "status": "ITEM1_SOURCE_AND_FULL_APP_METADATA_ACCEPTANCE_VERIFIED_ITEM2_POLICY_RECONCILIATION_OPEN",
+        "evidence": "../R23-execution/native-definition-v82-journal/STATUS.json",
+        "item_closed": false,
+        "owner_approvals": 1,
+        "independent_reviews": 0,
+        "server_metadata_tests": 106,
+        "reproduced_provenance_finding": "AK-SELF-01",
+        "source_changes_this_continuation": true,
+        "unapplied_proposal": {
+          "status_file": "../R23-execution/native-account-key-review/proposal/STATUS.json",
+          "tests": 71,
+          "applied_to_main": true,
+          "owner_approved": false,
+          "superseded_by": "26488fbb1e8ec59bd36968814ce6873a8ec4addf"
+        },
+        "implementation_commit": "26488fbb1e8ec59bd36968814ce6873a8ec4addf",
+        "source_engine_adopted": true,
+        "account_key_http_enabled": true,
+        "migration_083_executed": false,
+        "account_key_owner_ui_integrated": true,
+        "flutter_selected_passed": 203,
+        "server_selected_passed": 190,
+        "full_flutter_analyze_passed": true,
+        "integration_commit": "e5cee345d52ef8a5ba057a62217e22b1301a1c6f",
+        "item_1_source_metadata_path_closed": true,
+        "full_AppModule_bootstrap_verified": true
+      },
+      "company_policy_reconciliation_checkpoint": {
+        "implementation_commit": "8f921a419980e3a8feaf594bc543669196c5a7f5",
+        "evidence": "../R23-execution/native-company-policy-reconciliation/STATUS.json",
+        "accounting_fiscal_cost_branch_accepted": true,
+        "whole_item_2_closed": false,
+        "owner_confirmations_required": 1,
+        "server_passed": 257,
+        "flutter_passed": 228,
+        "full_flutter_analyze_passed": true,
+        "migration_083_executed": false,
+        "production_ready": false
+      },
+      "company_settings_reconciliation_checkpoint": {
+        "implementation_commit": "05e06e8032bcbcbe6df376bc1f8ab8813ecc4045",
+        "evidence": "../R23-execution/native-company-settings-reconciliation/STATUS.json",
+        "item_2_all_metadata_source_and_automated_acceptance_closed": true,
+        "item_2_final_production_acceptance": false,
+        "server_passed": 323,
+        "flutter_passed": 261,
+        "full_flutter_analyze_passed": true,
+        "production_ready": false
+      },
+      "private_media_checkpoint": {
+        "implementation_commit": "acb6e8fabce6f6f3185d2f91a26a382285b47b20",
+        "evidence": "../R23-execution/private-media-boundary/STATUS.json",
+        "guards_accepted": true,
+        "private_binding_complete": false,
+        "server_passed": 350,
+        "flutter_passed": 343,
+        "post_review_media_rerun_passed": 82,
+        "full_flutter_analyze_passed": true,
+        "production_ready": false
+      },
+      "local_first_media_checkpoint": {
+        "implementation_commit": "67a386ef74b147f1d8210b34a31f3ebba628c3d1",
+        "evidence": "../R23-execution/local-first-private-media/STATUS.json",
+        "inactive_candidate": true,
+        "independent_reviews_completed": 0,
+        "critical_open": "LF-MEDIA-ROLLBACK-01",
+        "server_passed": 350,
+        "flutter_passed": 396,
+        "full_flutter_analyze_passed": true,
+        "production_ready": false
+      },
+      "data_witness_checkpoint": {
+        "implementation_commit": "55ffd53e93f54f4bf80ca244e9cd08a283ffe087",
+        "evidence": "../R23-execution/data-only-commitment-witness/STATUS.json",
+        "tests_passed": 64,
+        "inactive": true,
+        "no_build": true,
+        "no_migrations": true,
+        "independent_reviews_completed": 0,
+        "production_ready": false,
+        "next_session": "../R23-execution/data-only-commitment-witness/NEXT-SESSION.json"
+      },
+      "witness_anchor_checkpoint": {
+        "implementation_commit": "8564029a86dcca9ec7567d9c106c0d4d7c5dcad0",
+        "evidence": "../R23-execution/witness-required-anchor/STATUS.json",
+        "tests_passed": 91,
+        "hardware_attested": false,
+        "priority_1_closed": false,
+        "inactive": true,
+        "independent_reviews_completed": 0,
+        "production_ready": false,
+        "next_session": "../R23-execution/witness-required-anchor/NEXT-SESSION.json"
+      },
+      "durable_data_witness_checkpoint": {
+        "implementation_commit": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+        "evidence": "../R23-execution/durable-data-witness/STATUS.json",
+        "P0_status": "MITIGATED_NOT_CLOSED",
+        "server_passed": 115,
+        "flutter_passed": 45,
+        "runtime_activated": false,
+        "independent_reviews_completed": 0,
+        "next_session": "../R23-execution/durable-data-witness/NEXT-SESSION.json"
+      },
+      "existing_host_acceptance_checkpoint": {
+        "accepted_source": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+        "accepted_source_sha256": "918ed74865a95aa17d071d58bbbfee031aff571fb4cb528ca41aa199ed0b6b6c",
+        "owner_acceptance_recorded": true,
+        "actual_server_CAS_proved": false,
+        "real_secure_storage_accepted": false,
+        "evidence": "../R23-execution/existing-host-live-acceptance/STATUS.json"
+      },
+      "preview_build_checkpoint": {
+        "source": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+        "preview_authorized": true,
+        "status": "PREVIEW_BASIC_WEB_BUILD_FAILED_ANDROID_SDK_UNAVAILABLE_NO_DELIVERABLES",
+        "evidence": "../R23-execution/preview-14d8-build-attempt/STATUS.json",
+        "web_artifact_produced": false,
+        "apk_produced": false,
+        "production_ready": false
+      },
+      "preview_release_checkpoint": {
+        "base_source": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+        "preview_source": "dddf1b46d70cc24df5670fa5aa24fe748aeb2c14",
+        "evidence": "../R23-execution/preview-release-14d8/STATUS.json",
+        "release_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/preview-not-production-20261117-14d8e57e",
+        "web_sha256": "855b69d78e37a07fbf39a663f59b4f89e4f2ba78ff6aee93cc7c8342709cf771",
+        "apk_sha256": "9f805480724297544a26e49c6938a2ccdc59561408c154ea99de93d239cbf1f8",
+        "production_ready": false,
+        "await_owner_signatures": true
+      },
+      "latest_verified_subscope": {
+        "source_built": "bc05a25116e36f83c170a19c279aec4cb7da47d1",
+        "remote_profile_cannot_grant_local_owner": true,
+        "malformed_tokens_rejected_before_storage": true,
+        "banner_free_b62_built": true,
+        "full_identity_or_production_accepted": false
+      }
+    },
+    {
+      "id": "P0-LAN",
+      "description": "اقتران LAN وTLS واكتشاف موثوق واستعادة الاتصال",
+      "priority": "P0",
+      "execution_order": 9,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [
+        "P0-AUTHORITY"
+      ],
+      "status": "OPEN_INTEGRATION",
+      "verification_and_acceptance": "نفس النسخة على جهازين مع إثبات الهوية وسحب الاقتران وعدم تسرب أسرار",
+      "actual_completion_evidence": [],
+      "blockers": "يتطلب تكامل LAN/TLS وقبولاً فعلياً؛ لا فتح HTTP غير موثوق لتجاوز الحماية.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "P0-FULL-DOMAIN",
+      "description": "التغذية الشاملة والتعارضات عبر المسارات الأصلية",
+      "priority": "P0",
+      "execution_order": 10,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [
+        "P0-AUTHORITY",
+        "P0-SYNC-RECOVERY"
+      ],
+      "status": "OPEN_INTEGRATION",
+      "verification_and_acceptance": "إضافات وتعديلات وعودة اتصال وتعارضات من الواجهة على جهازين",
+      "actual_completion_evidence": [],
+      "blockers": "إصلاح metadata لا يفعّل تلقائياً المجالات التي لا تصدر أحداثاً؛ recorded لا يعني حل تعارض الأعمال.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "P0-BUSINESS-UI",
+      "description": "دورة عميل وموافقة وشحن واستلام وتحصيل وإرجاع من الواجهة",
+      "priority": "P0",
+      "execution_order": 11,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [
+        "P0-FULL-DOMAIN"
+      ],
+      "status": "AWAITING_APPROVED_UI",
+      "verification_and_acceptance": "اختبار واحد من التطبيق الجاهز مع أدلة محفوظة دون API أو مولد أعمال",
+      "actual_completion_evidence": [],
+      "blockers": "يتطلب مرشحاً جاهزاً وهوية/بيانات مالك مخولة؛ لا توليد مالي برمجياً.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "P0-PRODUCTION",
+      "description": "بناء مطابق وقبول نشر ونسخ واستعادة وأجهزة واعتماد المالك",
+      "priority": "P0",
+      "execution_order": 12,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [
+        "P0-NATIVE-ANDROID",
+        "P0-LAN",
+        "P0-BUSINESS-UI"
+      ],
+      "status": "NOT_APPROVED",
+      "verification_and_acceptance": "مصدر مثبت وحزم موقعة مطابقة وقبول البيئات المستهدفة والمالك",
+      "actual_completion_evidence": [
+        "../R23-execution/currency-assistant-signed-candidates/STATUS.json"
+      ],
+      "blockers": "اكتملت حزم Android APK/AAB وWindows وWeb وLinux من المصدر المثبت وبنفس توقيع المالك، وحُفظت في المستودع الخاص. المتاجر مستبعدة من النطاق؛ تبقى سلطة الهوية والبيانات وLAN والمزامنة ودورة الأعمال والنسخ والاستعادة بوابات إنتاجية مفتوحة.",
+      "blocking_for_production": true,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "CURRENCY-UI",
+      "description": "إضافة تعريف عملة وتعديل الأسماء من شاشة العملات الحالية دون تغيير الرمز أو الدقة التاريخية",
+      "priority": "P1",
+      "execution_order": 13,
+      "requirements": "SOURCE_AND_BOUNDED_UI",
+      "dependencies": [],
+      "status": "LOCAL_UI_AND_SERVER_METADATA_VERIFIED",
+      "verification_and_acceptance": "راجع STATUS.json للنطاق والأدلة؛ لا تعميم إلى إنتاج أو أجهزة أو إرسال محادثات فعلي.",
+      "actual_completion_evidence": [
+        "../R23-execution/currency-assistant-signed-candidates/STATUS.json"
+      ],
+      "blockers": "",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "ASSISTANT-LOCAL-UI",
+      "description": "قبول المساعد المحلي والخصوصية ورفض كشف الأسرار أو الموافقات المالية بنقر حقيقي",
+      "priority": "P1",
+      "execution_order": 14,
+      "requirements": "SOURCE_AND_BOUNDED_UI",
+      "dependencies": [],
+      "status": "LOCAL_UI_VERIFIED_PEER_DELIVERY_OPEN",
+      "verification_and_acceptance": "راجع STATUS.json للنطاق والأدلة؛ لا تعميم إلى إنتاج أو أجهزة أو إرسال محادثات فعلي.",
+      "actual_completion_evidence": [
+        "../R23-execution/currency-assistant-signed-candidates/STATUS.json"
+      ],
+      "blockers": "القبول الإنتاجي الأوسع خارج هذا النجاح الجزئي.",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "SECURITY-HTTP",
+      "description": "محاولات HTTP سلبية على خادم loopback حقيقي معزول وفحص الاعتماديات",
+      "priority": "P1",
+      "execution_order": 15,
+      "requirements": "SOURCE_AND_BOUNDED_UI",
+      "dependencies": [],
+      "status": "BOUNDED_HTTP_NEGATIVE_PROBES_VERIFIED_NOT_COMPREHENSIVE_PENTEST",
+      "verification_and_acceptance": "راجع STATUS.json للنطاق والأدلة؛ لا تعميم إلى إنتاج أو أجهزة أو إرسال محادثات فعلي.",
+      "actual_completion_evidence": [
+        "../R23-execution/currency-assistant-signed-candidates/STATUS.json"
+      ],
+      "blockers": "",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "SIGNER-CONTINUITY",
+      "description": "نفس مواد توقيع Android وWindows والترخيص والتحديث الأصلية في أسرار مشفرة",
+      "priority": "P1",
+      "execution_order": 16,
+      "requirements": "SOURCE_AND_BOUNDED_UI",
+      "dependencies": [],
+      "status": "ORIGINAL_MATERIAL_VERIFIED_NO_ROTATION",
+      "verification_and_acceptance": "راجع STATUS.json للنطاق والأدلة؛ لا تعميم إلى إنتاج أو أجهزة أو إرسال محادثات فعلي.",
+      "actual_completion_evidence": [
+        "../R23-execution/currency-assistant-signed-candidates/STATUS.json"
+      ],
+      "blockers": "",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "REPOSITORY-CONTINUITY",
+      "description": "حفظ تاريخ main والوسوم وفرع legacy دون استبدال الفرع المختلف أو حذف الأصل",
+      "priority": "P1",
+      "execution_order": 17,
+      "requirements": "SOURCE_AND_BOUNDED_UI",
+      "dependencies": [],
+      "status": "LEGACY_HISTORY_AND_REF_TARGETS_PRESERVED",
+      "verification_and_acceptance": "راجع STATUS.json للنطاق والأدلة؛ لا تعميم إلى إنتاج أو أجهزة أو إرسال محادثات فعلي.",
+      "actual_completion_evidence": [
+        "../R23-execution/currency-assistant-signed-candidates/STATUS.json"
+      ],
+      "blockers": "",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    },
+    {
+      "id": "SIGNED-CANDIDATES",
+      "description": "تغليف APK وAAB وWindows والخادم المجاني وWeb وLinux من مصدر واحد",
+      "priority": "P1",
+      "execution_order": 18,
+      "requirements": "SOURCE_AND_BOUNDED_UI",
+      "dependencies": [],
+      "status": "MAXIMUM_OWNER_SIGNED_ANDROID_RC_BUILT_VERIFIED_NOT_PRODUCTION_ACCEPTED",
+      "verification_and_acceptance": "راجع STATUS.json للنطاق والأدلة؛ لا تعميم إلى إنتاج أو أجهزة أو إرسال محادثات فعلي.",
+      "actual_completion_evidence": [
+        "../R23-execution/currency-assistant-signed-candidates/STATUS.json",
+        "../R23-execution/owner-r23-android-closeout/STATUS.json",
+        "../R23-execution/final-production-reconciliation/STATUS.json"
+      ],
+      "blockers": "حزمة ARM64 release موقّعة بمفتاح المالك ومتحققة؛ لا نشر. التسجيل الموحد وسلطة البيانات وإعداد الإنتاج وقبول الأجهزة/الأعمال مفتوحة بالدليل؛ لا تأجيل لدفع التغييرات المكتملة.",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false,
+      "latest_verified_subscope": {
+        "source_built": "bc05a25116e36f83c170a19c279aec4cb7da47d1",
+        "remote_profile_cannot_grant_local_owner": true,
+        "malformed_tokens_rejected_before_storage": true,
+        "banner_free_b62_built": true,
+        "full_identity_or_production_accepted": false
+      }
+    },
+    {
+      "id": "AUTH-CREDENTIAL-INTEROP",
+      "description": "جسر محافظ بين بصمة كلمة المرور المحلية والخادم مع حماية سياق الالتقاط وكلفة التحقق",
+      "priority": "P0",
+      "execution_order": 19,
+      "requirements": "PURE_CRYPTO_AND_NEUTRAL_IDENTITY_HTTP",
+      "dependencies": [],
+      "status": "DART_AND_SERVER_HTTP_VERIFIED_NATIVE_PROBE_PENDING",
+      "verification_and_acceptance": "متجه Dart ثابت، تسجيل دخول HTTP بلا زيادة صلاحيات، رفض 401/403، و503 عند التشبع دون احتساب كلمة مرور خاطئة",
+      "actual_completion_evidence": [
+        "../R23-execution/local-credential-authority-bridge/STATUS.json"
+      ],
+      "blockers": "لا يثبت استيراد الهوية أو بيانات الأعمال ولا قبول سلطة أو مزامنة فعلية.",
+      "blocking_for_production": false,
+      "blocking_for_source_handoff": false
+    }
+  ],
+  "round_state": "PARTIAL_DUAL_OWNER_SCOPE_CORRESPONDENCE_VERIFIED_BUSINESS_AUTHORITY_OPEN",
+  "new_primary_repository": "https://github.com/yemenfasterb/Yemenfast11.11.2026",
+  "baseline_tag": "baseline-yemenfast-2026-11-11",
+  "round_closeout": "../Yemenfast-baseline-2026-11-11/ROUND-CLOSEOUT.json",
+  "store_publication_in_scope": false,
+  "stores_published": false,
+  "private_package_repository": "https://github.com/yemenfasterb/Yemenfast-Private-Packages",
+  "signed_candidate_set_verified": true,
+  "private_package_archive_ready": true,
+  "smart_identity_source_commit": "32442abe035773cb6c0ffa7cb0ec099b3cbd0d6c",
+  "guest_identity_source_commit": "c6246e390be020e2aa29181a176b6689dbad50fb",
+  "unified_identity_entry_source_commit": "4228900efb3f19fb7bb8049032ca6c18e3552bbf",
+  "visitor_principal_source_commit": "8ab53bf678d59bec1307b528bd0658a2c310fae7",
+  "functional_production_ready": false,
+  "guest_authority_transport_source_commit": "87090f1d7b6b2a36f4ee9584d785998694367e5c",
+  "guest_link_queue_source_commit": "846f2ae832dc55ab3495c350f81fd2a9108b5fed",
+  "guest_link_owner_contract_commit": "980da3855f08a037d2a005ce802541ee140df8a5",
+  "guest_link_review_lifecycle_commit": "d56b385da123f38f146b3cd1128ee360ef1ab1b2",
+  "assistant_presentation_commit": "f347bc8355eaf7ec14fa21851803ea6c15b84821",
+  "supplementary_plan": "../R23-execution/production-supplement-2026-11-14/PLAN.json",
+  "supplementary_execution_commit": "bc9a873247886b9c0d45f89f8f7b9e1e825d8004",
+  "readiness_percent": null,
+  "owner_referral_decision": {
+    "date": "2026-11-14",
+    "status": "DEFERRED_NOT_IMPLEMENTED",
+    "exclude_from_current_release_scope": true,
+    "no_reward_credit_or_controls_added": true
+  },
+  "workspace_scope_review_commit": "e19a7f8d598687f44fc7d17e3004c6d4ad4031ee",
+  "native_identity_import_commit": "f710972f19d8173b99e35ec446fef09004e4bfd6",
+  "native_definition_import_commit": "1d6eadab42a30eb62c9ff60f204d3ca59acdfc6a",
+  "native_permission_import_commit": "d1ecf6d42a0dbaa48d495d92b8eea93b95113c81",
+  "current_source_work": "OWNED_COMMITTED_DEFINITION_METADATA_RECONCILIATION_VERIFIED_ACCOUNTING_DOMAIN_ACCEPTANCE_OPEN",
+  "native_role_revocation_commit": "9427df4b565960fc5c49003a3daa8a15db30c13e",
+  "native_cost_center_definition_commit": "2abb1a5106518828efaa6af474bbda7e52a68650",
+  "native_permission_reconciliation_commit": "0b71df70ba38adbde462f86f64961c81dd2fc68d",
+  "native_changed_permission_policy_commit": "3650a5b3dbba0fcc74a5b1af5c12664f2ff9cfd4",
+  "exhaustive_dart_partition_analysis_passed": true,
+  "full_flutter_analyze_passed": false,
+  "source_analysis_coverage_commit": "ec262423449112d256cdf19f3a87b0a73f9cb34f",
+  "native_identity_reconciliation_commit": "8c6cb03ba35ed7f5b912f59fa8cb4b3307a9fcf7",
+  "all_in_scope_dart_partition_files_clean": 934,
+  "native_definition_reconciliation_commit": "760c0acc0c8cb4249df411d2a4ed1c54258950de",
+  "owner_android_build_checkpoint": {
+    "source_built": "228b9e43a23383214ebe60c9cd3f594dac7e63a7",
+    "apk_sha256": "f0927e2c72d5c773814e5cfaa82003b05eb0a83fcc07a1e7e79e46058b6c6e84",
+    "production_ready": false,
+    "source_all_completed_branches_merged": true,
+    "new_web_build": false,
+    "evidence": "../R23-execution/owner-r23-android-closeout/STATUS.json"
+  },
+  "final_reconciliation_checkpoint": {
+    "source_built": "bc05a25116e36f83c170a19c279aec4cb7da47d1",
+    "apk_sha256": "b1e7fc9596cff2f1898d4e7e3ca2be4c8f94c4d6cf1ba403f513ffcd5ec966bf",
+    "banner_enabled": false,
+    "all_P0_closed": false,
+    "production_ready": false,
+    "evidence": "../R23-execution/final-production-reconciliation/STATUS.json",
+    "software_execution_owner_authorized": true,
+    "remaining_software_not_deferred_by_permission": true
+  },
+  "local_device_registration_checkpoint": {
+    "source_commit": "5c8033dfb9f8437a36fbc89694ff524ed9e92bff",
+    "status": "LOCAL_SOFTWARE_IMPLEMENTED_GLOBAL_IDENTITY_AND_PRODUCTION_OPEN",
+    "next_session": "../R23-execution/local-device-registration/NEXT-SESSION.json",
+    "production_ready": false
+  },
+  "latest_simple_account_entry_source": "84ed6c0ce6fc29681af10bb841c0442cacd1b51f",
+  "latest_android_b64_checkpoint": {
+    "source_commit": "f391d0fd9a7749d5b52dca437213b369d43256db",
+    "apk_sha256": "04ef050e90337ff56f04a6ca2134ac753590e76dad75959f863bb8d48bed12ba",
+    "run_id": 44245741140,
+    "production_ready": false
+  },
+  "latest_login_b66_checkpoint": "../R23-execution/login-verification-b66/STATUS.json"
+}

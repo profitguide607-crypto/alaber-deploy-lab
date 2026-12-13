@@ -1,0 +1,13 @@
+{
+  "built": false,
+  "root_cause": "OOM kill of dart2js (exit 137); cgroup 1989MB, no swap",
+  "attempts": [
+    "default",
+    "--no-wasm-dry-run",
+    "--no-tree-shake-icons",
+    "-j 1"
+  ],
+  "artifact": null,
+  "playwright_interaction": "not executed",
+  "published": false
+}

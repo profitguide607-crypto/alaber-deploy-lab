@@ -1,0 +1,78 @@
+TAP version 13
+# (node:3552) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: encrypted chunks stay noncanonical until an atomic definition commit, preserving IDs and currency support without grants
+ok 1 - encrypted chunks stay noncanonical until an atomic definition commit, preserving IDs and currency support without grants
+  ---
+  duration_ms: 529.103873
+  type: 'test'
+  ...
+# Subtest: audit failure rolls back every canonical definition while keeping durable chunks for an exact retry
+ok 2 - audit failure rolls back every canonical definition while keeping durable chunks for an exact retry
+  ---
+  duration_ms: 357.680204
+  type: 'test'
+  ...
+# Subtest: definition cycle is rejected without partial writes or overwritten target rows
+ok 3 - definition cycle is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 336.172525
+  type: 'test'
+  ...
+# Subtest: definition cross-company-parent is rejected without partial writes or overwritten target rows
+ok 4 - definition cross-company-parent is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 324.06975
+  type: 'test'
+  ...
+# Subtest: definition posting-parent is rejected without partial writes or overwritten target rows
+ok 5 - definition posting-parent is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 294.675552
+  type: 'test'
+  ...
+# Subtest: definition duplicate-code is rejected without partial writes or overwritten target rows
+ok 6 - definition duplicate-code is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 285.130833
+  type: 'test'
+  ...
+# Subtest: definition wrong-inventory is rejected without partial writes or overwritten target rows
+ok 7 - definition wrong-inventory is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 280.200485
+  type: 'test'
+  ...
+# Subtest: definition cost-center is rejected without partial writes or overwritten target rows
+ok 8 - definition cost-center is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 303.47402
+  type: 'test'
+  ...
+# Subtest: definition existing-company-code is rejected without partial writes or overwritten target rows
+ok 9 - definition existing-company-code is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 296.499838
+  type: 'test'
+  ...
+# Subtest: staging is bound to owner, identity, digest and index; transfer changes cannot replace an accepted workspace
+ok 10 - staging is bound to owner, identity, digest and index; transfer changes cannot replace an accepted workspace
+  ---
+  duration_ms: 344.724587
+  type: 'test'
+  ...
+# Subtest: a chart larger than the old single identity envelope transfers in bounded chunks without dropping definitions
+ok 11 - a chart larger than the old single identity envelope transfers in bounded chunks without dropping definitions
+  ---
+  duration_ms: 531.617942
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4490.901481

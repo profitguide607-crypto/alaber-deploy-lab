@@ -1,0 +1,49 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 real Flutter persistent encrypted envelope interoperates with existing Node witness and survives reopen
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 owner rejection performs no local or remote mutation
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 sealed approval is one-use and changed review fails before staging
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 complete local rollback is rejected by independently retained server head
+00:01 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 3 lost commit reply recovers from real durable pending by STATUS only after reopen
+00:01 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 3 uncommitted pending requires fresh decision; abandon never repeats old approval
+00:31 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 stored audit tamper is rejected without remote commit
+00:32 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 stored pending tamper is rejected without remote commit
+00:32 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 stored local tamper is rejected without remote commit
+00:32 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 stored scope tamper is rejected without remote commit
+00:32 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 stored epoch tamper is rejected without remote commit
+00:33 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 stored device tamper is rejected without remote commit
+00:33 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 rejects media in data-only payload before witness access
+00:33 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 rejects attachment in data-only payload before witness access
+00:33 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 rejects file in data-only payload before witness access
+00:33 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 rejects bytes in data-only payload before witness access
+00:34 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 invalid guard before first await forbids disk and network
+00:34 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 context change during request prevents durable staging
+00:34 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 6 forged server response rejected before encryption persistence
+00:34 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 local CAS conflict retains original envelope and audit
+00:34 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 5 client key slot device-signing substitution rejected against trusted enrollment pins
+00:35 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 5 client key slot client-data substitution rejected against trusted enrollment pins
+00:35 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 5 client key slot client-audit substitution rejected against trusted enrollment pins
+00:35 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 5 duplicate root material is rejected even if pins are changed
+00:35 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 4 native client storage rejects overlap with protected roots
+00:35 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 4 native client storage rejects root alias and symlink state
+00:36 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 3 native persistent lock refuses live owner and recovers after SIGKILL without deleting lock
+00:36 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 5 trusted foreign-root fingerprints prohibit client key reuse
+00:36 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 oversized JSON and unsafe numeric values rejected before any request
+00:36 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_durable_readonly_test.dart: 2 audit append failure rolls back entire local envelope before remote commitment
+00:41 +30: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart
+00:42 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart: 2 real authority guard accepts active company member without writing anything
+00:42 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart: 2 real authority guard rejects guest before client operation
+00:42 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart: 2 real authority guard rejects inactive before client operation
+00:42 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart: 2 real authority guard rejects password-change before client operation
+00:42 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart: 2 real authority guard rejects no-company before client operation
+00:42 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart: 2 real authority guard rejects wrong-company before client operation
+00:42 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart: 2 real authority guard rejects restore before client operation
+00:42 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart: 2 real authority guard rejects signed-out before client operation
+00:42 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart: 2 captured real guard rejects changed actor after await boundary
+00:42 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart: 2 captured real guard rejects changed company after await boundary
+00:42 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart: 2 captured real guard rejects changed endpoint after await boundary
+00:42 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_context_readonly_test.dart: 2 captured real guard rejects changed restore after await boundary
+00:42 +42: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_keys_readonly_test.dart
+00:43 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_keys_readonly_test.dart: 5 secure client key path is exact, purpose scoped, read only and no fallback
+00:43 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_keys_readonly_test.dart: 5 missing secure key does not create, rotate or try accounting/chat slots
+00:43 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_keys_readonly_test.dart: 5 wrong scope and altered role names cannot import another key envelope
+00:43 +45: All tests passed!

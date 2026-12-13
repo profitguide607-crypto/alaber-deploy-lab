@@ -1,0 +1,334 @@
+
+> alaber-server@0.1.0 build
+> tsc -p tsconfig.build.json
+
+TAP version 13
+# (node:38873) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 083 applies once on a backup copy while preserving the existing sealed journal and source
+ok 1 - 083 applies once on a backup copy while preserving the existing sealed journal and source
+  ---
+  duration_ms: 987.707427
+  type: 'test'
+  ...
+# Subtest: colliding schema rolls back and neither publishes output nor changes input
+ok 2 - colliding schema rolls back and neither publishes output nor changes input
+  ---
+  duration_ms: 500.586717
+  type: 'test'
+  ...
+# (node:38937) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: actual DatabaseService boots and reopens an 82-migration neutral schema; 083 is explicitly deferred, not executed or unregistered
+ok 3 - actual DatabaseService boots and reopens an 82-migration neutral schema; 083 is explicitly deferred, not executed or unregistered
+  ---
+  duration_ms: 220.858535
+  type: 'test'
+  ...
+# Subtest: migration history rejects missing without executing 083
+ok 4 - migration history rejects missing without executing 083
+  ---
+  duration_ms: 0.345108
+  type: 'test'
+  ...
+# Subtest: migration history rejects gap without executing 083
+ok 5 - migration history rejects gap without executing 083
+  ---
+  duration_ms: 0.097906
+  type: 'test'
+  ...
+# Subtest: migration history rejects reordered without executing 083
+ok 6 - migration history rejects reordered without executing 083
+  ---
+  duration_ms: 0.133271
+  type: 'test'
+  ...
+# Subtest: migration history rejects checksum without executing 083
+ok 7 - migration history rejects checksum without executing 083
+  ---
+  duration_ms: 0.126467
+  type: 'test'
+  ...
+# Subtest: migration history rejects unknown without executing 083
+ok 8 - migration history rejects unknown without executing 083
+  ---
+  duration_ms: 0.098997
+  type: 'test'
+  ...
+# Subtest: migration history rejects historical-083-drift without executing 083
+ok 9 - migration history rejects historical-083-drift without executing 083
+  ---
+  duration_ms: 0.094438
+  type: 'test'
+  ...
+# Subtest: staging uses existing immutable chunks; preview/pages have no canonical writes; commit stores an audited receipt without 083
+ok 10 - staging uses existing immutable chunks; preview/pages have no canonical writes; commit stores an audited receipt without 083
+  ---
+  duration_ms: 231.504066
+  type: 'test'
+  ...
+# Subtest: real definition commit preserves the original immutable import and stores only new journal/audit plus explicit metadata deltas
+ok 11 - real definition commit preserves the original immutable import and stores only new journal/audit plus explicit metadata deltas
+  ---
+  duration_ms: 224.559946
+  type: 'test'
+  ...
+# Subtest: two successive updates form an audited hash chain and resolve the newest manifest
+ok 12 - two successive updates form an audited hash chain and resolve the newest manifest
+  ---
+  duration_ms: 236.432766
+  type: 'test'
+  ...
+# Subtest: account-key binding and later name reconciliation use the actual audited overlay on 082 without mock staging
+ok 13 - account-key binding and later name reconciliation use the actual audited overlay on 082 without mock staging
+  ---
+  duration_ms: 226.228158
+  type: 'test'
+  ...
+# Subtest: audit failure rolls metadata, journal and audit back together
+ok 14 - audit failure rolls metadata, journal and audit back together
+  ---
+  duration_ms: 218.582444
+  type: 'test'
+  ...
+# Subtest: receipt failure rolls metadata, journal and audit back together
+ok 15 - receipt failure rolls metadata, journal and audit back together
+  ---
+  duration_ms: 219.983327
+  type: 'test'
+  ...
+# Subtest: second-account-update failure rolls metadata, journal and audit back together
+ok 16 - second-account-update failure rolls metadata, journal and audit back together
+  ---
+  duration_ms: 219.368179
+  type: 'test'
+  ...
+# Subtest: journal refuses source corruption without further writes
+ok 17 - journal refuses source corruption without further writes
+  ---
+  duration_ms: 218.907685
+  type: 'test'
+  ...
+# Subtest: journal refuses owner corruption without further writes
+ok 18 - journal refuses owner corruption without further writes
+  ---
+  duration_ms: 221.761813
+  type: 'test'
+  ...
+# Subtest: journal refuses target-hash corruption without further writes
+ok 19 - journal refuses target-hash corruption without further writes
+  ---
+  duration_ms: 218.131113
+  type: 'test'
+  ...
+# Subtest: journal refuses command-hash corruption without further writes
+ok 20 - journal refuses command-hash corruption without further writes
+  ---
+  duration_ms: 219.7776
+  type: 'test'
+  ...
+# Subtest: journal refuses previous-hash corruption without further writes
+ok 21 - journal refuses previous-hash corruption without further writes
+  ---
+  duration_ms: 220.852706
+  type: 'test'
+  ...
+# Subtest: journal refuses audit corruption without further writes
+ok 22 - journal refuses audit corruption without further writes
+  ---
+  duration_ms: 221.362159
+  type: 'test'
+  ...
+# Subtest: journal refuses receipt corruption without further writes
+ok 23 - journal refuses receipt corruption without further writes
+  ---
+  duration_ms: 225.406113
+  type: 'test'
+  ...
+# Subtest: journal refuses missing-audit corruption without further writes
+ok 24 - journal refuses missing-audit corruption without further writes
+  ---
+  duration_ms: 221.192742
+  type: 'test'
+  ...
+# Subtest: journal refuses removed-tail corruption without further writes
+ok 25 - journal refuses removed-tail corruption without further writes
+  ---
+  duration_ms: 221.604974
+  type: 'test'
+  ...
+# Subtest: journal refuses foreign-scope corruption without further writes
+ok 26 - journal refuses foreign-scope corruption without further writes
+  ---
+  duration_ms: 223.115484
+  type: 'test'
+  ...
+# Subtest: definition reconciliation rejects suspended-owner with no canonical effect
+ok 27 - definition reconciliation rejects suspended-owner with no canonical effect
+  ---
+  duration_ms: 217.95705
+  type: 'test'
+  ...
+# Subtest: definition reconciliation rejects stale-target with no canonical effect
+ok 28 - definition reconciliation rejects stale-target with no canonical effect
+  ---
+  duration_ms: 221.36182
+  type: 'test'
+  ...
+# Subtest: definition reconciliation rejects expired with no canonical effect
+ok 29 - definition reconciliation rejects expired with no canonical effect
+  ---
+  duration_ms: 218.414342
+  type: 'test'
+  ...
+# Subtest: definition reconciliation rejects forged-preview with no canonical effect
+ok 30 - definition reconciliation rejects forged-preview with no canonical effect
+  ---
+  duration_ms: 225.208579
+  type: 'test'
+  ...
+# Subtest: definition reconciliation rejects structural-code with no canonical effect
+ok 31 - definition reconciliation rejects structural-code with no canonical effect
+  ---
+  duration_ms: 224.378661
+  type: 'test'
+  ...
+# Subtest: definition reconciliation rejects remove-account with no canonical effect
+ok 32 - definition reconciliation rejects remove-account with no canonical effect
+  ---
+  duration_ms: 224.736177
+  type: 'test'
+  ...
+# Subtest: definition reconciliation rejects currency-withdrawal with no canonical effect
+ok 33 - definition reconciliation rejects currency-withdrawal with no canonical effect
+  ---
+  duration_ms: 224.692716
+  type: 'test'
+  ...
+# Subtest: real file-backed DatabaseService reopens the same 082 database without auto-running 083 or changing existing metadata
+ok 34 - real file-backed DatabaseService reopens the same 082 database without auto-running 083 or changing existing metadata
+  ---
+  duration_ms: 315.922492
+  type: 'test'
+  ...
+# Subtest: existing v1 imports can adopt unchanged v2 definitions, new cost centers and one warehouse link on schema 082
+ok 35 - existing v1 imports can adopt unchanged v2 definitions, new cost centers and one warehouse link on schema 082
+  ---
+  duration_ms: 209.51402
+  type: 'test'
+  ...
+# Subtest: a newly reconciled account has audited source provenance and can receive a selected key, unlike an unreviewed manual row
+ok 36 - a newly reconciled account has audited source provenance and can receive a selected key, unlike an unreviewed manual row
+  ---
+  duration_ms: 218.811974
+  type: 'test'
+  ...
+# Subtest: generic idempotency rows and wrong-scope payloads cannot impersonate an audited definition journal
+ok 37 - generic idempotency rows and wrong-scope payloads cannot impersonate an audited definition journal
+  ---
+  duration_ms: 214.576508
+  type: 'test'
+  ...
+# Subtest: restore script shares the exact approved/historical migration-history validator; no restore is executed
+ok 38 - restore script shares the exact approved/historical migration-history validator; no restore is executed
+  ---
+  duration_ms: 0.605923
+  type: 'test'
+  ...
+# Subtest: immutable journal seal survives receipt-and-audit deletion and prevents accepting an older manifest
+ok 39 - immutable journal seal survives receipt-and-audit deletion and prevents accepting an older manifest
+  ---
+  duration_ms: 220.641912
+  type: 'test'
+  ...
+# Subtest: mutable receipt and audit cannot jointly rewrite a sealed source manifest
+ok 40 - mutable receipt and audit cannot jointly rewrite a sealed source manifest
+  ---
+  duration_ms: 216.492735
+  type: 'test'
+  ...
+# (node:38946) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: unapproved 083 remains deferred on a real v82 metadata file without changing accounts, verifiers, scopes or migration checksums
+ok 41 - unapproved 083 remains deferred on a real v82 metadata file without changing accounts, verifiers, scopes or migration checksums
+  ---
+  duration_ms: 797.123906
+  type: 'test'
+  ...
+# (node:38953) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: original permission preview works read-only on the approved 82-migration schema; 083 remains absent
+ok 42 - original permission preview works read-only on the approved 82-migration schema; 083 remains absent
+  ---
+  duration_ms: 574.234007
+  type: 'test'
+  ...
+# Subtest: permission review rejects orphan-audit in the existing definition journal without writes
+ok 43 - permission review rejects orphan-audit in the existing definition journal without writes
+  ---
+  duration_ms: 375.610521
+  type: 'test'
+  ...
+# Subtest: permission review rejects orphan-seal in the existing definition journal without writes
+ok 44 - permission review rejects orphan-seal in the existing definition journal without writes
+  ---
+  duration_ms: 336.623638
+  type: 'test'
+  ...
+# Subtest: permission review rejects forged-receipt in the existing definition journal without writes
+ok 45 - permission review rejects forged-receipt in the existing definition journal without writes
+  ---
+  duration_ms: 346.728682
+  type: 'test'
+  ...
+# Subtest: a valid committed definition journal blocks original-binding review before caller identity parsing
+ok 46 - a valid committed definition journal blocks original-binding review before caller identity parsing
+  ---
+  duration_ms: 228.858748
+  type: 'test'
+  ...
+# (node:38982) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:39027) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:38961) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: restores a verified plaintext backup atomically to a new private database file
+ok 47 - restores a verified plaintext backup atomically to a new private database file
+  ---
+  duration_ms: 557.48219
+  type: 'test'
+  ...
+# Subtest: decrypts an encrypted backup, validates it, and restores without exposing the key
+ok 48 - decrypts an encrypted backup, validates it, and restores without exposing the key
+  ---
+  duration_ms: 766.168183
+  type: 'test'
+  ...
+# Subtest: requires explicit opt-in for pre-existing unauthenticated AES-CBC backups
+ok 49 - requires explicit opt-in for pre-existing unauthenticated AES-CBC backups
+  ---
+  duration_ms: 789.166152
+  type: 'test'
+  ...
+# Subtest: refuses invalid backups, wrong keys, unsafe permissions, and existing destinations without residue
+ok 50 - refuses invalid backups, wrong keys, unsafe permissions, and existing destinations without residue
+  ---
+  duration_ms: 2226.362449
+  type: 'test'
+  ...
+# Subtest: refuses destination paths with SQLite sidecars
+ok 51 - refuses destination paths with SQLite sidecars
+  ---
+  duration_ms: 538.459122
+  type: 'test'
+  ...
+1..51
+# tests 51
+# suites 0
+# pass 51
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 18580.186467

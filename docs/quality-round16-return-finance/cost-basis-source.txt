@@ -1,0 +1,217 @@
+{
+  "static_only": true,
+  "financial_business_acceptance": false,
+  "fx_monetary_positions_implemented": false,
+  "source_checks": 52,
+  "checks": [
+    {
+      "name": "Three explicit purposes map to existing analytic accounts",
+      "passed": true
+    },
+    {
+      "name": "Policy does not create or rename chart accounts",
+      "passed": true
+    },
+    {
+      "name": "Eligible account is active analytic expense with debit natural balance",
+      "passed": true
+    },
+    {
+      "name": "FX or another assigned role cannot be silently repurposed",
+      "passed": true
+    },
+    {
+      "name": "Account belongs to exact company and supports functional currency",
+      "passed": true
+    },
+    {
+      "name": "Duplicate analytic codes cannot identify an adjustment account",
+      "passed": true
+    },
+    {
+      "name": "Distinct purpose mappings cannot share one account id",
+      "passed": true
+    },
+    {
+      "name": "Changed mapping requires an explicit reason and acting manager identity",
+      "passed": true
+    },
+    {
+      "name": "Mapping revision and approval are frozen separately from fiscal revision",
+      "passed": true
+    },
+    {
+      "name": "Existing policy values survive fiscal settings updates",
+      "passed": true
+    },
+    {
+      "name": "Policy revision and persistence checks are retained",
+      "passed": true
+    },
+    {
+      "name": "Mapping configuration reuses existing company policy panel",
+      "passed": true
+    },
+    {
+      "name": "Only local panel sends local mappings, not guessed server endpoints",
+      "passed": true
+    },
+    {
+      "name": "Late policy read cannot leak another user or company projection",
+      "passed": true
+    },
+    {
+      "name": "Independent document conversion determines supplier base",
+      "passed": true
+    },
+    {
+      "name": "Supplier base is cumulatively allocated across document line totals",
+      "passed": true
+    },
+    {
+      "name": "Invoice rounding is converted document base minus converted components",
+      "passed": true
+    },
+    {
+      "name": "Invoice control account is selected explicitly, never from last adjustment line",
+      "passed": true
+    },
+    {
+      "name": "Return payable reduction is allocated from original supplier base",
+      "passed": true
+    },
+    {
+      "name": "Earlier v2 documents retain their original component-sum basis",
+      "passed": true
+    },
+    {
+      "name": "Return original cost and current stock carrying value are distinct saved fields",
+      "passed": true
+    },
+    {
+      "name": "Return cost variance comes from carrying value minus original allocated cost",
+      "passed": true
+    },
+    {
+      "name": "Return rounding comes from original component bases minus original supplier basis",
+      "passed": true
+    },
+    {
+      "name": "Original rounding mapping reverses in the frozen account, not a guessed current account",
+      "passed": true
+    },
+    {
+      "name": "Zero adjustments do not require a dummy account or balancing row",
+      "passed": true
+    },
+    {
+      "name": "Gain and loss use the real signed difference on the mapped account",
+      "passed": true
+    },
+    {
+      "name": "Adjustment values are never derived from a journal debit/credit gap",
+      "passed": true
+    },
+    {
+      "name": "Frozen document stores cost metadata and reviewed financial fingerprint",
+      "passed": true
+    },
+    {
+      "name": "Creation and replay verify frozen monetary bases against the actual journal",
+      "passed": true
+    },
+    {
+      "name": "Evidence validates actual account debit and credit totals, not only overall balance",
+      "passed": true
+    },
+    {
+      "name": "Evidence validates document net tax total and summed supplier allocations",
+      "passed": true
+    },
+    {
+      "name": "Evidence retains compatibility without rewriting earlier v2 rows",
+      "passed": true
+    },
+    {
+      "name": "Preview fingerprint includes precise monetary basis, FX source and journal lines",
+      "passed": true
+    },
+    {
+      "name": "Invoice and return revalidate reviewed fingerprint inside transaction",
+      "passed": true
+    },
+    {
+      "name": "UI cannot post without a valid reviewed preview",
+      "passed": true
+    },
+    {
+      "name": "UI exposes cost and rounding separately from FX",
+      "passed": true
+    },
+    {
+      "name": "Normal reports classify the dedicated expense accounts by actual account type",
+      "passed": true
+    },
+    {
+      "name": "Catalogue no longer imports card quantity as an artificial historical receipt",
+      "passed": true
+    },
+    {
+      "name": "Catalogue stock adjustment requires actual reason observed quantity actor and operation id",
+      "passed": true
+    },
+    {
+      "name": "Stale catalogue quantity is rejected even if another count reached the target",
+      "passed": true
+    },
+    {
+      "name": "Count loss uses actual remaining weighted stock cost",
+      "passed": true
+    },
+    {
+      "name": "Count gain uses explicitly entered cost, not a supplier payable",
+      "passed": true
+    },
+    {
+      "name": "Count gain requires positive cost and safe exact value",
+      "passed": true
+    },
+    {
+      "name": "Unproven opening and mismatched inventory history remain blocked",
+      "passed": true
+    },
+    {
+      "name": "Count stock and journal are written via the existing atomic StockBook path",
+      "passed": true
+    },
+    {
+      "name": "Count reconciliation occurs before and after recording",
+      "passed": true
+    },
+    {
+      "name": "Count evidence and audit preserve actor reason mapping and journal",
+      "passed": true
+    },
+    {
+      "name": "Financial count requires catalog inventory and accounting permissions",
+      "passed": true
+    },
+    {
+      "name": "Catalogue deferred save is bound to live session selected company and database",
+      "passed": true
+    },
+    {
+      "name": "Count UI displays live quantity and does not parse invalid quantity as zero",
+      "passed": true
+    },
+    {
+      "name": "Count operation identity is stable until save succeeds",
+      "passed": true
+    },
+    {
+      "name": "Legacy FX helper fails closed instead of crediting converted principal as FX gain",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

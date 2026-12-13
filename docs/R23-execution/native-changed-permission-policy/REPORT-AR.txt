@@ -1,0 +1,25 @@
+مصالحة مجموعات صلاحيات المصدر المتغيرة — إغلاق برمجي جزئي مثبت
+التنفيذ: 3650a5b3dbba0fcc74a5b1af5c12664f2ff9cfd4
+الأساس: e7e45dcadc4b62390bf7dccf9753d4ec9f090e0f
+
+توسعة لنفس نافذة المالك ومسار النقل المشفر ومحرك المعاينة والمصالحة؛ لا شاشة أو HTTP أو ترحيل أو اعتمادات جديدة. النمط المتغير اختياري وغير محدد افتراضياً، والأهداف تختار صراحة. تعرض المعاينة الصلاحيات السابقة واللاحقة والإضافات والمسحوبات بأسماء مترجمة، ثم تتطلب موافقة مستقلة.
+
+التنفيذ ذري مع أدوار إصدار خاصة بالحساب والشركة، وتدقيق وإيصال ثابت، وحماية آخر مدير نشط فعلياً. لا تعدل الأدوار القديمة أو تجمع أدواراً خارجية أو توسعها. تغير المصدر أو النطاق أو الهدف يبطل المعاينة؛ التكرار تاريخي ولا يعيد صلاحيات سُحبت. بعد مصالحة متغيرة يُمنع مسار استعادة المجموعة القديمة حتى لا يعيد صلاحيات مسحوبة.
+
+الهوية ومعرفات الدخول والاتصال والاعتمادات وحالة المالك والتعريفات والكتالوج يجب أن تبقى ثابتة. أضيفت سبعة اختبارات حدود تعيد حساب جميع البصمات التابعة كي لا ينجح الرفض لمجرد checksum قديم. السحب متاح عبر الإدارة المقيدة القائمة، والتعيين العام لدور خاص يظل ممنوعاً.
+
+التحقق: 700 اختبار Flutter من 48 ملفاً و161 اختبار خادم من 21 ملفاً؛ صفر فشل أو تخطٍّ. الزيادة 21 و27. جميع أسماء اختبارات الخادم السابقة محفوظة. اختبار Flutter واحد كان يعتبر v2 غير مدعوم: استبدل باختبار رفض v3 بعد دعم v2، وأضيفت اختبارات إزالة v2 المقيدة ومنع تعيينه ورفض الصيغ غير الصحيحة؛ هذه نقلة عقد موثقة، لا ادعاء احتفاظ حرفي بكل الأسماء. بقية أسماء الاختبارات السابقة محفوظة.
+
+تحليل التسعة ملفات المتغيرة نظيف وTypeScript والفحص السابق للمصدر وحدود الملفات نجحت. الترحيلات الـ81 السابقة والاعتمادات محفوظة بايتياً، بلا ترحيل جديد. محاولة التحليل الشامل توقفت برمز 255 قبل اكتمالها وقدمت ثماني ملاحظات أقواس؛ هذا حد أدنى مشاهد لا حصر كامل، ولا نجاح flutter analyze.
+
+اختبار التكامل الجديد استخدم نقل Dart المشفر ومعالج الإنتاج وAppModule فعلياً بقاعدة بيانات تعريفية مؤقتة، مع سحب الموظف بالخدمة الحقيقية؛ ليس قبول جهاز فعلي أو مرشح موقع أو تجربة أعمال. بقي auth/sync محجوراً. لا معاملات أعمال ولا بيانات حقيقية مهاجرة ولا بناء إصدار أو تحديث ويب أو نشر.
+
+السجل 48 بنداً بلا مهام مكررة جديدة. المتبقي حسب الأولوية:
+1. Explicit source ID/login/contact/credential and canonical definition reconciliation, including committed v1-to-v2 definition adoption and foreign/manual-role conflict policy. Permission-set changes alone are verified; do not repeat them as a new closure.
+2. Accounting system-key mapping and complete company policies/profile/media/original-history definitions; adopt changes atomically without overwriting unrelated current records or silently upgrading old receipts.
+3. Atomic original-ID business/history/media/outbox reconciliation, then ONE authorized ready-app customer/cart/order/payment/receipt cycle. No terminal/API-generated business acceptance.
+4. Secure enrollment/device key ownership, biometric/passkey challenge, revocation/recovery; chat share/forward/voice and cross-app copy/dead-code/duplicate audit.
+5. Full-project static analysis: bounded app-root analysis exited 255 before completion. Eight delivered brace lints are an observed lower bound, not all project diagnostics. Nine changed-file clean roots do not close this gate.
+6. Physical signed native acceptance, multi-device LAN/TLS/sync, actual SQLite+images backup/restore verification, production server/domain/license/deployment/store and owner-environment gates.
+
+الإحالة فقط مؤجلة. جميع الفجوات لم تغلق، والجاهزية الإنتاجية و95% لم تثبتا.

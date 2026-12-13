@@ -1,0 +1,28 @@
+{
+  "independent_human_reviews_claimed": false,
+  "reviewer": "Current assistant under owner authorization",
+  "passes": [
+    {
+      "name": "Source authority and receipt provenance",
+      "evidence": "evidence/server-final-tests.txt",
+      "checked": [
+        "Immutable original or exact audited previous key only",
+        "Manual echoes and mixed-plan laundering reject",
+        "Only changed rows enter receipt",
+        "Owner/workspace/company/account and generation remain bound",
+        "No privilege/business authority activation"
+      ]
+    },
+    {
+      "name": "Canonical accounting definitions and atomic safety",
+      "evidence": "evidence/server-final-tests.txt",
+      "checked": [
+        "One human confirmation after technical preflight",
+        "Receipt overlay preserves original immutable fields",
+        "Warehouse posting inventory ID, not nonposting group label",
+        "Failed account/receipt/audit writes roll back together",
+        "No business API/financial record or migration 083 executed"
+      ]
+    }
+  ]
+}

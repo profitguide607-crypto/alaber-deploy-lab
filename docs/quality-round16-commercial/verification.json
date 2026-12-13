@@ -1,0 +1,104 @@
+{
+  "phase": "R16-commercial-amendment",
+  "date": "2026-11-02",
+  "requested_reference_commit": "ed2812228ffbcccd55bb3ef922ad48575a5a16da",
+  "retained_accepted_baseline": "b926df57e0143efe07c17d4e036ec1acf2abb9da",
+  "checks": [
+    {
+      "name": "dart-format",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "flutter-analyze",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "typescript",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "backup-source",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "company-commerce-source",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "address-outbox-source",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "cart-user-guards-source",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "commerce-replay-source",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "recovery-feature-source",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "cloud-delivery-source",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "aftercare-source",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "command-decisions-source",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "commercial-settings-source",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "clean-product",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "line-limits",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "diff-check",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "66-applied-migration-source-fingerprints-preserved",
+      "passed": true
+    },
+    {
+      "name": "requested-reference-is-ancestor-of-retained-r16",
+      "passed": true
+    }
+  ],
+  "static_checks_passed": true,
+  "static_gate_count": 18,
+  "source_contract_count": 413,
+  "new_source_contract_count": 40,
+  "line_warnings": 14,
+  "business_tests_executed": false,
+  "source_contracts_are_not_business_tests": true,
+  "source_migrations_preserved": 66
+}

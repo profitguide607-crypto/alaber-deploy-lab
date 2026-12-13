@@ -1,0 +1,13 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":20526,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":3}
+{"count":1,"time":11,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1807}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":null,"column":null,"url":null},"type":"group","time":1809}
+{"test":{"id":3,"name":"parallel unauthorized requests share one refresh rotation and replay with new access token","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":74,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart"},"type":"testStart","time":1809}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1894}
+{"test":{"id":4,"name":"authenticated auth endpoints retain the bearer token","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":105,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart"},"type":"testStart","time":1894}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1899}
+{"test":{"id":5,"name":"expired refresh clears tokens and notifies the session exactly once","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":129,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart"},"type":"testStart","time":1899}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1932}
+{"success":true,"type":"done","time":1948}

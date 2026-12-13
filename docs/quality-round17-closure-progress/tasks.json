@@ -1,0 +1,82 @@
+{
+  "baseline_commit": "3020031de595dbb7a25b9b50dbd2a67252cff6ab",
+  "source_commit": "e776774ee841a936ef3d428be28ecdd4a01636fa",
+  "tasks": [
+    {
+      "id": "R17-01",
+      "requirement": "المردود قبل السداد",
+      "status": "PASSED_OBSERVED_FLOW",
+      "evidence_and_limit": "PR-1793732604304000: رد1USD، تحرير12YERمن الذمة، مخزون12YER."
+    },
+    {
+      "id": "R17-02",
+      "requirement": "المردود بعد السداد الجزئي",
+      "status": "PASSED_OBSERVED_FLOW",
+      "evidence_and_limit": "سداد1USDبالنقد الوظيفي12YERثم PR-1793732693767000لرد2USD، ذمة24YERومخزون25YERوفارق تكلفة1مدين."
+    },
+    {
+      "id": "R17-03",
+      "requirement": "مردود الذمة بعد إعادة التقييم",
+      "status": "PASSED_SAME_YEAR_SCOPED",
+      "evidence_and_limit": "أعيد تقييم2USDمن24إلى28YER، فرق غير محقق4مدين؛ مردودانPR-1793732786452000وPR-1793732834816000حررا14YERلكل منهما وأعادا تصنيف2YERلكل جزء، مع ذمة وغير محقق صفر. لا يثبت قبول كل تاريخ سداد قديم أو الانتقال بين السنوات."
+    },
+    {
+      "id": "R17-04",
+      "requirement": "احتفاظ الواجهة بعملة الفاتورة السابقة",
+      "status": "PASSED_UI_REGRESSION",
+      "evidence_and_limit": "إصلاح didUpdateWidget وتصفيـر الحقول وحارس جيل الطلب غير المتزامن. تنقلUSDإلىEURفي جلسة واحدة؛ رُفض مرجع الاسترداد المكرر في الحالتين دون سند جديد."
+    },
+    {
+      "id": "R17-05",
+      "requirement": "الجرد والمتوسط المرجح حتى الحفظ",
+      "status": "PASSED_OBSERVED_FLOW",
+      "evidence_and_limit": "حفظ تسوية نقص1وحدة بقيمة12YERمن متوسط الحركات، حساب5343مدين12، قيد وحركة مخزون محفوظان؛ لا استخدام سعر البطاقة الصفري."
+    },
+    {
+      "id": "R17-06",
+      "requirement": "فرق التقريب غير الصفري",
+      "status": "PASSED_OBSERVED_FLOW",
+      "evidence_and_limit": "PI-1793733724586000:0.10USDوضريبة20%، إجمالي0.12USD=2YERومخزون1YERوتقريب1مدين. PR-1793733761670000حرر الذمة2YERوأخرج مخزون11YERبالمتوسط مع فرق تكلفة10مدين وتقريب1دائن."
+    },
+    {
+      "id": "R17-07",
+      "requirement": "كشف المورد التفصيلي ومطابقة السيطرة",
+      "status": "PASSED_LOCAL_RECONCILIATION",
+      "evidence_and_limit": "13سطر ذمة مرتبة زمنياً. مشتريات1612سنتUSD، مردودات تخفض الذمة512، سداد1100؛ الصافي0. دفترية حساب2110مدين198ودائن198. الاسترداد النقدي منفصل ولا يكرر تخفيض الذمة. ليست مصادقة مورد خارجي."
+    },
+    {
+      "id": "R17-08",
+      "requirement": "انتقال غير المحقق وإقفال السنوات",
+      "status": "SOFTWARE_OPEN_NOT_ACCEPTED",
+      "evidence_and_limit": "لا يوجد سيرإقفال/ترحيل افتتاحي محلي مقبول من الواجهة. حراسcash_prior_year_unrealized_requires_rollforwardوsupplier_prior_year_unrealized_requires_rollforwardباقون. لم تُغيّر الساعة أوتُتجاوز الأقفال. الحالات التاريخية التي جرى فيها سداد بعد إعادة تقييم بعقد قديم تبقى محجوبة للمراجعة."
+    },
+    {
+      "id": "R17-09",
+      "requirement": "S08انقطاع واستئناف ومزامنة",
+      "status": "PARTIAL_UI_ACCEPTANCE",
+      "evidence_and_limit": "تقارير2396YERظلت متاحة أثناءقطع شبكةالمتصفح وإعادةعرضها؛ بعدالاستئناف28قيداًدونجديد. مراجعةالحظرأثبتتألايُعادالاتصال. قبولpush/pullوالتعارضوإعادةمحاولةكتاباتخادمحقيقيةغيرمنفذ. لا يُزالالحظرلإتمامالاختبار."
+    },
+    {
+      "id": "R17-10",
+      "requirement": "S08الأجهزة وقفل تبويبين",
+      "status": "NOT_FULLY_ACCEPTED",
+      "evidence_and_limit": "Linuxفقطمتصل. تبويبثانٍعرضشاشةدخولوتعذراتصال، وليسدليلاًمقبولاًعلىرسالةالقفلالمتوقعة؛ الاختبارغيرمقبول، دونسرقةالقفلأوفتحقاعدةبديلة. Android/iOSوالطابعاتوالماسحاتلمتُختبر."
+    },
+    {
+      "id": "R17-11",
+      "requirement": "S09بناءإنتاجيونشرSurgeV24",
+      "status": "BLOCKED_NOT_RELEASED",
+      "evidence_and_limit": "دليلkernelيثبتOOMkillلمترجمDartفيO1/O2. المترجمبهـheap1000/1250MiBفشلOutofMemory؛ تفعيلswapمرفوضOperationnotpermitted. AndroidproductionفشلعندALABER_ANDROID_KEYSTORE_FILEالمفقود؛ iOSغيرمتاحبأدواتLinux. لمينشرV24ولايُعدO0تسليماًإنتاجياً."
+    },
+    {
+      "id": "R17-12",
+      "requirement": "SQLiteمشفرةواستعادةوحزمةالمصدر",
+      "status": "BACKUP_RESTORE_PASSED_SOURCE_CHECKPOINT",
+      "evidence_and_limit": "تصديرمنالواجهةواختيارالملفالمحفوظللتحققثمالاستعادةبعبارةRESTOREثمإعادةالتصدير.222سجلأعمالوسجلاتsyncوالصورةمتطابقة. SQLiteintegrity_check=ok، صورةواحدةوبصماتهاصحيحة، لاصورخارجيةولاهوياتدخولفيالنسخة. كلمةالمرورفيملفمنفصلغيرداخلgitأوZIP. حزمةالسورسلقطةمحدثةوليستإصداراًنهائياً."
+    }
+  ],
+  "S06_closed": false,
+  "S07_closed": false,
+  "S08_closed": false,
+  "S09_closed": false
+}

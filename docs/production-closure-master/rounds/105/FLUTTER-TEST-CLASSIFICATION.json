@@ -1,0 +1,42 @@
+{
+  "round": "R105",
+  "policy": "Nothing is called passed without a log from this round.",
+  "unit": {
+    "catalog_engine_test.dart": {
+      "runs": 3,
+      "result": "failed_identical",
+      "detail": "+3 -7",
+      "root_cause": "save() requires actor, operationId(>=16) and expectedQuantity==beforeQuantity before stock posting; the test constructs CatalogEngineRepository(store) with no session actor, so the guard rejects with stock_adjustment_evidence_or_quantity_changed",
+      "action": "fixtures now seed company+warehouse+ledger; remaining gap needs session/operation plumbing, NOT a guard relaxation",
+      "open": true
+    },
+    "quality_round2_test.dart": {
+      "runs": 1,
+      "result": "passed",
+      "detail": "+8 All tests passed, EXIT 0",
+      "note": "whole file green after receipt-identity lifecycle fix"
+    },
+    "repository_write_guard_test.dart": {
+      "runs": 1,
+      "result": "passed",
+      "detail": "+1 All tests passed"
+    },
+    "browser": {
+      "file": "test/core/r18_batched_vfs_browser_test.dart",
+      "result": "passed",
+      "detail": "+3 All tests passed in real Chromium (CHROME_EXECUTABLE=~/.cache/ms-playwright/chromium-1148)",
+      "skip": false
+    },
+    "integration_live": {
+      "files": 4,
+      "result": "blocked",
+      "detail": "app/test/fixtures/*.mjs host files DO NOT EXIST in the repo (only catalog_legacy.xls present); Process.start(test/fixtures/native-account-key-host.mjs) therefore stops -> 'metadata host stopped'",
+      "action": "cannot be closed in software: fixture hosts are absent from the tree"
+    }
+  },
+  "not_counted_as_pass": [
+    "4 integration-live tests",
+    "emulator job",
+    "web-smoke login stage"
+  ]
+}

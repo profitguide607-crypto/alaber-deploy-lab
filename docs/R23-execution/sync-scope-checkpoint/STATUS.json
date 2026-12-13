@@ -1,0 +1,207 @@
+{
+  "inspection_date": "2026-11-11",
+  "source_commit": "df3790f1e18b5b87d2b4ee4ae6952e53ac35d412",
+  "source_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/commit/df3790f1e18b5b87d2b4ee4ae6952e53ac35d412",
+  "baseline_commit": "52b289ef595f6328e68f925673489edbb09020fa",
+  "remote_verified": true,
+  "production_ready": false,
+  "all_project_gaps_closed": false,
+  "existing_architecture_replaced": false,
+  "migration_fingerprints_changed": false,
+  "business_transactions_created": false,
+  "real_workspace_opened": false,
+  "flutter_tests_passed": 65,
+  "flutter_tests_skipped": 2,
+  "server_tests_passed": 27,
+  "new_scope_tests_passed": 11,
+  "package_tests_passed": 11,
+  "flutter_analysis": "No issues found",
+  "typescript_analysis": "PASS",
+  "android_runtime_execution_verified": false,
+  "business_authority_ready": false,
+  "real_multidevice_acceptance": false,
+  "new_apk": false,
+  "new_deployment": false,
+  "new_ci_dispatch": false,
+  "billing_settings_changed": false,
+  "retained_release_count": 3,
+  "release_deleted": false,
+  "latest_runner_blocker": "GITHUB_ACCOUNT_PAYMENTS_OR_SPENDING_LIMIT",
+  "native_blocker_evidence": "evidence/remote-status.json",
+  "subtask_counts": {
+    "verified_source_only": 4,
+    "open_integration_gates": 8
+  },
+  "subtasks": [
+    {
+      "id": "SCOPE-01",
+      "description": "عزل تغذية السلة بالحساب والشركة",
+      "priority": "P0",
+      "execution_order": 1,
+      "requirements": "SOURCE_METADATA_TESTS",
+      "dependencies": [],
+      "status": "VERIFIED_SOURCE_ONLY",
+      "verification_and_acceptance": "اختبار SQL على بيانات نقل وصفية فقط؛ لا قبول سلة من جهازين",
+      "actual_completion_evidence": [
+        "../R23-execution/sync-scope-checkpoint/STATUS.json"
+      ],
+      "blockers": ""
+    },
+    {
+      "id": "SCOPE-02",
+      "description": "عزل النسخ القديمة غير المثبتة للشركة ونسخ السلال الشخصية",
+      "priority": "P0",
+      "execution_order": 2,
+      "requirements": "SOURCE_METADATA_TESTS",
+      "dependencies": [],
+      "status": "VERIFIED_SOURCE_ONLY",
+      "verification_and_acceptance": "عدم قراءة company_id=NULL كتغذية شركة وعدم كشف نسخة سلة مستخدم آخر؛ لا حذف للقديم",
+      "actual_completion_evidence": [
+        "../R23-execution/sync-scope-checkpoint/STATUS.json"
+      ],
+      "blockers": ""
+    },
+    {
+      "id": "SCOPE-03",
+      "description": "عزل قرار حل التعارض بالحساب والجهاز والشركة والعملية",
+      "priority": "P0",
+      "execution_order": 3,
+      "requirements": "SOURCE_METADATA_TESTS",
+      "dependencies": [],
+      "status": "VERIFIED_SOURCE_ONLY",
+      "verification_and_acceptance": "حفظ metadata بمفتاح محصور؛ رفض الالتباس والسحب والسجل المقبول؛ القرار recorded وليس تطبيق أعمال",
+      "actual_completion_evidence": [
+        "../R23-execution/sync-scope-checkpoint/STATUS.json"
+      ],
+      "blockers": ""
+    },
+    {
+      "id": "SCOPE-04",
+      "description": "التحقق من المؤشر وحد صفحة السحب قبل الوصول للقاعدة",
+      "priority": "P0",
+      "execution_order": 4,
+      "requirements": "SOURCE_METADATA_TESTS",
+      "dependencies": [],
+      "status": "VERIFIED_SOURCE_ONLY",
+      "verification_and_acceptance": "رفض الكسور والسالب والأعداد غير الآمنة وحدود خارج 1..500",
+      "actual_completion_evidence": [
+        "../R23-execution/sync-scope-checkpoint/STATUS.json"
+      ],
+      "blockers": ""
+    },
+    {
+      "id": "P0-SYNC-RECOVERY",
+      "description": "تعافي انقطاع العملية بين تطبيق الأعمال وتسجيل الحدث والإقرار",
+      "priority": "P0",
+      "execution_order": 5,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [],
+      "status": "OPEN_SOURCE_GAP",
+      "verification_and_acceptance": "إثبات إعادة المحاولة بعد الانهيار دون تكرار أو فقد إقرار لكل مجال مع احترام معاملات الخدمات الحالية",
+      "actual_completion_evidence": [],
+      "blockers": "تستدعي push دالة domains.apply قبل BEGIN IMMEDIATE لتسجيل sync_events والإقرار؛ لا ضمان شامل لكل الخدمات. لا تغير معاملات الأعمال عشوائياً."
+    },
+    {
+      "id": "P0-NATIVE-ANDROID",
+      "description": "قبول تشغيل JNI وSQLite والخدمة الأصلية على Android",
+      "priority": "P0",
+      "execution_order": 6,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [],
+      "status": "BLOCKED_EXECUTION",
+      "verification_and_acceptance": "ربط NDK وتشغيل الاختبار على محاكي ثم جهاز فعلي",
+      "actual_completion_evidence": [],
+      "blockers": "GitHub يرفض بدء الوظيفة بسبب payments/spending limit؛ البديل المحلي موجود ولم ينفذ هنا. لا SDK/adb في هذه البيئة."
+    },
+    {
+      "id": "P0-NATIVE-IOS",
+      "description": "تكامل مشغل iOS وقبول دورة حياته ضمن نطاق iOS السابق",
+      "priority": "P0",
+      "execution_order": 7,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [],
+      "status": "OPEN_SOURCE_GAP",
+      "verification_and_acceptance": "دمج أصلي وفحص على بيئة Apple ثم جهاز فعلي",
+      "actual_completion_evidence": [],
+      "blockers": "المصدر الأصلي لـ iOS غير مدمج؛ Android لا يثبت iOS."
+    },
+    {
+      "id": "P0-AUTHORITY",
+      "description": "ربط هوية Argon2 والبيانات المحلية الحالية بسلطة الخادم",
+      "priority": "P0",
+      "execution_order": 8,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [],
+      "status": "OPEN_SOURCE_GAP",
+      "verification_and_acceptance": "حفظ الحسابات والبيانات والصلاحيات والتراجع الآمن بلا قاعدة بديلة أو ترحيل صامت",
+      "actual_completion_evidence": [],
+      "blockers": "الخادم المضمن ما زال في حجر loopback/423؛ لا تفويض بفتح سلطة فارغة."
+    },
+    {
+      "id": "P0-LAN",
+      "description": "اقتران LAN وTLS واكتشاف موثوق واستعادة الاتصال",
+      "priority": "P0",
+      "execution_order": 9,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [
+        "P0-AUTHORITY"
+      ],
+      "status": "OPEN_INTEGRATION",
+      "verification_and_acceptance": "نفس النسخة على جهازين مع إثبات الهوية وسحب الاقتران وعدم تسرب أسرار",
+      "actual_completion_evidence": [],
+      "blockers": "يتطلب تكامل LAN/TLS وقبولاً فعلياً؛ لا فتح HTTP غير موثوق لتجاوز الحماية."
+    },
+    {
+      "id": "P0-FULL-DOMAIN",
+      "description": "التغذية الشاملة والتعارضات عبر المسارات الأصلية",
+      "priority": "P0",
+      "execution_order": 10,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [
+        "P0-AUTHORITY",
+        "P0-SYNC-RECOVERY"
+      ],
+      "status": "OPEN_INTEGRATION",
+      "verification_and_acceptance": "إضافات وتعديلات وعودة اتصال وتعارضات من الواجهة على جهازين",
+      "actual_completion_evidence": [],
+      "blockers": "إصلاح metadata لا يفعّل تلقائياً المجالات التي لا تصدر أحداثاً؛ recorded لا يعني حل تعارض الأعمال."
+    },
+    {
+      "id": "P0-BUSINESS-UI",
+      "description": "دورة عميل وموافقة وشحن واستلام وتحصيل وإرجاع من الواجهة",
+      "priority": "P0",
+      "execution_order": 11,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [
+        "P0-FULL-DOMAIN"
+      ],
+      "status": "AWAITING_APPROVED_UI",
+      "verification_and_acceptance": "اختبار واحد من التطبيق الجاهز مع أدلة محفوظة دون API أو مولد أعمال",
+      "actual_completion_evidence": [],
+      "blockers": "يتطلب مرشحاً جاهزاً وهوية/بيانات مالك مخولة؛ لا توليد مالي برمجياً."
+    },
+    {
+      "id": "P0-PRODUCTION",
+      "description": "بناء مطابق وقبول نشر ونسخ واستعادة وأجهزة واعتماد المالك",
+      "priority": "P0",
+      "execution_order": 12,
+      "requirements": "INTEGRATION_ACCEPTANCE",
+      "dependencies": [
+        "P0-NATIVE-ANDROID",
+        "P0-LAN",
+        "P0-BUSINESS-UI"
+      ],
+      "status": "NOT_APPROVED",
+      "verification_and_acceptance": "مصدر مثبت وحزم موقعة مطابقة وقبول البيئات المستهدفة والمالك",
+      "actual_completion_evidence": [],
+      "blockers": "لا APK جديد ولا نشر جديد ولا قبول أجهزة/إنتاج في هذه الجولة."
+    }
+  ],
+  "acceptance_limits": [
+    "Metadata-only SQL fixtures are not real carts or commercial transactions.",
+    "Source checks do not establish UI, Android or multi-device acceptance.",
+    "Conflict resolution records a scoped choice only; no domain operation is applied.",
+    "Legacy unowned company sync metadata is excluded, not deleted or auto-assigned.",
+    "No crash-free exactly-once guarantee until P0-SYNC-RECOVERY closes."
+  ]
+}

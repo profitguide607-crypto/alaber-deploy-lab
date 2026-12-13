@@ -1,0 +1,32 @@
+{
+  "round": "R105",
+  "closed_this_round": [
+    {
+      "item": "receipt identity test",
+      "evidence": "quality_round2_test.dart +8 EXIT 0"
+    },
+    {
+      "item": "write-guard branch proven",
+      "evidence": "[repo-guard] stage=pre isAllowed=false"
+    },
+    {
+      "item": "browser VFS test executed",
+      "evidence": "r18 chrome +3"
+    },
+    {
+      "item": "catalog ownership fixtures",
+      "evidence": "company/warehouse/ledger now seeded"
+    }
+  ],
+  "still_open_software": [
+    {
+      "item": "catalog_engine stock-posting evidence (actor/operationId/expectedQuantity)",
+      "needs": "session actor plumbing in test harness"
+    }
+  ],
+  "not_software": [
+    "4 live integration tests (fixture hosts missing from repo)",
+    "emulator (no hardware CPU acceleration on CI runner)",
+    "web-smoke login stage"
+  ]
+}

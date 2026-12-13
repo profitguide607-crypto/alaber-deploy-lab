@@ -1,0 +1,28 @@
+{
+  "first_run": {
+    "run": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42890323553",
+    "status": "completed",
+    "conclusion": "failure",
+    "source_commit": "cb5a1f4f97ef2afb8c900fddff53de18075de6d1",
+    "jobs": [
+      {
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "android",
+        "status": "completed",
+        "conclusion": "skipped"
+      },
+      {
+        "name": "web",
+        "status": "completed",
+        "conclusion": "skipped"
+      }
+    ]
+  },
+  "cause": "The static source policy did not yet explicitly recognize the new R23 review workflow. Verification blocked both builds.",
+  "correction": "Add a narrow V26 candidate validator with negative tests. Preserve separate production authority, source pin, manual-only trigger, signing and offline review. No deployment occurred.",
+  "local_evidence_correction": "The first locally saved clean-source report also contained passed=false; source readiness was premature in SOURCE-GATE and is corrected only after rerunning this gate."
+}

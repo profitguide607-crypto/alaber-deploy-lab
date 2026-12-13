@@ -1,0 +1,24 @@
+00:00 +0: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart
+00:00 +0: حفظ كامل: 100% + ظهور في المتجر + إمكانية السلة
+PERCENT=100 PERSISTED=true ID=prd-ala-test-001-1795718137402
+STORE_ROW price=15000 cost=9000 in_stock=true company=cmp-alaber wh=wh-main img=asset:assets/products/ALA-MCCM-001.jpg
+00:00 +1: الدورة الكاملة: مستودع حقيقي → حفظ → ظهور في المتجر → زر السلة
+WAREHOUSES=[wh-main]
+STORE_VIEW name=كوكيتل الشعر price=15000 cur=YER inStock=true
+00:00 +2: البيع يخصم من المتاح ويُغلق زر السلة عند نفاد المخزون
+STOCK before=2 after=0
+00:00 +3: بدون شركة أو مستودع: لا حفظ ويُذكر السبب بدل التوقف عند 70%
+NO_COMPANY percent=90 blocked=[COMPANY_REQUIRED] msg=لم يُحفظ: اختر الشركة قبل إضافة أي منتج
+00:00 +4: الترحيل المحاسبي لحركة المخزون متوازن وغير قابل للتكرار
+TB={1310: 360000, 5199: -360000} DEBIT=360000 CREDIT=360000
+00:00 +5: التسعير: سعر البيع ≠ التكلفة والهامش صحيح
+EFFECTIVE=15,000 ر.ي MARGIN=40.0%
+00:00 +6: لوحة الأرقام: الإجماليات والتوازن
+DASH={total: 1, published: 1, outOfStock: 0, lowStock: 0, journalDebit: 360000, journalCredit: 360000, journalByCurrency: {YER: {debit: 360000, credit: 360000}}, balanced: true}
+00:00 +7: حارس النطاق: رفض صريح عند غياب صف الشركة (لا تجاوز، لا save)
+00:00 +8: حارس النطاق: رفض المستودع التابع لشركة أخرى
+00:00 +9: رفض حساب تسوية غير صالح دون ترحيل جزئي: missing
+00:00 +10: رفض حساب تسوية غير صالح دون ترحيل جزئي: cmp-alaber:1310
+00:00 +11: حارس النطاق: نجاح كامل عند اكتمال شركة ومستودع صحيحين
+00:00 +12: All tests passed!
+catalog_engine_test 2 EXIT=0

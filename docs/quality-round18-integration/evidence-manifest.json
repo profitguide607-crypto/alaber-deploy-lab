@@ -1,0 +1,509 @@
+{
+  "source_commit": "e50757bde8f578ce90a4bcbc0773cd94ae66faa9",
+  "files": {
+    "ui_wallet_continue.py": {
+      "bytes": 1270,
+      "sha256": "74356e6ace121f17efffec75675930bda74ce6e4da558f4b02d5ae5fd8027e18"
+    },
+    "ui_final_acceptance.py": {
+      "bytes": 4436,
+      "sha256": "aa0ac0310c18e39c36bb9c8f01955b274bd1e23f72cf52b53e12cecb1031e067"
+    },
+    "ui_configuration_flow.py": {
+      "bytes": 3575,
+      "sha256": "44111523f1f2ed6340aea04208a2213f53e6e105142037c48eef841810c9b80d"
+    },
+    "create-destinations-input-diagnostic.txt": {
+      "bytes": 3110,
+      "sha256": "705c51427e04a037ae508b3f0d944c68eb2be46c640bd948eb4f56a6bd04923c"
+    },
+    "ui_shipping_finish.py": {
+      "bytes": 2601,
+      "sha256": "cded1be57b93e0c9d077c9114c4109c8eff1e3d4b640915c91964f6254a53824"
+    },
+    "verification.json": {
+      "bytes": 2278,
+      "sha256": "058313335e630c349d5e66d83d916740705eb96b984174f59a7abce32a8941dd"
+    },
+    "ui_final_fee_and_customer.py": {
+      "bytes": 2341,
+      "sha256": "8e4b5e247701c4e9c7b1c71bcb1a5d222ae9f79b6b9cbc22aaa76469522869a7"
+    },
+    "create-destinations-menu-diagnostic.txt": {
+      "bytes": 1865,
+      "sha256": "cefc5e20532126182d523f787646006937336c095cd259410ea62dac986ed605"
+    },
+    "line-limits.txt": {
+      "bytes": 2314,
+      "sha256": "95076460805ed5d95dc17a5cb51a3f907f34c60e046d562b9e99ad6813b94498"
+    },
+    "migration-068-result.txt": {
+      "bytes": 704,
+      "sha256": "304a40aac82217eb820ef540ffffa68213a60710a21c009fd638fd63f244cb9a"
+    },
+    "server.py": {
+      "bytes": 600,
+      "sha256": "486e472864e2443256430c0e3cad6f4e434ff1c3e3d7ca2435af62985592e779"
+    },
+    "final-fee-and-customer.txt": {
+      "bytes": 3834,
+      "sha256": "b504266fbbad240483e35dd948956f451e12215e48e1cb01fbd2b85af7c28438"
+    },
+    "original-workspace-unchanged.json": {
+      "bytes": 205,
+      "sha256": "53fd3da249dc950199fdd414f8c2026938d50ee49b4e7d25cb92e8d759d2e329"
+    },
+    "record-result.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "create-destinations.txt": {
+      "bytes": 2902,
+      "sha256": "8276c32e67f39a9abf1b93f957945735a9781ee5124fc35f91ab1c0fc2201570"
+    },
+    "ui_save_destinations.py": {
+      "bytes": 1552,
+      "sha256": "9a2e6df06f1f0b407b290aeeef38a46ce18704358c0a290b10886136e3e37bbf"
+    },
+    "bank-dialog.txt": {
+      "bytes": 877,
+      "sha256": "370c11180ed4fe1e2695e72e8d164a64579a60b5417454a090fe2962572067ed"
+    },
+    "analyze.txt": {
+      "bytes": 96,
+      "sha256": "a74f2ea4c7e2272242f1cb1633f25d50d77ae72601bc3fca2ca7f0ef80cb60be"
+    },
+    "shipping-finish.txt": {
+      "bytes": 5708,
+      "sha256": "3ea7b02b0993051d0b1cc4198e48d91a4e56b56af761460a4a51fb4e481e59c6"
+    },
+    "implementation-commits.json": {
+      "bytes": 275,
+      "sha256": "e3aa18df4870b4b495566ce5e32063c77d7254756db32c00748c1e407cb01853"
+    },
+    "full-app-settings-acceptance.json": {
+      "bytes": 1308,
+      "sha256": "f2e061194180a48077e06b2a3c666ef2c46c871324f2c88ba3c579d65b6bec69"
+    },
+    "wallet-lint.txt": {
+      "bytes": 182,
+      "sha256": "7db8e9b0c9e549c9cd2f8101d86ad00b6e81c37fcf61880a580f0bc7376a3124"
+    },
+    "ui_common.py": {
+      "bytes": 3256,
+      "sha256": "89fc35e520f54b6d758ee7c25abda8f2971d0b88616d40e715f87071b63c9758"
+    },
+    "ui-inspect.txt": {
+      "bytes": 3237,
+      "sha256": "c61c8c33b09451dfda69d33b244eaa81f805a62f080bfbb56aeeb50a75d78789"
+    },
+    "gate-register.json": {
+      "bytes": 25190,
+      "sha256": "c4eb627ec60f6f4464183d6c3f241e00e4ea0b86ddf90575ebf2b5d99cb6f183"
+    },
+    "ui-build-O0.txt": {
+      "bytes": 767,
+      "sha256": "8ecebfd6f39bd4b0562173d00f4f3c6ff4b38e0e85cf4891ef26bf2ddf1fb380"
+    },
+    "save-destinations.txt": {
+      "bytes": 1512,
+      "sha256": "dcea9761023efcc75a1fb8df995a90a59e1165a940a8b15fce57d735a5b2eada"
+    },
+    "startup-review.txt": {
+      "bytes": 948,
+      "sha256": "c0f89bf65d63d2273111d29c4d913af82f35b8fdad00f565e040d2d192490bb7"
+    },
+    "R18-INTEGRATION-PROGRESS.html": {
+      "bytes": 16185,
+      "sha256": "81e81524142d80d4ef30dfe3550743387a65d7dbb2f645895010c222e80f668f"
+    },
+    "backup-source.txt": {
+      "bytes": 5139,
+      "sha256": "1d69f5459ec836c27b2ba4555d610d4827162cfa7340132de93c19587cec773d"
+    },
+    "continuation.json": {
+      "bytes": 1504,
+      "sha256": "6812f20d0e0b3c0462b03a652138dd5aa78c785d7c1acd921f0d8579ee8f37da"
+    },
+    "ui_verify_published.py": {
+      "bytes": 1543,
+      "sha256": "6ed159f2962ad811e0457324ae09e9e5ed0fa7ce62a35c46c4c16cb59714de5c"
+    },
+    "ui-build-final.txt": {
+      "bytes": 773,
+      "sha256": "fd9d1b374aed693f2c6ce1108557768fe1edf629ce8169ef5a0320204f1e92d0"
+    },
+    "verify-published.txt": {
+      "bytes": 4933,
+      "sha256": "10e66d0981c6982f30969a65b5f41235282cf1ba919f4c763ec0867ad50b83d0"
+    },
+    "ui_startup_review.py": {
+      "bytes": 159,
+      "sha256": "2b3874f821bdfd49dc28f3754edb0f5dd6dd1457c9871a2a938adfaf3c61b504"
+    },
+    "gate-workstreams.json": {
+      "bytes": 14445,
+      "sha256": "02de13c342ecf6a5488f7608349554cb309fdd192fb1daa51e57a8367032a323"
+    },
+    "wallet-continue.txt": {
+      "bytes": 2305,
+      "sha256": "1fd0de4d052229581961f341557c32c8b6a95d73a1b3a2a382c8c3de393630c7"
+    },
+    "external-requirements.json": {
+      "bytes": 5223,
+      "sha256": "13fe349cfbb6130a449b1fc4e14694d62c76458f10aba2f8aa8691e2e450659a"
+    },
+    "ui_numeric_diagnostic.py": {
+      "bytes": 440,
+      "sha256": "b77a3dddf433578db952f533c91f6a7b77e14ea2ecea3818ad6f817e744995b4"
+    },
+    "numeric-diagnostic.txt": {
+      "bytes": 1445,
+      "sha256": "a70b38fb5ad39b72a18f897eee00cf2ef20b10ac1ad22b94a08d92264105b823"
+    },
+    "affected-tests.txt": {
+      "bytes": 1672,
+      "sha256": "88653fb69c257060d4ad0fb8727e3c38d51f44b148178d7799e9c191dfedf586"
+    },
+    "ui_bank_dialog.py": {
+      "bytes": 134,
+      "sha256": "0a8bd32f8505e8a0f8de685d71b99ff45c7a8c8f8b8e23f86ae22baed0db3ad1"
+    },
+    "cart-guards.txt": {
+      "bytes": 3924,
+      "sha256": "0f102fcac71d2bf37892dd1529b6267fa571fc328f9dc565bec73cddbef0e72a"
+    },
+    "configuration-label-diagnostic.txt": {
+      "bytes": 3414,
+      "sha256": "0397357efb1be5bedfe14f781dcb9a1d803edad2eeb9ba6a8a48c27012623262"
+    },
+    "original-server-unchanged.json": {
+      "bytes": 226,
+      "sha256": "4887c61ff8614214520f79e8379beca39c46cb72d4a160b07c2d5613df4a5600"
+    },
+    "ui_create_destinations.py": {
+      "bytes": 1575,
+      "sha256": "4b5b4eb43ecfd3705050177fb59d17ae90d21ffdd1266c6ef082e3f3a96e7dad"
+    },
+    "ui_inspect.py": {
+      "bytes": 187,
+      "sha256": "10c20c8f218e7b76f9a05d9cf9179a90a156e878e46b304c64b97d512f632e37"
+    },
+    "company-commerce.txt": {
+      "bytes": 3015,
+      "sha256": "764790fbc3e63fc0cc39318d49a56ec30a31ae3d2bf37e194d3d02dd6ef30e60"
+    },
+    "configuration-flow.txt": {
+      "bytes": 14427,
+      "sha256": "8bce4b6eeccd135d311b0e068ff56a9a07a31a3c1c8469b851493293e33e19c6"
+    },
+    "developer-tasks.json": {
+      "bytes": 12063,
+      "sha256": "2ec120ab910522b33adeaf45c12a303c5872f234375e6a5e975f6c5f28d2a067"
+    },
+    "full-app-final.txt": {
+      "bytes": 13641,
+      "sha256": "d37c4b01bdd5225aca8818f58624a9b4e7d6f407326039a6ddd337401d97c069"
+    },
+    "ui/shipping-final-total-125.txt": {
+      "bytes": 1478,
+      "sha256": "7dfb498016ef8faef020962be8336ba1b4bee6437446ea75ce04eb1ec68362c1"
+    },
+    "ui/final-linked-ledgers.png": {
+      "bytes": 87064,
+      "sha256": "c995191cd6907cd94027068b5450ffa8a4d22f799af40b9a0afae14d9ac62443"
+    },
+    "ui/verified-fee25-before-save.txt": {
+      "bytes": 236,
+      "sha256": "1e517e677c9309b52b798537a0bade724de79539e671d6891376a3a4807ee6eb"
+    },
+    "ui/wallet-saved.png": {
+      "bytes": 75664,
+      "sha256": "7c094b3704d66893ecca458ab8aa0676ff9829d9924200ac40241ff980a63182"
+    },
+    "ui/shipping-usd-hidden-for-yer-order.txt": {
+      "bytes": 1548,
+      "sha256": "b19a2568ff1a07288231b8eb63ef88f17981a529880bdc57827f44b27638fec0"
+    },
+    "ui/bank-ledger-selected.png": {
+      "bytes": 92879,
+      "sha256": "d728929a54dfd85fa3605400cd1f5f13df73898c1895241acd46b5f20051c6b7"
+    },
+    "ui/startup-before-settings-writes.png": {
+      "bytes": 48267,
+      "sha256": "bb92de9b66f2a15f968bc9febbe751d29ba954141772a73c051acbbcfc3e0332"
+    },
+    "ui/customer-search-verified.png": {
+      "bytes": 40710,
+      "sha256": "51dc9b1af0ac6f5b4eeb0e64d9de7344c10bf5b77fa4357bacc6b8f22c0e1aa8"
+    },
+    "ui/bank-valid-icon-preview.png": {
+      "bytes": 139536,
+      "sha256": "d3bf604208042dc33f3ec94a855279abfbd6d8ecec2cba1555ad489d258e6324"
+    },
+    "ui/cart-baseline.png": {
+      "bytes": 94413,
+      "sha256": "c31e598c8fc3f6e2093cbaeec99c83a7b2a93b036e4603dcb9d74ada5b88c3dd"
+    },
+    "ui/bank-profile-with-icon.png": {
+      "bytes": 125419,
+      "sha256": "808573463f9178936085d4c1147a24dc6694df9d3d963cf2b05a7e6115f7b2f8"
+    },
+    "ui/bank-disabled-hidden.txt": {
+      "bytes": 1680,
+      "sha256": "114c92aa37150fc9d927f5dbaa7e323695d8d8f4e9a69cf905164742462ffc7d"
+    },
+    "ui/shipping-saved.txt": {
+      "bytes": 625,
+      "sha256": "a84c566e01d5d2606f1896d8b399e1e8927c68ba2a2f39054a5f40e2f0aa7b3c"
+    },
+    "ui/wallet-valid-icon-preview.txt": {
+      "bytes": 919,
+      "sha256": "ce2b29c966c6772c471748498abf7c92f80c22a4eb43a29939d54dbc9041094d"
+    },
+    "ui/shipping-usd-hidden-for-yer-order.png": {
+      "bytes": 94469,
+      "sha256": "f1fae0838df0832a2d88da9178573bac05dc43069e0fa012ad4349e04576fa3f"
+    },
+    "ui/bank-valid-icon-preview.txt": {
+      "bytes": 919,
+      "sha256": "ce2b29c966c6772c471748498abf7c92f80c22a4eb43a29939d54dbc9041094d"
+    },
+    "ui/wallet-final-checkout.txt": {
+      "bytes": 2240,
+      "sha256": "ac290c38af5905312aa26e466d05818ec82d89eaa7378491b3dce4940f740641"
+    },
+    "ui/wallet-method-saved.png": {
+      "bytes": 94029,
+      "sha256": "1ae02024989b32409e17d5046123d6733ebe83ae760fdf2e390dd20e85b58ac9"
+    },
+    "ui/bank-after-save.txt": {
+      "bytes": 880,
+      "sha256": "9280976b8e31be44dcda7cef4b58ecde4485d181e6218f7f77dcc0a4e139e7d5"
+    },
+    "ui/bank-saved.png": {
+      "bytes": 64790,
+      "sha256": "642da339051e875511f3073cbac1d84b63773185631becd9634f4003d96187ae"
+    },
+    "ui/wallet-profile-before-edit.png": {
+      "bytes": 120453,
+      "sha256": "a558579d38571b71b1fc7b2f11b55f40b67233f2861aa25190d16b6258901f90"
+    },
+    "ui/banks-baseline.txt": {
+      "bytes": 906,
+      "sha256": "5154a519bf1a6e19fd926f31486b9245b3f991b834002f3826b384fb2ae3beb1"
+    },
+    "ui/startup-before-settings-writes.txt": {
+      "bytes": 906,
+      "sha256": "5154a519bf1a6e19fd926f31486b9245b3f991b834002f3826b384fb2ae3beb1"
+    },
+    "ui/customer-baseline.png": {
+      "bytes": 40710,
+      "sha256": "51dc9b1af0ac6f5b4eeb0e64d9de7344c10bf5b77fa4357bacc6b8f22c0e1aa8"
+    },
+    "ui/bank-before-save.png": {
+      "bytes": 92909,
+      "sha256": "1e91791ad5e4ba86129cfb61a07cf6a06c0151b420410183ce1e4befff45c4d0"
+    },
+    "ui/bank-disabled-hidden.png": {
+      "bytes": 101789,
+      "sha256": "e94e152fc79449bba50383c71c3d49bf4deaa306f0910a8d33860e53ec9947e0"
+    },
+    "ui/shipping-archived-admin-state.png": {
+      "bytes": 37398,
+      "sha256": "36783c52440d1e78bb5cbbac0fdd70081dab1a26e155df7f0638331c619d449c"
+    },
+    "ui/bank-after-save.png": {
+      "bytes": 94887,
+      "sha256": "517c8e02453795ad3c30a3ed907b979938748caa15c90c58b85e0e17fb5f907b"
+    },
+    "ui/bank-saved.txt": {
+      "bytes": 1195,
+      "sha256": "2cf3c270f4c5cff2984dfc5b081138eb11c691a6c171dbab48e0c010533b4b52"
+    },
+    "ui/shipping-saved.png": {
+      "bytes": 36180,
+      "sha256": "40465ad330fd84d57e10d1a0db12b7f2b1dd93ec3f7dc6a2a662449024115788"
+    },
+    "ui/shipping-archived-hidden.txt": {
+      "bytes": 1590,
+      "sha256": "e7ffe2869fda4a73b71fa805929c55557f4e149f078232bdcc5f57f404d5c232"
+    },
+    "ui/bank-create-dialog.png": {
+      "bytes": 85250,
+      "sha256": "d3d5b3de12d9d322c5078a4e18ce93b4066f7e9d28b754b8fc7131913d8ae1f2"
+    },
+    "ui/cart-shipping-initial.txt": {
+      "bytes": 1482,
+      "sha256": "8261aae324a4c1119c9c6b055ce7ead7133ca2dc9b9fc77f847813548ae2f645"
+    },
+    "ui/bank-method-saved.txt": {
+      "bytes": 1546,
+      "sha256": "95852b6b681a2e5b1a3495cd1685affa613869c1fbd7d2336ecce2cec2ee4994"
+    },
+    "ui/bank-checkout-live.txt": {
+      "bytes": 2014,
+      "sha256": "4e73a2336dc882d18da8c439d2dc0f2a04e2023c82cd3b25f843e8998c48f430"
+    },
+    "ui/shipping-archived-admin-state.txt": {
+      "bytes": 641,
+      "sha256": "ebca2d9bcf9582e764b2f890e95dfe3212097a6f76cf56da927b06e267b6339e"
+    },
+    "ui/bank-checkout-live.png": {
+      "bytes": 136026,
+      "sha256": "b1d10b9cb8297fffc025bcd97afcb05df59a88bb3f3677f5c0acfb4355561514"
+    },
+    "ui/bank-checkout-visible-fields.json": {
+      "bytes": 788,
+      "sha256": "ec76736f067ef0e6b090a848597585cff63bb8292297ae013fd03b8dfcb19d3c"
+    },
+    "ui/customer-search-verified.txt": {
+      "bytes": 727,
+      "sha256": "f828a2f59b7f3ab8209373acc96ba94ecaf685cb45539d591fe149f88fee9d4b"
+    },
+    "ui/customer-baseline.txt": {
+      "bytes": 733,
+      "sha256": "bd891255a78525eb9ec7dff487811bc8288bbd8ada6bdbd25093a158aba225a8"
+    },
+    "ui/bank-final-checkout.png": {
+      "bytes": 135732,
+      "sha256": "d63a85644173eedcdf2212ffaae233989b1dd235a4d65f8eb9eb1439fa59da22"
+    },
+    "ui/bank-profile-saved.txt": {
+      "bytes": 1371,
+      "sha256": "19acc42b1ac826cc5021135fb4f845a9532bb598ce70cf2d7303c62cb03c22f3"
+    },
+    "ui/numeric-keypress-diagnostic.txt": {
+      "bytes": 865,
+      "sha256": "e487196fc628f739f5e082a6b25f57de3df2a4aa1f178fa69e242fe79979eb61"
+    },
+    "ui/wallet-before-confirmed-save.png": {
+      "bytes": 103562,
+      "sha256": "f0c5059b0e0444957c1e1872a5ddcea1a637ad6d711f43151b27454d287426bb"
+    },
+    "ui/wallet-method-saved.txt": {
+      "bytes": 1721,
+      "sha256": "b8a1308498256bbfd68a81501511a481cbce1b63b10abca8e98e2240c3c6d087"
+    },
+    "ui/shipping-final-total-125.png": {
+      "bytes": 94141,
+      "sha256": "fbae3e13ab91be24b5ab62b50fc9bd1299ef809e91011b10319b576d17a7d1a8"
+    },
+    "ui/wallet-saved.txt": {
+      "bytes": 1414,
+      "sha256": "4fae33acd855510cc62e1b5fe971af9d980cf033371ff37f271006d8313e0972"
+    },
+    "ui/bank-final-checkout.txt": {
+      "bytes": 2214,
+      "sha256": "3d25d2c83160fe84b8e2d4e8e072be2f60fbcc16afb1e50ced4063f4a2d03208"
+    },
+    "ui/shipping-verified-total125.png": {
+      "bytes": 94514,
+      "sha256": "1de34e8bcdc5235e205f72bed4efa7bd43b28561c3ebb25447d34d6beddfb0b7"
+    },
+    "ui/wallet-profile-with-icon.png": {
+      "bytes": 132250,
+      "sha256": "bca417ab1c8fd0cb8f591971e5cac4390d42fc27d2baae6887ad6f9d1fb7e581"
+    },
+    "ui/numeric-keypress-diagnostic.png": {
+      "bytes": 85470,
+      "sha256": "3c8debb8a8d318a4539995e8afc60c0748cad124d19ee778805107cc5b4bfa0e"
+    },
+    "ui/wallet-profile-with-icon.txt": {
+      "bytes": 1082,
+      "sha256": "a0e0be39457d8d797eec25fe741223763c8a77cc4b0d0f80ff7f857eeec712c5"
+    },
+    "ui/wallet-valid-icon-preview.png": {
+      "bytes": 140633,
+      "sha256": "78fa298ceb7ecf4d5917c95d381676f458b54274565b9e70c7cd24362f28a028"
+    },
+    "ui/bank-profile-saved.png": {
+      "bytes": 73473,
+      "sha256": "6c1c8fea161f25a94a7f12143b0bd35a6410faad122e2ad515a0acbbd67b6d39"
+    },
+    "ui/bank-method-saved.png": {
+      "bytes": 83528,
+      "sha256": "efd65056ed65b4c5e27b4dc475d734aa8a159d5c71cba37e4d2a9e14a8d8f9e5"
+    },
+    "ui/cart-baseline.txt": {
+      "bytes": 1548,
+      "sha256": "b19a2568ff1a07288231b8eb63ef88f17981a529880bdc57827f44b27638fec0"
+    },
+    "ui/bank-profile-before-edit.txt": {
+      "bytes": 674,
+      "sha256": "42d1367cf50a4e19f2a1d2f57bd3b595144782fa8a079655e24ff8a197465194"
+    },
+    "ui/bank-profile-with-icon.txt": {
+      "bytes": 1068,
+      "sha256": "8c0505ffd4d7df2c221ff06faddd38a6c63c2c208ea7118de61b41e31cbf66e9"
+    },
+    "ui/bank-before-save.txt": {
+      "bytes": 828,
+      "sha256": "18a30d40d3313eeaa1a9561da386086afb7edd4a52c3b4503d80b86bfa775d47"
+    },
+    "ui/wallet-profile-before-edit.txt": {
+      "bytes": 674,
+      "sha256": "42d1367cf50a4e19f2a1d2f57bd3b595144782fa8a079655e24ff8a197465194"
+    },
+    "ui/bank-profile-before-edit.png": {
+      "bytes": 110421,
+      "sha256": "5c15d5632a0af6a3374198e6314ffb1ef81cd6e6ef33ce7f2803b541279cf6ce"
+    },
+    "ui/final-linked-ledgers.txt": {
+      "bytes": 1622,
+      "sha256": "2516f39f8317d642c7ac30c41e107a589886b91a2c106ecb22c060464b20867a"
+    },
+    "ui/wallet-profile-saved.png": {
+      "bytes": 81429,
+      "sha256": "9b70e966935861482bbdc56c993b91494f178567dc31960429a0b05a66b5bf01"
+    },
+    "ui/bank-create-dialog.txt": {
+      "bytes": 857,
+      "sha256": "4ed302b6a345e04f5ea19d69ae8e2263805cd2b17ed86cee5f3acefef7756ed4"
+    },
+    "ui/bank-published-reloaded.png": {
+      "bytes": 136026,
+      "sha256": "b1d10b9cb8297fffc025bcd97afcb05df59a88bb3f3677f5c0acfb4355561514"
+    },
+    "ui/wallet-before-confirmed-save.txt": {
+      "bytes": 813,
+      "sha256": "58afaf766a4d21ef3e4ad4ea0e93d6b85a379665077c8537a470540c95be669c"
+    },
+    "ui/shipping-archived-hidden.png": {
+      "bytes": 95835,
+      "sha256": "c12976f7bc8c003e5ca8c12133d849a27c24e746d56c35781785afc522e12f2c"
+    },
+    "ui/wallet-final-checkout.png": {
+      "bytes": 138544,
+      "sha256": "cc1decec1370fd5cd0900112e0a378a75a2fea2e1fbce823afb1eb464875ee3f"
+    },
+    "ui/verified-fee25-before-save.png": {
+      "bytes": 51571,
+      "sha256": "82da6d5454824b402cc6c3420c6aae525f960d161a73c41acae0ab4d0ebf1b1a"
+    },
+    "ui/shipping-verified-total125.txt": {
+      "bytes": 1480,
+      "sha256": "3d95455784021b1bb8f5e59aebcb14cc2497e4ec26d810af1e396abdbbbcec3c"
+    },
+    "ui/bank-ledger-selected.txt": {
+      "bytes": 818,
+      "sha256": "996e7f3796d68b0cf485cde1c680f470bc19f63ca51fcfca8f7b1b6830bae532"
+    },
+    "ui/bank-published-reloaded.txt": {
+      "bytes": 2014,
+      "sha256": "4e73a2336dc882d18da8c439d2dc0f2a04e2023c82cd3b25f843e8998c48f430"
+    },
+    "ui/wallet-profile-saved.txt": {
+      "bytes": 1503,
+      "sha256": "28a55761b2f40a3a1631d27be3330e3de742101e836e41739fc3bf25a4b58580"
+    },
+    "ui/cart-shipping-initial.png": {
+      "bytes": 93959,
+      "sha256": "f481cf80bd4a89fb4351575c6ed8d23344904e16bf8413a6e34c509029b57e2d"
+    },
+    "ui/banks-baseline.png": {
+      "bytes": 48267,
+      "sha256": "bb92de9b66f2a15f968bc9febbe751d29ba954141772a73c051acbbcfc3e0332"
+    }
+  }
+}

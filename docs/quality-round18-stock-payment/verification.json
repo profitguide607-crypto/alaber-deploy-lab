@@ -1,0 +1,171 @@
+{
+  "baseline_commit": "8ae63e5aa0bdb073eff0dd1d15914d25140f63cb",
+  "previous_execution_commit": "7908f118814b683ad50fb4b6974e917bf8caa690",
+  "source_commit": "68515ef59a60834fdf208e1d9e5070b0dec7527f",
+  "initial_source_to_HEAD_docs_only": true,
+  "initial_documentation_files": 28,
+  "initial_clean_remote_observation": "Recorded earlier in this same conversation; at resumption in this execution tree already contained the in-progress FR08.5C changes, not falsely claimed clean.",
+  "source_push_verified": true,
+  "tree_clean_before_docs": true,
+  "remote_matches_source": true,
+  "analysis_clean": true,
+  "new_component_cases": 151,
+  "retained_component_cases": 370,
+  "combined_final_source_cases": 521,
+  "distribution": {
+    "inventory_attempts": 44,
+    "stock_payment_provider_boundaries": 28,
+    "payment_remote_acknowledgement": 32,
+    "local_readback_value_maps": 31,
+    "review_dialogs": 5,
+    "payment_scope_edges": 11
+  },
+  "source_files_changed_or_added": 16,
+  "previous_files_modified": 4,
+  "new_source_test_files": 12,
+  "max_changed_source_lines_including_tests": 371,
+  "max_changed_runtime_source_lines": 371,
+  "protected_files_verified": 3458,
+  "tracked_source_files": 3474,
+  "source_sha256": {
+    "app/lib/features/catalog/inventory_admin_repository.dart": {
+      "sha256": "8fe20522693457a3e80911e82b8a984c35f27172f22896eb4f41dae23ab892ff",
+      "lines": 371
+    },
+    "app/lib/features/catalog/inventory_command_attempt.dart": {
+      "sha256": "3e3ae9d24c98eac6e205ab34728dce4657e33f8e364915e934231c55c5dbc375",
+      "lines": 226
+    },
+    "app/lib/features/catalog/inventory_command_scope.dart": {
+      "sha256": "ecacc659cc166ecb34715d7d7bf15334fe65366ad95f8d837f410713ae6c880c",
+      "lines": 107
+    },
+    "app/lib/features/catalog/inventory_operations_panel.dart": {
+      "sha256": "14da911dddbf8a1abb5123090ee31aeb8e3510bb2847b6edc8d0b08202493f83",
+      "lines": 234
+    },
+    "app/lib/features/catalog/inventory_repository_reads.dart": {
+      "sha256": "f16635152cec7839cbddd3bd454518a6e0221e8ee4e7f8850fd6744ebfd43078",
+      "lines": 148
+    },
+    "app/lib/features/payments/payment_proof_review_panel.dart": {
+      "sha256": "8156e7bc3253d96a22f2d8ebb09b7dd021f49f54717ef020735a711918471e48",
+      "lines": 279
+    },
+    "app/lib/features/payments/payment_proofs_repository.dart": {
+      "sha256": "0064a2049f4d06bfa1028fb0a1d72388f512500ea35ecd480a4c590bca0b661d",
+      "lines": 302
+    },
+    "app/lib/features/payments/payment_rejection_dialog.dart": {
+      "sha256": "7892666f57537f65b96c6473b42fa74deca944d7373bff5f1a3339fdee1cabbc",
+      "lines": 47
+    },
+    "app/lib/features/payments/payment_review_acknowledgement.dart": {
+      "sha256": "8c7c89ac74f65ae81cae5468725ee15ee5a76a1abda5e3a90c7fbaa2e661b6c9",
+      "lines": 275
+    },
+    "app/lib/features/payments/payment_review_work.dart": {
+      "sha256": "e812dd38e6285672eba0692747db69757777ad7385c04cb0a40b842f440093c0",
+      "lines": 132
+    },
+    "app/test/features/catalog/r18_inventory_attempt_readonly_test.dart": {
+      "sha256": "9bcabebd3d0fcf914cf19f019b72d946c268731f5fb36a9319eece58930d533d",
+      "lines": 363
+    },
+    "app/test/features/catalog/r18_stock_payment_context_readonly_test.dart": {
+      "sha256": "56d1a79266b681a3fcf2a3bffb131a920cf775650fc624175243df5fcfd67c35",
+      "lines": 156
+    },
+    "app/test/features/payments/r18_payment_ack_readonly_test.dart": {
+      "sha256": "4e235b4ff8fa6f4fea890e3637a6a575397e025b745423a10f2c0992d593ebb1",
+      "lines": 221
+    },
+    "app/test/features/payments/r18_payment_local_readback_readonly_test.dart": {
+      "sha256": "75fd6ab0704e294dc4162cfda4be8535f89f7da5bdfedf312909a3b0d284aeab",
+      "lines": 171
+    },
+    "app/test/features/payments/r18_payment_scope_edges_readonly_test.dart": {
+      "sha256": "1c785ac203e0089d64416878b73995c22b0852e3f96d152fb95cd07bb67b56ce",
+      "lines": 96
+    },
+    "app/test/features/payments/r18_review_dialogs_readonly_test.dart": {
+      "sha256": "938932c764583a16d922bc739f0f55c76d12817838889c20efea81dd935845ca",
+      "lines": 81
+    }
+  },
+  "all_sources_below500": true,
+  "line_warnings": 21,
+  "vfs_hash_check_passed": true,
+  "migration_067_068_sha256": {
+    "server/src/migrations/067_commercial_policy.ts": "ffce0c912cfc8a0f0f97da159c80efbd2890f5a8811c72c231dc00b79d3a40d9",
+    "server/src/migrations/068_payment_destination_profiles.ts": "784d3fd9b0096600aa6c65113192762ac24897e9f7c9d28a89dc8b7f14dc5295"
+  },
+  "bank_wallet_and_all_prior_evidence_protected": true,
+  "server_sources_changed": false,
+  "local_posting_engine_changed": false,
+  "database_opened": false,
+  "actual_SQLite_commit_rollback_flush_accepted": false,
+  "actual_server_ack_accepted": false,
+  "full_stock_payment_screen_runtime_accepted": false,
+  "actual_inventory_operations": 0,
+  "actual_financial_transactions": 0,
+  "permission_changes": 0,
+  "password_changes": 0,
+  "restores": 0,
+  "network_sync_enabled": false,
+  "application_builds": 0,
+  "production_publish": false,
+  "temporary_or_production_signatures_created": false,
+  "user_data_deleted": false,
+  "prior_deliveries_or_evidence_deleted": false,
+  "business_legacy_tests_executed": false,
+  "G5_2_rerun": false,
+  "accepted": 15,
+  "total": 38,
+  "percentage": 39.5,
+  "new_gates": 0,
+  "G3_closed": false,
+  "release_allowed": false,
+  "all_R18_completed": false,
+  "all_FR08_5C_completed": false,
+  "historical_reservation_YER": 225,
+  "reservation_reread": false,
+  "amount_or_return_is_payout_proof": false,
+  "failures_disclosed": [
+    "First formatter stopped on library directive order; corrected by splitting inventory read declarations without claiming their full review.",
+    "Initial analysis found import/type/lint issues; corrected. Later bracing diagnostics were corrected before final verification.",
+    "First new no-business-IO run passed140 cases; after edge hardening11 more cases were added. Final source ran521=151+370 successfully. Partial analyzer runs did not count as test success."
+  ],
+  "scope_limit": [
+    "151 حالة جديدة و370 رجوعًا اختبارات مكونات معزولة بلا SQLite أو خادم أو مخزون أو تحصيل فعلي. خرائط الاختبار خاملة وليست معاملات أو إيصالات أو أدلة مالية أصلية. اختبارات القراءة المحلية تفحص خرائط وليست قبول قراءة قاعدة أو دوام commit/rollback/flush/lease.",
+    "مفتاح محاولة المخزون وعلامة مراجعة الدفع داخل ذاكرة اللوحة فقط. الاستمرار بعد إغلاق الشاشة أو انهيار التطبيق، والمصالحة الدائمة مع outbox والتعارض وإعادة المحاولة عبر الجلسات ما زالت مفتوحة. لا إعادة إرسال من شاشة جديدة قبل مراجعة السجل الأصلي.",
+    "إقرار المخزون يطابق الحقول التي يعيدها الخادم الحالي؛ لا تعيد كل الأوامر المفتاح أو مرجع المصدر أو هوية القيد، لذلك ليس دليل ترحيل مستقلًا ولا قبول جرد أو مصالحة دفترية.",
+    "قائمة إثباتات الدفع البعيدة لا تعيد هوية البنك/المحفظة المقررة كاملة؛ إقرار العميل يتحقق من وجود وجهة واحدة وطريقة متوافقة بينما مطابقة هوية الوجهة وتكرارها بالمعاملة تبقى على ضمان مصدر الخادم الحالي. لم تثبت قراءة خادمية مستقلة لمرجع الكشف أو هوية المراجع أو ربط السند من مصدر مستقل.",
+    "الحراسة قبل I/O اختُبرت بمزودات لا تفتح قاعدة؛ حالات الإقرار وترتيب callbacks والحوارات لا تمثل اختبارًا للشاشتين الكاملتين. تغيّر السياق بعد الترحيل لا يعني إلغاء المعاملة؛ يلزم مراجعة السجل الأصلي دون تعويض أو تكرار تلقائي.",
+    "تكافؤ النشر المحلي ما زال محجوبًا عمدًا، والاستيراد متعدد الصفوف والصور بعد فقد الرد، وتعارض تعديل SKU المحلي، والوسائط ومرشحو الحفظ الباقون مفتوحة. 68 ملفًا حصر لفظي لا 68 عملية مكتملة.",
+    "FR08.5C وFR08.5B وFR08.5 وR18 غير مغلقة، والقبول15/38 وG3 مفتوحة والإنتاج محجوب. لا قبول G1–G6 جديد ولا إعادة G5.2."
+  ],
+  "disk_free_after_final_tests_bytes": 268255232,
+  "next": [
+    {
+      "id": "FR08.5C-durability",
+      "task": "مراجعة دورة مفتاح المخزون وoutbox عبر إغلاق/إعادة فتح اللوحة والأخطاء والتعارض؛ لا تحذف صفًا أو تستبدل مفتاحًا أو ترسل عملية فعلية. فصل المسودة غير المرحلة عن نتيجة خادم مؤكدة.",
+      "status": "open_no_live_acceptance"
+    },
+    {
+      "id": "FR08.5C-receipt-readback",
+      "task": "تتبع تغطية عقود الوجهة ومرجع الكشف والمراجع وربط الإثبات بالسند والقيد في القراءة البعيدة والمحلية؛ لا تفترض أن بيانات الإقرار دليل بنكي مستقل. قبول SQLite والخادم والشاشتين لاحقًا من الواجهة المصرح بها فقط.",
+      "status": "open_no_financial_execution"
+    },
+    {
+      "id": "FR08.5B-followups",
+      "task": "تكافؤ شروط النشر المحلي، الاستيراد الجماعي وحالات فقد الرد، تصادم تعديل SKU المحلي والقراءة/المخبأ ووسائط الكتالوج؛ النشر المحلي المبسط يبقى محجوبًا.",
+      "status": "open"
+    },
+    {
+      "id": "G1-G6",
+      "task": "قبول التخزين والخادم والواجهة والمبيعات والمرتجعات والمخزون والمصالحة والتقارير والتكامل بعد اكتمال الخطة وتوفر التفويض والبيئة والأدلة الأصلية فقط.",
+      "status": "open_internal_and_external"
+    }
+  ]
+}

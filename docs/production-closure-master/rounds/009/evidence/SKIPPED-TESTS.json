@@ -1,0 +1,66 @@
+{
+  "count": 10,
+  "tests": [
+    {
+      "name": "real Dart owner-bound guest link rejects a token swap then replays one committed operation after expiry",
+      "source": "file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_authority_live_http_readonly_test.dart",
+      "reason": "Opt-in real loopback HTTP; needs compiled server/dist and Node >=22.13",
+      "evidence": "vm-01"
+    },
+    {
+      "name": "actual bundled Node boots private schema, blocks business and stops",
+      "source": "file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_process_readonly_test.dart",
+      "reason": null,
+      "evidence": "vm-04"
+    },
+    {
+      "name": "manifest tampering fails before any process or data directory is created",
+      "source": "file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_process_readonly_test.dart",
+      "reason": null,
+      "evidence": "vm-04"
+    },
+    {
+      "name": "real Dart encrypted transfer to actual native entry imports existing IDs and replays once while auth stays quarantined",
+      "source": "file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart",
+      "reason": "Opt-in native entry / temporary identity DB only; no business data or device acceptance",
+      "evidence": "vm-05"
+    },
+    {
+      "name": "real Dart encrypted transfer to actual native entry imports existing IDs and replays once while auth stays quarantined with cost centers",
+      "source": "file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart",
+      "reason": "Opt-in native entry / temporary identity DB only; no business data or device acceptance",
+      "evidence": "vm-05"
+    },
+    {
+      "name": "actual Dart preview and consent restore a legitimately revoked original staff binding through real sealed AppModule HTTP; replay stays historical",
+      "source": "file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_live_readonly_test.dart",
+      "reason": "Explicit metadata HTTP opt-in required",
+      "evidence": "vm-05"
+    },
+    {
+      "name": "licensed font comparison uses real Flutter shaping without application build",
+      "source": "package:flutter_test/src/widget_tester.dart",
+      "reason": null,
+      "evidence": "vm-10"
+    },
+    {
+      "name": "Cairo heading with current body at mobile width 320.0 and large text",
+      "source": "package:flutter_test/src/widget_tester.dart",
+      "reason": null,
+      "evidence": "vm-10"
+    },
+    {
+      "name": "Cairo heading with current body at mobile width 360.0 and large text",
+      "source": "package:flutter_test/src/widget_tester.dart",
+      "reason": null,
+      "evidence": "vm-10"
+    },
+    {
+      "name": "Cairo heading with current body at mobile width 480.0 and large text",
+      "source": "package:flutter_test/src/widget_tester.dart",
+      "reason": null,
+      "evidence": "vm-10"
+    }
+  ],
+  "accepted_as_passed": false
+}

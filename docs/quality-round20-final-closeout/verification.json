@@ -1,0 +1,247 @@
+{
+  "flutter_components_one_run": 884,
+  "retained_flutter_cases": 862,
+  "new_license_cases": 22,
+  "node_contract_and_policy_tests_one_run": 46,
+  "additional_local_pure_crypto_tests": 6,
+  "dart_analysis_clean": true,
+  "typescript_no_emit_passed": true,
+  "source_policy_passed": true,
+  "line_limit_under_500_passed": true,
+  "indexedDB_VFS_static_policy_passed": true,
+  "native_CI": {
+    "id": 42330982866,
+    "head_sha": "7a75944c76e0cc3758a0e27a0b262a3096436335",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42330982866",
+    "jobs": [
+      {
+        "id": 128277202549,
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42330982866/job/128277202549"
+      },
+      {
+        "id": 128277866513,
+        "name": "android",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42330982866/job/128277866513"
+      },
+      {
+        "id": 128277866526,
+        "name": "windows",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42330982866/job/128277866526"
+      }
+    ]
+  },
+  "native_artifacts": {
+    "windows": {
+      "name": "Alaber-3.1-owner-windows-candidate",
+      "run_id": 42330982866,
+      "source_sha": "7a75944c76e0cc3758a0e27a0b262a3096436335",
+      "artifact_id": 13558190487,
+      "sha256": "3fb4bb0a5044a49cae4c9ce506ebf058a8935d7cb78bd5c84ebc58a5e466b6dd",
+      "github_digest_matched": true,
+      "bytes": 21122958,
+      "local_archive": "/home/user/r20-cloud-artifacts/42330982866-Alaber-3.1-owner-windows-candidate.zip",
+      "local_directory": "/home/user/r20-cloud-artifacts/42330982866-Alaber-3.1-owner-windows-candidate",
+      "files": 30,
+      "signature_verified_against_explicit_owner_anchor": true,
+      "default_OS_public_trust": false,
+      "trusted_timestamp_present": false,
+      "runtime_installation_tested": false
+    },
+    "android": {
+      "name": "Alaber-3.1-owner-android-candidates",
+      "run_id": 42330982866,
+      "source_sha": "7a75944c76e0cc3758a0e27a0b262a3096436335",
+      "artifact_id": 13557559037,
+      "sha256": "9bff33fe4a112a4825afe25b09262cd1518f4780892c0955a4fc8bf8833d2581",
+      "github_digest_matched": true,
+      "bytes": 37604614,
+      "local_archive": "/home/user/r20-cloud-artifacts/42330982866-Alaber-3.1-owner-android-candidates.zip",
+      "local_directory": "/home/user/r20-cloud-artifacts/42330982866-Alaber-3.1-owner-android-candidates",
+      "files": 5,
+      "apks": [
+        {
+          "file": "app-arm64-v8a-release.apk",
+          "bytes": 35202610,
+          "sha256": "e08f0dbc941c90da82ba51de2c7de17ee796c21d86e76d23fb0f631a6c2536fb",
+          "native_AOT_libraries": [
+            "lib/arm64-v8a/libapp.so"
+          ],
+          "owner_signature_verified": true,
+          "application_id": "com.alaber.app",
+          "version_name": "3.1.0",
+          "runtime_installation_tested": false
+        },
+        {
+          "file": "app-armeabi-v7a-release.apk",
+          "bytes": 33991366,
+          "sha256": "b4f4b07fa129c48a9514199c8cdc05504daa59fffbc2a20401e73d9c1f5f4fb0",
+          "native_AOT_libraries": [
+            "lib/armeabi-v7a/libapp.so"
+          ],
+          "owner_signature_verified": true,
+          "application_id": "com.alaber.app",
+          "version_name": "3.1.0",
+          "runtime_installation_tested": false
+        }
+      ]
+    },
+    "workflow_run": {
+      "id": 42330982866,
+      "head_sha": "7a75944c76e0cc3758a0e27a0b262a3096436335",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42330982866",
+      "jobs": [
+        {
+          "id": 128277202549,
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42330982866/job/128277202549"
+        },
+        {
+          "id": 128277866513,
+          "name": "android",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42330982866/job/128277866513"
+        },
+        {
+          "id": 128277866526,
+          "name": "windows",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42330982866/job/128277866526"
+        }
+      ]
+    }
+  },
+  "web_live_review": {
+    "url": "https://alaber-v24.surge.sh/",
+    "source_commit": "1b7c62feeeb5ae039489bac40ee1ff70ecd49c62",
+    "release": "v24-review-13e5473801fa0bbd",
+    "js_sha256_verified": true,
+    "cases": [
+      {
+        "viewport": "desktop",
+        "first_frame": true,
+        "http_status": 200,
+        "reload_status": 200,
+        "page_errors": [],
+        "failed_assets": [],
+        "blocked_external_or_business_requests": [],
+        "optional_public_font_GETs": [
+          "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+          "https://fonts.gstatic.com/s/notosansarabic/v28/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfyGyvvnCBFQLaig.woff2"
+        ],
+        "guest_routes": [
+          {
+            "path": "catalog",
+            "url": "https://alaber-v24.surge.sh/#/catalog",
+            "visited": true
+          },
+          {
+            "path": "categories",
+            "url": "https://alaber-v24.surge.sh/#/categories",
+            "visited": true
+          },
+          {
+            "path": "account",
+            "url": "https://alaber-v24.surge.sh/#/account",
+            "visited": true
+          },
+          {
+            "path": "about",
+            "url": "https://alaber-v24.surge.sh/#/about",
+            "visited": true
+          },
+          {
+            "path": "account/product-license",
+            "url": "https://alaber-v24.surge.sh/#/account/product-license",
+            "visited": true
+          }
+        ],
+        "service_workers": 0,
+        "no_credentials_or_business_transactions": true
+      },
+      {
+        "viewport": "mobile",
+        "first_frame": true,
+        "http_status": 200,
+        "reload_status": 200,
+        "page_errors": [],
+        "failed_assets": [],
+        "blocked_external_or_business_requests": [],
+        "optional_public_font_GETs": [
+          "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+        ],
+        "guest_routes": [
+          {
+            "path": "catalog",
+            "url": "https://alaber-v24.surge.sh/#/catalog",
+            "visited": true
+          },
+          {
+            "path": "categories",
+            "url": "https://alaber-v24.surge.sh/#/categories",
+            "visited": true
+          },
+          {
+            "path": "account",
+            "url": "https://alaber-v24.surge.sh/#/account",
+            "visited": true
+          },
+          {
+            "path": "about",
+            "url": "https://alaber-v24.surge.sh/#/about",
+            "visited": true
+          },
+          {
+            "path": "account/product-license",
+            "url": "https://alaber-v24.surge.sh/#/account/product-license",
+            "visited": true
+          }
+        ],
+        "service_workers": 0,
+        "no_credentials_or_business_transactions": true
+      }
+    ],
+    "passed": true,
+    "admin_save_or_backend_contract_acceptance": false,
+    "financial_or_stock_acceptance": false
+  },
+  "source_integrity": {
+    "baseline": "2a3e3a83b57beb12a529ad938561538a3d8c5f5a",
+    "source_head": "095e32e460e2fe5896adf3b9a108a4966ec8741a",
+    "protected_old_files": 3825,
+    "protected_critical_files": 101,
+    "sha256_manifest": "PROTECTED-HISTORICAL-SHA256.json",
+    "all_unchanged_files_git_hash_verified": true,
+    "private_material_scan_files": 4030,
+    "secret_material_matches": 0,
+    "private_keys_committed": false,
+    "migration_067_068_unchanged": true,
+    "accounting_payment_report_engine_unchanged": true,
+    "production_permission_or_gates_overridden": false,
+    "no_business_database_opened": true
+  },
+  "manual": {
+    "pages": 10,
+    "bytes": 290326,
+    "embedded_screenshots": 3,
+    "rendered_without_external_assets": true,
+    "text_extraction_passed": true,
+    "business_UI_acceptance_claimed": false
+  },
+  "automatic_business_acceptance_claimed": false,
+  "production_release_allowed": false
+}

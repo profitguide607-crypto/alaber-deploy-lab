@@ -1,0 +1,24 @@
+{
+  "phase": "R11-A",
+  "priority": "P0-CLEAN",
+  "acceptance_mode": "Ready application UI only; static source checks do not prove behavioral correctness.",
+  "next_steps": [
+    "Review source-only neutral migration compatibility; do not open/create a database from scripts.",
+    "Implement an in-app provenance-aware cleanup for existing demo-era device data, preserving genuine user data; do not delete device DBs from the terminal.",
+    "Extend current backup UI to export and restore genuine SQLite plus images and manifest, not merely rename the encrypted JSON export.",
+    "Close R10 failed-delivery/pre-recognition return and secondary login identifier presentation.",
+    "Run the dedicated dynamic multi-company multi-currency chart-of-accounts round before payments expansion.",
+    "Complete delivery, payments, catalog, notifications, reports and connectors in the recorded order.",
+    "Only after the plan: build clean ready app, perform one UI experiment with generic names, export verified SQLite plus images; restore for later experiments."
+  ],
+  "deferred": [
+    "No UI acceptance performed yet.",
+    "No SQLite backup created yet.",
+    "No data deleted from deployed app, browser or physical device.",
+    "Existing release artifacts were not rebuilt or replaced."
+  ],
+  "repository_instructions": "AGENTS.md",
+  "behavioral_tests_executed": false,
+  "parallel_databases_created": false,
+  "builds_executed": false
+}

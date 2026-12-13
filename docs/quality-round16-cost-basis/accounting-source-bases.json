@@ -1,0 +1,27 @@
+{
+  "not_a_runtime_financial_test": true,
+  "symbols": {
+    "B": "original supplier functional carrying basis allocated from original document",
+    "A": "original allocated net inventory base",
+    "C": "actual weighted carrying cost leaving inventory",
+    "T": "allocated original input tax base"
+  },
+  "purchase_invoice": {
+    "supplier_base": "independent conversion of document total",
+    "rounding_debit_signed": "B - converted inventory net - converted input tax"
+  },
+  "purchase_return": {
+    "supplier_debit": "B",
+    "inventory_credit": "C",
+    "input_tax_credit": "T",
+    "cost_variance_debit_signed": "C - A",
+    "rounding_debit_signed": "A + T - B"
+  },
+  "sign_rule": "positive adjustment is debit, negative is credit; zero produces no line",
+  "not_arbitrary_balancing": "Every adjustment is independently computed from preserved commercial/carrying bases, never from a journal total gap. Frozen expected and actual account debit/credit amounts are compared.",
+  "catalog_count": {
+    "loss": "actual remaining weighted value leaves inventory against approved count expense",
+    "gain": "explicitly entered count-gain cost, against approved count account; not a supplier payable"
+  },
+  "financial_acceptance": false
+}

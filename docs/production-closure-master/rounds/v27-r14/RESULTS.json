@@ -1,0 +1,169 @@
+{
+  "round": "v27-r14",
+  "tested_source": "84d160c56def637c506a3292d0e8e79b4d5b8fc0",
+  "web_bundle_sha256": "f75d2a885994f208d8363e76576276b8b7dd9598501e523acb15c08a02b3a2d7",
+  "environment": "isolated Chromium, mobile viewport, offline acceptance build",
+  "restore_checks": {
+    "ownerLogin": true,
+    "changedPassword": true,
+    "chooserAccepted": true,
+    "preview470": true,
+    "restoreCompleted": true,
+    "companiesAfterReload": true
+  },
+  "company_selections": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "screen_observations": [
+    {
+      "company": 1,
+      "view": "inventory",
+      "routeMatches": true,
+      "heading": "المستودعات والمخزون",
+      "expectedCompanyVisible": true
+    },
+    {
+      "company": 1,
+      "view": "purchasing",
+      "routeMatches": true,
+      "heading": "المشتريات والموردون",
+      "expectedCompanyVisible": true
+    },
+    {
+      "company": 1,
+      "view": "journal",
+      "routeMatches": true,
+      "heading": "القيود اليومية",
+      "expectedCompanyVisible": false
+    },
+    {
+      "company": 1,
+      "view": "financial",
+      "routeMatches": true,
+      "heading": "التقارير المالية",
+      "expectedCompanyVisible": false
+    },
+    {
+      "company": 1,
+      "view": "orders",
+      "routeMatches": true,
+      "heading": "إدارة الطلبات",
+      "expectedCompanyVisible": false
+    },
+    {
+      "company": 2,
+      "view": "inventory",
+      "routeMatches": true,
+      "heading": "المستودعات والمخزون",
+      "expectedCompanyVisible": true
+    },
+    {
+      "company": 2,
+      "view": "purchasing",
+      "routeMatches": true,
+      "heading": "المشتريات والموردون",
+      "expectedCompanyVisible": true
+    },
+    {
+      "company": 2,
+      "view": "journal",
+      "routeMatches": true,
+      "heading": "القيود اليومية",
+      "expectedCompanyVisible": false
+    },
+    {
+      "company": 2,
+      "view": "financial",
+      "routeMatches": true,
+      "heading": "التقارير المالية",
+      "expectedCompanyVisible": false
+    },
+    {
+      "company": 2,
+      "view": "orders",
+      "routeMatches": true,
+      "heading": "إدارة الطلبات",
+      "expectedCompanyVisible": false
+    },
+    {
+      "company": 3,
+      "view": "inventory",
+      "routeMatches": true,
+      "heading": "المستودعات والمخزون",
+      "expectedCompanyVisible": true
+    },
+    {
+      "company": 3,
+      "view": "purchasing",
+      "routeMatches": true,
+      "heading": "المشتريات والموردون",
+      "expectedCompanyVisible": true
+    },
+    {
+      "company": 3,
+      "view": "journal",
+      "routeMatches": true,
+      "heading": "القيود اليومية",
+      "expectedCompanyVisible": false
+    },
+    {
+      "company": 3,
+      "view": "financial",
+      "routeMatches": true,
+      "heading": "التقارير المالية",
+      "expectedCompanyVisible": false
+    },
+    {
+      "company": 3,
+      "view": "orders",
+      "routeMatches": true,
+      "heading": "إدارة الطلبات",
+      "expectedCompanyVisible": false
+    },
+    {
+      "company": 4,
+      "view": "inventory",
+      "routeMatches": true,
+      "heading": "المستودعات والمخزون",
+      "expectedCompanyVisible": true
+    },
+    {
+      "company": 4,
+      "view": "purchasing",
+      "routeMatches": true,
+      "heading": "المشتريات والموردون",
+      "expectedCompanyVisible": true
+    },
+    {
+      "company": 4,
+      "view": "journal",
+      "routeMatches": true,
+      "heading": "القيود اليومية",
+      "expectedCompanyVisible": false
+    },
+    {
+      "company": 4,
+      "view": "financial",
+      "routeMatches": true,
+      "heading": "التقارير المالية",
+      "expectedCompanyVisible": false
+    },
+    {
+      "company": 4,
+      "view": "orders",
+      "routeMatches": true,
+      "heading": "إدارة الطلبات",
+      "expectedCompanyVisible": false
+    }
+  ],
+  "scope_limits": [
+    "Company selection was clicked; business screens were visited via routes, not menu clicks",
+    "Owner session only; no independent-tenant access acceptance",
+    "No business transaction, cross-device UI sync, signed build or publication accepted"
+  ],
+  "github_target_access": "NOT_VERIFIED_CONNECTOR_NOT_FOUND",
+  "android_owner_biometric": "UNCHANGED"
+}

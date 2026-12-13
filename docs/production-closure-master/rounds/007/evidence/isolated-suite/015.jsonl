@@ -1,0 +1,28 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":21621,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_owner_contract_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_owner_contract_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":5}
+{"count":1,"time":14,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3168}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":10,"line":null,"column":null,"url":null},"type":"group","time":3171}
+{"test":{"id":3,"name":"unsupported owner contract missing_endpoint prevents every irreversible POST","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":37,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_owner_contract_readonly_test.dart"},"type":"testStart","time":3171}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3441}
+{"test":{"id":4,"name":"unsupported owner contract old_contract prevents every irreversible POST","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":37,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_owner_contract_readonly_test.dart"},"type":"testStart","time":3442}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3493}
+{"test":{"id":5,"name":"unsupported owner contract owner prevents every irreversible POST","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":37,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_owner_contract_readonly_test.dart"},"type":"testStart","time":3494}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3544}
+{"test":{"id":6,"name":"unsupported owner contract required prevents every irreversible POST","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":37,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_owner_contract_readonly_test.dart"},"type":"testStart","time":3544}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3585}
+{"test":{"id":7,"name":"unsupported owner contract replay prevents every irreversible POST","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":37,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_owner_contract_readonly_test.dart"},"type":"testStart","time":3586}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3629}
+{"test":{"id":8,"name":"unsupported owner contract grant prevents every irreversible POST","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":37,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_owner_contract_readonly_test.dart"},"type":"testStart","time":3629}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3669}
+{"test":{"id":9,"name":"unsupported owner contract phone prevents every irreversible POST","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":37,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_owner_contract_readonly_test.dart"},"type":"testStart","time":3669}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3704}
+{"test":{"id":10,"name":"unsupported owner contract null prevents every irreversible POST","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":37,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_owner_contract_readonly_test.dart"},"type":"testStart","time":3705}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3743}
+{"test":{"id":11,"name":"cached actor is not trusted when its token belongs to another server account","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":80,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_owner_contract_readonly_test.dart"},"type":"testStart","time":3744}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3777}
+{"test":{"id":12,"name":"token swap after capabilities still sends frozen expected owner and retains the same operation","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":102,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_owner_contract_readonly_test.dart"},"type":"testStart","time":3777}
+{"testID":12,"error":"Expected: <1>\n  Actual: <0>\n","stackTrace":"package:matcher                                               expect\npackage:flutter_test/src/widget_tester.dart 473:18            expect\ntest/core/guest_link_owner_contract_readonly_test.dart 125:5  main.<fn>\n","isFailure":true,"type":"error","time":3822}
+{"testID":12,"result":"failure","skipped":false,"hidden":false,"type":"testDone","time":3823}
+{"success":false,"type":"done","time":3841}

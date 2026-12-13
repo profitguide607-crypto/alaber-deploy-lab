@@ -1,0 +1,55 @@
+{
+  "tasks": [
+    {
+      "id": "PAY-ATOMIC",
+      "status": "source_implemented_UI_financial_acceptance_pending",
+      "commit": "3fa123c02fc6937a2d231ca880844d02feee36b9",
+      "work": "تحقق تحويل قبل اعتماد الطلب وترحيل التحصيل ذرياً؛ تمييز النقدي والآجل وقائمة التوصيل."
+    },
+    {
+      "id": "PAY-EVIDENCE",
+      "status": "source_implemented_24_readonly_checks_passed_not_full_UI_accepted",
+      "commit": "c9c7a9e3617a618abbc26578ec2b540824d95006",
+      "work": "مطابقة التحقق المستقل والمراجع وروابط المستندات والعميل والشركة والحساب المدين وأسطر القيد."
+    },
+    {
+      "id": "UI-PRODUCT-CART",
+      "status": "partial_actual_UI_passed_order_not_created",
+      "commit": "3fa123c02fc6937a2d231ca880844d02feee36b9",
+      "work": "منتج قائم، سعر وتوفر وكمية وسلة محفوظة؛ لا قبول مستقل لبوابة."
+    },
+    {
+      "id": "UI-CHECKOUT",
+      "status": "blocked_missing_approved_configuration",
+      "work": "لا فئة توصيل معتمدة ولا وجهة دفع منشورة بعملة الطلب؛ لم تتجاوز الحماية."
+    },
+    {
+      "id": "G1",
+      "status": "open_software_and_acceptance",
+      "work": "الإقفال والافتتاح والفروق بين السنوات غير منفذة؛ مراجعة الحسابات ليست إقفالاً."
+    },
+    {
+      "id": "G2.8",
+      "status": "open_software_and_acceptance",
+      "work": "الحالة التاريخية بعد إعادة التقييم لم تعالج في هذه الدفعة."
+    },
+    {
+      "id": "G4",
+      "status": "open_software_and_server_UI_acceptance",
+      "work": "كشف العملاء وأعمار الذمم وتقارير المبيعات وميزانية الخادم لم تُقبل."
+    },
+    {
+      "id": "G5",
+      "status": "blocked_approved_server_identity_and_external_devices_plus_acceptance",
+      "work": "لا اتصال تجريبي من نسخة الاستعادة المحجورة ولا تجاوز للقفل."
+    },
+    {
+      "id": "G6",
+      "status": "blocked_acceptance_and_release_environment",
+      "work": "لا بناء إنتاجي أو توقيع أو نشر؛ حافظ على متطلبات البيئة السابقة دون إعادة المحاولات المثبت تعذرها."
+    }
+  ],
+  "accepted_gates": 14,
+  "total_gates": 38,
+  "no_scope_reset": true
+}

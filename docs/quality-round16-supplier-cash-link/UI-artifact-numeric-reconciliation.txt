@@ -1,0 +1,88 @@
+{
+  "passed_for_observed_scope": true,
+  "actual_UI_documents_total": 14,
+  "new_UI_documents": 5,
+  "journal_line_count": 34,
+  "prior_nine_documents_preserved": true,
+  "accounts": {
+    "1160": {
+      "debit_minor": 1160,
+      "credit_minor": 522,
+      "debit_minus_credit": 638
+    },
+    "1110": {
+      "debit_minor": 542,
+      "credit_minor": 370,
+      "debit_minus_credit": 172
+    },
+    "2110": {
+      "debit_minor": 120,
+      "credit_minor": 120,
+      "debit_minus_credit": 0
+    },
+    "5210": {
+      "debit_minor": 0,
+      "credit_minor": 40,
+      "debit_minus_credit": -40
+    },
+    "1310": {
+      "debit_minor": 120,
+      "credit_minor": 0,
+      "debit_minus_credit": 120
+    },
+    "5220": {
+      "debit_minor": 20,
+      "credit_minor": 20,
+      "debit_minus_credit": 0
+    },
+    "5320": {
+      "debit_minor": 110,
+      "credit_minor": 0,
+      "debit_minus_credit": 110
+    },
+    "3100": {
+      "debit_minor": 0,
+      "credit_minor": 1000,
+      "debit_minus_credit": -1000
+    }
+  },
+  "trial_balance_totals": {
+    "debitMinor": "2072",
+    "creditMinor": "2072",
+    "balanced": "true"
+  },
+  "income_statement_totals": {
+    "revenueMinor": "0",
+    "expenseMinor": "70",
+    "netIncomeMinor": "-70"
+  },
+  "balance_sheet_totals": {
+    "assetsMinor": "930",
+    "liabilitiesMinor": "0",
+    "equityMinor": "930",
+    "liabilitiesAndEquityMinor": "930",
+    "balanced": "true"
+  },
+  "supplier_invoice_foreign_USD_minor": 1000,
+  "supplier_remaining_USD_minor": 0,
+  "supplier_carrying_YER_minor": 0,
+  "supplier_statement_matched": true,
+  "supplier_shared_journal_ids": [
+    "monetary:local-admin-company:supplier-1793721015480000",
+    "monetary:local-admin-company:supplier-1793721048879000"
+  ],
+  "inventory_receipt_quantity": 10,
+  "inventory_receipt_value_YER": 120,
+  "inventory_receipt_matched": true,
+  "inventory_adjustment_and_cost_variance_accepted": false,
+  "USD_minor_remaining": 600,
+  "USD_carrying_YER_remaining": 72,
+  "bank_functional_residual_YER": 100,
+  "additional_realized_cash_FX_YER": 20,
+  "synthetic_balancing_entries_used": false,
+  "foreign_to_foreign_conversion_accepted": false,
+  "supplier_return_after_payment_accepted": false,
+  "cross_year_unrealized_accepted": false,
+  "S06_closed": false,
+  "S07_closed": false
+}

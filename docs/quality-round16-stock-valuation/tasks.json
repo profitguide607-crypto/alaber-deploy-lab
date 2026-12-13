@@ -1,0 +1,67 @@
+{
+  "phase": "R16-stock-valuation",
+  "date": "2026-11-02",
+  "baseline_commit": "5270d65a64f70ce75ec0ec792eaa2b1e804357d7",
+  "inherits": "../quality-round16-operation-version/tasks.json",
+  "tasks": [
+    {
+      "id": "R16-S01",
+      "status": "source_implemented_static_verified_NOT_financially_accepted",
+      "task": "قيمة دفترية دقيقة اختيارية للحركة مع قراءة الحركات التاريخية بصيغتها الأصلية، دون تعديل مخطط SQLite أو فحص النسخ.",
+      "paths": [
+        "app/lib/features/catalog/engine/catalog_stock.dart"
+      ]
+    },
+    {
+      "id": "R16-S02",
+      "status": "source_implemented_static_verified_NOT_financially_accepted",
+      "task": "حساب تكلفة شحن المبيعات المحلية من القيمة والكمية المتبقيتين للحركات بحسب الشركة والمستودع والصنف والعملة؛ تخصيص كامل القيمة عند نفاد الكمية وحفظ تكلفة الشحنة دون إعادة تسعيرها عند التكرار.",
+      "limits": "لا يثبت قبول الدفاتر التاريخية أو صحة جميع مصادر إدخال/تسوية المخزون."
+    },
+    {
+      "id": "R16-S03",
+      "status": "source_implemented_static_verified_NOT_financially_accepted",
+      "task": "تمرير قيمة الشحن الدقيقة إلى تكلفة الاستلام وفشل التسليم، وتخصيص تكلفة المرتجع الجزئي تراكمياً من تكلفة الشحنة الأصلية.",
+      "limits": "لم تنشأ شحنات أو مرتجعات أو قيود من الطرفية أو API أو اختبارات أعمال."
+    },
+    {
+      "id": "R16-S04",
+      "status": "source_implemented_static_verified_NOT_financially_accepted",
+      "task": "مطابقة مستقلة للكمية والقيمة والقيود بحسب الشركة والعملة، وإيقاف الشحن عند اختلاف الدفتر دون قيد موازنة مصطنع أو إصلاح رجعي.",
+      "limits": "بوابة منع وليست علاجاً للمشتريات المكررة أو اعتماداً محاسبياً؛ القراءة الحالية كاملة وقد تتطلب تحسين أداء بعد القياس."
+    },
+    {
+      "id": "R16-S05",
+      "status": "source_implemented_static_verified_NOT_visual_accepted",
+      "task": "رسائل شاشة إدارة الطلبات تميز نقص الكمية من غياب المستند الافتتاحي واختلاف العملة أو الدفتر أو الحسابات، دون كشف بيانات تقنية حساسة."
+    },
+    {
+      "id": "R16-S06",
+      "status": "open_software_blocker",
+      "task": "إصلاح قيد المشتريات المحلي المزدوج للمخزون، ومعالجة تكلفة السطر بعد الخصم وضريبة المدخلات وقيد BASE الوهمي ومردودات المورد وحساباته وسعر الصرف.",
+      "source_findings": [
+        "app/lib/features/purchasing/purchase_posting.dart: postInvoice writes invoice and BASE journals, then stock.post posts another inventory journal",
+        "app/lib/features/purchasing/purchase_posting.dart: _rollAverageCost reads product-card quantity and average rather than the immutable movement value"
+      ],
+      "impact": "قد تمنع بوابة المطابقة الجديدة شحن شركة لها تاريخ مشتريات غير متطابق؛ لا تمسح التاريخ ولا تخفف البوابة لإمرارها."
+    },
+    {
+      "id": "R16-S07",
+      "status": "open_software_and_financial_acceptance",
+      "task": "تقييم تسويات الكتالوج وصرف ومردود المشتريات، فروق تكلفة المخزون والحساب القائم لفروق التقريب، فروق العملات المحققة وغير المحققة والقيمة الدفترية للمراكز الأجنبية.",
+      "impact": "المتوسط المرجح لمسار شحن المبيعات ليس إغلاقاً شاملاً للمخزون أو للمحاسبة."
+    },
+    {
+      "id": "R16-S08",
+      "status": "open_environment_and_ui_acceptance",
+      "task": "الفاتورة المحلية الرسمية، دورة أعمال واجهة واحدة بعد اكتمال البرنامج، المزامنة على أجهزة وانقطاع وتعارض فعلي، ترحيل تاريخي ومصالحة مستقلة ومزود تحويل/استرداد معتمد.",
+      "impact": "33 اختبار مزامنة تقنياً لا تقبل دورة مالية ولا استعادة واجهة ولا مزود أموال."
+    },
+    {
+      "id": "R16-S09",
+      "status": "blocked_by_whole_plan_gate",
+      "task": "استكمال الأمن والأداء والتراخيص والمنصات، ثم تنظيف حزمة المصدر النهائية وبناء ونشر Surge V24 ومراجعة بصرية ونسخة SQLite مشفرة من الواجهة واستعادتها وتسليم كلمة مرور منفصلة.",
+      "impact": "لا بناء إصدار أو نشر أو نسخة أعمال أو كلمة مرور أو إعلان تسليم نهائي في هذه الدفعة."
+    }
+  ]
+}

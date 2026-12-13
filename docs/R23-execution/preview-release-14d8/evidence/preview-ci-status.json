@@ -1,0 +1,129 @@
+{
+  "run_id": 44009511924,
+  "status": "completed",
+  "conclusion": "success",
+  "html_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/44009511924",
+  "jobs": [
+    {
+      "id": 133792849067,
+      "name": "web",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run subosito/flutter-action@v2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Source and static verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Compile web with measured resource use, no deployment",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Upload private draft release assets and evidence only",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run subosito/flutter-action@v2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 133792849612,
+      "name": "android",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run android-actions/setup-android@v3",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run subosito/flutter-action@v2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Restore ONLY dedicated preview test signing key",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Install Android build platform and compile test-key APK",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Upload private draft release assets and evidence only",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run subosito/flutter-action@v2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}

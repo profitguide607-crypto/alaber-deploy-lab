@@ -1,0 +1,391 @@
+{
+  "round": "v27-r25",
+  "repository": {
+    "target": "yemenfasterb/Yemenfast11.11.2026",
+    "main_unchanged": true,
+    "review_previous_head": "ab4d4637e605fdb7a27987a5278c235088a7290b",
+    "recovered_refs": [
+      "archive/recovered-round-007-d88bc01",
+      "archive/recovered-round-011-b3aae67",
+      "archive/recovered-round-028-68c3dad",
+      "archive/recovered-stash-009f637"
+    ],
+    "missing_local_commits_after_recovery": 0,
+    "wrong_repository_push_this_round": false
+  },
+  "purchase": {
+    "new_ui_postings": 6,
+    "total_reconciled": 8,
+    "sku_codes": [
+      "QA25-C2",
+      "QA25-C3",
+      "QA25-C4"
+    ],
+    "catalog_list_locator_timeouts": 3,
+    "ui": {
+      "stage": "complete",
+      "checks": {
+        "ownerLogin": true,
+        "changedPassword": true,
+        "chooserAccepted": true,
+        "preview470": true,
+        "restoreCompleted": true,
+        "companiesAfterReload": true
+      },
+      "errors": [],
+      "failedRequests": [],
+      "bundleSha": "3e0f8ef0e6dc4d96acf7e21cb3e78643bfbb65f5791c900b3597967351ef873f",
+      "companyClicks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "ops": [
+        {
+          "company": 2,
+          "attempt": 1,
+          "type": "purchase",
+          "posted": true,
+          "at": "posting",
+          "supplier": "مورد اختبار الجولة 23 - 2",
+          "warehouse": "مستودع فحص QA20-C2-1",
+          "product": "QA25-C2 · صنف اختبار QA25-C2",
+          "result": "- alertdialog:\n  - text: \"تم الترحيل تم الترحيل PI-1795324358602000 إجمالي المستند: 250 YER قيد واحد: مدين = دائن = 250 YER رصيد المورد (YER): 250\"\n  - button \"تم\""
+        },
+        {
+          "company": 2,
+          "attempt": 2,
+          "type": "purchase",
+          "posted": true,
+          "at": "posting",
+          "supplier": "مورد اختبار الجولة 23 - 2",
+          "warehouse": "مستودع فحص QA20-C2-1",
+          "product": "QA25-C2 · صنف اختبار QA25-C2",
+          "result": "- alertdialog:\n  - text: \"تم الترحيل تم الترحيل PI-1795324365523000 إجمالي المستند: 250 YER قيد واحد: مدين = دائن = 250 YER رصيد المورد (YER): 500\"\n  - button \"تم\""
+        },
+        {
+          "company": 3,
+          "attempt": 1,
+          "type": "purchase",
+          "posted": true,
+          "at": "posting",
+          "supplier": "مورد اختبار الجولة 23 - 3",
+          "warehouse": "مستودع فحص QA20-C3-1",
+          "product": "QA25-C3 · صنف اختبار QA25-C3",
+          "result": "- alertdialog:\n  - text: \"تم الترحيل تم الترحيل PI-1795324376787000 إجمالي المستند: 25000 SAR قيد واحد: مدين = دائن = 25000 SAR رصيد المورد (SAR): 25000\"\n  - button \"تم\""
+        },
+        {
+          "company": 3,
+          "attempt": 2,
+          "type": "purchase",
+          "posted": true,
+          "at": "posting",
+          "supplier": "مورد اختبار الجولة 23 - 3",
+          "warehouse": "مستودع فحص QA20-C3-1",
+          "product": "QA25-C3 · صنف اختبار QA25-C3",
+          "result": "- alertdialog:\n  - text: \"تم الترحيل تم الترحيل PI-1795324383780000 إجمالي المستند: 25000 SAR قيد واحد: مدين = دائن = 25000 SAR رصيد المورد (SAR): 50000\"\n  - button \"تم\""
+        },
+        {
+          "company": 4,
+          "attempt": 1,
+          "type": "purchase",
+          "posted": true,
+          "at": "posting",
+          "supplier": "مورد اختبار الجولة 23 - 4",
+          "warehouse": "مستودع فحص QA20-C4-1",
+          "product": "QA25-C4 · صنف اختبار QA25-C4",
+          "result": "- alertdialog:\n  - text: \"تم الترحيل تم الترحيل PI-1795324395156000 إجمالي المستند: 25000 EUR قيد واحد: مدين = دائن = 25000 EUR رصيد المورد (EUR): 25000\"\n  - button \"تم\""
+        },
+        {
+          "company": 4,
+          "attempt": 2,
+          "type": "purchase",
+          "posted": true,
+          "at": "posting",
+          "supplier": "مورد اختبار الجولة 23 - 4",
+          "warehouse": "مستودع فحص QA20-C4-1",
+          "product": "QA25-C4 · صنف اختبار QA25-C4",
+          "result": "- alertdialog:\n  - text: \"تم الترحيل تم الترحيل PI-1795324402210000 إجمالي المستند: 25000 EUR قيد واحد: مدين = دائن = 25000 EUR رصيد المورد (EUR): 50000\"\n  - button \"تم\""
+        }
+      ],
+      "catalog": [
+        {
+          "company": 2,
+          "saved": true,
+          "error": "locator.waitFor: Timeout 10000ms exceeded."
+        },
+        {
+          "company": 3,
+          "saved": true,
+          "error": "locator.waitFor: Timeout 10000ms exceeded."
+        },
+        {
+          "company": 4,
+          "saved": true,
+          "error": "locator.waitFor: Timeout 10000ms exceeded."
+        }
+      ],
+      "exported": true,
+      "route": "#/admin/local-data"
+    }
+  },
+  "backup": {
+    "encrypted": true,
+    "file": "ALABER-TRIAL-r25.alabersqlite",
+    "sha256": "17d82cab6f444b26b1ac1d2503c4abae5778319fef062a601b5fb462f22bac25",
+    "clean_restore": {
+      "counts": {
+        "entity_records": 527,
+        "cache_entries": 0,
+        "sync_operations": 0,
+        "sync_conflicts": 0
+      },
+      "images": 52,
+      "review": true,
+      "suppliersByCompany": [
+        {
+          "name": "الشركة 1",
+          "count": 1
+        },
+        {
+          "name": "شركة فحص العزل R28",
+          "count": 1
+        },
+        {
+          "name": "شركة فحص العزل الثالثة",
+          "count": 1
+        },
+        {
+          "name": "شركة فحص العزل الرابعة",
+          "count": 1
+        }
+      ],
+      "operations": [
+        {
+          "id": "PI-1795318943462000",
+          "journal": "purchase:local-admin-company:PI-1795318943462000",
+          "debitMinor": 250,
+          "creditMinor": 250,
+          "currency": "YER",
+          "stock": [
+            {
+              "id": "purchase:local-admin-company:PI-1795318943462000:prd-nov-ac-001-1794174614247",
+              "qty": 2,
+              "costMinor": 250
+            }
+          ]
+        },
+        {
+          "id": "PI-1795318950390000",
+          "journal": "purchase:local-admin-company:PI-1795318950390000",
+          "debitMinor": 250,
+          "creditMinor": 250,
+          "currency": "YER",
+          "stock": [
+            {
+              "id": "purchase:local-admin-company:PI-1795318950390000:prd-nov-ac-001-1794174614247",
+              "qty": 2,
+              "costMinor": 250
+            }
+          ]
+        },
+        {
+          "id": "PI-1795324358602000",
+          "journal": "purchase:local-company-1794240975204000-134a6a01:PI-1795324358602000",
+          "debitMinor": 250,
+          "creditMinor": 250,
+          "currency": "YER",
+          "stock": [
+            {
+              "id": "purchase:local-company-1794240975204000-134a6a01:PI-1795324358602000:prd-qa25-c2-1795324299863",
+              "qty": 2,
+              "costMinor": 250
+            }
+          ]
+        },
+        {
+          "id": "PI-1795324365523000",
+          "journal": "purchase:local-company-1794240975204000-134a6a01:PI-1795324365523000",
+          "debitMinor": 250,
+          "creditMinor": 250,
+          "currency": "YER",
+          "stock": [
+            {
+              "id": "purchase:local-company-1794240975204000-134a6a01:PI-1795324365523000:prd-qa25-c2-1795324299863",
+              "qty": 2,
+              "costMinor": 250
+            }
+          ]
+        },
+        {
+          "id": "PI-1795324376787000",
+          "journal": "purchase:local-company-1794247306774000-798fa0c7:PI-1795324376787000",
+          "debitMinor": 25000,
+          "creditMinor": 25000,
+          "currency": "SAR",
+          "stock": [
+            {
+              "id": "purchase:local-company-1794247306774000-798fa0c7:PI-1795324376787000:prd-qa25-c3-1795324317965",
+              "qty": 2,
+              "costMinor": 25000
+            }
+          ]
+        },
+        {
+          "id": "PI-1795324383780000",
+          "journal": "purchase:local-company-1794247306774000-798fa0c7:PI-1795324383780000",
+          "debitMinor": 25000,
+          "creditMinor": 25000,
+          "currency": "SAR",
+          "stock": [
+            {
+              "id": "purchase:local-company-1794247306774000-798fa0c7:PI-1795324383780000:prd-qa25-c3-1795324317965",
+              "qty": 2,
+              "costMinor": 25000
+            }
+          ]
+        },
+        {
+          "id": "PI-1795324395156000",
+          "journal": "purchase:local-company-1794247337775000-7649ee14:PI-1795324395156000",
+          "debitMinor": 25000,
+          "creditMinor": 25000,
+          "currency": "EUR",
+          "stock": [
+            {
+              "id": "purchase:local-company-1794247337775000-7649ee14:PI-1795324395156000:prd-qa25-c4-1795324336571",
+              "qty": 2,
+              "costMinor": 25000
+            }
+          ]
+        },
+        {
+          "id": "PI-1795324402210000",
+          "journal": "purchase:local-company-1794247337775000-7649ee14:PI-1795324402210000",
+          "debitMinor": 25000,
+          "creditMinor": 25000,
+          "currency": "EUR",
+          "stock": [
+            {
+              "id": "purchase:local-company-1794247337775000-7649ee14:PI-1795324402210000:prd-qa25-c4-1795324336571",
+              "qty": 2,
+              "costMinor": 25000
+            }
+          ]
+        }
+      ]
+    },
+    "original_unchanged": true
+  },
+  "pending": [
+    "trial balance and financial reports",
+    "returns, sales, collections",
+    "two-device product UI sync"
+  ],
+  "production_accepted": 13,
+  "gate": {
+    "mode": "production",
+    "passed": false,
+    "tasks": 61,
+    "software_open": 41,
+    "production_ready": false,
+    "errors": [
+      "software_open:PCM-AUTH-01",
+      "software_open:PCM-AUTH-02",
+      "software_open:PCM-CHAT-01",
+      "software_open:PCM-AST-02",
+      "software_open:PCM-QA-01",
+      "software_open:PCM-SEC-01",
+      "software_open:LEGACY-R23-01",
+      "software_open:LEGACY-R23-02",
+      "software_open:LEGACY-R23-03",
+      "software_open:LEGACY-R23-05",
+      "software_open:LEGACY-R23-06",
+      "software_open:LEGACY-R23-07",
+      "software_open:LEGACY-R23-08",
+      "software_open:LEGACY-R23-09",
+      "software_open:LEGACY-R23-10",
+      "software_open:LEGACY-R23-11",
+      "software_open:LEGACY-R23-12",
+      "software_open:LEGACY-R23-13",
+      "software_open:LEGACY-R23-14",
+      "software_open:LEGACY-R23-15",
+      "software_open:LEGACY-R23-16",
+      "software_open:LEGACY-SMART-ID-P1",
+      "software_open:LEGACY-SMART-ID-P2",
+      "software_open:LEGACY-SMART-ID-P3",
+      "software_open:LEGACY-SMART-ID-P4",
+      "software_open:LEGACY-SMART-ID-P5",
+      "software_open:LEGACY-UENTRY-LOGIN",
+      "software_open:LEGACY-UENTRY-REGISTRATION",
+      "software_open:LEGACY-UENTRY-ASSISTANT",
+      "software_open:LEGACY-UENTRY-WEB-ACCEPTANCE",
+      "software_open:LEGACY-R23-PRODUCT-COPY",
+      "software_open:LEGACY-R23-SOURCE-HYGIENE",
+      "software_open:LEGACY-R23-CHAT-REFERRAL-REWARDS",
+      "software_open:LEGACY-P0-NATIVE-ANDROID",
+      "software_open:LEGACY-P0-NATIVE-IOS",
+      "software_open:LEGACY-P0-AUTHORITY",
+      "software_open:LEGACY-P0-LAN",
+      "software_open:LEGACY-P0-FULL-DOMAIN",
+      "software_open:LEGACY-P0-BUSINESS-UI",
+      "software_open:LEGACY-P0-PRODUCTION",
+      "software_open:LEGACY-SIGNED-CANDIDATES",
+      "acceptance_open:PCM-AUTH-01",
+      "acceptance_open:PCM-AUTH-02",
+      "acceptance_open:PCM-DB-083",
+      "acceptance_open:PCM-AST-01",
+      "acceptance_open:PCM-CHAT-01",
+      "acceptance_open:PCM-AST-02",
+      "acceptance_open:PCM-QA-01",
+      "acceptance_open:PCM-SEC-01",
+      "acceptance_open:PCM-REL-01",
+      "acceptance_open:PCM-REL-02",
+      "acceptance_open:LEGACY-R23-01",
+      "acceptance_open:LEGACY-R23-02",
+      "acceptance_open:LEGACY-R23-03",
+      "acceptance_open:LEGACY-R23-05",
+      "acceptance_open:LEGACY-R23-06",
+      "acceptance_open:LEGACY-R23-07",
+      "acceptance_open:LEGACY-R23-08",
+      "acceptance_open:LEGACY-R23-09",
+      "acceptance_open:LEGACY-R23-10",
+      "acceptance_open:LEGACY-R23-11",
+      "acceptance_open:LEGACY-R23-12",
+      "acceptance_open:LEGACY-R23-13",
+      "acceptance_open:LEGACY-R23-14",
+      "acceptance_open:LEGACY-R23-15",
+      "acceptance_open:LEGACY-R23-16",
+      "acceptance_open:LEGACY-SMART-ID-P0",
+      "acceptance_open:LEGACY-SMART-ID-P1",
+      "acceptance_open:LEGACY-SMART-ID-P2",
+      "acceptance_open:LEGACY-SMART-ID-P3",
+      "acceptance_open:LEGACY-SMART-ID-P4",
+      "acceptance_open:LEGACY-SMART-ID-P5",
+      "acceptance_open:LEGACY-UENTRY-LOGIN",
+      "acceptance_open:LEGACY-UENTRY-REGISTRATION",
+      "acceptance_open:LEGACY-UENTRY-ASSISTANT",
+      "acceptance_open:LEGACY-UENTRY-WEB-ACCEPTANCE",
+      "acceptance_open:LEGACY-R23-PRODUCT-COPY",
+      "acceptance_open:LEGACY-R23-SOURCE-HYGIENE",
+      "acceptance_open:LEGACY-R23-CHAT-REFERRAL-REWARDS",
+      "acceptance_open:LEGACY-P0-NATIVE-ANDROID",
+      "acceptance_open:LEGACY-P0-NATIVE-IOS",
+      "acceptance_open:LEGACY-P0-AUTHORITY",
+      "acceptance_open:LEGACY-P0-LAN",
+      "acceptance_open:LEGACY-P0-FULL-DOMAIN",
+      "acceptance_open:LEGACY-P0-BUSINESS-UI",
+      "acceptance_open:LEGACY-P0-PRODUCTION",
+      "acceptance_open:LEGACY-SIGNER-CONTINUITY",
+      "acceptance_open:LEGACY-SIGNED-CANDIDATES",
+      "external_acceptance_open:EXT-ANDROID-BIO",
+      "external_acceptance_open:EXT-HOST-APPROVAL",
+      "external_acceptance_open:EXT-REAL-BUSINESS",
+      "external_acceptance_open:EXT-PLATFORM-LABS",
+      "publication_not_authorized",
+      "final_builds_not_authorized"
+    ]
+  },
+  "publication": false
+}

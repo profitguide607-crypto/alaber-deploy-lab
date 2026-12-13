@@ -1,0 +1,59 @@
+{
+  "url": "http://127.0.0.1:8766/",
+  "source_commit": "1ecdd202b2dd993e81ad10b388d225c9786fa2b8",
+  "release": "v24-review-2bcc22f1c9c9ec9d",
+  "js_sha256_verified": true,
+  "cases": [
+    {
+      "viewport": "desktop",
+      "first_frame": true,
+      "http_status": 200,
+      "reload_status": 200,
+      "page_errors": [],
+      "failed_assets": [],
+      "business_requests": [],
+      "visible_version_or_build_overlay": false,
+      "guest_navigation_exercised": false,
+      "routes": [],
+      "no_credentials_or_business_transactions": true,
+      "service_workers": 0
+    },
+    {
+      "viewport": "mobile",
+      "first_frame": true,
+      "http_status": 200,
+      "reload_status": 200,
+      "page_errors": [],
+      "failed_assets": [],
+      "business_requests": [],
+      "visible_version_or_build_overlay": false,
+      "guest_navigation_exercised": true,
+      "routes": [
+        {
+          "path": "catalog",
+          "visited": true,
+          "url": "http://127.0.0.1:8766/#/catalog"
+        },
+        {
+          "path": "categories",
+          "visited": true,
+          "url": "http://127.0.0.1:8766/#/categories"
+        },
+        {
+          "path": "account",
+          "visited": true,
+          "url": "http://127.0.0.1:8766/#/account"
+        },
+        {
+          "path": "product-types",
+          "visited": true,
+          "url": "http://127.0.0.1:8766/#/account"
+        }
+      ],
+      "no_credentials_or_business_transactions": true,
+      "service_workers": 0
+    }
+  ],
+  "passed": true,
+  "financial_or_stock_acceptance": false
+}

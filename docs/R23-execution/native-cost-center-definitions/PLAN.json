@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "a6db9b7ac9c6b9a546a5c17d4249510684fa7b9b",
+  "existing_tasks": [
+    "SMART-ID-P1",
+    "P0-AUTHORITY",
+    "P0-FULL-DOMAIN"
+  ],
+  "new_duplicate_tasks": 0,
+  "finding": "Valid local cost_center definitions are absent from the current transfer, so a warehouse with a real local branch cost_center_id cannot be adopted into an empty canonical target.",
+  "priority_rationale": "Independent P0 definition-adoption predecessor; changed-source/nonempty-target and accounting system-key reconciliation remain open, not demoted or silently declared complete.",
+  "steps": [
+    "Extend the existing chunked definition pipeline with conditional manifest v2 including exact cost centers and original source; when none exist, keep v1 byte-identical.",
+    "Validate source/company identity consistency, parent graph, active-parent constraints and warehouse branch links before writes; no guessed roles, no access grants and no graph repair.",
+    "Insert centers in iterative parent-first order within the SAME company/chart/warehouse/audit/receipt transaction; preserve existing SQL migrations and immutable prior receipts.",
+    "Reuse existing definition review, show center counts and explicit no-cost-access-grant notice. Include center changes in source consent invalidation; no new screen or endpoint.",
+    "Metadata-only actual encrypted HTTP and Dart-native-entry tests, rollback/replay/v1-compatibility and scoped Widget tests. Preserve all earlier regression coverage."
+  ],
+  "production_ready": false,
+  "only_deferred_task": "R23-CHAT-REFERRAL-REWARDS",
+  "application_release_build": false,
+  "web_updated": false
+}

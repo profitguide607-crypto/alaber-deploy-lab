@@ -1,0 +1,112 @@
+// Ephemeral, UI-only LOCAL acceptance. No storage injection, API fixtures, or business transactions.
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const root=path.resolve(process.env.WEB_ROOT),out=path.resolve(process.env.CLOSURE_EVIDENCE_DIR);
+fs.mkdirSync(out+'/screenshots',{recursive:true});
+const ORIGIN=process.env.MODE==='connected'?'http://127.0.0.1:19222':'https://round033.acceptance.test',GROUP='مجموعة قبول محلي 014';
+const A={name:'عضو قبول 014',contact:'member014@example.invalid',password:'Member-014-password-Aa'},
+ B={name:'حساب معزول 014',contact:'uninvited014@example.invalid',password:'Observer-014-password-Aa'};
+const OWNERPASS='Owner-014-password-Aa',BEFORE='رسالة قبل قبول الدعوة 014',AFTER='رسالة العضو بعد القبول 014',REPLY='رد المالك إلى العضو 014';
+const R={stage:'boot',checks:{},errors:[],missing:[],blocked:[],font_assets:[],
+ baseline_commit:process.env.BUNDLE_SOURCE_COMMIT,
+ main_js_sha256:crypto.createHash('sha256').update(fs.readFileSync(root+'/main.dart.js')).digest('hex'),
+ limits:{local_only:true,profile:true,physical_android:false,live_sync:false,fixture_injection:false,business_transactions_created:false,actors_created_through_ui:[]}};
+(async()=>{
+const browser=await chromium.launch({headless:true,args:['--no-sandbox','--enable-unsafe-swiftshader']});
+const ctx=await browser.newContext({viewport:{width:Number(process.env.QA_WIDTH),height:1050},serviceWorkers:'block',hasTouch:true});
+const page=await ctx.newPage();
+const externalResponses=[];
+R.api=[];
+R.localFontResponses=[];
+page.on("response",response=>{const url=new URL(response.url());if(url.origin===ORIGIN&&url.pathname.startsWith("/font-fallback/")&&url.pathname.endsWith(".woff2"))R.localFontResponses.push({path:url.pathname,status:response.status()});});
+page.on('response',response=>{if(new URL(response.url()).origin!==ORIGIN)externalResponses.push(response.url());});
+page.on('pageerror',e=>R.errors.push(e.message));
+const types={'.html':'text/html','.js':'application/javascript','.wasm':'application/wasm','.json':'application/json','.ttf':'font/ttf','.otf':'font/otf','.woff2':'font/woff2','.png':'image/png','.txt':'text/plain'};
+await ctx.route('**/*',async route=>{
+ const u=new URL(route.request().url());if(u.origin==="http://127.0.0.1:19221" && process.env.MODE==="connected"){R.api.push({method:route.request().method(),path:u.pathname});return route.continue();}if(u.origin!==ORIGIN){R.blocked.push(u.origin+u.pathname);return route.abort();}
+ if(u.origin===ORIGIN && u.pathname.startsWith("/v1/"))return route.abort();
+ const p=path.resolve(root,decodeURIComponent(u.pathname).replace(/^\/+/, '')||'index.html');
+ if(!p.startsWith(root+'/')||!fs.existsSync(p)){R.missing.push(u.pathname);return route.fulfill({status:404,body:'missing'});}
+ if(p.includes('NotoEmoji'))R.font_assets.push(u.pathname);
+ await route.fulfill({body:fs.readFileSync(p),contentType:types[path.extname(p)]||'application/octet-stream'});
+});
+async function check(k,v){R.checks[k]=!!v;if(!v)throw Error(k);}
+async function capture(n){fs.writeFileSync(out+'/'+n+'-aria.txt',await page.locator('body').ariaSnapshot());await page.screenshot({path:out+'/screenshots/'+n+'.png'});}
+async function nav(route){await page.evaluate(p=>location.hash=p,route);await page.waitForTimeout(1000);}
+async function enter(l,v){await l.click();await page.waitForTimeout(150);await l.fill(v);await page.waitForTimeout(200);if(await l.inputValue()!==v)throw Error('UI input lost');}
+async function back(){await page.getByRole('button',{name:/^(رجوع|Back|الرجوع)$/}).first().click();await page.waitForTimeout(700);}
+async function logout(){
+ if(await page.getByRole('button',{name:/^(رجوع|Back|الرجوع)$/}).count())await back();
+ await nav('/account');const button=page.getByRole('button',{name:'تسجيل الخروج',exact:true});
+ for(let i=0;i<12 && !(await button.count());i++){await page.mouse.move(240,750);await page.mouse.wheel(0,500);await page.waitForTimeout(250);}
+ await button.click();await page.waitForTimeout(900);
+ await nav('/sign-in');await page.getByRole('textbox',{name:'الهاتف أو البريد',exact:true}).waitFor();
+}
+async function register(person){
+ await nav('/register');await page.getByRole('textbox',{name:'الاسم',exact:true}).waitFor();
+ await enter(page.getByRole('textbox',{name:'الاسم',exact:true}),person.name);
+ await enter(page.getByRole('textbox',{name:'الهاتف أو البريد',exact:true}),person.contact);
+ await enter(page.getByRole('textbox',{name:'كلمة المرور',exact:true}),person.password);
+ await page.getByRole('button',{name:'إنشاء حساب',exact:true}).click();
+ await page.waitForURL(/#\/(catalog|account)/,{timeout:45000});
+ R.limits.actors_created_through_ui.push(person.name);
+}
+async function login(contact,password){
+ await nav('/sign-in');const id=page.getByRole('textbox',{name:'الهاتف أو البريد',exact:true});await id.waitFor();
+ const remember=page.getByRole('checkbox');if(await remember.count() && await remember.getAttribute('aria-checked')==='true')await remember.click();
+ await enter(id,contact);await enter(page.getByRole('textbox',{name:'كلمة المرور',exact:true}),password);
+ await page.getByRole('button',{name:'تسجيل الدخول',exact:true}).click();
+ await page.waitForURL(/#\/(change-password|catalog)/,{timeout:45000});
+ if(page.url().includes('change-password')){
+  const fields=page.getByRole('textbox'),n=await fields.count();
+  if(n===3)await enter(fields.nth(0),password);
+  await enter(fields.nth(n-2),OWNERPASS);await enter(fields.nth(n-1),OWNERPASS);
+  await page.getByRole('button').filter({hasText:/حفظ|تغيير|تأكيد/}).last().click();
+  await page.waitForURL(/#\/catalog/,{timeout:45000});
+ }
+}
+async function inbox(){
+ await nav('/messages');
+ const create=page.getByRole('button',{name:'محادثة أو مجموعة جديدة',exact:true});
+ const company=page.getByRole('button',{name:/^الشركة/});
+ await create.or(company).first().waitFor({timeout:15000});
+ if(!(await create.count())){
+  await company.click();const items=page.getByRole('menuitem');await items.first().waitFor();
+  if(await items.count()!==1)throw Error('Expected exactly one authorized company in the fresh workspace');
+  await items.first().click();
+ }
+ await create.waitFor({timeout:15000});
+}
+async function send(text){const field=page.getByRole('textbox',{name:/^اكتب رسالة/});await enter(field,text);await page.getByRole('button',{name:/^إرسال الرسالة/}).click();await page.getByText(text,{exact:true}).waitFor({timeout:15000});await page.waitForTimeout(350);}
+
+try {
+ const lang=process.env.LANG_CASE;const en=lang==='en';
+ const contact=en?'Phone or email':'الهاتف أو البريد';
+ const sign=en?'Sign in':'تسجيل الدخول';
+ const customer={name:'عميل قبول 031 QA',contact:'round033@example.invalid',password:'Local-Test-027-Customer-Aa'};
+ R.stage='boot';R.language=lang;R.roles={};R.platform='Chromium / compiled web / LOCAL';R.viewport={width:Number(process.env.QA_WIDTH),height:1050};R.method='browser automation exercising visual UI, no human/device acceptance';R.cases=[];
+ await page.goto(ORIGIN+'/#/sign-in',{waitUntil:'domcontentloaded'});
+ if(en)await page.getByRole('button',{name:'English',exact:true}).click();
+ async function fields(){await page.getByRole('textbox',{name:contact,exact:true}).waitFor();}
+ async function scrollFind(l){for(let i=0;i<15&&!(await l.count());i++){await page.mouse.move(Math.min(310,Number(process.env.QA_WIDTH)-25),700);await page.mouse.wheel(0,530);await page.waitForTimeout(160);}await l.first().waitFor();}
+ async function logoutLocalized(){await nav('/account');const b=page.getByRole('button',{name:/^(تسجيل الخروج|Sign out|Log out)$/i});await scrollFind(b);await b.first().click();await nav('/sign-in');await fields();}
+ async function snapshot(role){
+  await nav('/account');const txt=page.getByRole('button',{name:en?/^Notifications View/:/^صندوق الإشعارات عرض/});await scrollFind(txt);
+  const first=await page.locator('body').ariaSnapshot();
+  await capture(lang+'-'+role);
+  const sections=[first];
+  for(let i=0;i<7;i++){await page.mouse.move(Math.min(310,Number(process.env.QA_WIDTH)-25),700);await page.mouse.wheel(0,475);await page.waitForTimeout(150);sections.push(await page.locator('body').ariaSnapshot());}
+  const combined=[...new Set(sections.join('\n').split('\n'))].join('\n');
+  fs.writeFileSync(out+'/'+lang+'-'+role+'-scroll-aria.txt',combined);
+  await check(role+'_localized_notifications',first.includes(en?'Notifications':'صندوق الإشعارات'));
+  await check(role+'_no_internal_permission_label',!/لا تغي[ّ]?ر الصلاحيات|does not change permissions|screen:[a-z_]+|local-customer:|local-account:/.test(combined));
+  const mixed=en&&/الرسائل وخدمة العملاء|تغيير كلمة المرور|وضع التشغيل والمزامنة/.test(combined);
+  R.roles[role]={mixed_language_observed:mixed};
+  R.cases.push({id:'account-'+role,role,steps:['Enter using '+role+' UI','Open account','Review notifications and labels while scrolling'],expected:'localized notifications, no internal permission IDs, all visible system labels match selected locale',actual:{localized_notifications:true,internal_permission_label:false,mixed_language_observed:mixed},status:mixed?'copy_gap':'pass',screenshot:'screenshots/'+lang+'-'+role+'.png'});
+  if(role==='customer')await check('customer_display_name_clean',combined.includes(customer.name));
+ }
+ await fields();await capture('sign-in-ar-390');
+ await check('no_external_requests',R.blocked.length===0);await check('no_missing_assets',R.missing.length===0);await check('no_page_errors',R.errors.length===0);R.ok=true;R.stage='done';
+}catch(error){R.error=String(error);process.exitCode=1;}
+finally{fs.writeFileSync(out+'/acceptance.json',JSON.stringify(R,null,2));await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

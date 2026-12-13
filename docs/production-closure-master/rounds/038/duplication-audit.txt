@@ -1,0 +1,4 @@
+duplicate_6line_blocks: 325
+policy: no blind deletion; every duplicate inspected for behavioural coupling before merge.
+deleted_this_round: 0 (no reference-graph proof of dead code)
+max_file_lines_rule: 499 ; files_over_limit: 0

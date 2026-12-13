@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "checks": [
+    "assistant_context_human_handoff_no_transcript_forwarded_no_technical_source_ids",
+    "published_service_directory_explicit_confirmation_local_message_no_remote_delivery_claim",
+    "private_conversation_label_does_not_change_payment_or_order",
+    "group_invitation_acceptance_and_member_send_visually_verified_in_50-group-member-message-final.png",
+    "owner_received_group_member_reply_real_UI",
+    "owner_session_restored_other_company_does_not_see_messages",
+    "mobile_390_actual_keyboard_input_send_and_answer_no_technical_identifiers"
+  ],
+  "real_ui_only": true,
+  "financial_transactions_created": false,
+  "direct_db_access": false,
+  "errors": [],
+  "production_ready": false
+}

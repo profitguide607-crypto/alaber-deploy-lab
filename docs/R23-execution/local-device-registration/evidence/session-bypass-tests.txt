@@ -1,0 +1,9 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart
+00:00 +0: real notifier enrolls and signs in with device key without remote request or inherited visitor roles
+00:00 +1: real notifier refuses enrollment while an existing account owns the session
+00:00 +2: actual company switch while native signer awaits prevents registration writes
+00:00 +3: password login cannot bypass a device-bound account, even with the credential flag tampered
+00:00 +4: device account cannot create a password fallback through the existing change-password entry
+00:00 +5: name/phone-only form creates persistent account and one-time recovery card width=360.0
+00:01 +6: name/phone-only form creates persistent account and one-time recovery card width=1024.0
+00:02 +7: All tests passed!

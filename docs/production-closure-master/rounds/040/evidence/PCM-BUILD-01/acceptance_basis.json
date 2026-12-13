@@ -1,0 +1,35 @@
+{
+  "task_id": "PCM-BUILD-01",
+  "round": "40-D",
+  "baseline_sha": "ffa28e46c52fd9eaa5ac4010810295d8b4008c99",
+  "tested_sha": "b2863f9b74523a777bdb2b067849942ba02f8ec5",
+  "environment": {
+    "runner": "ubuntu-latest",
+    "flutter_version": "3.47.8"
+  },
+  "commands_run": [
+    {
+      "command": "flutter build web --release -O2 --no-web-resources-cdn --no-source-maps",
+      "exit_code": 0
+    },
+    {
+      "command": "sha256sum -c main.dart.js.sha256",
+      "exit_code": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "ci-r40d.json",
+      "sha256": "f91cdd61be4a3d6d50a2ca0e2b41025f4de9d40c87637622d404a140112fdf0e"
+    },
+    {
+      "path": "main.dart.js.sha256",
+      "sha256": "dff6b28e316dcdd6de6af6e080fbd375f43b3ce19d5ccac53be1bf92074b9dc8"
+    },
+    {
+      "path": "env.json",
+      "sha256": "965e83d0383474413bf8a40988a116b48aed2b53eb2e66d84562ab9d2ca74c92"
+    }
+  ],
+  "owner_signature_line": ""
+}

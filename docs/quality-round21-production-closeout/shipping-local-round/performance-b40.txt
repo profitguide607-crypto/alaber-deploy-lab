@@ -1,0 +1,51 @@
+{
+  "timings": [
+    {
+      "kind": "cold",
+      "first_frame_ms": 5344.799999999814,
+      "transfer_bytes": 8233279,
+      "main_js_requests": [
+        {
+          "path": "/main.dart.js",
+          "query": "?v=v25-review-2f9ab78c585e319e",
+          "duration": 1129,
+          "transfer": 2400319,
+          "decoded": 8516093
+        }
+      ]
+    },
+    {
+      "kind": "warm",
+      "first_frame_ms": 648.2999999998137,
+      "transfer_bytes": 4200,
+      "main_js_requests": [
+        {
+          "path": "/main.dart.js",
+          "query": "?v=v25-review-2f9ab78c585e319e",
+          "duration": 34,
+          "transfer": 300,
+          "decoded": 0
+        }
+      ]
+    }
+  ],
+  "ctrl_wheel": {
+    "before": {
+      "width": 1440,
+      "dpr": 1,
+      "scale": 1
+    },
+    "after": {
+      "width": 1440,
+      "dpr": 1,
+      "scale": 1
+    },
+    "events": [],
+    "physical_mouse_acceptance": false
+  },
+  "touch": {
+    "simulated_scale": 1,
+    "physical_touch_device_acceptance": false
+  },
+  "errors": []
+}

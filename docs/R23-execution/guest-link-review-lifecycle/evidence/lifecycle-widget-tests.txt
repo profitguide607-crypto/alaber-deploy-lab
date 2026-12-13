@@ -1,0 +1,26 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart: failed re-review storage invalidates earlier unsaved consent
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart: failed re-review offline invalidates earlier unsaved consent
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart: failed re-review revoked invalidates earlier unsaved consent
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart: failed re-review profile invalidates earlier unsaved consent
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart: failed re-review response invalidates earlier unsaved consent
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart: failed re-review network invalidates earlier unsaved consent
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart: a rejected concurrent preview cannot let the earlier response republish consent
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart: superseding preview during secure read cannot queue stale consent
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart: failed re-review never deletes an already frozen operation or prevents its exact replay
+00:00 +9: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart
+00:02 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: (setUpAll)
+00:02 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: explicit guest action uses real widget taps and never activates an account
+00:03 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: cancel leaves guest unchanged without creating transport credentials
+00:03 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: scope change while confirmation is open cannot authorize a different warehouse
+00:03 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: offline cannot enable the guest transport button
+00:03 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: local_company cannot enable the guest transport button
+00:03 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: account preview is read only and scoped success does not appear after switching identity
+00:03 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: separate consent saves one canonical operation without sending while sync is disabled
+00:04 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: cancelling the second consent does not queue or link the guest
+00:04 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: second consent cannot queue after the warehouse changes in its dialog
+00:04 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: failed re-review removes the earlier consent action and requires a fresh successful preview
+00:05 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: 390px ar guest card has no overflow and produces scoped widget evidence
+00:05 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: 390px en guest card has no overflow and produces scoped widget evidence
+00:05 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/guest_authority_card_readonly_test.dart: (tearDownAll)
+00:05 +21: All tests passed!

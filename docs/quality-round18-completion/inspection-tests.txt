@@ -1,0 +1,10 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_return_inspection_readonly_test.dart
+00:00 +0: explicit saleable inspection passes pure contract only
+00:00 +1: uninspected historical pending return is not assumed saleable
+00:00 +2: damaged and held goods cannot become saleable stock
+00:00 +3: all lines must be classified with no unknown products
+00:00 +4: unknown condition cannot silently map to saleable
+00:00 +5: duplicate lines and unsafe quantities are rejected
+00:00 +6: inspection requires real note and attributable actor/date
+00:00 +7: classification does not mutate input or create movement fields
+00:00 +8: All tests passed!

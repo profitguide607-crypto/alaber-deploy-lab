@@ -1,0 +1,30 @@
+TAP version 13
+# (node:31927) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: all guest-token adapters reject the consumed bearer, even with linking disabled later
+ok 1 - all guest-token adapters reject the consumed bearer, even with linking disabled later
+  ---
+  duration_ms: 234.927942
+  type: 'test'
+  ...
+# Subtest: linked account continues the original guest request principal without changing any historical identity
+ok 2 - linked account continues the original guest request principal without changing any historical identity
+  ---
+  duration_ms: 224.571137
+  type: 'test'
+  ...
+# Subtest: original account ownership remains unchanged and suspended principals never inherit linked access
+ok 3 - original account ownership remains unchanged and suspended principals never inherit linked access
+  ---
+  duration_ms: 214.129095
+  type: 'test'
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1087.684335

@@ -1,0 +1,116 @@
+{
+  "all_runtime_cases_not_run": false,
+  "not_a_pass_report": true,
+  "cases": [
+    {
+      "id": "UI-M01",
+      "scenario": "شراء آجل أجنبي بعد الخصم وضريبة المدخلات ثم قراءة دفترية الذمة",
+      "status": "not_financially_executed_prior_software_and_business_flow_gates_open",
+      "reason_and_impact": "أصبح بناء O0 المحلي متاحاً؛ لم تُنفذ دورة الأعمال الناجحة لهذا السيناريو. لا يُعزى غياب القبول إلى البناء وحده. مطابقة المستند والقيد الواحد والمخزون والذمة وحساب التقريب مع التقارير.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M02",
+      "scenario": "سداد جزئي ثم نهائي بالعملة الوظيفية",
+      "status": "not_financially_executed_prior_software_and_business_flow_gates_open",
+      "reason_and_impact": "أصبح بناء O0 المحلي متاحاً؛ لم تُنفذ دورة الأعمال الناجحة لهذا السيناريو. لا يُعزى غياب القبول إلى البناء وحده. إثبات تحرير نسبة من الدفترية واستهلاك الباقي مرة واحدة ومطابقة رصيد النقد والمورد.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M03",
+      "scenario": "إعادة تقييم ذمة أجنبية صعوداً وهبوطاً ثم سدادها",
+      "status": "not_financially_executed_prior_software_and_business_flow_gates_open",
+      "reason_and_impact": "أصبح بناء O0 المحلي متاحاً؛ لم تُنفذ دورة الأعمال الناجحة لهذا السيناريو. لا يُعزى غياب القبول إلى البناء وحده. إثبات الفرق عن آخر دفترية لا كامل أصل التحويل، وعدم تكرار فرق سبق إثباته.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M04",
+      "scenario": "ضغط حفظ متكرر وإعادة محاولة بعد انقطاع",
+      "status": "not_financially_executed_prior_software_and_business_flow_gates_open",
+      "reason_and_impact": "أصبح بناء O0 المحلي متاحاً؛ لم تُنفذ دورة الأعمال الناجحة لهذا السيناريو. لا يُعزى غياب القبول إلى البناء وحده. قيد واحد ودليل واحد ولا فقد أو تكرار؛ حفظ معرف العملية لا يغني عن تجربة فعلية.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M05",
+      "scenario": "رفض تغيير السعر/الشركة/الجلسة/الحساب بين المعاينة والحفظ",
+      "status": "not_financially_executed_prior_software_and_business_flow_gates_open",
+      "reason_and_impact": "أصبح بناء O0 المحلي متاحاً؛ لم تُنفذ دورة الأعمال الناجحة لهذا السيناريو. لا يُعزى غياب القبول إلى البناء وحده. لا كتابة جزئية ولا ترحيل بغير صلاحيات purchasing:write وaccounting:write.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M06",
+      "scenario": "صرف نقد أجنبي وتحويل بين عملتين وسداد من مركز أجنبي",
+      "status": "source_positions_exchange_disbursement_added_successful_UI_financial_acceptance_NOT_RUN",
+      "reason_and_impact": "أضيفت مراكز النقد والاقتناء والصرف والتحويل في المصدر، وبُنيت الواجهة واختُبرت سلبياً فقط. الربط بسداد المورد/المشتريات النقدية الأجنبية لم يكتمل، ولا توجد مستندات نجاح أو مطابقة تقارير.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M07",
+      "scenario": "مردود مورد بتكلفة مختلفة وتقريب قبل الأحداث النقدية",
+      "status": "not_financially_executed_prior_software_and_business_flow_gates_open",
+      "reason_and_impact": "أصبح بناء O0 المحلي متاحاً؛ لم تُنفذ دورة الأعمال الناجحة لهذا السيناريو. لا يُعزى غياب القبول إلى البناء وحده. ربط فرق التكلفة والتقريب بحسابيهما المخصصين، لا حساب FX ولا قيد موازنة.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M08",
+      "scenario": "مردود واسترداد بعد السداد أو إعادة التقييم",
+      "status": "blocked_missing_integrated_return_software",
+      "reason_and_impact": "الحارس السابق ما زال فعالاً؛ مردود المورد بعد السداد الجزئي/الكامل أو إعادة التقييم لم يكتمل برمجياً. ليس مانع بيئة خارجية.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M09",
+      "scenario": "جرد زيادة/نقص وتسوية الكتالوج وصرف المشتريات",
+      "status": "not_financially_executed_prior_software_and_business_flow_gates_open",
+      "reason_and_impact": "أصبح بناء O0 المحلي متاحاً؛ لم تُنفذ دورة الأعمال الناجحة لهذا السيناريو. لا يُعزى غياب القبول إلى البناء وحده. إثبات الحركات والقيمة المرجحة وحساب الجرد وتطابق المخزون والدفتر.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M10",
+      "scenario": "ترحيل تاريخي ومصالحة مستقلة",
+      "status": "deferred_approved_external_or_historical_evidence_not_used",
+      "reason_and_impact": "يبقى التاريخ محفوظاً وعدم المطابقة ظاهراً؛ لا تُنشأ بيانات تعويضية أو تسويات قسرية.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M11",
+      "scenario": "أجهزة فعلية ومزامنة وانقطاع وتعارض وإعادة محاولة",
+      "status": "not_financially_executed_prior_software_and_business_flow_gates_open",
+      "reason_and_impact": "أصبح بناء O0 المحلي متاحاً؛ لم تُنفذ دورة الأعمال الناجحة لهذا السيناريو. لا يُعزى غياب القبول إلى البناء وحده. لم يُنفذ اتصال جهازين مع خادم معزول لهذه الدفعة؛ لا قبول للمزامنة.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M12",
+      "scenario": "مزود تحويل واسترداد خارجي معتمد",
+      "status": "deferred_approved_external_or_historical_evidence_not_used",
+      "reason_and_impact": "لم تستخدم بيانات اعتماد أو كشوف مزود معتمدة؛ لا قبول للتحويل أو الاسترداد الخارجي.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    }
+  ],
+  "limited_cash_UI_negative_cases_executed": true,
+  "all_12_business_acceptance_cases_still_unaccepted": true
+}

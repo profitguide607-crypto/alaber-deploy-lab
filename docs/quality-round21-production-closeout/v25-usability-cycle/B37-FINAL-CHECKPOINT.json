@@ -1,0 +1,113 @@
+{
+  "version": "3.1.0+37",
+  "compiled_source_commit": "6c7f3ae00d1272daf00dfe987729845d977948d1",
+  "continued_from": "22bc7c33fddb3876e4c04190d1803db33f1f6368",
+  "task_count": 118,
+  "source_archive_created": false,
+  "source_uploaded_here": false,
+  "source_updated_in_repository_only": true,
+  "production_allowed": false,
+  "web": {
+    "url": "https://alaber-v25.surge.sh/",
+    "source_commit": "6c7f3ae00d1272daf00dfe987729845d977948d1",
+    "main_js_sha256": "24cd346568f5eada6c1896fbca43159aa9b388db0b804315b8e5943fd04a4244",
+    "remote_compiled_hash_verified": true,
+    "backend_deployed": false,
+    "production_ready": false,
+    "old_v24_modified": false
+  },
+  "android": {
+    "source_commit": "6c7f3ae00d1272daf00dfe987729845d977948d1",
+    "artifacts": [
+      {
+        "artifact": "Alaber-v25-owner-android-candidates",
+        "artifact_sha256": "8d14f8728e24fd4113bf312b1e77bf68516dc9d8ac506dee81fbfd9def617648",
+        "github_digest_verified": true
+      }
+    ],
+    "apks": [
+      {
+        "name": "app-arm64-v8a-release.apk",
+        "bytes": 35776215,
+        "sha256": "9cf82f10f5aceac6a0f3089ac0b4681c09083e7001a1c440891f449d68d13a16",
+        "owner_signature_verified": true
+      },
+      {
+        "name": "app-armeabi-v7a-release.apk",
+        "bytes": 34581359,
+        "sha256": "8d31c9a0fb316b84990d4229983973308c8e4e39362aab0ebab6e263c2a54cb1",
+        "owner_signature_verified": true
+      }
+    ],
+    "physical_device_acceptance": false,
+    "production_ready": false,
+    "run_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42530777870"
+  },
+  "flutter_analyze": "No issues found",
+  "focused_tests_passed": 23,
+  "nova_definitions_linked_via_ui": 40,
+  "nova_images": 40,
+  "new_company_created": false,
+  "stock_count_via_real_ui": {
+    "quantity": 10,
+    "unit_cost_minor": 10000,
+    "currency": "YER",
+    "reason_empty": true
+  },
+  "payment_setup": "Bank and wallet and both transfer methods saved and read back via UI",
+  "cart_add": "PASS after warehouse selected in normal storefront; price 15000 YER and image preserved",
+  "performance_before_cold_transfer": 10609940,
+  "performance_after_cold_transfer": 8220977,
+  "first_frame_ms": [
+    {
+      "kind": "cold",
+      "ms": 3323.7
+    },
+    {
+      "kind": "warm",
+      "ms": 1079.7
+    }
+  ],
+  "physical_mouse_and_touch_zoom_accepted": false,
+  "backup": {
+    "backup_name": "V25-B37-Trial-Workspace.alabersqlite",
+    "bytes": 14344459,
+    "sha256": "d583a5db78e2d99a39c41108595e165f30ae8491717596086adcb1a9c609b245",
+    "saved_download_received": true,
+    "reselected_saved_file_via_ui": true,
+    "errors": [],
+    "reset_performed": false,
+    "restore_performed": false
+  },
+  "open_gates": [
+    "Checkout saved-address picker click acceptance unresolved on both widths; no completed new order claimed",
+    "Full purchase/sale/collection/return cycle not accepted in this round",
+    "Physical Android and printers not accepted",
+    "Physical Ctrl+wheel/pinch zoom not accepted",
+    "No global 10/10 or production approval"
+  ],
+  "packaging_note": "Only static preload URL aligned; compiled Dart unchanged; packager regression added to repository after compiled-source commit",
+  "android_ci": {
+    "id": 42530777870,
+    "head_sha": "6c7f3ae00d1272daf00dfe987729845d977948d1",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42530777870",
+    "jobs": [
+      {
+        "id": 128884259614,
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 128884712603,
+        "name": "android",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "node_contract_tests_passed": 26,
+  "build_completed": true
+}

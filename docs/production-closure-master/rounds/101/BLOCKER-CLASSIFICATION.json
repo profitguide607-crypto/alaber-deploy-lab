@@ -1,0 +1,157 @@
+{
+ "round": "R101",
+ "open_items": 36,
+ "counts": {
+  "device_blocker": 4,
+  "acceptance_blocker": 23,
+  "environment_blocker": 4,
+  "owner_approval_blocker": 3,
+  "software_blocker": 2
+ },
+ "items": [
+  {
+   "id": "PCM-AUTH-02",
+   "blocker": "device_blocker"
+  },
+  {
+   "id": "PCM-CHAT-01",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "PCM-AST-02",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "PCM-QA-01",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-R23-01",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-R23-02",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-R23-05",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-R23-06",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-R23-07",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-R23-08",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-R23-09",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-R23-10",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-R23-11",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-R23-12",
+   "blocker": "environment_blocker"
+  },
+  {
+   "id": "LEGACY-R23-13",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-R23-14",
+   "blocker": "owner_approval_blocker"
+  },
+  {
+   "id": "LEGACY-R23-15",
+   "blocker": "device_blocker"
+  },
+  {
+   "id": "LEGACY-R23-16",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-SMART-ID-P1",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-SMART-ID-P2",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-SMART-ID-P3",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-SMART-ID-P4",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-SMART-ID-P5",
+   "blocker": "environment_blocker"
+  },
+  {
+   "id": "LEGACY-UENTRY-LOGIN",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-UENTRY-REGISTRATION",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-UENTRY-ASSISTANT",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-UENTRY-WEB-ACCEPTANCE",
+   "blocker": "environment_blocker"
+  },
+  {
+   "id": "LEGACY-R23-CHAT-REFERRAL-REWARDS",
+   "blocker": "software_blocker"
+  },
+  {
+   "id": "LEGACY-P0-NATIVE-ANDROID",
+   "blocker": "device_blocker"
+  },
+  {
+   "id": "LEGACY-P0-NATIVE-IOS",
+   "blocker": "environment_blocker"
+  },
+  {
+   "id": "LEGACY-P0-AUTHORITY",
+   "blocker": "software_blocker"
+  },
+  {
+   "id": "LEGACY-P0-LAN",
+   "blocker": "device_blocker"
+  },
+  {
+   "id": "LEGACY-P0-FULL-DOMAIN",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-P0-BUSINESS-UI",
+   "blocker": "acceptance_blocker"
+  },
+  {
+   "id": "LEGACY-P0-PRODUCTION",
+   "blocker": "owner_approval_blocker"
+  },
+  {
+   "id": "LEGACY-SIGNED-CANDIDATES",
+   "blocker": "owner_approval_blocker"
+  }
+ ]
+}

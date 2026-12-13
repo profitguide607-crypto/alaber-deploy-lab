@@ -1,0 +1,106 @@
+{
+  "passed_for_observed_scope": true,
+  "basis": "actual UI expanded journal lines compared independently with actual CSV downloaded using built-in UI export",
+  "scope": "five experimental cash/capital documents only; no supplier or inventory acceptance",
+  "report_period": {
+    "from": "2026-11-01",
+    "to": "2026-11-03",
+    "currency": "YER",
+    "minor_unit": 0
+  },
+  "observed_journal_count": 5,
+  "observed_lines": [
+    {
+      "code": "1110",
+      "debit_minor": 0,
+      "credit_minor": 100
+    },
+    {
+      "code": "1160",
+      "debit_minor": 100,
+      "credit_minor": 0
+    },
+    {
+      "code": "1110",
+      "debit_minor": 0,
+      "credit_minor": 50
+    },
+    {
+      "code": "5320",
+      "debit_minor": 50,
+      "credit_minor": 0
+    },
+    {
+      "code": "1160",
+      "debit_minor": 0,
+      "credit_minor": 150
+    },
+    {
+      "code": "1110",
+      "debit_minor": 150,
+      "credit_minor": 0
+    },
+    {
+      "code": "1160",
+      "debit_minor": 0,
+      "credit_minor": 100
+    },
+    {
+      "code": "1110",
+      "debit_minor": 100,
+      "credit_minor": 0
+    },
+    {
+      "code": "1160",
+      "debit_minor": 1000,
+      "credit_minor": 0
+    },
+    {
+      "code": "3100",
+      "debit_minor": 0,
+      "credit_minor": 1000
+    }
+  ],
+  "accounts": {
+    "1110": {
+      "debit_minor": 250,
+      "credit_minor": 150,
+      "debit_minus_credit": 100,
+      "exported_balance_minor": 100
+    },
+    "1160": {
+      "debit_minor": 1100,
+      "credit_minor": 250,
+      "debit_minus_credit": 850,
+      "exported_balance_minor": 850
+    },
+    "5320": {
+      "debit_minor": 50,
+      "credit_minor": 0,
+      "debit_minus_credit": 50,
+      "exported_balance_minor": 50
+    },
+    "3100": {
+      "debit_minor": 0,
+      "credit_minor": 1000,
+      "debit_minus_credit": -1000,
+      "exported_balance_minor": 1000
+    }
+  },
+  "totals": {
+    "debitMinor": "1400",
+    "creditMinor": "1400",
+    "balanced": "true"
+  },
+  "remaining_foreign_cash": {
+    "account": "1110",
+    "currency": "USD",
+    "quantity_minor": 0,
+    "carrying_YER_minor": 0,
+    "evidence": "full-posted.json visible UI"
+  },
+  "nonzero_FX_revaluation_tested": false,
+  "supplier_statement_matched": false,
+  "inventory_report_matched": false,
+  "full_S06_S07_acceptance": false
+}

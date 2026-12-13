@@ -1,0 +1,48 @@
+{
+  "round": 24,
+  "baseline": "6651dce179a04e09c2c4d99f55dff9ac46839a00",
+  "source_hashes_verified": 736,
+  "assistant_tests": 6,
+  "debug_characterization_tests": 3,
+  "assistant_debug_findings": {
+    "first_attempt_rows": 1,
+    "same_retry_rows": 2,
+    "approval_persists_despite_error": true,
+    "settings_persist_despite_error": true,
+    "runtime_fix": false,
+    "profile_regression_proven": false
+  },
+  "metadata_tests": 11,
+  "gate_tests": 11,
+  "accepted_this_round": {
+    "LEGACY-SCOPE-01": "اختبار SQL معزول: تغذية السلة تتطلب تطابق الحساب وشركة الجهاز؛ تبقى سجلات العناوين الشخصية محصورة ولا يعمم على سلة جهازين.",
+    "LEGACY-SCOPE-02": "يُستبعد صف الشركة غير المثبتة وصف السلة لمستخدم آخر من القراءة، مع تحقق صريح من بقاء جميع صفوف العينة القديمة دون حذف.",
+    "LEGACY-SCOPE-03": "مفتاح قرار وصفي معزول بالحساب والجهاز والشركة والعملية؛ رفض الالتباس والسحب والشركة الخاطئة والعملية المقبولة. النتيجة recorded وليست تنفيذ أعمال.",
+    "LEGACY-SCOPE-04": "رفض المؤشر الكسري والسالب وغير الآمن والحد خارج 1..500 دون أي وصول للقاعدة؛ تحقق منفصل من قبول الحدين الصحيحين."
+  },
+  "total": 61,
+  "software_complete": 12,
+  "remaining_software": 49,
+  "production_accepted": 5,
+  "remaining_production": 56,
+  "production_ready": false,
+  "product_source_changed": false,
+  "migrations_changed": false,
+  "migration_083_executed": false,
+  "android_built": false,
+  "pushed": false,
+  "published": false,
+  "workflow_triggered": false,
+  "exits": {
+    "source": 0,
+    "metadata-final": 0,
+    "gates": 0,
+    "analyze": 0,
+    "debug-impact": 0,
+    "metadata": 0,
+    "audit": 0,
+    "preview": 1,
+    "production": 1
+  },
+  "preview_blockers": 46
+}

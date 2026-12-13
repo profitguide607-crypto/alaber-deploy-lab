@@ -1,0 +1,64 @@
+{
+  "phase": "R13",
+  "mode": "static_only",
+  "source_contract_changes": [
+    {
+      "suite": "commerce-replay",
+      "change": "Follow checkout extraction and moved UI part; keep all old canonical send/replay/legacy hash assertions."
+    },
+    {
+      "suite": "recovery-feature",
+      "change": "Replace old blanket cloud fee prohibition only with explicit quote review and exact invoice agreement assertion; local category sourcing remains asserted."
+    },
+    {
+      "suite": "cloud-delivery",
+      "change": "56 new static structural assertions; no runtime test or business calculation."
+    }
+  ],
+  "limits": [
+    "No database, migrations, HTTP endpoint, application runtime or business function was executed. Static text assertions and compiler checks do not prove SQL trigger syntax/behavior, accounting balance, idempotency under faults or UI correctness.",
+    "Migration 064 is additive source and preserves every prior source checksum. It must be reviewed/applied only within an owner-approved release, with matching server/client. Existing installations are not upgraded by receiving this ZIP.",
+    "New cloud categories use the existing x7 delivery methods with a real service variant and explicit company revenue account. Existing unmapped methods and device-only category records are not silently imported, priced or certified.",
+    "The new cloud flow supports administrator-set flat fees only. Distance/weight/free-over price models and invented defaults are not reintroduced. Delivery inherits the existing company sales tax policy; per-service jurisdictional tax classification needs separate approved rules.",
+    "The old blanket nonzero cloud-fee block is replaced in SOURCE by an exact server quote/review/commit/invoice contract, not by bypassing checks. Runtime acceptance is still false.",
+    "Old confirmed idempotency keys replay their old hash basis. Old unconfirmed commands without a delivery quote are held, not upgraded or reissued under another key.",
+    "Returns now cap and allocate issued net/tax cumulatively; historical returns that disagree remain blocked. This is accounting credit/receivable reduction, not cash payout. Failed delivery before receipt recognition and external refund settlement remain pending.",
+    "Uncertain administrative shipping edits keep one pending intent per actor/company and are retryable with the same key and destination. Permanent validation/revision conflicts need evidence-led resolution; this round adds no delete-and-retry escape.",
+    "Tax BigInt rounding and discount/return allocation were source reviewed but not behaviorally executed. UI-only acceptance must verify rate combinations, inclusive treatment, rounding, quantity, zero-price items, large amounts and old documents.",
+    "All earlier functional, security, licensing, privacy, accessibility, performance, cross-platform release, repository guard and external configuration tasks remain in the inherited register. No global 10/10 or final closure is warranted."
+  ],
+  "changed_paths": [
+    "app/lib/core/sync/commerce_sync_transport.dart",
+    "app/lib/features/cart/cart_checkout_panel.dart",
+    "app/lib/features/cart/cart_checkout_review.dart",
+    "app/lib/features/cart/cart_screen.dart",
+    "app/lib/features/cart/commerce_checkout_quote.dart",
+    "app/lib/features/cart/commerce_checkout_remote.dart",
+    "app/lib/features/cart/commerce_repository.dart",
+    "app/lib/features/cart/commerce_repository_helpers.dart",
+    "app/lib/features/shipping/delivery_categories.dart",
+    "app/lib/features/shipping/delivery_categories_cloud.dart",
+    "app/lib/features/shipping/delivery_categories_repository.dart",
+    "app/lib/features/shipping/delivery_categories_screen.dart",
+    "scripts/check-cloud-delivery-source.mjs",
+    "scripts/check-commerce-replay-source.mjs",
+    "scripts/check-recovery-feature-source.mjs",
+    "server/src/accounting/delivery-invoice.ts",
+    "server/src/accounting/invoice-bases.ts",
+    "server/src/accounting/print.service.ts",
+    "server/src/accounting/receipt-accounting.ts",
+    "server/src/accounting/sales.service.ts",
+    "server/src/accounting/tax-policy.service.ts",
+    "server/src/commerce/checkout-order.ts",
+    "server/src/commerce/commerce.controller.ts",
+    "server/src/commerce/commerce.dto.ts",
+    "server/src/commerce/commerce.module.ts",
+    "server/src/commerce/commerce.service.ts",
+    "server/src/database.service.ts",
+    "server/src/marketplace/marketplace-commission.service.ts",
+    "server/src/migrations/064_delivery_checkout_contract.ts",
+    "server/src/shipping/delivery-categories.controller.ts",
+    "server/src/shipping/delivery-categories.service.ts"
+  ],
+  "new_migration_source_only": true
+}

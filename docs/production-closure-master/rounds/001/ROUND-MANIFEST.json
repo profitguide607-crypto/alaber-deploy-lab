@@ -1,0 +1,38 @@
+{
+  "baseline_commit": "110f7e33c6940ab8c96f023abcf55b284d491992",
+  "source_sha256": {
+    ".github/workflows/owner-r23-android-build.yml": "d9fe6ae1867e106041ecda42f7fe8db21d479e0a1a106423865111298353cede",
+    "app/lib/features/auth/device_auth_failure_message.dart": "53123dc5388365b985f4106b63e9230086fd3f6cbd62663a05cefb20c0aa52ce",
+    "app/lib/features/auth/device_identity_controls.dart": "3a26804060f4d7b97af666ddb66fc1cfbd647e18df3e9e16f643828fdfee8b05",
+    "app/lib/features/auth/owner_biometric_button.dart": "fe985569e93b4172934e90f758c4d2e4e0d1cc808da830f4045a97f90e8c7d46",
+    "app/lib/features/auth/unified_registration_screen.dart": "f5b7e6eb0d9ad9471a3a6acbc273882f917e8d35c1a72460037807872eb41375",
+    "app/lib/modules/assistant/infrastructure/assistant_appearance_store.dart": "376b7b2eca372c57ffed4cf215c457de774f6fffc87414e4b5010cdae28e674e",
+    "app/lib/modules/assistant/presentation/assistant_floating_dock.dart": "e1935941fac946800cd08ab28ac9d0009091aa2d6ea54df5b9dd4537238756e2",
+    "app/test/core/assistant_appearance_readonly_test.dart": "316f27d73e81a4fd46ed67249ff3f2d5849666508f44c077714872c0d2e2c4d1",
+    "app/test/core/device_auth_failure_message_readonly_test.dart": "d3d47cdc1c4c73b696978e2d1e1fd14e91b937f21e96a4024327a409e8c79f5d",
+    "scripts/check-production-closure-master.mjs": "3f344b4cc31235e99fae68c07703e081b87811452fa73b87b2911d87bd83034e",
+    "scripts/test-production-closure-master.mjs": "d13e99a07c11bb2f0fb94ef6e1ff69127ab40d68877d69957ce321526fd2f256"
+  },
+  "round_files_sha256": {
+    "CONTINUE-AR.txt": "29ff89f82d76263884ea48bdd9eed8a88ed2b882236e42607a82d85abe0e5008",
+    "CONTINUITY.json": "523468604dbc6dc0f12644e2f6bb10a6e2133f017d7d0909614c65c9bb771ef3",
+    "LEGACY-SNAPSHOT.json": "0052bc6491cf971230d7c03f09abc7cb777123472f5a5bb38c9c071451e8b587",
+    "PLAN-AR.md": "4b8f611f851f1e202ec25f733235ed5f5d6cfcdfd2bffa68c44ec02b9e2b3adb",
+    "TASKS.csv": "313bf2015f61e75ba4b5a22662b1bd162e72667c679e6539415d3aaae128eeef",
+    "TASKS.json": "b9024ca5fa169054cfb7ea409304f220d40551eb40c2a954ea48eef7bfd35b4f",
+    "rounds/001/DIAGNOSIS.json": "6cf2c0c9c489b1b535dd98ce5b2ede6d4896486792c13dbca0b4c0d3c739d0da",
+    "rounds/001/RESULTS.json": "5c6fcbb82229fe92095cb779e8ce01c8307c85c8bb6460b362f8df0040acd09c",
+    "rounds/001/evidence/analyze.txt": "a29b167f59e8b69cb56ddae469fdc9833fb33c09f1e3cf829a4694a9f0662046",
+    "rounds/001/evidence/assistant-before.txt": "94526e6c14a94b0c9985b0ff237f5fc39cb674680f4bffedf4fdb817358c3917",
+    "rounds/001/evidence/clean-source.json": "b057bc239c67d226b13b3953551fa507efd4409c4be5a74d35321d3842890c3b",
+    "rounds/001/evidence/closure-gate-tests.txt": "64f59c565ad9076aa872ae937e740942984cca7f9020f9475a0623f4dd5b5512",
+    "rounds/001/evidence/format.txt": "8cc70b76a392a0b3dd7195771cbd166f9bcc9c613f2ba9c8a13f26150dac95ee",
+    "rounds/001/evidence/line-limits.txt": "c91a4bfc3936c67dec198decb58e897802e6015437474a11307ff6f7fc0d4c25",
+    "rounds/001/evidence/master-audit.json": "fee3f267c26fdd3f8cbb96b79dff9b587285289e00af431ddbca92296a928792",
+    "rounds/001/evidence/preservation.json": "62334b719e61e1d7a0dd9a13bbe8df0590682df2f465728fcc9299313616670b",
+    "rounds/001/evidence/preview-gate-negative.json": "8fb95768890332674922c4046b5474fa5adbcbdc5a249a002cca7147e14c5c19",
+    "rounds/001/evidence/tests-first.txt": "d5c0d57347d33880a937f422cf1c092f25178aacd8bf3e6d53d1a2d02947d8e5"
+  },
+  "new_build": false,
+  "production_ready": false
+}

@@ -1,0 +1,30 @@
+{
+  "round": "R106",
+  "branch": "fix/production-closure-round-074",
+  "start_head": "110eb59bb9e38e4185802c5f0e19a0c3499ccc19",
+  "production_accepted": false,
+  "closed_items": 0,
+  "tests": {
+    "catalog_engine": "6 passed / 4 failed (EXIT 1)",
+    "round5_routing_safety": "6 passed / 3 failed (EXIT 1, x3 identical)",
+    "live_readonly": "4 not executed/failed (EXIT 124, root cause unconfirmed)",
+    "full_flutter_suite": "not run this round",
+    "web_build": "FAILED (dart2js, no diagnostic)",
+    "web_interaction": "not executed (no build)"
+  },
+  "gates": {
+    "clean_product_source": "pass",
+    "line_limits": "pass (0 blocked / 40 warning)",
+    "analyze": "see evidence",
+    "software": "fail 36",
+    "preview": "fail 36",
+    "production": "fail 86"
+  },
+  "blocker_counts": {
+    "device_blocker": 4,
+    "acceptance_blocker": 23,
+    "environment_blocker": 4,
+    "owner_approval_blocker": 3,
+    "software_blocker": 2
+  }
+}

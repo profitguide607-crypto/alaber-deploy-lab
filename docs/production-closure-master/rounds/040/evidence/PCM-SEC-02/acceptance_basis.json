@@ -1,0 +1,24 @@
+{
+  "task_id": "PCM-SEC-02",
+  "round": "40-C",
+  "baseline_sha": "8da6f086f1b202c7c1a51c184015fadd7d39abf3",
+  "environment": {
+    "node": "v22.23.4",
+    "platform": "Linux x86_64"
+  },
+  "commands_run": [
+    {
+      "command": "cd server && node --test test/data-witness-host-readonly.test.mjs",
+      "exit_code": 0,
+      "pass": 24,
+      "fail": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "test-run-r40c.log",
+      "sha256": "dda017e10eebc57fc976a2b3c8cecc5b8b3ba448c29f48ca6d2029e531ce8b23"
+    }
+  ],
+  "owner_signature_line": ""
+}

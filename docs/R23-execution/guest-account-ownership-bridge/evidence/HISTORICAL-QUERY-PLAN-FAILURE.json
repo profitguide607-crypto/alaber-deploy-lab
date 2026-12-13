@@ -1,0 +1,7 @@
+{
+  "raw_sha256": "35b58d9ac1b2725dbdfa8967c1f47bd1ad6431bb658f0fb027867b0eb8de183e",
+  "scope": "historical intermediate HTTP subset run, not final suite",
+  "reason": "query-plan assertion found SQLite preferred company index instead of guest-session index",
+  "correction": "c6246e3 pins the existing idx_guest_orders index and adds an EXPLAIN assertion",
+  "final_suite": "identity-regression-tests.txt: 14 passed, 0 failed; no business rows created"
+}

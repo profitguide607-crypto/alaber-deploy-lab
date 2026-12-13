@@ -1,0 +1,103 @@
+{
+  "date_utc": "2026-11-18",
+  "status": "LOCAL_LOGIN_COMPILED_UI_VERIFIED_B66_SIGNED_NATIVE_DEVICE_AND_LIVE_SYNC_OPEN",
+  "runtime_source_commit": "5fab3f0442ebbeebae4540d6d462ee40ec62e047",
+  "source_merged_and_remote_verified": true,
+  "flutter_tests": 149,
+  "compiled_browser_checks": {
+    "compiled_login_rendered": true,
+    "country_picker_opened": true,
+    "guest_account_menu_opened": true,
+    "local_customer_created_through_guest_account_menu": true,
+    "national_nine_digit_phone_accepted": true,
+    "customer_shared_network_settings_hidden": true,
+    "customer_network_deeplink_denied": true,
+    "customer_admin_deeplink_denied": true,
+    "wrong_password_rejected": true,
+    "same_local_account_reentered_by_phone_and_password": true,
+    "temporary_session_not_restored_after_reload": true,
+    "mobile_and_desktop_rendered": true
+  },
+  "screenshots": [
+    "browser-login-390.png",
+    "browser-login-1024.png",
+    "browser-country-picker.png",
+    "browser-registration-390.png",
+    "browser-local-customer-account.png",
+    "browser-wrong-password.png",
+    "browser-relogin-account.png",
+    "widget-android-owner-change-password.png",
+    "widget-android-owner-confirmation.png"
+  ],
+  "screenshot_scope": {
+    "browser-*": "Actual compiled Flutter web UI using normal UI only in a private browser context. No backend or OS biometric proof.",
+    "widget-*": "Actual Flutter change-password widgets under Android platform test override. NOT a phone screenshot or native system fingerprint dialog."
+  },
+  "android": {
+    "source_commit": "5fab3f0442ebbeebae4540d6d462ee40ec62e047",
+    "file": "Yemen-fast-R23-b66-owner-signed-arm64.apk",
+    "bytes": 42977087,
+    "sha256": "3f4d03a24dc798df748b1a713a3587f624351832e40ef20d9f6aed44d76f12e1",
+    "independent_apksigner_passed": true,
+    "owner_certificate_sha256": "fc713edbc2caf9df472bc987f8adca969e29b9e01d69b9a51e25e2182c36db32",
+    "owner_key_not_debug_test_key": true,
+    "package": "com.alaber.app",
+    "version": "3.1.0+66",
+    "ABI": "arm64-v8a",
+    "release_mode": true,
+    "PREVIEW": false,
+    "LOCAL_OFFLINE_REVIEW": true,
+    "production_ready": false,
+    "actual_device_installation_tested": false,
+    "draft_release_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/untagged-a3ce94390c5a64e7dca0",
+    "draft_release_id": 450541984,
+    "public_deployment": false,
+    "production_activation": false
+  },
+  "closed_verified_subscopes": [
+    "واجهة الدخول: هاتف/بريد، اختيار بلد، بصمة اختيارية، كلمة مرور بالحقل القائم، تسجيل من حسابي للزائر دون حقول مفاتيح يدوية.",
+    "قبول المتصفح المجمّع: تسجيل عميل من حسابي برقم وطني 9 خانات، رفض كلمة مرور خاطئة، إعادة دخول الحساب نفسه، زوال الجلسة المؤقتة بعد إعادة التحميل.",
+    "منع العميل المحلي من إعدادات اتصال الجهاز المشتركة: إخفاء القائمة ورفض الرابط المباشر وحارس مستقل للحفظ؛ منع دخول إدارة المستخدمين.",
+    "تنفيذ بصمة المالك القائم: تأكيد كلمة المرور ثم مفتاح AndroidKeyStore وتوقيع تحدي وتحقق عام. كلمة المرور والصلاحيات لا تستبدلان؛ الإلغاء وفشل التدقيق لا ينشئان نجاحا. لا يعني ذلك قبول العتاد.",
+    "اختبارات صريحة للدخول بالبصمة في offline وhybrid مع إعداد syncEnabled دون إصدار رمز خادم أو أي طلب شبكة. اختبارات تجديد الرموز وعزل الحساب/الشركة/السلطة والمؤشرات لا تساوي مزامنة على خادم حي.",
+    "Android 3.1.0+66 ARM64 مبني من المصدر المدفوع وموقع بمفتاح المالك؛ تحقق توقيع وبصمة مستقل بلا نشر."
+  ],
+  "remaining": [
+    {
+      "id": "NATIVE-DEVICE-ACCEPTANCE",
+      "type": "hardware_acceptance",
+      "state": "OPEN",
+      "detail": "تثبيت/ترقية الحزمة على هاتف فعلي واختبار نافذة Android وبصمة المالك والعميل والإلغاء والإقفال وتغيير إعدادات البصمة. لا يوجد هاتف موصول بهذه الجولة."
+    },
+    {
+      "id": "LIVE-IDENTITY-SYNC",
+      "type": "software_and_deployment_acceptance",
+      "state": "OPEN",
+      "detail": "ربط حساب/مفتاح الجهاز وتحدياته وإلغائه واسترداده بسلطة الخادم القائم والقبول الفعلي للمزامنة. الحساب المحلي لا يصبح حساب خادم بمجرد تفعيل الاتصال؛ النموذج الشبكي في الاختبارات ليس مضيفا منشورا."
+    },
+    {
+      "id": "APPROVED-HOST",
+      "type": "environment",
+      "state": "OPEN",
+      "detail": "عنوان الخادم المعتمد وHTTPS وربط سلطة البيانات والشاهد/CAS وإعداد الإنتاج غير مثبتة فعليا. APK مبني LOCAL_OFFLINE_REVIEW=true لا نسخة إنتاج متصلة."
+    }
+  ],
+  "full_login_gap_closed": false,
+  "all_project_gaps_closed": false,
+  "production_ready": false,
+  "physical_android_verified": false,
+  "live_sync_verified": false,
+  "migrations_identical": 83,
+  "migrations_executed": 0,
+  "business_transactions_created": false,
+  "no_publication": true,
+  "runtime_exactly_matches_build": true,
+  "validation_limits": [
+    "149 isolated identity, permission, UI and transport tests; not a complete business suite.",
+    "Two core mode cases use a mock native signer and mock transport; not live synchronization.",
+    "A bounded local web compile was cancelled at its memory limit. CI then built the reviewed source successfully; no local failure was counted as a pass.",
+    "Initial browser automation did not focus fields before filling; corrected to normal focused input and re-run successfully.",
+    "External font fetches were blocked by the private browser harness; bundled fonts used. Physical appearance remains subject to device acceptance.",
+    "No real customer or financial database was opened; only the finished UI created an isolated acceptance customer."
+  ]
+}

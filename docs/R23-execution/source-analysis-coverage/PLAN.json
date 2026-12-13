@@ -1,0 +1,10 @@
+{
+  "existing_task": "R23-SOURCE-HYGIENE",
+  "new_duplicate_tasks": 0,
+  "steps": [
+    "Inventory every tracked/nonignored Dart source; retain original analysis exclusions and options fingerprint.",
+    "Fresh low-memory analysis process for every <=80 roots; require successful completed analysis and events for each root.",
+    "Repair only exact delivered brace lints, preserve test tokens/assertions and rerun privacy suite.",
+    "Reanalyze complete inventory, verify snapshot hashes and preserve reproducible evidence; do not claim Flutter CLI or production success."
+  ]
+}

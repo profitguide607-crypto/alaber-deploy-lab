@@ -1,0 +1,285 @@
+{
+  "phase": "R16-S06-S07-preview-fix-and-limited-cash-acceptance",
+  "date": "2026-11-03",
+  "baseline_commit": "68f25e4049df083852da3c21988e5946fdd69f29",
+  "checks": [
+    {
+      "name": "dart-format",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "flutter-analyze",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "typescript",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "backup-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "company-commerce-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "address-outbox-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cart-user-guards-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "commerce-replay-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "recovery-feature-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cloud-delivery-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "aftercare-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "command-decisions-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "commercial-settings-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "local-sales-tax-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-tax-report-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "sync-delivery-safety-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "operation-version-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "stock-valuation-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "purchase-posting-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cost-basis-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "clean-product-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "supplier-monetary-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "foreign-cash-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cash-preview-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "line-limits",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "diff-check",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "prior-server-migrations-unchanged",
+      "category": "static",
+      "count": 67,
+      "passed": true
+    },
+    {
+      "name": "snapshot-schema-copy-validation-unchanged",
+      "category": "static",
+      "paths": [
+        "app/lib/core/database/local_database_snapshot.dart",
+        "app/lib/core/database/local_database_snapshot_validation.dart",
+        "app/lib/core/database/local_database_backup.dart",
+        "app/lib/core/database/snapshot_memory_file.dart"
+      ],
+      "passed": true
+    },
+    {
+      "name": "dependencies-unchanged",
+      "category": "static",
+      "paths": [
+        "app/pubspec.yaml",
+        "app/pubspec.lock",
+        "server/package.json",
+        "server/package-lock.json"
+      ],
+      "passed": true
+    },
+    {
+      "name": "matching-cost-mappings-and-legacy-fx-guard-unchanged",
+      "category": "static",
+      "paths": [
+        "app/lib/features/catalog/engine/catalog_stock.dart",
+        "app/lib/features/catalog/engine/catalog_stock_valuation.dart",
+        "app/lib/core/database/local_database_restore_review.dart",
+        "app/lib/features/accounting/local_journal.dart",
+        "app/lib/features/accounting/local_cost_policy.dart",
+        "app/lib/features/purchasing/purchase_cost_adjustments.dart",
+        "app/lib/features/purchasing/purchase_cost_evidence.dart"
+      ],
+      "passed": true
+    },
+    {
+      "name": "all-prior-task-logs-byte-preserved",
+      "category": "static",
+      "paths": [
+        "docs/quality-round10/tasks.json",
+        "docs/quality-round11/tasks.json",
+        "docs/quality-round11b/tasks.json",
+        "docs/quality-round11c/tasks.json",
+        "docs/quality-round11d/tasks.json",
+        "docs/quality-round11e/tasks.json",
+        "docs/quality-round11f/tasks.json",
+        "docs/quality-round11g/tasks.json",
+        "docs/quality-round11h/tasks.json",
+        "docs/quality-round11i/tasks.json",
+        "docs/quality-round11j/tasks.json",
+        "docs/quality-round12/tasks.json",
+        "docs/quality-round13/tasks.json",
+        "docs/quality-round14/tasks.json",
+        "docs/quality-round15/tasks.json",
+        "docs/quality-round16-commercial/tasks.json",
+        "docs/quality-round16-cost-basis/tasks.json",
+        "docs/quality-round16-delivery-progress/tasks.json",
+        "docs/quality-round16-foreign-cash/tasks.json",
+        "docs/quality-round16-live/tasks.json",
+        "docs/quality-round16-operation-version/tasks.json",
+        "docs/quality-round16-purchase-posting/tasks.json",
+        "docs/quality-round16-stock-valuation/tasks.json",
+        "docs/quality-round16-supplier-monetary/tasks.json",
+        "docs/quality-round16/tasks.json",
+        "docs/quality-round4/tasks.json",
+        "docs/quality-round5/tasks.json",
+        "docs/quality-round6/tasks.json",
+        "docs/quality-round7/tasks.json"
+      ],
+      "passed": true
+    }
+  ],
+  "static_gate_count": 31,
+  "source_contract_count": 759,
+  "new_foreign_cash_source_contract_count": 49,
+  "all_executed_checks_passed": true,
+  "previous_technical_tests_retained_not_rerun": 33,
+  "previous_technical_evidence": "../quality-round16-stock-valuation/verification.json",
+  "supplier_foreign_liability_reconstruction_source_implemented": true,
+  "functional_cash_supplier_settlement_source_implemented": true,
+  "supplier_unrealized_fx_revaluation_source_implemented": true,
+  "monetary_source_ui_connected": true,
+  "source_ui_compiled_and_clicked": true,
+  "financial_runtime_tests_executed_by_this_static_script": 0,
+  "financial_runtime_tests_executed": 5,
+  "runtime_evidence_manifest": "runtime-evidence-manifest.json",
+  "technical_runtime_tests_executed_this_stage": 0,
+  "business_transactions_executed": true,
+  "business_cycle_accepted": false,
+  "cost_variance_and_catalogue_financial_acceptance": false,
+  "foreign_cash_positions_source_implemented": true,
+  "foreign_cash_source_financially_accepted": false,
+  "limited_cash_acquisition_and_partial_full_release_reconciled": true,
+  "cross_currency_exchange_completed": false,
+  "return_after_monetary_operation_integrated": false,
+  "historical_business_database_modified": false,
+  "historical_migration_accepted": false,
+  "actual_business_accounts_configured_this_stage": false,
+  "experimental_UI_documents_appended": 5,
+  "historical_business_records_rewritten": false,
+  "device_sync_accepted": false,
+  "external_provider_accepted": false,
+  "local_schema_version": 2,
+  "schema_migration_added": false,
+  "S06_closed": false,
+  "S07_closed": false,
+  "S08_started": false,
+  "S09_started": false,
+  "application_release_build_performed": true,
+  "build_purpose": "local_UI_acceptance_only_O0",
+  "optimized_production_build_accepted": false,
+  "surge_v24_deployed": false,
+  "user_business_backup_created": false,
+  "backup_password_issued": false,
+  "final_delivery_completed": false,
+  "release_allowed": false
+}

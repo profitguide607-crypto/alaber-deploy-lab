@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "a106d4b7d7cfbae2942ccb643c739a73d03e5e6b",
+  "implementation_commit": "4228900efb3f19fb7bb8049032ca6c18e3552bbf",
+  "scope": "AUDIT_AND_EXISTING_P1_SAFETY_BATCH_NOT_FULL_REQUEST_COMPLETION",
+  "production_ready": false,
+  "functional_production_ready": false,
+  "all_requested_tasks_completed": false,
+  "new_runtime_files": [],
+  "new_test_files": [
+    "app/test/features/auth/sign_in_company_privacy_test.dart",
+    "server/test/unified-order-ownership-readonly.test.mjs"
+  ],
+  "changed_files": [
+    "app/lib/features/auth/sign_in_screen.dart",
+    "app/test/features/auth/sign_in_company_privacy_test.dart",
+    "server/src/commerce/commerce.service.ts",
+    "server/src/commerce/customer-receipt.service.ts",
+    "server/src/commerce/customer-return.service.ts",
+    "server/src/commerce/guest-account-link.ts",
+    "server/test/unified-order-ownership-readonly.test.mjs"
+  ],
+  "new_tables": [],
+  "new_migrations": [],
+  "new_dependencies": [],
+  "completed": [
+    "Scoped inventory before file/table additions",
+    "One guest revocation helper reused by cart, receipt and return adapters",
+    "Linked authenticated accounts retain historical guest return-request principal and actual authenticated audit actor",
+    "Receipt and return identity rechecked inside existing BEGIN IMMEDIATE before idempotent reads or financial work",
+    "Sign-in no longer enumerates companies for anonymous users or ordinary customers; managers see authorized IDs only",
+    "Mobile-or-username label, header contrast and Arabic/English narrow-layout checks"
+  ],
+  "tests": {
+    "server_passed": 19,
+    "flutter_passed": 11,
+    "final_failed": 0,
+    "final_skipped": 0,
+    "typescript_clean": true,
+    "flutter_analysis_clean": true,
+    "scope": "identity metadata and deterministic authorization adapters; actual HTTP regressions and Flutter widget interactions, not sales/order lifecycle acceptance",
+    "new_authorization_tests": 5,
+    "new_login_widget_tests": 5,
+    "earlier_failure": "A new test initially used a DropdownButtonFormField getter that does not exist; corrected to the public child DropdownButton API. Historical failed compile log retained as gzip."
+  },
+  "screenshots": {
+    "kind": "ACTUAL_FLUTTER_WIDGET_TEST_RENDER_NOT_BROWSER_DEPLOYMENT",
+    "uses_existing_app_theme_and_fonts": true,
+    "locales": [
+      "ar",
+      "en"
+    ],
+    "files": [
+      "ui/login-ar-widget.png",
+      "ui/login-en-widget.png"
+    ]
+  },
+  "preservation": {
+    "prior_migrations_byte_identical": 77,
+    "accounting_runtime_files_byte_identical": 36,
+    "receipt_financial_tail_byte_identical": true,
+    "return_admin_review_byte_identical": true,
+    "ids_renumbered": false,
+    "owner_signing_keys_changed": false,
+    "server_quarantine_lifted": false,
+    "storefront_guest_access_removed": false
+  },
+  "open": [
+    "Flutter local guest to existing server authority bridge and reviewed scope mapping",
+    "Full cart and actual order conversion through UI with existing approval/receipt",
+    "Customer self-registration UI and safe merchant/agent request-review workflows",
+    "Passwordless biometric activation, device signature challenges, revocation and safe recovery",
+    "Four independent local assistant assets, role mapping and expressions",
+    "Draggable/minimizable assistant position isolated per user/device with safe areas",
+    "Complete storefront branding and auth UI redesign",
+    "Full business-cycle and sync acceptance"
+  ],
+  "media_generated": false,
+  "paid_api_used": false,
+  "web_updated": false,
+  "production_binaries_rebuilt": false,
+  "stores_published": false,
+  "web_update_policy": "Only after the full requested changes and acceptance plan are complete; no old web package relabeled as containing this code.",
+  "production_build_policy": "Requires separate later owner approval; not authorized or triggered by this batch.",
+  "next": "Complete P1 local/server ownership and activation mapping before P2/P3. Keep real business acceptance at UI; do not manufacture order/payment fixtures or enable local OTP as proof."
+}

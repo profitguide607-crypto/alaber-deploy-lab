@@ -1,0 +1,171 @@
+{
+  "round": "R26 local shipping, sourcing and residual build closeout before separate assistant round",
+  "date_utc": "2026-11-09",
+  "candidate_version": "3.1.0+42",
+  "source_compiled_commit": "2e1e8151a4dedbefb3bbecf9bb1001128723bce9",
+  "source_documentation_commit": "see delivered manifest",
+  "local_scope_status": "CLOSED_DELIVERED_WITH_EXPLICIT_EXTERNAL_AND_HISTORICAL_GATES",
+  "local_scope_closed": true,
+  "android_build_blocker_resolved": true,
+  "all_historical_tasks_closed": false,
+  "production_ready": false,
+  "production_allowed": false,
+  "backend_deployed": false,
+  "assistant_round_started": false,
+  "assistant_code_added": false,
+  "task_count": 142,
+  "flutter_analysis": "CI verify job success",
+  "flutter_targeted_tests_passed": 134,
+  "flutter_targeted_tests_skipped": 0,
+  "python_native_build_safety_tests_passed": 14,
+  "node_contract_tests_passed": 26,
+  "web": {
+    "url": "https://alaber-v25.surge.sh/",
+    "source_commit": "2e1e8151a4dedbefb3bbecf9bb1001128723bce9",
+    "main_js_sha256": "4375e85b7c502ef3ed60030a46f5d062fd127fe0623e6b694f1c0ba030f157f9",
+    "remote_compiled_hash_verified": true,
+    "backend_deployed": false,
+    "production_ready": false,
+    "old_v24_modified": false
+  },
+  "android": {
+    "source_commit": "2e1e8151a4dedbefb3bbecf9bb1001128723bce9",
+    "artifacts": [
+      {
+        "artifact": "Alaber-v25-owner-android-candidates",
+        "artifact_sha256": "1c68f03d72882e806cf3fe3d5bc8cd2b54f5e4b231f31865d1fab9fdbf70f244",
+        "github_digest_verified": true
+      }
+    ],
+    "apks": [
+      {
+        "name": "app-arm64-v8a-release.apk",
+        "bytes": 35842095,
+        "sha256": "b61294f578d88f0962b50afbf84ec841d40baff0ba51f464d66ad1900d1fbbe0",
+        "owner_signature_verified": true,
+        "local_signature_reverified": true,
+        "manifest_package_line": "package: name='com.alaber.app' versionCode='2042' versionName='3.1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'"
+      },
+      {
+        "name": "app-armeabi-v7a-release.apk",
+        "bytes": 34696387,
+        "sha256": "3e99fefa2ff7a0fc7718024c95d3fbb00fe40d5962d66439c56c2104f1c8fe7b",
+        "owner_signature_verified": true,
+        "local_signature_reverified": true,
+        "manifest_package_line": "package: name='com.alaber.app' versionCode='1042' versionName='3.1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'"
+      }
+    ],
+    "physical_device_acceptance": false,
+    "production_ready": false,
+    "run_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42637491134"
+  },
+  "native_preflight_ci": {
+    "sqlite3_version": "3.8.0",
+    "release_tag": "sqlite3-3.8.0",
+    "assets": [
+      {
+        "asset": "libsqlite3.arm.android.so",
+        "sha256": "d0d6eeaf4fa1e833c9344dafce3f8cb00c952f633175e1ec224bd6d05fceecf3",
+        "bytes": 1899528,
+        "source": "official_release_https",
+        "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.8.0/libsqlite3.arm.android.so",
+        "upstream_checksum_preserved": true,
+        "attempt": 1
+      },
+      {
+        "asset": "libsqlite3.arm64.android.so",
+        "sha256": "3e6fb0d96f0848a42a023311b4ced7cfb58007ff6aadc7307b2ad5a44e1dc7d1",
+        "bytes": 1849568,
+        "source": "official_release_https",
+        "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.8.0/libsqlite3.arm64.android.so",
+        "upstream_checksum_preserved": true,
+        "attempt": 1
+      }
+    ],
+    "integrity_check_bypassed": false,
+    "package_modified": false,
+    "database_opened": false
+  },
+  "local_ui": {
+    "success": true,
+    "checks": [
+      "existing_only_import_skip_saved_zero_no_overwrite",
+      "zip_path_traversal_preflight_rejected_save_disabled",
+      "final_catalog_export_downloaded_after_skip",
+      "main_and_second_warehouse_picker_visible_after_reopen",
+      "new_purchase_form_company_currency_yer_readback",
+      "all_22_existing_journals_remain_balanced_no_transactions_replayed",
+      "unpublished_import_not_shown_published_product_remains_visible"
+    ],
+    "errors": [],
+    "financial_transactions_created": false,
+    "new_products_created": false,
+    "candidate": "3.1.0+42",
+    "export_file": "B42-final-catalog-after-skip.zip"
+  },
+  "permissions_after_restore": {
+    "success": true,
+    "checks": [
+      "previously_saved_reviewer_persisted_in_user_picker_no_duplicate_creation",
+      "limited_local_reviewer_logged_in_without_owner_identity",
+      "eight_privileged_routes_denied_without_leaking_owner_data",
+      "chart_read_allowed_add_account_absent",
+      "accounting_read_remains_available",
+      "least_privilege_account_can_sign_out",
+      "owner_login_restored_via_real_sign_in"
+    ],
+    "blocked_routes": [
+      "/admin/users",
+      "/admin/catalog",
+      "/admin/banks",
+      "/admin/delivery-partners",
+      "/admin/collections",
+      "/admin/marketplace/local-sources",
+      "/admin/manual-sales",
+      "/admin/local-data"
+    ],
+    "role": "مراجع plus screen:account",
+    "admin_permissions_granted": false,
+    "db_or_api_state_injection": false,
+    "real_ui_only": true,
+    "errors": [],
+    "passwords_in_evidence": false
+  },
+  "export_integrity": {
+    "success": true,
+    "products": 53,
+    "photos": 53,
+    "all_exported_cells_unchanged": true,
+    "all_image_hashes_unchanged": true,
+    "duplicate_skip_changed_prices_or_names": false,
+    "excel_formulas": 0,
+    "export_sha256": "f2095a1d16db86b905d2a5e709f446c17d34c989c1deeb901b1c096e35887745",
+    "database_opened_by_script": false
+  },
+  "backup": {
+    "backup_name": "V25-B42-Trial-Workspace.alabersqlite",
+    "bytes": 15196427,
+    "sha256": "e9f1604c3fd0f41399ebd83891c3bdbffc4bbde12323033fd949ee4d80259c4c",
+    "saved_download_received": true,
+    "reselected_saved_file_via_ui": true
+  },
+  "restore": {
+    "restore_performed": true,
+    "reset_performed": false,
+    "restored_products": 53,
+    "external_sync_quarantine_not_disabled": true
+  },
+  "external_or_historical_gates": [
+    "Physical Android acceptance: adb device list empty; APK build is not physical-device acceptance",
+    "Physical printers/thermal58-80 and mouse/touch zoom remain unverified",
+    "Second-company and new-company defaults acceptance: trial entitlement allows one company; not bypassed",
+    "Exact mid-write fault injection, exhaustive historical report/document adapters and production hosting/backend security remain individually tracked"
+  ],
+  "scope_limits": [
+    "R26 service area/route are descriptive local fields, not geographic optimization",
+    "No carrier cash payout; frozen b40 accruals preserved",
+    "No new financial transactions generated by scripts or replayed for b42",
+    "No changes to applied migrations or company/user business data"
+  ],
+  "prior_b41_failure_note": "Previous bad response bytes unavailable. Current fresh official downloads and CI preflight both match upstream hashes. Original hook and package remain unchanged; HTTP error bodies cannot enter the published cache."
+}

@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-10",
+  "baseline": "20fce5b",
+  "classification_before_implementation": true,
+  "requirements": [
+    {
+      "id": "assistant_identity",
+      "status": "غير موجود",
+      "evidence": "Existing entry uses smart_toy only; add persona-aware Material widgets, no generated media."
+    },
+    {
+      "id": "assistant_context",
+      "status": "موجود ويحتاج تحسيناً",
+      "evidence": "assistant_context.dart has screen categories but collapses admin workflow into orders/account."
+    },
+    {
+      "id": "assistant_greeting",
+      "status": "غير موجود",
+      "evidence": "Empty-state generic greeting; add live principal name without archiving an invented message."
+    },
+    {
+      "id": "order_workflow",
+      "status": "موجود ويعمل",
+      "evidence": "local_order_workflow.dart + order_desk_routing/collection; preserve transactions and validations."
+    },
+    {
+      "id": "collection_guidance",
+      "status": "موجود ويحتاج تحسيناً",
+      "evidence": "Add read-only state-specific guidance and route through PermissionPolicy."
+    },
+    {
+      "id": "customer_tracking",
+      "status": "موجود ويحتاج تحسيناً",
+      "evidence": "Existing tracking simple; OrderDetailScreen admin widgets need explicit customer-role exclusion."
+    },
+    {
+      "id": "returns_24_hours",
+      "status": "موجود ويحتاج تحسيناً",
+      "evidence": "cod_delay_hours=24 governs custody, not proven general returns expiry; do not change return engine."
+    },
+    {
+      "id": "password_change",
+      "status": "موجود ويحتاج تحسيناً",
+      "evidence": "ChangePasswordScreen and Argon2id already present; expose account link, no default password."
+    },
+    {
+      "id": "customer_reports",
+      "status": "موجود ويعمل",
+      "evidence": "Statements, collection and reports already exist; expose guarded links, not duplicate financial engine."
+    },
+    {
+      "id": "customer_membership",
+      "status": "غير موجود",
+      "evidence": "CustomerKind cash/credit exists; account identity proof and credit approval must not be bypassed."
+    },
+    {
+      "id": "assistant_chat_permissions",
+      "status": "غير موجود",
+      "evidence": "No dedicated screen:assistant/screen:chat permission codes in current registry."
+    },
+    {
+      "id": "production_modes",
+      "status": "غير قابل للتنفيذ حالياً",
+      "evidence": "Explicitly deferred by owner to R23; no R23 execution during this phase."
+    },
+    {
+      "id": "physical_acceptance",
+      "status": "غير قابل للتنفيذ حالياً",
+      "evidence": "No physical phones/printers or owner-controlled LAN/browser peers attached."
+    }
+  ]
+}

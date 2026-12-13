@@ -1,0 +1,51 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":23595,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1857}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":22,"line":null,"column":null,"url":null},"type":"group","time":1859}
+{"test":{"id":3,"name":"owner verification and separate consent transfer exact existing identity without local writes or grants","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":21,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":1860}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2277}
+{"test":{"id":4,"name":"password cannot transfer identity","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":61,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":2278}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2447}
+{"test":{"id":5,"name":"offline cannot transfer identity","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":61,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":2448}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2467}
+{"test":{"id":6,"name":"restore cannot transfer identity","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":61,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":2468}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2484}
+{"test":{"id":7,"name":"maintenance cannot transfer identity","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":61,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":2484}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2499}
+{"test":{"id":8,"name":"not-owner cannot transfer identity","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":61,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":2500}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2515}
+{"test":{"id":9,"name":"changed account invalidates unsent consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":99,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":2516}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2681}
+{"test":{"id":10,"name":"changed company invalidates unsent consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":99,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":2681}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2850}
+{"test":{"id":11,"name":"changed warehouse invalidates unsent consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":99,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":2851}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3009}
+{"test":{"id":12,"name":"changed settings invalidates unsent consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":99,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":3010}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3166}
+{"test":{"id":13,"name":"changed source invalidates unsent consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":99,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":3166}
+{"testID":13,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3326}
+{"test":{"id":14,"name":"changed credential invalidates unsent consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":99,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":3326}
+{"testID":14,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3488}
+{"test":{"id":15,"name":"malformed owner_user_id receipt cannot publish successful import","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":147,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":3488}
+{"testID":15,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3645}
+{"test":{"id":16,"name":"malformed workspace_id receipt cannot publish successful import","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":147,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":3646}
+{"testID":16,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3808}
+{"test":{"id":17,"name":"malformed request_hash receipt cannot publish successful import","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":147,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":3809}
+{"testID":17,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3967}
+{"test":{"id":18,"name":"malformed imported_users receipt cannot publish successful import","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":147,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":3968}
+{"testID":18,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4124}
+{"test":{"id":19,"name":"malformed authority_activated receipt cannot publish successful import","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":147,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":4125}
+{"testID":19,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4284}
+{"test":{"id":20,"name":"malformed grants_permissions receipt cannot publish successful import","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":147,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":4284}
+{"testID":20,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4448}
+{"test":{"id":21,"name":"malformed business_data_imported receipt cannot publish successful import","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":147,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":4448}
+{"testID":21,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4599}
+{"test":{"id":22,"name":"unknown committed result reuses identical manifest hash and operation after re-verifying owner","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":161,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":4599}
+{"testID":22,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4899}
+{"test":{"id":23,"name":"changed credential during a transfer rejects late success without pretending server rollback","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":4899}
+{"testID":23,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5056}
+{"test":{"id":24,"name":"failed re-review cancels prior opaque consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":191,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart"},"type":"testStart","time":5056}
+{"testID":24,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5350}
+{"success":true,"type":"done","time":5371}

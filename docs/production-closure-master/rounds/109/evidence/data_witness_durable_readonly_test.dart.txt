@@ -1,0 +1,33 @@
+00:00 +0: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/data_witness_durable_readonly_test.dart
+00:00 +0: 2 real Flutter persistent encrypted envelope interoperates with existing Node witness and survives reopen
+00:00 +1: 2 owner rejection performs no local or remote mutation
+00:00 +2: 2 sealed approval is one-use and changed review fails before staging
+00:01 +3: 2 complete local rollback is rejected by independently retained server head
+00:01 +4: 3 lost commit reply recovers from real durable pending by STATUS only after reopen
+00:01 +5: 3 uncommitted pending requires fresh decision; abandon never repeats old approval
+00:31 +6: 2 stored audit tamper is rejected without remote commit
+00:32 +7: 2 stored pending tamper is rejected without remote commit
+00:32 +8: 2 stored local tamper is rejected without remote commit
+00:32 +9: 2 stored scope tamper is rejected without remote commit
+00:32 +10: 2 stored epoch tamper is rejected without remote commit
+00:33 +11: 2 stored device tamper is rejected without remote commit
+00:33 +12: 2 rejects media in data-only payload before witness access
+00:33 +13: 2 rejects attachment in data-only payload before witness access
+00:33 +14: 2 rejects file in data-only payload before witness access
+00:33 +15: 2 rejects bytes in data-only payload before witness access
+00:33 +16: 2 invalid guard before first await forbids disk and network
+00:34 +17: 2 context change during request prevents durable staging
+00:34 +18: 6 forged server response rejected before encryption persistence
+00:34 +19: 2 local CAS conflict retains original envelope and audit
+00:34 +20: 5 client key slot device-signing substitution rejected against trusted enrollment pins
+00:34 +21: 5 client key slot client-data substitution rejected against trusted enrollment pins
+00:34 +22: 5 client key slot client-audit substitution rejected against trusted enrollment pins
+00:35 +23: 5 duplicate root material is rejected even if pins are changed
+00:35 +24: 4 native client storage rejects overlap with protected roots
+00:35 +25: 4 native client storage rejects root alias and symlink state
+00:35 +26: 3 native persistent lock refuses live owner and recovers after SIGKILL without deleting lock
+00:36 +27: 5 trusted foreign-root fingerprints prohibit client key reuse
+00:36 +28: 2 oversized JSON and unsafe numeric values rejected before any request
+00:36 +29: 2 audit append failure rolls back entire local envelope before remote commitment
+00:41 +30: All tests passed!
+EXIT=0

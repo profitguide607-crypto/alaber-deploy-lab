@@ -1,0 +1,37 @@
+{
+  "repo": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026.git",
+  "source_commit": "49b6e3ba86486fb5d386c0ae0455d45bf1198b76",
+  "baseline_commit": "7f5332e16205ee5edafe163e8125d0150d894f32",
+  "accepted": 15,
+  "total": 38,
+  "release_allowed": false,
+  "all_R18_completed": false,
+  "full_regression_passed": false,
+  "next": [
+    {
+      "id": "R18-regression-load-blocker",
+      "status": "open_two_timeouts_stop_retries",
+      "task": "تشخيص توقف تحميل اختبار حوار التصنيف من السجلين دون إعادة المحاولة العمياء أو تعطيل الاختبار أو بناء التطبيق أو تغيير بيانات/أقفال؛ لا قبول رجوع كامل حتى ينتهي تشغيل واحد موثق."
+    },
+    {
+      "id": "FR08.5C-reconciliation-UI",
+      "status": "read_only_component_progress_release_not_implemented",
+      "task": "قبول وصل العرض المقيد باللوحة والجلسة والشركة والقاعدة الفعلية لاحقًا؛ تصميم مصالحة مفوضة مستقلة بلا حذف pending أو تبديل مفتاح. لم ينفذ فتح الحظر."
+    },
+    {
+      "id": "FR08.5C-durable-runtime",
+      "status": "open_no_live_acceptance",
+      "task": "قبول دوام الحجز وإعادة فتح/انهيار/flush/rollback/lease والاستعادة من الواجهة الحقيقية بعد اكتمال الخطة؛ لا قاعدة موازية أو معاملات نصية."
+    },
+    {
+      "id": "FR08.5C-readback-runtime",
+      "status": "open_SQL_server_UI_version_compatibility",
+      "task": "قبول GET وربط الشركة/الوجهة/المراجع/مرجع الكشف/السند/القيد وتوافق المصدر وفقد الرد؛ بلا API مالي عبر الطرفية ولا اعتبار قاعدة الخادم دليل بنك."
+    },
+    {
+      "id": "FR08.5B-followups",
+      "status": "open",
+      "task": "تكافؤ النشر المحلي والاستيراد الجماعي والصور وفقد الرد وتصادمSKU/المخبأ؛ أبق النشر المبسط محجوبًا."
+    }
+  ]
+}

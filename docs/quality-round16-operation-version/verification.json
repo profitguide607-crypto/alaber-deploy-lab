@@ -1,0 +1,173 @@
+{
+  "phase": "R16-operation-version",
+  "date": "2026-11-02",
+  "baseline_commit": "4d7ec301e0de5f0eaaf8918deb8954ad7c2e5a8f",
+  "checks": [
+    {
+      "name": "dart-format",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "flutter-analyze",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "typescript",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "backup-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "company-commerce-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "address-outbox-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cart-user-guards-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "commerce-replay-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "recovery-feature-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cloud-delivery-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "aftercare-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "command-decisions-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "commercial-settings-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "local-sales-tax-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-tax-report-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "sync-delivery-safety-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "operation-version-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "clean-product-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "line-limits",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "diff-check",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "all-prior-server-migration-sources-preserved",
+      "category": "static",
+      "count": 67,
+      "passed": true
+    },
+    {
+      "name": "strict-snapshot-validation-columns-and-copy-path-byte-unchanged",
+      "category": "static",
+      "paths": [
+        "app/lib/core/database/local_database_snapshot.dart",
+        "app/lib/core/database/local_database_snapshot_validation.dart",
+        "app/lib/core/database/local_database_backup.dart",
+        "app/lib/core/database/snapshot_memory_file.dart"
+      ],
+      "passed": true
+    },
+    {
+      "name": "technical-version-and-sync-tests",
+      "category": "technical_regression",
+      "exit_code": 0,
+      "passed": true
+    }
+  ],
+  "static_gate_count": 22,
+  "source_contract_count": 503,
+  "nonfinancial_technical_tests_passed": 33,
+  "new_operation_version_test_cases": 16,
+  "all_executed_checks_passed": true,
+  "local_schema_version": 2,
+  "schema_migration_added": false,
+  "backup_schema_validation_relaxed": false,
+  "ephemeral_technical_sqlite_and_json_snapshots_tested": true,
+  "technical_snapshot_restore_quarantine_verified": true,
+  "test_fixture_correction": "First SQLite test used URI-disabled openInMemory; final uses URI-enabled :memory: matching production native factory. No runtime factory or snapshot validation bypass was made.",
+  "opened_technical_probe_databases": true,
+  "production_database_opened": false,
+  "business_transactions_executed": false,
+  "business_cycle_accepted": false,
+  "ui_backup_or_restore_accepted": false,
+  "user_business_backup_created": false,
+  "device_sync_accepted": false,
+  "application_release_build_performed": false,
+  "surge_deployment_performed": false,
+  "final_delivery_completed": false,
+  "production_ready": false,
+  "release_allowed": false
+}

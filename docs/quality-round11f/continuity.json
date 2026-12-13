@@ -1,0 +1,30 @@
+{
+  "phase": "R11-F",
+  "date": "2026-11-02",
+  "base_commit": "b711dfeefa864da1b4b4cc2fbed4f9e90ede5568",
+  "status": "source-only static-verified; NOT behaviorally accepted",
+  "next_steps": [
+    "Read R11-F diff, storage-contract-review.json and the updated inventory. No business/DB execution from tools.",
+    "Prioritize CompanyAdminRepository then commerce_addresses_orders.dart with the same generation/actor/permission fences; inventory is advisory, not complete proof.",
+    "Review provider authorization/CORS/host policy and uncertain-upload cleanup before enabling production storage. Do not claim the existing upload-session contract signs requests.",
+    "Review domain apply/idempotency and storage retries; preserve recorded operation IDs/request hashes and quarantine. Use existing R11-D reconciliation design, no self-approval.",
+    "Continue R10 failed-delivery/refund and secondary-login presentation, dedicated dynamic ledger/multicurrency, then inherited delivery/payments/catalog/notifications/print/WhatsApp tasks.",
+    "Only after overall plan and explicit approval: clean ready build, one synthetic UI experiment, verify saved SQLite+images and restore it for later experiments."
+  ],
+  "do_not": [
+    "No Android/Web build, Surge change, production migration, background transactions, tests opening DBs or shadow databases.",
+    "No API bearer/cookies/session refresh client on a storage URL; no raw Dio PUT in either admin or sync; no redirects or silent security-error fallback.",
+    "Do not serialize signed upload URLs/headers/request body in errors, cache or outbox; retain only validated public URL and storageKey as appropriate.",
+    "Do not interpret cancellation as storage rollback or full image validation from a magic prefix.",
+    "Keep restore_review_required and owner-only capabilities. Preserve all prior tasks without claiming full coverage."
+  ],
+  "catalogue_admin_guarded_in_source": true,
+  "both_upload_paths_guarded_in_source": true,
+  "storage_authorization_verified": false,
+  "reconnect_protocol_implemented": false,
+  "all_deferred_repositories_wrapped": false,
+  "behavioral_tests_executed": false,
+  "sqlite_data_backup_created": false,
+  "builds_executed": false,
+  "deployment_changed": false
+}

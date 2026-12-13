@@ -1,0 +1,53 @@
+{
+  "compiled_flutter_app_tested": true,
+  "virtual_authenticator": true,
+  "physical_hardware": false,
+  "real_backend": false,
+  "public_deployment": false,
+  "no_server_listener": true,
+  "business_transactions": false,
+  "checks": {
+    "sign_in_rendered": true,
+    "web_passkey_registration_through_compiled_ui": true,
+    "temporary_session_started": true,
+    "explicit_logout_then_passkey_relogin": true,
+    "remembered_contact_without_auto_signin": true,
+    "anonymous_admin_deeplink_rejected": true
+  },
+  "errors": [],
+  "blocked": [
+    {
+      "origin": "https://fonts.gstatic.com",
+      "path": "/s/roboto/v32/KFOmCnqEu92Fr1Me4GZLCzYlKw.woff2"
+    },
+    {
+      "origin": "https://fonts.gstatic.com",
+      "path": "/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+    },
+    {
+      "origin": "https://fonts.gstatic.com",
+      "path": "/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+    },
+    {
+      "origin": "https://fonts.gstatic.com",
+      "path": "/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+    },
+    {
+      "origin": "https://fonts.gstatic.com",
+      "path": "/s/roboto/v32/KFOmCnqEu92Fr1Me4GZLCzYlKw.woff2"
+    },
+    {
+      "origin": "https://fonts.gstatic.com",
+      "path": "/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+    },
+    {
+      "origin": "https://fonts.gstatic.com",
+      "path": "/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+    },
+    {
+      "origin": "https://fonts.gstatic.com",
+      "path": "/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+    }
+  ],
+  "missing": []
+}

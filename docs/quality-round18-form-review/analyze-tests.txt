@@ -1,0 +1,8 @@
+Analyzing app...                                                
+
+  error • The getter 'decoration' isn't defined for the type 'TextFormField'. Try importing the library that defines 'decoration', correcting the name to the name of an existing getter, or defining a getter or field named 'decoration' • test/features/account/r18_currency_editor_readonly_test.dart:81:11 • undefined_getter
+  error • The method 'selectTest' isn't defined for the type 'SelectedCompanyController'. Try correcting the name to the name of an existing method, or defining a method named 'selectTest' • test/features/account/r18_currency_editor_readonly_test.dart:119:54 • undefined_method
+warning • The method doesn't override an inherited method. Try updating this class to match the superclass, or removing the override annotation • test/features/shipping/r18_cloud_editor_readonly_test.dart:59:30 • override_on_non_overriding_member
+  error • The method 'selectTest' isn't defined for the type 'SelectedCompanyController'. Try correcting the name to the name of an existing method, or defining a method named 'selectTest' • test/features/shipping/r18_cloud_editor_readonly_test.dart:176:56 • undefined_method
+
+4 issues found. (ran in 2.5s)

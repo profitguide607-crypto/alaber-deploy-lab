@@ -1,0 +1,66 @@
+[
+  {
+    "id": "UI20-01",
+    "task": "بطاقة هوية الشركة: العنوان والعبارة والألوان والترحيب",
+    "status": "implemented_source_and_web_component_verified",
+    "runtime_admin_save_acceptance": false
+  },
+  {
+    "id": "UI20-02",
+    "task": "شاشة إدارة هوية المتجر والإعلانات، مع معاينة وإدارة بطاقات وصور خلفية الدخول",
+    "status": "implemented_existing_companies_manage_permission_guarded",
+    "local_save_source": "existing guarded entity store, revision compare and transactional readback; not executed against real DB here",
+    "cloud_save_source": "new guarded PUT/public GET and additive migration 069; not deployed or applied"
+  },
+  {
+    "id": "UI20-03",
+    "task": "بطاقات عمق منظور وظلال وحركة لمس/مؤشر وربط التصنيفات بالمتجر",
+    "status": "implemented_reduced_motion_and_RTL_component_verified",
+    "limits": "12 configured display cards; unbounded actual catalog categories unaffected; no invented products/images"
+  },
+  {
+    "id": "UI20-04",
+    "task": "التصنيفات: إضافة/أسماء وشجرة محلية وروابط إدارة المنتجات وبطاقات العرض",
+    "status": "existing_real_catalog_flows_reused_and_extended",
+    "cloud_category_renaming": "existing CompanyCategoriesScreen remains read-only for cloud cached rows; no unsafe global rename contract invented",
+    "product_names": "existing /admin/catalog product editor; no separate product store created"
+  },
+  {
+    "id": "UI20-05",
+    "task": "إخفاء المزامنة من الهيدر وإظهار إشعارها عند السحب فقط",
+    "status": "implemented_existing_runtime_guards_preserved",
+    "financial_API_executed": false
+  },
+  {
+    "id": "UI20-06",
+    "task": "المساعد في الأعلى والبحث 🔎 وخيارات ثانوية في قائمة مضغوطة",
+    "status": "implemented_existing_assistant_status_lifecycle_preserved",
+    "unconfigured_assistant": "Truthful unavailable notice; no fabricated AI responses"
+  },
+  {
+    "id": "UI20-07",
+    "task": "خلفيات الدخول بحسب الشركة دون صور افتراضية",
+    "status": "implemented_selected_company_scope_only",
+    "limits": "up to 4 configured images; HTTPS without credentials/query/fragment; validated local image up to 4MiB, combined settings 6MB; cloud links only"
+  },
+  {
+    "id": "UI20-08",
+    "task": "بناء الويب v24 وتحديث رابط الواجهة وفحص بدء/إعادة تحميل حاسوب وهاتف",
+    "status": "built_deployed_smoke_verified",
+    "production_release_allowed": false
+  },
+  {
+    "id": "R18-existing-gates",
+    "task": "دوام المخزون/المصالحة/قراءة الدفع/تكافؤ النشر وG3",
+    "status": "still_open_unchanged",
+    "accepted": 15,
+    "total": 38
+  },
+  {
+    "id": "Android",
+    "task": "بناء تطبيق Android",
+    "status": "not_requested_in_current_task_and_waiting_prior_user_approval",
+    "source_updated": true,
+    "APK_built": false
+  }
+]

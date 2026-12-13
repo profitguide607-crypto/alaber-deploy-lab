@@ -1,0 +1,20 @@
+- button "رجوع"
+- heading "إدارة الطلبات" [level=2]
+- button "البحث الشامل"
+- button "الإشعارات"
+- button "تحديث"
+- group:
+  - checkbox "الكل" [checked]
+- group:
+  - 'checkbox "المحصل: الكل"'
+  - 'checkbox "الموصل: الكل"'
+  - 'checkbox "حساب النقدية: الكل"'
+- text: لا توجد طلبات بعد. أنشئ طلباً من المتجر أو من المبيعات اليدوية ليظهر هنا.
+- group "مساعدك الذكي":
+  - button
+- tablist:
+  - tab "الرئيسية"
+  - tab "التصنيفات"
+  - tab "طلباتي"
+  - tab "السلة"
+  - tab "حسابي" [selected]

@@ -1,0 +1,60 @@
+{
+  "phase": "R11-D",
+  "date": "2026-11-02",
+  "base_commit": "7a4cd3149d66c8d13b89b0b4aad62d6865396073",
+  "static_checks_passed": true,
+  "checks": {
+    "dart-format-check": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "flutter-analyze": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "typescript-no-emit": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "clean-product-source": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "backup-source-contracts": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "line-limits": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "diff-check": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "backup-guard-syntax": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "production-guard-syntax": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "restore-script-syntax": {
+      "exit_code": 0,
+      "mode": "static_only"
+    }
+  },
+  "source_contract_count": 24,
+  "runtime_files_inspected": 473,
+  "line_length_warning_count": 16,
+  "route_files_changed": [],
+  "behavioral_tests_executed": false,
+  "ui_acceptance_executed": false,
+  "databases_opened_by_tools": false,
+  "business_transactions_executed": false,
+  "parallel_business_database_created": false,
+  "sqlite_data_backup_created": false,
+  "builds_executed": false,
+  "deployed": false
+}

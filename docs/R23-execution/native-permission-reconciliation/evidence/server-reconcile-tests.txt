@@ -1,0 +1,163 @@
+TAP version 13
+# (node:7203) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: read-only sealed preview followed by independent CAS restores only selected original binding on nonempty canonical target
+ok 1 - read-only sealed preview followed by independent CAS restores only selected original binding on nonempty canonical target
+  ---
+  duration_ms: 519.515215
+  type: 'test'
+  ...
+# Subtest: historical reconciliation replay never restores a later revocation; a NEW preview and separate consent may restore it
+ok 2 - historical reconciliation replay never restores a later revocation; a NEW preview and separate consent may restore it
+  ---
+  duration_ms: 359.776039
+  type: 'test'
+  ...
+# Subtest: reconciliation proof rejects without side effects
+ok 3 - reconciliation proof rejects without side effects
+  ---
+  duration_ms: 324.840155
+  type: 'test'
+  ...
+# Subtest: reconciliation count rejects without side effects
+ok 4 - reconciliation count rejects without side effects
+  ---
+  duration_ms: 286.623984
+  type: 'test'
+  ...
+# Subtest: reconciliation target-hash rejects without side effects
+ok 5 - reconciliation target-hash rejects without side effects
+  ---
+  duration_ms: 309.504249
+  type: 'test'
+  ...
+# Subtest: reconciliation scope rejects without side effects
+ok 6 - reconciliation scope rejects without side effects
+  ---
+  duration_ms: 295.571129
+  type: 'test'
+  ...
+# Subtest: reconciliation challenge rejects without side effects
+ok 7 - reconciliation challenge rejects without side effects
+  ---
+  duration_ms: 329.437584
+  type: 'test'
+  ...
+# Subtest: reconciliation source-hash rejects without side effects
+ok 8 - reconciliation source-hash rejects without side effects
+  ---
+  duration_ms: 321.358694
+  type: 'test'
+  ...
+# Subtest: reconciliation identity-change rejects without side effects
+ok 9 - reconciliation identity-change rejects without side effects
+  ---
+  duration_ms: 326.733256
+  type: 'test'
+  ...
+# Subtest: reconciliation duplicate-target rejects without side effects
+ok 10 - reconciliation duplicate-target rejects without side effects
+  ---
+  duration_ms: 273.543904
+  type: 'test'
+  ...
+# Subtest: reconciliation unconfirmed rejects without side effects
+ok 11 - reconciliation unconfirmed rejects without side effects
+  ---
+  duration_ms: 279.873522
+  type: 'test'
+  ...
+# Subtest: reconciliation empty-target rejects without side effects
+ok 12 - reconciliation empty-target rejects without side effects
+  ---
+  duration_ms: 281.880927
+  type: 'test'
+  ...
+# Subtest: reconciliation foreign-user rejects without side effects
+ok 13 - reconciliation foreign-user rejects without side effects
+  ---
+  duration_ms: 277.486601
+  type: 'test'
+  ...
+# Subtest: reconciliation inactive-source rejects without side effects
+ok 14 - reconciliation inactive-source rejects without side effects
+  ---
+  duration_ms: 321.900045
+  type: 'test'
+  ...
+# Subtest: reconciliation foreign-company rejects without side effects
+ok 15 - reconciliation foreign-company rejects without side effects
+  ---
+  duration_ms: 275.513609
+  type: 'test'
+  ...
+# Subtest: reconciliation credential-target rejects without side effects
+ok 16 - reconciliation credential-target rejects without side effects
+  ---
+  duration_ms: 270.508045
+  type: 'test'
+  ...
+# Subtest: reconciliation foreign-role rejects without side effects
+ok 17 - reconciliation foreign-role rejects without side effects
+  ---
+  duration_ms: 265.419393
+  type: 'test'
+  ...
+# Subtest: reconciliation changed-role-permissions rejects without side effects
+ok 18 - reconciliation changed-role-permissions rejects without side effects
+  ---
+  duration_ms: 264.026018
+  type: 'test'
+  ...
+# Subtest: reconciliation suspended-owner rejects without side effects
+ok 19 - reconciliation suspended-owner rejects without side effects
+  ---
+  duration_ms: 276.996608
+  type: 'test'
+  ...
+# Subtest: reconciliation company-inactive rejects without side effects
+ok 20 - reconciliation company-inactive rejects without side effects
+  ---
+  duration_ms: 287.114128
+  type: 'test'
+  ...
+# Subtest: reconciliation lost-membership rejects without side effects
+ok 21 - reconciliation lost-membership rejects without side effects
+  ---
+  duration_ms: 273.959517
+  type: 'test'
+  ...
+# Subtest: reconciliation aba-target rejects without side effects
+ok 22 - reconciliation aba-target rejects without side effects
+  ---
+  duration_ms: 301.002508
+  type: 'test'
+  ...
+# Subtest: missing membership can be restored deliberately with its original private binding, never from stale preview
+ok 23 - missing membership can be restored deliberately with its original private binding, never from stale preview
+  ---
+  duration_ms: 263.052735
+  type: 'test'
+  ...
+# Subtest: audit failure rolls back bindings, membership and reconciliation receipt; stale proof cannot be retried as silent repair
+ok 24 - audit failure rolls back bindings, membership and reconciliation receipt; stale proof cannot be retried as silent repair
+  ---
+  duration_ms: 296.963429
+  type: 'test'
+  ...
+# (node:7203) ExperimentalWarning: The MockTimers API is an experimental feature and might change at any time
+# Subtest: expired authentic preview cannot authorize a commit
+ok 25 - expired authentic preview cannot authorize a commit
+  ---
+  duration_ms: 285.625549
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8198.057272

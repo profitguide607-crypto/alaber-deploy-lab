@@ -1,0 +1,23 @@
+- alertdialog:
+  - text: إضافة بنك
+  - group:
+    - textbox "اسم البنك"
+    - button "بحث اسم البنك"
+    - textbox "الرمز"
+    - button "بحث الرمز"
+    - textbox "اسم الحساب"
+    - button "بحث اسم الحساب"
+    - textbox "الاسم بالإنجليزية"
+    - button "بحث الاسم بالإنجليزية"
+    - textbox "آخر أربعة أرقام"
+    - button "ربط حساب دليل الحسابات 1110 · بنك رقم 1"
+    - text: عملات الحساب
+    - checkbox "EUR"
+    - checkbox "USD"
+    - checkbox "YER" [checked]
+    - textbox "رابط فتح التطبيق"
+    - textbox "رابط متجر التطبيقات"
+    - textbox "الأيقونة"
+    - button "اختيار الأيقونة"
+  - button "إلغاء"
+  - button "حفظ"

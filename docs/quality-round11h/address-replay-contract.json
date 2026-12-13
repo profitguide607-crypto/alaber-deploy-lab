@@ -1,0 +1,24 @@
+{
+  "phase": "R11-H",
+  "mode": "source_contract_review_not_behavioral_acceptance",
+  "protocol": "address-outbox-v1",
+  "single_sender": "SyncEngine -> DioSyncTransport address branch -> AddressSyncTransport -> existing /addresses REST endpoints",
+  "write_source": "commerce_address_commands.dart local putAndQueueAtomic only; local-only addresses use local put without remote command",
+  "identity": "logical address ID and raw operation key each include 160 bits of secure entropy; operation key and request hash frozen in the outbox. Scoped cache entity IDs remain local and are not sent as raw DTO IDs.",
+  "fingerprint": "SHA-256 of ordered JSON [protocol,actor,action,id,expectedRevision, five ordered fields or null]. Server normalizes and validates fields then recomputes. This is request equality, not authentication or a provider signature.",
+  "revision": "SHA-256 current content including id,owner,recipient,phone,country,city,address. This is content CAS, not a monotonic version; ABA-equivalent content can have the same revision. No distributed exactly-once claim.",
+  "server_atomicity": "Existing idempotency_records scope address-v1:<authenticated-user>. BEGIN IMMEDIATE covers stored result lookup, owner-scoped mutation and durable result insertion; no await, no separate database or migration.",
+  "replay": "Same key+fingerprint returns stored response without reapplying mutation. Changed fingerprint conflicts. New create may not overwrite/revive an allocated logical ID. Update/delete require reviewed current revision.",
+  "legacy": "Old outbox envelope absent -> local conflict/review before HTTP. Original IDs/hashes/payloads retained. Generic sync address applier refuses writes. Existing duplicate addresses are not guessed, merged or removed.",
+  "ack": "Verify logical id and authenticated owner, deletion or revision; atomically acknowledge and project into original scoped local entity. Compare local version before applying an old address acknowledgement.",
+  "quarantine": "restore_review_required remains in force. Pending/sending/failed/conflict/dead_letter addresses are protected from refresh and blocked for dependent checkout. No automatic reconciliation approval.",
+  "boundaries": [
+    "The updated server intentionally rejects older address writes without the protocol metadata. This is a coordinated upgrade requirement, not transparent backwards compatibility.",
+    "New address REST writes are not appended to the generic sync address event feed. Other-device address freshness uses the existing authenticated GET /addresses refresh path; full push propagation is not claimed.",
+    "Local sender claims protect a pending address row on this database. Recovery of interrupted sends and provider lifecycle on browser/native devices still requires UI acceptance. A context change can retain an uncertain sending lease until approved recovery or normal reopen after expiry.",
+    "Only one unsettled operation is allowed for an existing logical address. User cannot edit/delete a still-unconfirmed create, or checkout with it, instead of queuing dependent writes with unreviewed server state.",
+    "Historical ambiguous state can only be reconciled with reviewed evidence. A conflict is not an automatic choice of local or remote data. The owner-only read-only restore report is unchanged.",
+    "No runtime claim for SQL execution, CORS headers/preflight, TLS behavior, UTF-8 canonicalization, browser/native storage locks, failure injection or durable backup has been established.",
+    "Remaining cart writes/checkout and other repository paths are not fully wrapped by this source round."
+  ]
+}

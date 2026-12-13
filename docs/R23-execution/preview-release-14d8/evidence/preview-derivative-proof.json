@@ -1,0 +1,21 @@
+{
+  "base_source": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+  "preview_source": "dddf1b46d70cc24df5670fa5aa24fe748aeb2c14",
+  "main_runtime_still_original_source": true,
+  "changed_runtime_files": [
+    "app/lib/app/app.dart",
+    "app/lib/app/app_root.dart",
+    "app/lib/app/preview_notice.dart"
+  ],
+  "runtime_change_type": "UI-only compile-time disclosure; no providers/routes/storage/business or native permissions changed. app.dart comments condensed to preserve <500 line policy. PREVIEW absent yields original null builder.",
+  "preview_app_runtime_aggregate_sha256": "ebed0f6a0f2e555e3391f425a627fbbd0e2b7b46fae78c47aff325823ba9faa2",
+  "preview_runtime_file_sha256": {
+    "app/lib/app/app.dart": "815b9d042c8082baf552e2af09f556403b27480de920320167377048cf8bae57",
+    "app/lib/app/app_root.dart": "79f50d3106f26910cd95aa17bdccc4f1d7248f4983c7783a4c19a6c73248d7fc",
+    "app/lib/app/preview_notice.dart": "1e945b541c4919dc6238339fe10facd5884862982182e097c4c8e7e9c08b1e23"
+  },
+  "migration_files_byte_identical": 83,
+  "pubspec_unchanged": true,
+  "android_gradle_native_config_unchanged": true,
+  "source_branch_clean": true
+}

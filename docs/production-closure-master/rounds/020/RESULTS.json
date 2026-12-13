@@ -1,0 +1,50 @@
+{
+  "round": 20,
+  "baseline": "8ac5ba13426be0eb2e981bf02ca21060b2560913",
+  "source_fixes": [
+    "revalidate scope after upload ticket",
+    "revalidate scope after upload commit"
+  ],
+  "baseline_media_tests": {
+    "passed": 7,
+    "failed": 2,
+    "exit": 1
+  },
+  "directed_tests": 52,
+  "full_suite": {
+    "file_count": 134,
+    "completed_files": 134,
+    "counts": {
+      "success": 1590,
+      "failure": 0,
+      "error": 0,
+      "skipped": 10
+    },
+    "exit": 0,
+    "chrome_files": 1
+  },
+  "server_tests": 32,
+  "browser_checks": 6,
+  "browser_scope": "archive regression on newly compiled source, not compiled media transfer",
+  "web_build_exit": 0,
+  "main_js_sha256": "0691ef3ebb91ec30cf6346024aec6382df462f3142d672e55d8881f6dcb823ac",
+  "analyze_exit": 0,
+  "tasks_closed_this_round": 0,
+  "total": 61,
+  "software_complete": 12,
+  "remaining_software": 49,
+  "production_accepted": 1,
+  "remaining_production": 60,
+  "active_revocation_browser_verified": false,
+  "live_notification_verified": false,
+  "compiled_media_verified": false,
+  "production_ready": false,
+  "android_built": false,
+  "published": false,
+  "pushed": false,
+  "workflow_triggered": false,
+  "migration_083": "out of operation",
+  "audit_exit": 0,
+  "preview_blockers": 46,
+  "preview_exit": 1
+}

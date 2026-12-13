@@ -1,0 +1,12 @@
+Analyzing app...                                                
+
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/core/session/device_identity_auto_recovery.dart:17:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/core/session/device_identity_auto_recovery.dart:63:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/core/session/device_identity_auto_recovery.dart:89:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/core/session/device_identity_recovery.dart:16:7 • curly_braces_in_flow_control_structures
+  error • Static members from the extended type or one of its superclasses must be qualified by the name of the defining type. Try adding 'class DeviceIdentityService.' before the name • lib/core/session/device_identity_recovery.dart:21:7 • unqualified_reference_to_static_member_of_extended_type
+  error • Static members from the extended type or one of its superclasses must be qualified by the name of the defining type. Try adding 'class DeviceIdentityService.' before the name • lib/core/session/device_identity_recovery.dart:43:26 • unqualified_reference_to_static_member_of_extended_type
+  error • Local variable 'record' can't be referenced before it is declared. Try moving the declaration to before the first use, or renaming the local variable so that it doesn't hide a name from an enclosing scope • test/core/stored_device_recovery_readonly_test.dart:55:14 • referenced_before_declaration
+  error • Undefined name 'selectedCompanyProvider'. Try correcting the name to one that is defined, or defining the name • test/core/stored_device_recovery_readonly_test.dart:154:17 • undefined_identifier
+
+8 issues found. (ran in 10.6s)

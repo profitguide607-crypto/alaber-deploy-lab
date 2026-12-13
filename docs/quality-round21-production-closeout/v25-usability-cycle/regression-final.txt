@@ -1,0 +1,53 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v25_usability_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v25_usability_readonly_test.dart: cart notice replaces instead of queuing and expires quickly
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v25_usability_readonly_test.dart: cart notice cannot follow its page into another route
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v25_usability_readonly_test.dart: new account exposes multiple currencies without creating a ledger per code
+00:01 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v25_usability_readonly_test.dart: browser viewport and startup retain accessible native controls
+00:01 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v25_usability_readonly_test.dart: desktop light colors and mobile navigation are independently scoped
+00:01 +5: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/responsive_shell_test.dart
+00:02 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/responsive_shell_test.dart: responsive navigation renders without overflow at 360dp
+00:03 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/responsive_shell_test.dart: responsive navigation renders without overflow at 600dp
+00:03 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/responsive_shell_test.dart: responsive navigation renders without overflow at 1024dp
+00:03 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/responsive_shell_test.dart: responsive navigation renders without overflow at 1440dp
+00:03 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/responsive_shell_test.dart: locale determines direction and translated navigation labels
+00:03 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/responsive_shell_test.dart: grid breakpoints adapt from one to four columns
+00:03 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/responsive_shell_test.dart: hidden screens are absent and visible destinations keep their canonical index
+00:03 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/responsive_shell_test.dart: eligible destinations include Home, Cart, and Account
+00:03 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/responsive_shell_test.dart: offline runtime is retained without the retired global status row
+00:03 +14: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart
+00:06 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: existing values start clean and unchanged save is disabled
+00:07 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: editing one rate marks only that save red; reverting is clean
+00:07 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: switching company cannot retain a previous exchange rate
+00:07 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: invalid input cannot reach repository or report green success
+00:08 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: unsaved rate blocks functional-currency save before any repository call
+00:08 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: rate controls fit a narrow screen without overflow
+00:08 +20: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart
+00:09 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: (setUpAll)
+00:09 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: every PDF output button is present once and actually hit-tests its handler
+00:10 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: footer actions lie below preview on a narrow phone without overflow
+00:10 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: busy state rejects repeated taps and disables every output
+00:11 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: cancelled save cannot show a success message
+00:11 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: unknown OS handoff is not promoted to completed output
+00:11 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: platform failure releases controls for a deliberate retry
+00:11 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: session change blocks output before crossing the OS boundary
+00:11 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: unsupported actions are absent rather than clickable dead controls
+00:11 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: mobile export uses supported handoff while bottom labels remain concise
+00:11 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: Linux hides unsupported file share while save remains usable
+00:11 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: save and file-share support is explicit across every platform
+00:11 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: reports dispatch A4 without changing compact document defaults
+00:11 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: physical top-right export and top-left print survive RTL and LTR
+00:11 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: image save and PDF export call different outputs exactly once
+00:11 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: mobile PDF export uses share adapter rather than unsupported save dialog
+00:12 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: compact actions fit a small phone and desktop with large text
+00:12 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: output uses the frozen preview bytes, not a mutated caller buffer
+00:12 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: (tearDownAll)
+00:12 +37: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart
+00:13 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: header dimensions without encoded descriptor getters image/png
+00:13 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: real platform frame decode image/png
+00:13 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: header dimensions without encoded descriptor getters image/jpeg
+00:13 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: real platform frame decode image/jpeg
+00:13 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: malformed payload is rejected rather than trusted by signature
+00:13 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: encoded byte bound remains four MiB
+00:13 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: oversized header rejected before frame allocation
+00:13 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: animation is rejected before UI frame allocation
+00:13 +45: All tests passed!

@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-17",
+  "source_commit": "d22231b23ebb512b02b73c4a84d9e4f5baabe86e",
+  "source_remote_verified": true,
+  "parent_checkpoint": "0a422bdc6f826b369495cb66f67578a55a5d3da4",
+  "status": "COMPILED_PRIVATE_WEB_LOCAL_AUTH_ACCEPTED_VIRTUAL_AUTHENTICATOR_SERVER_HARDWARE_OPEN",
+  "flutter_tests_passed": 139,
+  "test_files": 18,
+  "flutter_analyze_clean": true,
+  "browser_compiled_ui": {
+    "compiled_flutter_app_tested": true,
+    "virtual_authenticator": true,
+    "physical_hardware": false,
+    "real_backend": false,
+    "public_deployment": false,
+    "no_server_listener": true,
+    "business_transactions": false,
+    "checks": {
+      "sign_in_rendered": true,
+      "web_passkey_registration_through_compiled_ui": true,
+      "temporary_session_started": true,
+      "explicit_logout_then_passkey_relogin": true,
+      "remembered_contact_without_auto_signin": true,
+      "anonymous_admin_deeplink_rejected": true
+    },
+    "errors": [],
+    "blocked": [
+      {
+        "origin": "https://fonts.gstatic.com",
+        "path": "/s/roboto/v32/KFOmCnqEu92Fr1Me4GZLCzYlKw.woff2"
+      },
+      {
+        "origin": "https://fonts.gstatic.com",
+        "path": "/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+      },
+      {
+        "origin": "https://fonts.gstatic.com",
+        "path": "/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+      },
+      {
+        "origin": "https://fonts.gstatic.com",
+        "path": "/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+      },
+      {
+        "origin": "https://fonts.gstatic.com",
+        "path": "/s/roboto/v32/KFOmCnqEu92Fr1Me4GZLCzYlKw.woff2"
+      },
+      {
+        "origin": "https://fonts.gstatic.com",
+        "path": "/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+      },
+      {
+        "origin": "https://fonts.gstatic.com",
+        "path": "/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+      },
+      {
+        "origin": "https://fonts.gstatic.com",
+        "path": "/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+      }
+    ],
+    "missing": []
+  },
+  "web_bundle": {
+    "source_commit": "d22231b23ebb512b02b73c4a84d9e4f5baabe86e",
+    "zip_sha256": "4533963901c32e519020c166e34ba301119ded164f9c8a20b6c794ff13700140",
+    "bytes": 18696259,
+    "asset_id": 760521017,
+    "release_id": 449158005,
+    "release_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/untagged-58e70c29a1f64eca94a1",
+    "release_draft": true,
+    "release_prerelease": true,
+    "download_restore_verified": true,
+    "public_deployment": false,
+    "production_ready": false
+  },
+  "run_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/44168882473",
+  "temporary_approval_restored": true,
+  "android_build_dispatched": false,
+  "public_deployment": false,
+  "production_ready": false,
+  "full_login_gap_closed": false,
+  "native_kotlin_compilation_accepted": false,
+  "local_web_passkey_flow_accepted": true,
+  "web_verifier_scope": "ES256 assertion validation only; no hardware attestation or centralized account registry",
+  "source_runtime_aggregate_sha256": "5557642e4a88990e465ca93bee34180d461907549c88d2ae607a5f44fc7b8c31",
+  "remaining": [
+    "عقد خادمي لتسجيل المفتاح العام والتحديات وإلغاء الأجهزة واسترداد الحساب عبر جهاز آخر غير منفذ. واجهة الخادم القائمة للمصادقة تقبل كلمة المرور فقط؛ لا يوجد سجل مفاتيح عام مركزي موصول. يلزم تفويض صريح لتوسعة المصادقة بالخادم القائم وتخزين إضافي مع خطة ترحيل مستقلة لاحقة؛ لا استخدام 083 أو تعديل 031/032/070–074.",
+    "يلزم نطاق HTTPS وRP/origin معتمدان ووصول لبيئة الخادم القائمة لقبول المصادقة الحية. مسار التسجيل الشبكي بالواجهة موصول بـ /auth/register و/auth/me القائمين، لكنه اختبر بنقل محاكى لا بخادم إنتاجي.",
+    "قبول AndroidKeyStore والبصمة/PIN على جهاز حقيقي، بما فيه مفاتيح b63 القديمة والجديدة، لم ينفذ. تعديلات Kotlin لم تبن في هذه الجولة؛ لم يبدأ أي بناء Android.",
+    "عزل أشخاص يتشاركون قفل النظام ليس مضمونا بمجرد جلسة مؤقتة؛ يلزم جهاز شخصي/مستخدم نظام منفصل أو إثبات مستقل للحساب. لا يثبت رقم الهاتف وحده ملكية الشريحة أو استحقاق الأدوار.",
+    "دورة شراء مالية وقبول عزل الدردشة والمساعد عبر الحسابات لم ينفذا؛ لا معاملات أعمال مولدة. هذه الجولة خاصة بالمصادقة وصلاحيات الدخول.",
+    "الرندر حاول جلب خطوط Roboto/emoji من fonts.gstatic.com؛ حجبت الطلبات واستمر التسجيل والدخول، لا أخطاء JavaScript. لا ندعي صفرا من محاولات الشبكة أو تغطية كل الرموز دون إنترنت."
+  ],
+  "original_source_unchanged": true,
+  "migration_files_identical": 83,
+  "migrations_executed": 0
+}

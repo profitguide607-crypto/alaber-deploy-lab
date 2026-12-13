@@ -1,0 +1,50 @@
+{
+  "baseline_commit": "3d3510a851be8813367a53eef93895251013f9b4",
+  "source_commit": "e50757bde8f578ce90a4bcbc0773cd94ae66faa9",
+  "accepted_gates": 15,
+  "total_gates": 38,
+  "gate_acceptance_percent": 39.5,
+  "new_gates_accepted": 0,
+  "developer_work_fully_complete": false,
+  "production_ready": false,
+  "release_allowed": false,
+  "g5_2_evidence_unchanged": true,
+  "g5_2_evidence_sha256": "4c802a6eaf1c6b54d93fe4375d1ffeecd5223b78fd886dcddb8142552b6058cf",
+  "new_business_documents_created": 0,
+  "test_company_configuration_only": true,
+  "original_browser_indexeddb_bytes_unchanged": true,
+  "original_server_125_table_data_unchanged": true,
+  "original_server_still_version066": true,
+  "migration_upgrade_on_copies": [
+    "067",
+    "068"
+  ],
+  "live_migration_applied": false,
+  "migration_idempotence_integrity_fk_and_prebackup_restore_verified": true,
+  "migration068_down_migration_not_tested": true,
+  "dart_affected_tests_passed": 8,
+  "tests_are_not_full_sales_acceptance": true,
+  "o0_test_builds": 2,
+  "production_builds": 0,
+  "cloud_storage_or_sync_accepted": false,
+  "signatures_created": false,
+  "desktop_icon_asset_count_total": 34,
+  "desktop_native_platforms_scaffolded_or_run": false,
+  "remaining_internal": [
+    "G1 actual close/open/rollforward/reversal contracts and acceptance",
+    "G2 renewed historical-case search and correction acceptance",
+    "customer sender account/proof attachment/QR field contracts",
+    "cloud object verification/finalization and safe orphan cleanup",
+    "remaining file pickers and desktop platform scaffolding",
+    "live customer ledger/aging/sales/server balance acceptance",
+    "full sales cycle including collection/returns/refunds",
+    "server sync conflicts/retries/session integration and production gates"
+  ],
+  "instrumentation_issues_preserved": [
+    "Flutter semantic menuitems vs options",
+    "numeric input needed real focus/key events; rejected forms caused no saved configuration",
+    "SelectableText visual values were initially absent from accessibility; fixed source and verified full app",
+    "tooltip duplication required nonexact name target",
+    "intended fee25 initially stored5 due UI key timing; corrected once after asserting field25; both diagnostics preserved"
+  ]
+}

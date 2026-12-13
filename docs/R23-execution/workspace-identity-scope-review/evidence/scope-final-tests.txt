@@ -1,0 +1,36 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: both existing owners and separate confirmation save only an explicit device-local mapping
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: password cannot contact a server or save correspondence
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: not-owner cannot contact a server or save correspondence
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: guest cannot contact a server or save correspondence
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: offline cannot contact a server or save correspondence
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: restore cannot contact a server or save correspondence
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: maintenance cannot contact a server or save correspondence
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: invalid owner contract never publishes a review or correspondence
+00:01 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: invalid company contract never publishes a review or correspondence
+00:01 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: invalid warehouse contract never publishes a review or correspondence
+00:01 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: invalid authority contract never publishes a review or correspondence
+00:01 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: invalid challenge contract never publishes a review or correspondence
+00:01 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: invalid grant contract never publishes a review or correspondence
+00:01 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: invalid import contract never publishes a review or correspondence
+00:02 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: invalid activate contract never publishes a review or correspondence
+00:02 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: invalid phone contract never publishes a review or correspondence
+00:02 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: invalid expiry contract never publishes a review or correspondence
+00:02 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: changed account during delayed read cannot publish or persist consent
+00:02 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: changed authority during delayed read cannot publish or persist consent
+00:02 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: changed company during delayed read cannot publish or persist consent
+00:03 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: changed warehouse during delayed read cannot publish or persist consent
+00:03 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: changed owner during delayed read cannot publish or persist consent
+00:03 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: changed maintenance during delayed read cannot publish or persist consent
+00:03 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: confirmation rereads permissions/revision before writing and does not overwrite an older mapping
+00:03 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: changed secure credential after review cannot authorize the second request
+00:04 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: credential revoked during confirmation network wait cannot save an earlier local approval
+00:04 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/workspace_scope_review_readonly_test.dart: failed re-review invalidates old unsaved consent
+00:04 +27: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/workspace_scope_review_panel_readonly_test.dart
+00:05 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/workspace_scope_review_panel_readonly_test.dart: actual taps require separate consent and save no account, cart or authority activation
+00:07 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/workspace_scope_review_panel_readonly_test.dart: cancel after password and server verification preserves everything
+00:08 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/workspace_scope_review_panel_readonly_test.dart: scope switch hides old dialog details, clears draft secrets and disables old confirmation
+00:08 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/workspace_scope_review_panel_readonly_test.dart: same local owner still has no permission to activate an offline connection
+00:08 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/workspace_scope_review_panel_readonly_test.dart: 390px ar panel fits without overflow or internal error text
+00:09 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/workspace_scope_review_panel_readonly_test.dart: 390px en panel fits without overflow or internal error text
+00:09 +33: All tests passed!

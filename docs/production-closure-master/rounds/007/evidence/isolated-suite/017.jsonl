@@ -1,0 +1,25 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":21719,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":7}
+{"count":1,"time":19,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2270}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":9,"line":null,"column":null,"url":null},"type":"group","time":2273}
+{"test":{"id":3,"name":"failed re-review storage invalidates earlier unsaved consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":38,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart"},"type":"testStart","time":2273}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2533}
+{"test":{"id":4,"name":"failed re-review offline invalidates earlier unsaved consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":38,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart"},"type":"testStart","time":2533}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2594}
+{"test":{"id":5,"name":"failed re-review revoked invalidates earlier unsaved consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":38,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart"},"type":"testStart","time":2596}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2660}
+{"test":{"id":6,"name":"failed re-review profile invalidates earlier unsaved consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":38,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart"},"type":"testStart","time":2661}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2714}
+{"test":{"id":7,"name":"failed re-review response invalidates earlier unsaved consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":38,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart"},"type":"testStart","time":2714}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2767}
+{"test":{"id":8,"name":"failed re-review network invalidates earlier unsaved consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":38,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart"},"type":"testStart","time":2768}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2817}
+{"test":{"id":9,"name":"a rejected concurrent preview cannot let the earlier response republish consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":91,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart"},"type":"testStart","time":2817}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2854}
+{"test":{"id":10,"name":"superseding preview during secure read cannot queue stale consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":114,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart"},"type":"testStart","time":2855}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2881}
+{"test":{"id":11,"name":"failed re-review never deletes an already frozen operation or prevents its exact replay","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":130,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart"},"type":"testStart","time":2882}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2934}
+{"success":true,"type":"done","time":2952}

@@ -1,0 +1,28 @@
+{
+  "round": 85,
+  "step": 4,
+  "method": "POST",
+  "path": "/v1/companies/company-1/invoices/r85e-invoice-b/returns",
+  "actor": "company employee (role-admin JWT)",
+  "status": 201,
+  "body": {
+    "id": "e6012aa1-e5d4-49da-b360-2e4a0c8c4710",
+    "returnNumber": "SR-COMPANY1-202611-000001",
+    "amountMinor": 500,
+    "costMinor": 0,
+    "customerCreditMinor": 500,
+    "journalEntryId": "d8e8630b-9872-4fa2-a894-e4487c5de78d",
+    "status": "posted"
+  },
+  "audit_log": [
+    {
+      "id": "43ed0284-d3fd-4b97-8166-4accec39c8a7",
+      "actor_user_id": "fd435c00-c14f-4eba-b5ab-47b4922c1853",
+      "action": "sales.return_posted",
+      "entity_type": "sales_return",
+      "entity_id": "e6012aa1-e5d4-49da-b360-2e4a0c8c4710",
+      "metadata_json": "{\"invoiceId\":\"r85e-invoice-b\",\"returnNumber\":\"SR-COMPANY1-202611-000001\",\"amountMinor\":500,\"costMinor\":0,\"customerCreditMinor\":500}",
+      "created_at": "2026-11-24T23:02:46.747Z"
+    }
+  ]
+}

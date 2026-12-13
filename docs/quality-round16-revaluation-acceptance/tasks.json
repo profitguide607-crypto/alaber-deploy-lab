@@ -1,0 +1,54 @@
+{
+  "baseline_commit": "ce2691042bd65972e6a9db258428d23a82989ac6",
+  "inherits": "../quality-round16-preview-acceptance/tasks.json",
+  "prior_task_logs_preserved": true,
+  "tasks": [
+    {
+      "id": "R16-S07-RV01",
+      "task": "عكس سند سابق بإضافة قيد جديد دون تعديل الأصل",
+      "status": "DONE_UI_AND_REPORTS"
+    },
+    {
+      "id": "R16-S07-RV02",
+      "task": "إعادة تقييم 10 USD من 100 إلى 120 YER",
+      "status": "DONE_UI_AND_REPORTS"
+    },
+    {
+      "id": "R16-S07-RV03",
+      "task": "صرف 5 USD بقيمة دفترية 60 وإعادة تصنيف 10",
+      "status": "DONE_UI_AND_REPORTS"
+    },
+    {
+      "id": "R16-S07-RV04",
+      "task": "تصريف آخر 5 USD مقابل 60 وإعادة تصنيف الباقي 10",
+      "status": "DONE_UI_AND_REPORTS"
+    },
+    {
+      "id": "R16-S07-RV05",
+      "task": "مطابقة 9 قيود و22 سطرًا مع الميزان والنتيجة والمركز",
+      "status": "DONE_NUMERIC_RECONCILIATION"
+    },
+    {
+      "id": "R16-S07-RV06",
+      "task": "تحويل عملتين أجنبيتين وربط النقد بالسداد/الشراء",
+      "status": "OPEN_SOFTWARE_AND_UI_ACCEPTANCE"
+    },
+    {
+      "id": "R16-S07-RV07",
+      "task": "مردود المورد بعد السداد وإعادة التقييم",
+      "status": "OPEN_SOFTWARE_AND_UI_ACCEPTANCE"
+    },
+    {
+      "id": "R16-S07-RV08",
+      "task": "ترحيل غير المحقق عبر السنوات والأقفال",
+      "status": "OPEN_SOFTWARE_AND_UI_ACCEPTANCE"
+    },
+    {
+      "id": "R16-S07-RV09",
+      "task": "S08 ثم S09 والتسليم",
+      "status": "BLOCKED"
+    }
+  ],
+  "S06_closed": false,
+  "S07_closed": false
+}

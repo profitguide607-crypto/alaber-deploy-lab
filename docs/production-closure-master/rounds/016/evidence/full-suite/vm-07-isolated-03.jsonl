@@ -1,0 +1,15 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":3567,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_printer_boundary_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_printer_boundary_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":6,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":7607}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":null,"column":null,"url":null},"type":"group","time":7610}
+{"test":{"id":3,"name":"print dispatch opens system selection without pinning a printer or paper","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":48,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_printer_boundary_test.dart"},"type":"testStart","time":7611}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7633}
+{"test":{"id":4,"name":"printer paper choice never changes the frozen document bytes","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":63,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_printer_boundary_test.dart"},"type":"testStart","time":7634}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7642}
+{"test":{"id":5,"name":"purchase print adapter is read-only and scoped, with no offline fake PDF","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":83,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_printer_boundary_test.dart"},"type":"testStart","time":7643}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7655}
+{"test":{"id":6,"name":"purchase detail reuses the existing preview only for server-backed documents","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":114,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_printer_boundary_test.dart"},"type":"testStart","time":7655}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7663}
+{"success":true,"type":"done","time":7692}

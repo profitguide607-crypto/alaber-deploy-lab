@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "91df5f891734b37134ef75c30294290e9b85b275",
+  "implementation_commit": "846f2ae832dc55ab3495c350f81fd2a9108b5fed",
+  "remote_push_verified": true,
+  "changed_source_files": [
+    "app/lib/core/database/local_entity_registry.dart",
+    "app/lib/core/sync/dio_sync_transport.dart",
+    "app/lib/core/sync/guest_link_protocol.dart",
+    "app/lib/core/sync/guest_link_sync_transport.dart",
+    "app/lib/core/sync/sync_providers.dart",
+    "app/lib/features/cart/guest_authority_bridge.dart",
+    "app/lib/features/cart/guest_authority_link_commands.dart",
+    "app/lib/features/orders/guest_authority_card.dart",
+    "app/test/core/guest_authority_live_http_readonly_test.dart",
+    "app/test/core/guest_authority_test_support.dart",
+    "app/test/core/guest_link_queue_readonly_test.dart",
+    "app/test/features/auth/guest_authority_card_readonly_test.dart",
+    "server/test/fixtures/guest-authority-transport-host.mjs"
+  ],
+  "P1": "PARTIAL_CANONICAL_SERVER_GUEST_LINK_REPLAY_VERIFIED_LOCAL_BUSINESS_AUTHORITY_OPEN",
+  "production_ready": false,
+  "functional_production_ready": false,
+  "all_requested_tasks_completed": false,
+  "implemented": [
+    "Opaque current server preview and separate consent freeze issuer/actor/principal/company/warehouse/guest/revisions/counts",
+    "Atomic enqueue into existing entity_records and sync_operations with existing immutable version evidence and send claims; NOT a second queue",
+    "One stable per-guest intent; duplicate consent reuses the same operation, changed reviewed scope/revision refuses replacement",
+    "DioSyncTransport routes this exact domain command to POST guest/link with original bearer read from SecureSessionStorage at send time",
+    "SyncRuntime retains offline/sync-disabled/local-only/restore/scope policy; no direct bypass sender",
+    "Exactly matching ack required for server_linked; unknown/transient/conflict results do not activate anything",
+    "Retry uses original operation ID/body/proof, including consumed/expired proof for server receipt replay; never re-preview or rotate the bearer",
+    "Storage/plugin/transport failures sanitized before generic sync persistence",
+    "Existing AccountScreen card has second consent, queued/applied status and resume of the same operation"
+  ],
+  "canonical_storage": {
+    "entity": "guest_account_link_attempt",
+    "schema_migrations_added": 0,
+    "new_tables": [],
+    "outbox": "existing sync_operations",
+    "evidence": "existing sync_operation_evidence",
+    "bearers_in_sqlite_outbox": false
+  },
+  "tests": {
+    "flutter_passed": 113,
+    "flutter_failed_final": 0,
+    "flutter_skipped_final": 0,
+    "new_queue_tests": 19,
+    "new_widget_tests": 3,
+    "real_http_test_extended": 1,
+    "server_http_passed": 11,
+    "server_failed_final": 0,
+    "server_skipped_final": 0,
+    "flutter_analyze_clean": true,
+    "typescript_analysis_compile_clean": true,
+    "clean_source_and_line_limits_passed": true,
+    "real_cross_runtime_http": "Dart -> isolated NestJS over loopback; real commit then intercepted/discarded response before client accepted it",
+    "server_final_counts": {
+      "orders": 0,
+      "sales_invoices": 0,
+      "journal_entries": 0,
+      "guest_cart_items": 0,
+      "guest_account_links": 1,
+      "identity_guest_link_audit": 1
+    },
+    "replay": "same key and request twice, second after both server/local guest-proof expiry; one link/audit",
+    "widget_scope": "actual Flutter card/dialog taps, mock HTTP, sync-disabled consent queues without sending",
+    "not_hardware_not_business_ui": true,
+    "historical_failures": "const-canonicalized session fixture and widget fake async consent scheduling corrected; selected failed logs retained"
+  },
+  "screenshots": {
+    "kind": "ACTUAL_FLUTTER_WIDGET_NOT_DEPLOYED_WEB",
+    "theme": "existing AppTheme and fonts",
+    "files": [
+      "ui/guest-bridge-ar-widget.png",
+      "ui/guest-bridge-en-widget.png",
+      "ui/guest-link-queued-ar-widget.png"
+    ]
+  },
+  "open": [
+    "Reviewed local-only company/workspace identity and business authority mapping; still blocked, not inferred by matching IDs",
+    "Local full cart/order/history adoption using existing business contracts and actual UI acceptance; empty guest metadata proof is not that acceptance",
+    "Customer receipt-driven activation and phone/name-only registration with safe device/recovery credentials",
+    "Merchant/agent review, optional actual SMS, biometric device keys/challenges/revocation, consent, passkeys and recovery",
+    "Four assistant personas and draggable button position acceptance",
+    "LAN/multi-device sync conflict and SQLite-plus-images UI acceptance",
+    "Web update after remaining implementation/acceptance, then production build approval"
+  ],
+  "feature_flags": {
+    "ALABER_GUEST_ACCOUNT_LINKS_ENABLED_default_unchanged": true,
+    "no_quarantine_or_sync_override": true
+  },
+  "P2_to_P5": "NOT_IMPLEMENTED",
+  "web_updated": false,
+  "new_builds": false,
+  "stores_published": false,
+  "paid_ai_used": false,
+  "new_dependencies": [],
+  "new_tables": []
+}

@@ -1,0 +1,56 @@
+{
+  "request": {
+    "company_id": "local-admin-company",
+    "kind": "exchange",
+    "from_account": "1110",
+    "from_currency": "USD",
+    "from_minor": 1000,
+    "to_account": "1160",
+    "to_currency": "YER",
+    "to_minor": 100,
+    "to_rate_micro": 1000000,
+    "at": "2026-11-03T14:27:36.013Z"
+  },
+  "stage": "validated",
+  "validation_passed": true,
+  "journal_written": false,
+  "cash_event_written": false,
+  "exchange_snapshot": {
+    "from_currency": "YER",
+    "to_currency": "YER",
+    "numerator": 1,
+    "denominator": 1,
+    "from_minor_unit": 0,
+    "to_minor_unit": 0,
+    "rate_micro_display": 1000000,
+    "source_rate_id": null,
+    "valid_from": null,
+    "as_of": "2026-11-03T14:27:36.013Z",
+    "rounding": "line_component_half_up"
+  },
+  "funds": {
+    "company_id": "local-admin-company",
+    "account": "1110",
+    "currency": "USD",
+    "functional_currency": "YER",
+    "as_of": "2026-11-03T14:27:36.013Z",
+    "functional_ledger_minor": 200,
+    "attributed_foreign_carrying_minor": 100,
+    "unattributed_functional_minor": 100,
+    "available_currency_minor": 1000,
+    "journal_ids": [
+      "cash:local-admin-company:cash-1793715415099000",
+      "cash:local-admin-company:cash-1793715907176000",
+      "cash:local-admin-company:cash-1793716023783000"
+    ],
+    "cash_event_ids": [
+      "cash:local-admin-company:cash-1793715415099000",
+      "cash:local-admin-company:cash-1793715907176000",
+      "cash:local-admin-company:cash-1793716023783000"
+    ],
+    "evidence_valid": true,
+    "amount_units": "minor_units_not_natural_currency"
+  },
+  "reference": "R16-USD-FULL-01",
+  "authorization_at_preview": true
+}

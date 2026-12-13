@@ -1,0 +1,66 @@
+{
+  "stage": "done",
+  "checks": {
+    "owner_signed_in": true,
+    "local_inbox_notice": true,
+    "local_conversation_notice": true,
+    "draft_visible_before_send": true,
+    "composer_cleared_after_save": true,
+    "single_saved_question": true,
+    "saved_question_survives_reopen": true,
+    "theme_survives_reopen": true,
+    "assistant_modal_available": true,
+    "persona_مساعد المبيعات": true,
+    "persona_مساعدك الشخصي": true,
+    "persona_مساعد التاجر": true,
+    "persona_خدمة العملاء": true,
+    "personalization_default_off": true,
+    "unsafe_financial_instruction_refused": true,
+    "personalization_resets_after_close": true,
+    "prior_question_absent_after_close": true,
+    "no_page_errors": true,
+    "no_missing_assets": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [
+    "https://fonts.gstatic.com/s/notosanssymbols2/v24/I_uyMoGduATTei9eI8daxVHDyfisHr71-vrgfE71.woff2",
+    "https://fonts.gstatic.com/s/notosanssymbols2/v24/I_uyMoGduATTei9eI8daxVHDyfisHr71-vrgfE71.woff2",
+    "https://fonts.gstatic.com/s/notosanssymbols2/v24/I_uyMoGduATTei9eI8daxVHDyfisHr71-vrgfE71.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.9.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.9.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.9.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.2.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.4.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.2.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.4.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.2.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.4.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.8.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.8.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.8.woff2"
+  ],
+  "source_commit": "7c94e659bbd145b661598baa7594e341100c5bd4",
+  "main_js_sha256": "607e38302c0b0fcc0eed716a06e83cca50653e87c64e6fb5d11ec81224dcc6ef",
+  "limits": {
+    "profile_build": true,
+    "optimization": 0,
+    "local_only": true,
+    "physical_android": false,
+    "external_sync": false,
+    "business_transactions_created": false,
+    "fixture_injection": false
+  },
+  "detail_mint_roles": 1,
+  "theme_controls": [
+    {
+      "role": "checkbox",
+      "checked": "true",
+      "selected": null
+    }
+  ],
+  "ok": true
+}

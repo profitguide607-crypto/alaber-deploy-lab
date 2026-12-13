@@ -1,0 +1,31 @@
+{
+  "round": 8,
+  "baseline": "06ccd09f941eb9ce768e51165226f8e7a3dd9c83",
+  "baseline_directed": {
+    "passed": 19,
+    "failed": 3,
+    "exit": 1
+  },
+  "final_directed": {
+    "passed": 104,
+    "exit": 0,
+    "files": 9
+  },
+  "analyze_exit": 0,
+  "full_suite_rerun": false,
+  "product_source_changed": false,
+  "production_ready": false,
+  "physical_android_verified": false,
+  "live_sync_verified": false,
+  "android_built": false,
+  "workflow_triggered": false,
+  "pushed": false,
+  "published": false,
+  "fixture_changes": [
+    "Guest link: stale capabilities discarded on token change, zero write, preserved request hash, payload and operation ID; canonical owner binding on stable session still tested separately.",
+    "Sync: faithful acknowledgement fixture including empty conflicts, operation identity, acceptance and version; companion malformed acknowledgement tests remain in scope.",
+    "Registration: real in-memory write/read semantics; verifies authority, tokens and persistence, plus explicit fail-closed case for dropped writes."
+  ],
+  "audit_exit": 0,
+  "preview_exit": 1
+}

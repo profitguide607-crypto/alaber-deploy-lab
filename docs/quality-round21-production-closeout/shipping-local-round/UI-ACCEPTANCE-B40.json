@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "version": "3.1.0+40",
+  "source_commit": "0c271e81bf21b49f665f24eb0a46358b061208aa",
+  "order": "ORD-0003",
+  "checks": [
+    "repeated_explicit_account_setup_no_duplicate_accounts",
+    "order_created_ui_only:ORD-0003",
+    "cash_collection_recorded_ui_only",
+    "old_order_delivery_button_opens_local_consent_not_network",
+    "admin_delivery_button_uses_same_local_consent",
+    "accrual_count_two_no_duplicate_on_reload_no_cash_payout",
+    "two_commission_journals_balanced",
+    "source_archive_and_reactivate_without_delete",
+    "carrier_screen_390_900_1440_visual_captures"
+  ],
+  "errors": [],
+  "physical_device_acceptance": false,
+  "business_transactions_path": "real application UI only",
+  "database_or_api_transaction_generation": false,
+  "production_ready": false,
+  "runner_recovery": "No replay of financial actions: resumed readbacks after modal-navigation and accessibility timing corrections"
+}

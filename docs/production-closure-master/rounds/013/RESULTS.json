@@ -1,0 +1,70 @@
+{
+  "round": 13,
+  "baseline": "7c94e659bbd145b661598baa7594e341100c5bd4",
+  "new_software_fixes": [
+    "temporary LOCAL messaging session",
+    "boolean/numeric local company flag",
+    "restore-review messaging read fence",
+    "readable isolated message semantics"
+  ],
+  "targeted_tests": 112,
+  "targeted_exit": 0,
+  "provider_before": {
+    "success": 7,
+    "failure": 4,
+    "exit": 1
+  },
+  "a11y_before_exit": 1,
+  "a11y_after_exit": 0,
+  "full_suite_files": 129,
+  "full_suite_counts": {
+    "success": 1579,
+    "failure": 0,
+    "error": 0,
+    "skipped": 6
+  },
+  "full_suite_exit": 0,
+  "vfs_chrome_files": 1,
+  "loopback_flags_enabled": true,
+  "compiled_ui_checks": 19,
+  "compiled_ui_exit": 0,
+  "web_build_exit": 0,
+  "web_build_mode": "profile -O0; private offline acceptance only",
+  "main_js_sha256": "607e38302c0b0fcc0eed716a06e83cca50653e87c64e6fb5d11ec81224dcc6ef",
+  "analyze_exit": 0,
+  "format_exit": 0,
+  "release_gate_tests": 11,
+  "release_gate_tests_exit": 0,
+  "screenshots": 5,
+  "tasks_closed_this_round": 0,
+  "total": 61,
+  "software_complete": 12,
+  "production_accepted": 0,
+  "physical_android_verified": false,
+  "live_sync_verified": false,
+  "android_built": false,
+  "pushed": false,
+  "workflow_triggered": false,
+  "published": false,
+  "production_ready": false,
+  "migration_083": "out of operation",
+  "known_visual_limit": "emoji fallback requests blocked; reaction glyph squares observed; not full visual acceptance",
+  "remaining": 49,
+  "audit_exit": 0,
+  "preview_blockers": 46,
+  "preview_exit": 1,
+  "next_actions": [
+    "متابعة PCM-CHAT-01: مستخدمان محليان من الواجهة نفسها دون حقن قاعدة، دعوة/قبول واستلام وعزل؛ إصلاح خطوط رموز التفاعل محلياً دون CDN. بعده بقية نطاق المساعد؛ SYNC على مضيف معتمد مستقل.",
+    "بعد نطاق LOCAL المستقل للدردشة: قبول عزل الحساب/الشركة وسحب الإذن وانتهاء مدة الذاكرة والأرشيف من الواجهة، ثم المتصل المستقل؛ لا تكرار اختبارات اختيار الشخصيات التي اجتازت دون تغيير مؤثر.",
+    "بعد المعاينة وتوفر هاتف فعلي: PCM-AUTH-01 ثم PCM-AUTH-02؛ SYNC مستقل على مضيف معتمد. لا 083 أو دفع أو Workflow أو Android أو نشر دون التفويض المناسب."
+  ],
+  "runtime_limits": {
+    "profile_build": true,
+    "optimization": 0,
+    "local_only": true,
+    "physical_android": false,
+    "external_sync": false,
+    "business_transactions_created": false,
+    "fixture_injection": false
+  }
+}

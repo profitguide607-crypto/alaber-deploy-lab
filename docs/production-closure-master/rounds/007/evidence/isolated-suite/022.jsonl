@@ -1,0 +1,21 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":21982,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":4}
+{"count":1,"time":15,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2129}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":null,"column":null,"url":null},"type":"group","time":2131}
+{"test":{"id":3,"name":"upgrades only missing outbox columns after inspecting the existing schema","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":10,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart"},"type":"testStart","time":2131}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2190}
+{"test":{"id":4,"name":"local-first returns cached data when a background refresh fails","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":27,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart"},"type":"testStart","time":2190}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2200}
+{"test":{"id":5,"name":"local schema registry declares the shared online/offline entity contract","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":38,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart"},"type":"testStart","time":2201}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2209}
+{"test":{"id":6,"name":"catalog cache persists in SQLite and reports TTL state","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":54,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart"},"type":"testStart","time":2210}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2300}
+{"test":{"id":7,"name":"catalog cache and entity prices survive opening an existing database","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":93,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart"},"type":"testStart","time":2300}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2374}
+{"test":{"id":8,"name":"sync outbox is durable, idempotent, and tracks local entities","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":134,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart"},"type":"testStart","time":2374}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2386}
+{"test":{"id":9,"name":"network settings persist across database reopen","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":178,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_database_test.dart"},"type":"testStart","time":2387}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2546}
+{"success":true,"type":"done","time":2571}

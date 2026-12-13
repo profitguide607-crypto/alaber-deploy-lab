@@ -1,0 +1,72 @@
+00:00 +0: loading app/test/core/local_assistant_temporary_session_readonly_test.dart
+00:00 +0: app/test/core/local_assistant_temporary_session_readonly_test.dart: temporary owner can open assistant and move dock without remembering login
+00:00 +1: loading app/test/core/assistant_appearance_readonly_test.dart
+00:01 +1: app/test/core/assistant_appearance_readonly_test.dart: UI setting round-trip sales has only presentation data
+00:01 +2: app/test/core/assistant_appearance_readonly_test.dart: UI setting round-trip customerService has only presentation data
+00:01 +3: app/test/core/assistant_appearance_readonly_test.dart: UI setting round-trip personal has only presentation data
+00:01 +4: app/test/core/assistant_appearance_readonly_test.dart: UI setting round-trip merchant has only presentation data
+00:01 +5: app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 7:40742220
+00:01 +6: app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 2:663241962
+00:01 +7: app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 2:840662271
+00:01 +8: app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 12:675917166
+00:01 +9: app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 513:956048104
+00:01 +10: app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 64:1031835670
+00:01 +11: app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 63:495843783
+00:01 +12: app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 59:531439851
+00:01 +13: app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 61:956940274
+00:01 +14: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter same user/device reload retains choice with zero outbox or business writes
+00:01 +15: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter user switch rejects late save and never shares prior preferences
+00:01 +16: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter company switch rejects late save and never shares prior preferences
+00:01 +17: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter authority switch rejects late save and never shares prior preferences
+00:01 +18: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter device switch rejects late save and never shares prior preferences
+00:01 +19: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter maintenance rejects preference save without deleting old record
+00:01 +20: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter restore rejects preference save without deleting old record
+00:01 +21: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter inactive rejects preference save without deleting old record
+00:01 +22: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter password rejects preference save without deleting old record
+00:01 +23: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter logout rejects preference save without deleting old record
+00:01 +24: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter closed rejects preference save without deleting old record
+00:01 +25: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter temporary local session saves appearance without persisting login
+00:01 +26: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter local account missing is revalidated against existing session metadata
+00:01 +27: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter local account inactive is revalidated against existing session metadata
+00:01 +28: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter local account permissions is revalidated against existing session metadata
+00:01 +29: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter local account session is revalidated against existing session metadata
+00:01 +30: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter reject invalid programmatic coordinate NaN
+00:01 +31: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter reject invalid programmatic coordinate Infinity
+00:01 +32: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter reject invalid programmatic coordinate -0.1
+00:01 +33: app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter reject invalid programmatic coordinate 1.1
+00:01 +34: loading app/test/core/assistant_explicit_send_readonly_test.dart
+00:02 +34: app/test/core/assistant_explicit_send_readonly_test.dart: explicit online send is a single request and does not retain conversation on disk
+00:02 +35: app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 401 never creates a delayed conversation retry
+00:02 +36: app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 403 never creates a delayed conversation retry
+00:02 +37: app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 408 never creates a delayed conversation retry
+00:02 +38: app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 409 never creates a delayed conversation retry
+00:02 +39: app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 429 never creates a delayed conversation retry
+00:02 +40: app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 500 never creates a delayed conversation retry
+00:02 +41: app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 502 never creates a delayed conversation retry
+00:02 +42: app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 503 never creates a delayed conversation retry
+00:02 +43: app/test/core/assistant_explicit_send_readonly_test.dart: transport DioExceptionType.connectionError does not save or queue chat text
+00:02 +44: app/test/core/assistant_explicit_send_readonly_test.dart: transport DioExceptionType.connectionTimeout does not save or queue chat text
+00:02 +45: app/test/core/assistant_explicit_send_readonly_test.dart: transport DioExceptionType.receiveTimeout does not save or queue chat text
+00:02 +46: app/test/core/assistant_explicit_send_readonly_test.dart: transport DioExceptionType.cancel does not save or queue chat text
+00:02 +47: app/test/core/assistant_explicit_send_readonly_test.dart: offline cannot submit an explicit remote question
+00:02 +48: app/test/core/assistant_explicit_send_readonly_test.dart: restore cannot submit an explicit remote question
+00:02 +49: app/test/core/assistant_explicit_send_readonly_test.dart: maintenance cannot submit an explicit remote question
+00:02 +50: app/test/core/assistant_explicit_send_readonly_test.dart: local_account cannot submit an explicit remote question
+00:02 +51: app/test/core/assistant_explicit_send_readonly_test.dart: wrong_customer cannot submit an explicit remote question
+00:02 +52: app/test/core/assistant_explicit_send_readonly_test.dart: wrong_company cannot submit an explicit remote question
+00:02 +53: app/test/core/assistant_explicit_send_readonly_test.dart: delayed response after account does not publish an answer or persist text
+00:02 +54: app/test/core/assistant_explicit_send_readonly_test.dart: delayed response after company does not publish an answer or persist text
+00:02 +55: app/test/core/assistant_explicit_send_readonly_test.dart: delayed response after warehouse does not publish an answer or persist text
+00:02 +56: app/test/core/assistant_explicit_send_readonly_test.dart: delayed response after authority does not publish an answer or persist text
+00:02 +57: app/test/core/assistant_explicit_send_readonly_test.dart: delayed response after maintenance does not publish an answer or persist text
+00:02 +58: app/test/core/assistant_explicit_send_readonly_test.dart: legacy queued chat is preserved byte-for-byte and never pushed even by a standalone engine
+00:02 +59: app/test/core/assistant_explicit_send_readonly_test.dart: a full legacy chat backlog cannot starve unrelated metadata sync
+00:03 +60: loading app/test/features/auth/assistant_presentation_integration_readonly_test.dart
+00:04 +60: app/test/features/auth/assistant_presentation_integration_readonly_test.dart: (setUpAll)
+00:04 +60: app/test/features/auth/assistant_presentation_integration_readonly_test.dart: merchant is selected from four real options and persisted without granting reports permission
+00:06 +61: app/test/features/auth/assistant_presentation_integration_readonly_test.dart: header persona resets for another account without sharing previous local choice
+00:06 +62: app/test/features/auth/assistant_presentation_integration_readonly_test.dart: local overlay uses one shared floating entry and preserves floating-disabled gate
+00:06 +63: app/test/features/auth/assistant_presentation_integration_readonly_test.dart: source read changes expression without claiming business operation success
+00:06 +64: app/test/features/auth/assistant_presentation_integration_readonly_test.dart: actual four-persona bundled widget evidence at 390px has no overflow
+00:06 +65: app/test/features/auth/assistant_presentation_integration_readonly_test.dart: (tearDownAll)
+00:06 +65: All tests passed!

@@ -1,0 +1,9 @@
+{
+  "reproduced_in_b43": "company-limited manager can select all companies in admin catalog and read 93 instead of 40 definitions",
+  "severity": "P0",
+  "fix": "filter records and company directory at existing engine/provider read boundary; recheck live identity and DB instance",
+  "architecture_changed": false,
+  "business_data_modified_to_fix": false,
+  "b44_ui_acceptance": "pending",
+  "production_ready": false
+}

@@ -1,0 +1,146 @@
+{
+  "baseline_commit": "b0ef61d71f5f5d66ffa320e02e04c6c575259029",
+  "status_rules": {
+    "accepted_R17": "reuse existing acceptance only within its scope",
+    "source_verified": "not functional or accounting acceptance",
+    "blocked": "never passed"
+  },
+  "tasks": [
+    {
+      "id": "F01",
+      "title": "المراجعة المبكرة للإقفال والافتتاح وانتقال الفروق",
+      "status": "read_only_review_implemented_annual_close_open_not_implemented_or_accepted",
+      "implementation_commit": "2f8a85fb62104ff610b6545e48d3e460477cf4da",
+      "UI_acceptance": false,
+      "source_only": true
+    },
+    {
+      "id": "F02",
+      "title": "قبول الحالات التاريخية للسداد بعد إعادة التقييم",
+      "status": "inherited_open",
+      "implementation_commit": null,
+      "UI_acceptance": false,
+      "source_only": false
+    },
+    {
+      "id": "F03",
+      "title": "المردود والجرد والتقريب المقبول في R17",
+      "status": "accepted_R17_retained_not_repeated",
+      "implementation_commit": null,
+      "UI_acceptance": true,
+      "source_only": false
+    },
+    {
+      "id": "F04",
+      "title": "كشف المورد ومصالحات R17",
+      "status": "accepted_R17_retained_not_repeated",
+      "implementation_commit": null,
+      "UI_acceptance": true,
+      "source_only": false
+    },
+    {
+      "id": "F05",
+      "title": "تصحيح إشارة صافي النتيجة في ميزانية الخادم",
+      "status": "source_fixed_numeric_readback_matches_R17_server_UI_acceptance_pending",
+      "implementation_commit": "2f8a85fb62104ff610b6545e48d3e460477cf4da",
+      "UI_acceptance": false,
+      "source_only": true
+    },
+    {
+      "id": "Y01",
+      "title": "التمييز بين قفل قاعدة العمل وخطأ الشبكة",
+      "status": "browser_module_accepted_full_app_UI_pending",
+      "implementation_commit": "ccf68ed78df11dffff7ddcba34889c3a8c07bd1a",
+      "UI_acceptance": false,
+      "source_only": true
+    },
+    {
+      "id": "Y02",
+      "title": "منع توازي محركي مزامنة لنفس القاعدة",
+      "status": "source_verified_runtime_server_acceptance_pending",
+      "implementation_commit": "ccf68ed78df11dffff7ddcba34889c3a8c07bd1a",
+      "UI_acceptance": false,
+      "source_only": true
+    },
+    {
+      "id": "Y03",
+      "title": "قبول push/pull والتعارض مع خادم وهوية معتمدين",
+      "status": "blocked_environment_and_restore_quarantine",
+      "implementation_commit": null,
+      "UI_acceptance": false,
+      "source_only": false
+    },
+    {
+      "id": "C01",
+      "title": "مصالحة العمليات التجارية التاريخية وقراراتها",
+      "status": "inherited_open",
+      "implementation_commit": null,
+      "UI_acceptance": false,
+      "source_only": false
+    },
+    {
+      "id": "C02",
+      "title": "ربط مزود الدفع وسنداته والمرتجعات",
+      "status": "blocked_external_provider",
+      "implementation_commit": null,
+      "UI_acceptance": false,
+      "source_only": false
+    },
+    {
+      "id": "C03",
+      "title": "قبول المتجر والطلبات والتقارير تجارياً",
+      "status": "pending_UI_and_authorized_service",
+      "implementation_commit": null,
+      "UI_acceptance": false,
+      "source_only": false
+    },
+    {
+      "id": "B01",
+      "title": "بناء O1/O2 محسن",
+      "status": "blocked_proven_RAM_limits",
+      "implementation_commit": null,
+      "UI_acceptance": false,
+      "source_only": false
+    },
+    {
+      "id": "B02",
+      "title": "توقيع Android إنتاجي",
+      "status": "blocked_missing_keystore",
+      "implementation_commit": null,
+      "UI_acceptance": false,
+      "source_only": false
+    },
+    {
+      "id": "B03",
+      "title": "iOS والأجهزة الفعلية",
+      "status": "blocked_missing_platform",
+      "implementation_commit": null,
+      "UI_acceptance": false,
+      "source_only": false
+    },
+    {
+      "id": "B04",
+      "title": "Surge V24",
+      "status": "blocked_release_gate",
+      "implementation_commit": null,
+      "UI_acceptance": false,
+      "source_only": false
+    },
+    {
+      "id": "D01",
+      "title": "نسخة SQLite المستعادة في R17",
+      "status": "accepted_R17_retained_not_repeated",
+      "implementation_commit": null,
+      "UI_acceptance": true,
+      "source_only": false
+    },
+    {
+      "id": "D02",
+      "title": "حزمة المصدر والأدلة والبصمات",
+      "status": "source_and_evidence_prepared_artifact_integrity_pending",
+      "implementation_commit": null,
+      "UI_acceptance": false,
+      "source_only": false
+    }
+  ]
+}

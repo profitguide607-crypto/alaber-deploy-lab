@@ -1,0 +1,52 @@
+{
+  "customer_registry": {
+    "tracked_files": {
+      "app/lib/features/customers/customer_directory_panel.dart": "50afc3b73ae99817075dcdf60f8d7e045c35c8eddaf127e1ebd73662c16ad47f",
+      "app/lib/features/customers/customer_membership_repository.dart": "22353df49079f03aaae6bbad225bf31b14a357138574adb1d631149e031e60eb",
+      "app/lib/features/customers/customer_registration_screen.dart": "d2c644a8772b62115ade177436c73475c88a363e38b521c2c7bf6589f0d09b5b"
+    },
+    "present_in_build_source": true,
+    "acceptance": "directory_and_membership_source_present; unified_registration_NOT_IMPLEMENTED; legacy_register_route_blocked"
+  },
+  "sales": {
+    "tracked_files": {
+      "app/lib/features/cart/cart_screen.dart": "557da65dbf69c12a7d833bd96ee388e5e0e7941605abced3d1082514442cfafb",
+      "app/lib/features/cart/local_checkout_product_guard.dart": "4b993334005518b15a930a00db4063a05772bc9b3bd72b95127a31791736499a",
+      "app/lib/features/catalog/order_stock_reservations.dart": "ea4756982d77f62a3ac68c92b9abd3d3f7d008137e5eeb38e1dd4c35933c0290"
+    },
+    "present_in_build_source": true,
+    "acceptance": "scoped_source_and_widget_tests_NOT_full_owner_business_cycle"
+  },
+  "store": {
+    "tracked_files": {
+      "app/lib/features/catalog/store_screen.dart": "0e44d0c12a053cc750fc14edf82e7a88b83a3ddefc05549ed738dba108e5a61c",
+      "app/lib/features/catalog/storefront_settings.dart": "6c541d5a4654548a982e5a2fd095ef712dd3d6d2928771c8102a5e997c712219"
+    },
+    "present_in_build_source": true,
+    "acceptance": "scoped_source_and_widget_tests_NOT_full_owner_business_cycle"
+  },
+  "login": {
+    "tracked_files": {
+      "app/lib/features/auth/sign_in_screen.dart": "e5a24a4cb21049bf7541fd8a480cf654ebe7531075475ddf10cc65d809f27084",
+      "app/lib/features/auth/sign_in_portal_widgets.dart": "f943f2ac74d591f56dbbbccf486a9feba8c6f8cd3fdb218ea9f0006489fcd126"
+    },
+    "present_in_build_source": true,
+    "acceptance": "scoped_source_and_widget_tests_NOT_full_owner_business_cycle"
+  },
+  "assistant": {
+    "tracked_files": {
+      "app/lib/modules/assistant/infrastructure/local_assistant_service.dart": "e45fdbdf695f9ee943a61f9c198cd1f696f27825e148f51d5025c674b7a8cdfa",
+      "app/lib/modules/assistant/presentation/local_assistant_chat.dart": "8fab6664863d8fff15df21e7199dcb3bbcb1e38fda74b033bd89e8f077fd6144"
+    },
+    "present_in_build_source": true,
+    "acceptance": "scoped_source_and_widget_tests_NOT_full_owner_business_cycle"
+  },
+  "chat": {
+    "tracked_files": {
+      "app/lib/modules/assistant/chat_engine/presentation/chat_engine_view.dart": "0bde759df291b404f7e22cc6a2ca701fd32d6cf8ed9558c7f449cbcfceaf8460",
+      "app/lib/modules/messaging/presentation/messaging_screen.dart": "ef24598e3d77ade4cb73ff8f07265b47f68e6095c8a4c6fe572bf251fbcd1e88"
+    },
+    "present_in_build_source": true,
+    "acceptance": "scoped_source_and_widget_tests_NOT_full_owner_business_cycle"
+  }
+}

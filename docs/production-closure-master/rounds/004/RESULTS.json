@@ -1,0 +1,33 @@
+{
+  "round": 4,
+  "source_commit": "3405ea7cc6b654b9b5bc1834e591dc7dde7dea51",
+  "goal": "PCM-AST-01 acceptance on private compiled web from the new source; PCM-AUTH-01 continued diagnosis without recompiling unchanged source",
+  "verified_this_round": {
+    "private_web_rebuilt_from_current_source": true,
+    "private_web_run_id": 44437414077,
+    "private_web_zip_sha256": "77628e9f77a47f6c1175be7e5df2ff7c5ed32fe2d12ba72d0c3bf8865662021a",
+    "private_web_draft_only": true,
+    "owner_password_login_reached_signed_in_state": true,
+    "owner_routes_probed": [
+      "/account",
+      "/categories",
+      "/orders",
+      "/cart",
+      "/catalog"
+    ],
+    "assistant_dock_absent_in_all_owner_routes": true,
+    "root_cause_identified": "floating dock requires AssistantSettings.enabled and .floating, both default false; the enabling panel /admin/connect is reachable only when mustChangePassword is false",
+    "admin_connect_redirected_to_change_password": true
+  },
+  "not_verified": [
+    "owner dock drag + persistence in the compiled web (assistant disabled by default; automated owner password change did not clear mustChangePassword in the harness)",
+    "biometric enable/login/cancel/retry on a physical Android device",
+    "live backend account/key authority binding"
+  ],
+  "code_changes": 0,
+  "reason_no_code_change": "no defect proven in shipped code this round; the observed missing dock is documented configuration state, not a regression",
+  "flutter_tests": "not re-run (no source change; round 003 ran 65 directed tests and the analyzer clean)",
+  "production_ready": false,
+  "publication": false,
+  "new_android_built": false
+}

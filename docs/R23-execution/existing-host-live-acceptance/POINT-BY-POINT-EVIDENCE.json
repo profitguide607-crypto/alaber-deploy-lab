@@ -1,0 +1,41 @@
+{
+  "1": {
+    "status": "BLOCKED_EXISTING_TRANSPORT_CONTRACT_AND_LIVE_IDENTITY_MISSING",
+    "actual_server_CAS_proved": false,
+    "source_of_evidence": "EXISTING-TRANSPORT-COMPATIBILITY.json",
+    "completed": "Audited existing source transport and demonstrated negative compatibility without touching runtime or databases.",
+    "not_completed": "No actual dispatcher or remote CAS binding; no connection success claimed."
+  },
+  "2": {
+    "status": "LINUX_FILESYSTEM_REGRESSION_PASS_SECURE_STORAGE_DEVICE_ACCEPTANCE_OPEN",
+    "source_of_evidence": [
+      "evidence/environment-readonly.json",
+      "evidence/flutter-final-tests.txt"
+    ],
+    "completed": "Real execution on Linux x86_64 uid 1000; persistent file CAS, reopen/decrypt and SIGKILL lock recovery rerun. These are real OS tests but NOT identified owner-device or secure-keystore acceptance.",
+    "not_completed": "No libsecret, no verified D-Bus session, no secret-service daemon/tools, no built Linux app runner. Existing key tests use explicit KeyProbe; not presented as actual plugin or secret store. Windows/Web/physical power cut untested. No service started/installed and no secret read/creation."
+  },
+  "3": {
+    "status": "INFRASTRUCTURE_READONLY_HOST_ACCESS_REQUIRED_NOT_EXECUTED",
+    "source_of_evidence": "evidence/environment-readonly.json",
+    "completed": "Recorded missing verified host identity/service PID and access; continued remaining points. Read-only collector from prior source preserved.",
+    "not_completed": "No owner server UID/ACL/effective privilege attestation, no invented SSH or remote identity."
+  },
+  "4": {
+    "status": "SIX_PRIOR_ACCEPTANCE_GROUPS_RERUN_NO_ACTUAL_LINK_OCCURRED",
+    "server_passed": 122,
+    "server_prior_witness_cases": 115,
+    "new_negative_compatibility_cases": 7,
+    "flutter_passed": 45,
+    "skipped": 0,
+    "failures": 0,
+    "full_flutter_analyze_passed": true,
+    "typescript_noemit_passed": true,
+    "source_of_evidence": [
+      "evidence/server-final-tests.txt",
+      "evidence/flutter-final-tests.txt",
+      "evidence/unified-flutter-analyze.txt"
+    ],
+    "limitations": "The 7 new tests prove rejection, not connection. No actual binding occurred; therefore after-each-real-binding obligation remains pending until such a binding is possible. Scope suites only, not complete project/ready-app acceptance."
+  }
+}

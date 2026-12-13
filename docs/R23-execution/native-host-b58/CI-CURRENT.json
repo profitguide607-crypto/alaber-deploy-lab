@@ -1,0 +1,49 @@
+{
+  "id": 42974688623,
+  "url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42974688623",
+  "workflow_head_sha": "3a46c77c9c0ed82e4869734ab66e214cf7f515d1",
+  "status": "in_progress",
+  "conclusion": null,
+  "jobs": [
+    {
+      "id": 130371011847,
+      "name": "verify",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": []
+    },
+    {
+      "id": 130371552794,
+      "name": "web",
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "failure"
+        }
+      ]
+    },
+    {
+      "id": 130371552889,
+      "name": "native_linux",
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "failure"
+        }
+      ]
+    },
+    {
+      "id": 130371552898,
+      "name": "android",
+      "status": "in_progress",
+      "conclusion": null,
+      "steps": []
+    }
+  ]
+}

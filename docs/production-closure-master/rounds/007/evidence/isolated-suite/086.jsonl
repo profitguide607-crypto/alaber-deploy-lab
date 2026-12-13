@@ -1,0 +1,29 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":26090,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1815}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":11,"line":null,"column":null,"url":null},"type":"group","time":1817}
+{"test":{"id":3,"name":"missing native key repairs with the saved secret and fresh platform proof, without a code UI","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":65,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart"},"type":"testStart","time":1818}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2155}
+{"test":{"id":4,"name":"ordinary user cancellation never creates a replacement key or consumes recovery","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":81,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart"},"type":"testStart","time":2156}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2208}
+{"test":{"id":5,"name":"revocation cannot be bypassed by a remaining stored recovery secret","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":90,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart"},"type":"testStart","time":2209}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2320}
+{"test":{"id":6,"name":"legacy account without stored secret is not silently repaired or downgraded","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":103,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart"},"type":"testStart","time":2321}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2364}
+{"test":{"id":7,"name":"another account secret cannot authorize native key repair","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":111,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart"},"type":"testStart","time":2364}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2406}
+{"test":{"id":8,"name":"failed secure secret journal leaves the old binding unchanged and no session","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":118,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart"},"type":"testStart","time":2406}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2493}
+{"test":{"id":9,"name":"lost trust acknowledgment retains both secrets and resumes only the matching committed candidate","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":131,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart"},"type":"testStart","time":2494}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2587}
+{"test":{"id":10,"name":"account or company switch during repair never publishes the new identity","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":150,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart"},"type":"testStart","time":2587}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2632}
+{"test":{"id":11,"name":"lost trust pin cannot be replaced merely because a recovery secret exists","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":163,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart"},"type":"testStart","time":2632}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2682}
+{"test":{"id":12,"name":"malformed native signature is never treated as hardware-key loss","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":173,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart"},"type":"testStart","time":2683}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2727}
+{"test":{"id":13,"name":"platform adapter converts only the explicit unavailable code to a repair signal","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":182,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart"},"type":"testStart","time":2728}
+{"testID":13,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2764}
+{"success":true,"type":"done","time":2782}

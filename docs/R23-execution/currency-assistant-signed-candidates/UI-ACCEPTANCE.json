@@ -1,0 +1,18 @@
+{
+  "source_commit": "4131c679e7bee8798ab46316c91ea75216dc8037",
+  "real_browser_ui": true,
+  "isolated_origin": true,
+  "direct_database_access": false,
+  "commercial_transactions_created": false,
+  "checks": [
+    "UI_created_JOD_persisted_from_prior_real_click_attempt",
+    "UI_created_EGP_persisted_from_prior_real_click_attempt",
+    "names_editable_code_and_registered_precision_locked",
+    "duplicate_definition_rejected_inputs_preserved",
+    "definitions_and_name_edit_persist_after_real_page_reload"
+  ],
+  "currency_ui_success": true,
+  "assistant_opened": true,
+  "production_ready": false,
+  "assistant_chat_questions_verified": true
+}

@@ -1,0 +1,11 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_receipt_delivery_controls_test.dart
+00:00 +0: unpaid cash is not credit and cannot use undertaking
+00:00 +1: approved credit alone can display undertaking for actual outstanding
+00:00 +2: settled cash and settled credit both omit undertaking
+00:00 +3: status flags cannot turn a zero-paid invoice into paid
+00:00 +4: credit entitlement must be explicit
+00:00 +5: return-adjusted balance must reconcile, not be invented
+00:00 +6: delivery categories are collapsed until the dropdown opens
+00:01 +7: stale delivery category never becomes zero-fee default
+00:01 +8: arrival approval requires receiving reference AND reviewer attestation
+00:01 +9: All tests passed!

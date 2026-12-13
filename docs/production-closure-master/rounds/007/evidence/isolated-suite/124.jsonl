@@ -1,0 +1,21 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":28280,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3403}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":null,"column":null,"url":null},"type":"group","time":3406}
+{"test":{"id":3,"name":"real notifier enrolls and signs in with device key without remote request or inherited visitor roles","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":35,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart"},"type":"testStart","time":3406}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3809}
+{"test":{"id":4,"name":"real notifier refuses enrollment while an existing account owns the session","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":56,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart"},"type":"testStart","time":3810}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3833}
+{"test":{"id":5,"name":"actual company switch while native signer awaits prevents registration writes","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":66,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart"},"type":"testStart","time":3833}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3875}
+{"test":{"id":6,"name":"password login cannot bypass a device-bound account, even with the credential flag tampered","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":80,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart"},"type":"testStart","time":3876}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3947}
+{"test":{"id":7,"name":"device account cannot create a password fallback through the existing change-password entry","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":104,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart"},"type":"testStart","time":3948}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4020}
+{"test":{"id":8,"name":"registration saves biometric credentials automatically and enters account width=360.0","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":121,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart"},"type":"testStart","time":4020}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5422}
+{"test":{"id":9,"name":"registration saves biometric credentials automatically and enters account width=1024.0","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":121,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart"},"type":"testStart","time":5422}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5741}
+{"success":true,"type":"done","time":5765}

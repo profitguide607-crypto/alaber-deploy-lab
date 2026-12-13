@@ -1,0 +1,771 @@
+{
+  "read_only_observation": true,
+  "business_operations": 0,
+  "no_credentials": true,
+  "events": [
+    {
+      "ms": 2775,
+      "kind": "wasm.fetch",
+      "value": "start"
+    },
+    {
+      "ms": 2985,
+      "kind": "wasm.response",
+      "value": "200"
+    },
+    {
+      "ms": 3185,
+      "kind": "idb.open",
+      "value": "alaber_read_cache"
+    },
+    {
+      "ms": 3392,
+      "kind": "idb.success",
+      "value": ""
+    },
+    {
+      "ms": 3392,
+      "kind": "idb.transaction",
+      "value": "readonly"
+    },
+    {
+      "ms": 4093,
+      "kind": "cursor",
+      "value": "blocks"
+    },
+    {
+      "ms": 4331,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 4599,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 4782,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 5154,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 5369,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 5552,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 5737,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 5919,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 6387,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 6578,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 6768,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 6955,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 7145,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 7329,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 7510,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 7691,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 7919,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 8104,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 8481,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 8726,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 8918,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 9114,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 9310,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 9512,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 9712,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 9915,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 10124,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 10349,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 10540,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 10739,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 10933,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 11124,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 11324,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 11516,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 11718,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 11917,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 12114,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 12310,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 12721,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 12909,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 13111,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 13309,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 13506,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 13506,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 13506,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 13507,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 13789,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 13995,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 14196,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 14435,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 14663,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 14888,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 15112,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 15337,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 15539,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 15726,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 15912,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 16107,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 16304,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 16497,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 16688,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 16878,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 17072,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 17268,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 17464,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 17652,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 17837,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 18025,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 18218,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 18406,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 18600,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 18790,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 18980,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 19179,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 19367,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 19558,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 19747,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 19941,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 20333,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 20522,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 20720,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 20915,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 21108,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 21304,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 21500,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 21693,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 21887,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 22088,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 22303,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 22496,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 22694,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 22884,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 23073,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 23274,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 23464,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 23662,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 23850,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 24048,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 24257,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 24455,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 24650,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 24839,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 25040,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 25276,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 25471,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 25662,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 25860,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 26057,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 26322,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 26547,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 26547,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 26768,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 26986,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 27206,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 27400,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 27589,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 27785,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 27981,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 28180,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 28381,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 28573,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 28766,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 28958,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 29150,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 29342,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 29532,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 29720,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 29720,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 29720,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 29720,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 29720,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 29720,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 29720,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 29947,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 30146,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 30335,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 30528,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 30718,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 30908,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 31099,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 31296,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 31486,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 31676,
+      "kind": "cursor.result",
+      "value": "row"
+    },
+    {
+      "ms": 31867,
+      "kind": "cursor.result",
+      "value": "row"
+    }
+  ],
+  "locks": {
+    "held": [
+      "alaber_read_cache:single-owner:v1"
+    ],
+    "pending": []
+  },
+  "safe_error_visible": true,
+  "errors": [],
+  "snapshot": "- group:\n  - text: AlABER\n  - button \"English\"\n  - text: AlABER بوابتك إلى تجارة أذكى عزل واضح لكل شركة يعمل بلا إنترنت ادخل إلى مساحة عملك بثقة، أو استكشف المتجر كزائر في لحظات. تسجيل الدخول\n  - textbox \"اسم المستخدم\"\n  - textbox \"كلمة المرور\"\n  - button \"إظهار كلمة المرور\"\n  - text: الشركة الشركة\n  - checkbox \"تذكرني على هذا الجهاز\" [checked]\n  - text: تجاوز فتح مساحة العمل المهلة الآمنة. لم يُمنح دخول ولم تُفتح قاعدة بديلة. أغلق تبويبات التطبيق وأعد فتح الصفحة دون مسح البيانات أو القفل.\n  - button \"تسجيل الدخول\"\n  - button \"دخول كعميل (زائر)\"\n- img\n- img\n- img\n- img\n- img\n- img\n- img\n- img\n- img\n- img\n- img\n- img\n- img",
+  "storage_estimate": {
+    "usage": 7735766,
+    "quota": 10745154006
+  },
+  "original_indexeddb_unchanged": true
+}

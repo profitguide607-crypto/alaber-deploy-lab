@@ -1,0 +1,36 @@
+جولة التسجيل المحلي ومفاتيح الجهاز والاسترداد — بلا نشر
+المصدر: 5c8033dfb9f8437a36fbc89694ff524ed9e92bff
+البناء: https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/44130557470
+
+ما أُغلق برمجياً بهذه الجولة:
+- LOCAL-REGISTRATION: Persistent local-first account from name/phone only, real /register route and sign-in entry, explicit duplicate-contact consent, no OTP simulation, no automatic company/admin/financial role | حدود القبول: Server enrollment and merchant/agent document approvals are not claimed complete.
+- ANDROID-DEVICE-KEY: AndroidKeyStore non-exportable P-256 private key, hardware-backed and per-use strong biometric requirements, expiring domain-bound nonce challenges, P-256 public verification in Dart; no biometric images stored | حدود القبول: Real Android hardware acceptance; iOS/Windows/Web/Passkeys and server-issued challenges still open.
+- LOCAL-DEVICE-REVOCATION: Signed local revocation, independent secure-store binding, monotonic revision and deny-use before best-effort key deletion; no account or business deletion | حدود القبول: Server-wide revocation and multi-device propagation remain open.
+- LOCAL-RECOVERY: 256-bit recovery code stored as account-bound digest only, new biometric key and one-use code rotation, pending journal resumes/aborts after trust-store/SQLite interruptions, lost-ack recovery via fresh biometric code renewal | حدود القبول: Not cloud/erased-device recovery, not proof of resistance to rolling back the entire OS and secure store.
+- SESSION-BYPASS: No startup auto-login for device account; password login and password replacement cannot bypass device key, even after credential-mode tampering; session/company/restore fences preserved | حدود القبول: Physical restart/power loss/device acceptance untested.
+
+القبول: 395 اختبار Flutter شاملاً؛ حالتا منع تجاوز إضافيتان منفصلتان؛ 122 اختبار خادم. حزمة الهوية الجديدة: 30 اختبار بروتوكول +7 اختبارات notifier/واجهة، منها حالتا التجاوز الإضافيتان. لا تختلط هذه الأعداد أو تُجمع مجدداً.
+لا تحتوي الاختبارات على جهاز حقيقي؛ hardwareBacked=true في النموذج اختبار فقط. نُفذ محول Android الأصلي وليس boolean قبول بديلاً عن التوقيع.
+أُضيف pointycastle 4.0.0 للتحقق العام P-256 لأن Ecdsa على Dart VM في cryptography المثبت غير منفذ. لا مفاتيح خاصة في Dart الإنتاجي؛ توليدها والتوقيع بها داخل AndroidKeyStore فقط.
+رمز الاسترداد 256-bit يُعرض في الواجهة المحلية ولا يُكتب نصاً في SQLite أو السجل أو الدردشة؛ المحفوظ hash مرتبط بالحساب. البصمة لا تعتمد أي دفع ولا تثبت SIM.
+الإلغاء محلي، والاسترداد على الجهاز نفسه مع بقاء مرساة secure-storage؛ لا ادعاء استرداد جهاز محذوف أو مقاومة إرجاع نظام التشغيل والمرساة معاً.
+حُفظت سجلات هوية الجهاز وتدقيقه عند تصفير بيانات الأعمال بدل حذف وسيلة الدخول، دون تشغيل التصفير على بيانات مالك أو إنشاء معاملات أعمال.
+منع الدخول بكلمة مرور وتغييرها لحسابات مفاتيح الجهاز، ومنع إعادة جلسة الجهاز تلقائياً عند بدء التطبيق.
+
+ما رُحّل للجولة التالية بالترتيب وسبب بقائه:
+1. SERVER-ENROLLMENT-AUTHORITY: Bind local accounts and public keys to the existing authenticated host challenge/authorization contract; wire data-witness CAS to actual transport; prove live issuer/scope and actual conditional commit. No new host/API/provider, no fabricated live acceptance. | السبب: Current app-local Android key challenge is not a server-issued enrollment or financial authority; existing transport acceptance/access remains unresolved.
+2. MULTI-DEVICE-REVOCATION-RECOVERY: Server key revocation propagation, recovery on another device, session/key epoch binding and device trust synchronization. | السبب: This round provides same-device recovery only; a recovery code alone must not authorize a different device without a verified issuer contract.
+3. ROLE-AND-DOCUMENT-REGISTRATION: Merchant/agent applications, private supporting-document references and owner approval using existing role authorities; keep customer/credit classification separate from authorization. | السبب: Local account creation intentionally grants zero company/financial roles; no document upload/store contract is invented.
+4. SMART-ID-P4-P5: Signed transaction/receipt consent contracts and actual Passkeys registration/authentication/recovery with approved RP ID/origin. | السبب: Native signer intentionally rejects financial consent actions; WebAuthn/iOS adapters and server ceremonies are not implemented by a local biometric boolean.
+5. CHAT-ASSISTANT-AUTHORITY: Accept the existing scoped chat/assistant against the verified account authority and explicit approved encrypted store/retention contract; retain no auto-send, no granting financial authority from assistant text. | السبب: Regression tests passed; no new account is silently granted chat/company rights and old chat storage is not reused.
+6. PRODUCTION-CONFIGURATION: Configure the protected production target, approved endpoint/native host authority and existing signing/issuer slots via secure channel. | السبب: No approved production target or live host access is fabricated. Existing owner signing proves artifact identity only.
+7. HARDWARE-AND-BUSINESS-ACCEPTANCE: Strong biometric Keystore on a real Android device, key invalidation, actual reboot/power-loss, device-to-device flow and authorized business UI cycle. | السبب: No real hardware or owner business dataset is available; mock hardware=true is explicitly test-only.
+
+Android: Yemen-fast-R23-b63-owner-signed-arm64.apk
+SHA-256: 3693c21d59bc16110fc3d3a91a6553301edc62f3448b0a2ed87c3e3bd0bda59f
+شهادة المالك: fc713edbc2caf9df472bc987f8adca969e29b9e01d69b9a51e25e2182c36db32
+بلا بانر؛ مسودة خاصة غير منشورة، لا متجر أو تفعيل إنتاجي. لم يختبر تثبيت فعلي أو Keystore/وجه/بصمة على جهاز حقيقي.
+
+83 ملف ترحيل مطابق، لا تشغيل 083 ولا ترحيل جديد، ولا مزود/خادم/API جديد أو تشفير وسائط أو مساس بمعاملات التاريخ/الأعمال/الطابور. لا إعلان إغلاق شامل لـP0 أو جاهزية إنتاجية؛ لا تُعاد فتح نطاقات أُغلقت بالدليل، ولا تُعاد طلب موافقة على التنفيذ المصرح به.
+
+تحقق الترخيص والبناء الأصلي: APK يحتوي DeviceIdentityBridge المجمّع، وتراخيص pointycastle 4.0.0 وconvert 3.1.2 مضمّنة في NOTICES.Z. كان افتراض asn1lib في فاحص المراجعة خاطئاً؛ ليست ضمن الاعتماديات المضافة ولم يكن هناك ترخيص مفقود. صحح الفاحص وفق pubspec.lock، دون تغيير حزمة التطبيق أو تخفيف التحقق.

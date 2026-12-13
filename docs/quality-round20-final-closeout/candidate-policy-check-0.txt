@@ -1,0 +1,286 @@
+TAP version 13
+# Subtest: manual offline owner candidate passes its narrow policy
+ok 1 - manual offline owner candidate passes its narrow policy
+  ---
+  duration_ms: 1.634578
+  type: 'test'
+  ...
+# Subtest: rejects push trigger
+ok 2 - rejects push trigger
+  ---
+  duration_ms: 0.305166
+  type: 'test'
+  ...
+# Subtest: rejects missing approval
+ok 3 - rejects missing approval
+  ---
+  duration_ms: 0.161605
+  type: 'test'
+  ...
+# Subtest: rejects production escalation
+ok 4 - rejects production escalation
+  ---
+  duration_ms: 0.183305
+  type: 'test'
+  ...
+# Subtest: rejects business tests
+ok 5 - rejects business tests
+  ---
+  duration_ms: 0.172558
+  type: 'test'
+  ...
+# Subtest: rejects business server
+ok 6 - rejects business server
+  ---
+  duration_ms: 0.131447
+  type: 'test'
+  ...
+# Subtest: rejects missing offline
+ok 7 - rejects missing offline
+  ---
+  duration_ms: 0.187288
+  type: 'test'
+  ...
+# Subtest: rejects unapproved flutter suite
+ok 8 - rejects unapproved flutter suite
+  ---
+  duration_ms: 0.134011
+  type: 'test'
+  ...
+# Subtest: rejects unknown node suite
+ok 9 - rejects unknown node suite
+  ---
+  duration_ms: 0.356913
+  type: 'test'
+  ...
+# Subtest: production URL validator accepts only canonical HTTPS API paths
+ok 10 - production URL validator accepts only canonical HTTPS API paths
+  ---
+  duration_ms: 5.848573
+  type: 'test'
+  ...
+# Subtest: production release requires explicit environment enablement, exact URL approval and signing inputs
+ok 11 - production release requires explicit environment enablement, exact URL approval and signing inputs
+  ---
+  duration_ms: 1.294939
+  type: 'test'
+  ...
+# Subtest: release validator exports the canonical approved URL for the subsequent build steps
+ok 12 - release validator exports the canonical approved URL for the subsequent build steps
+  ---
+  duration_ms: 39.390497
+  type: 'test'
+  ...
+# Subtest: Android release manifest grants INTERNET in the main variant, not only debug
+ok 13 - Android release manifest grants INTERNET in the main variant, not only debug
+  ---
+  duration_ms: 0.411462
+  type: 'test'
+  ...
+# Subtest: workflow builds one unified Web and Android app with protected production gates
+ok 14 - workflow builds one unified Web and Android app with protected production gates
+  ---
+  duration_ms: 0.455664
+  type: 'test'
+  ...
+# Subtest: Gradle selects owner signing for protected production or explicit offline candidate, debug otherwise
+ok 15 - Gradle selects owner signing for protected production or explicit offline candidate, debug otherwise
+  ---
+  duration_ms: 0.241314
+  type: 'test'
+  ...
+# Subtest: offline review shares the unified package id and cannot be a production release
+ok 16 - offline review shares the unified package id and cannot be a production release
+  ---
+  duration_ms: 0.259087
+  type: 'test'
+  ...
+# Subtest: local offline v7a workflow uses loopback, locks Dio, and packages only armeabi-v7a
+ok 17 - local offline v7a workflow uses loopback, locks Dio, and packages only armeabi-v7a
+  ---
+  duration_ms: 0.241031
+  type: 'test'
+  ...
+# Subtest: legacy release entry delegates to the canonical protected workflow without deleting APK outputs
+ok 18 - legacy release entry delegates to the canonical protected workflow without deleting APK outputs
+  ---
+  duration_ms: 1.253367
+  type: 'test'
+  ...
+# Subtest: review package preserves compiled bytes and identifies v24 not production
+ok 19 - review package preserves compiled bytes and identifies v24 not production
+  ---
+  duration_ms: 3.775567
+  type: 'test'
+  ...
+# Subtest: compiled loader uses same-origin CanvasKit without active service worker
+ok 20 - compiled loader uses same-origin CanvasKit without active service worker
+  ---
+  duration_ms: 1.467872
+  type: 'test'
+  ...
+# Subtest: customer UI has no build overlay or version title; SPA fallback matches
+ok 21 - customer UI has no build overlay or version title; SPA fallback matches
+  ---
+  duration_ms: 1.362771
+  type: 'test'
+  ...
+# Subtest: incomplete source commit rejected before packaging
+ok 22 - incomplete source commit rejected before packaging
+  ---
+  duration_ms: 0.797726
+  type: 'test'
+  ...
+# Subtest: uncompiled loader template rejected without changing output
+ok 23 - uncompiled loader template rejected without changing output
+  ---
+  duration_ms: 0.662781
+  type: 'test'
+  ...
+# Subtest: retirement code preserves private storage
+ok 24 - retirement code preserves private storage
+  ---
+  duration_ms: 1.047291
+  type: 'test'
+  ...
+# Subtest: compiled product version can match 3.1 without changing the site identity or production gates
+ok 25 - compiled product version can match 3.1 without changing the site identity or production gates
+  ---
+  duration_ms: 0.971379
+  type: 'test'
+  ...
+# Subtest: invalid compiled version is rejected without changing output
+ok 26 - invalid compiled version is rejected without changing output
+  ---
+  duration_ms: 0.422451
+  type: 'test'
+  ...
+# Subtest: public settings roundtrip has presentation only
+ok 27 - public settings roundtrip has presentation only
+  ---
+  duration_ms: 1.930184
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects array
+ok 28 - pure server validator rejects array
+  ---
+  duration_ms: 0.5228
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects unknown
+ok 29 - pure server validator rejects unknown
+  ---
+  duration_ms: 0.160729
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects title
+ok 30 - pure server validator rejects title
+  ---
+  duration_ms: 0.101715
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects color
+ok 31 - pure server validator rejects color
+  ---
+  duration_ms: 0.099041
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects motion
+ok 32 - pure server validator rejects motion
+  ---
+  duration_ms: 0.09628
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects duplicate
+ok 33 - pure server validator rejects duplicate
+  ---
+  duration_ms: 0.15409
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects emptyTitle
+ok 34 - pure server validator rejects emptyTitle
+  ---
+  duration_ms: 0.099576
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects badID
+ok 35 - pure server validator rejects badID
+  ---
+  duration_ms: 0.326232
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects query
+ok 36 - pure server validator rejects query
+  ---
+  duration_ms: 0.426996
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects http
+ok 37 - pure server validator rejects http
+  ---
+  duration_ms: 0.219386
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects credentials
+ok 38 - pure server validator rejects credentials
+  ---
+  duration_ms: 0.105404
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects base64
+ok 39 - pure server validator rejects base64
+  ---
+  duration_ms: 0.082357
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects tooMany
+ok 40 - pure server validator rejects tooMany
+  ---
+  duration_ms: 0.063441
+  type: 'test'
+  ...
+# Subtest: controller is company-bound public projection and guarded write with revision CAS
+ok 41 - controller is company-bound public projection and guarded write with revision CAS
+  ---
+  duration_ms: 0.327009
+  type: 'test'
+  ...
+# Subtest: local presentation descriptor cannot generic-sync or replay
+ok 42 - local presentation descriptor cannot generic-sync or replay
+  ---
+  duration_ms: 0.168381
+  type: 'test'
+  ...
+# Subtest: new migration is additive and does not alter legacy tables or permissions
+ok 43 - new migration is additive and does not alter legacy tables or permissions
+  ---
+  duration_ms: 0.298032
+  type: 'test'
+  ...
+# Subtest: header never reads runtime or shows a sync lamp
+ok 44 - header never reads runtime or shows a sync lamp
+  ---
+  duration_ms: 0.197126
+  type: 'test'
+  ...
+# Subtest: static packaging changes loader only and never the compiled application
+ok 45 - static packaging changes loader only and never the compiled application
+  ---
+  duration_ms: 37.580024
+  type: 'test'
+  ...
+# Subtest: startup retires only Flutter asset caches and preserves private storage
+ok 46 - startup retires only Flutter asset caches and preserves private storage
+  ---
+  duration_ms: 1.033408
+  type: 'test'
+  ...
+1..46
+# tests 46
+# suites 0
+# pass 46
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 793.130399

@@ -1,0 +1,352 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects empty
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects no variants
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects empty variants
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects too many
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects duplicate sku
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects unknown company alias
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects injected posted
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects injected id
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects negative price
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects fraction price
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects unsafe price
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects bad kind
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects variant id
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects long variant name
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects bad barcode
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects bad qr
+00:00 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects bad date
+00:00 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects null date
+00:00 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects blank category
+00:00 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects long category
+00:00 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects bad slug
+00:00 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects long slug
+00:00 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects name type
+00:00 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects long name
+00:00 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects long description
+00:00 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: deep request snapshot cannot mutate variant list or maps after first await
+00:00 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: separate price rejects -1 before command
+00:00 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: separate price rejects 0.5 before command
+00:00 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: separate price rejects 9007199254740992 before command
+00:00 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: separate price rejects null before command
+00:00 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: separate price rejects 100 before command
+00:00 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update cannot silently set prices or variants and publish accepts no draft fields
+00:00 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects empty
+00:00 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects null
+00:00 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects list
+00:00 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects missing identity
+00:00 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects blank identity
+00:00 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects other company
+00:00 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects alias conflict
+00:00 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects pending
+00:00 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects ambiguous pending
+00:00 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects local substitute
+00:00 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects active before publish
+00:00 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects wrong currency
+00:00 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects missing variants
+00:00 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects missing variant
+00:00 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects duplicate ids
+00:00 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects unknown sku
+00:00 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects wrong price
+00:00 +49: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects invented default zero
+00:00 +50: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects wrong variant scope
+00:00 +51: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create acknowledgement matches unordered sku identities and price presence
+00:00 +52: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack rejects mismatched field-set {productId: P2, updatedFields: [nameAr, nameEn]}
+00:00 +53: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack rejects mismatched field-set {productId: P1, updatedFields: [nameAr]}
+00:00 +54: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack rejects mismatched field-set {productId: P1, updatedFields: [nameAr, nameAr]}
+00:00 +55: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack rejects mismatched field-set {productId: P1, updatedFields: [nameAr, priceMinor]}
+00:00 +56: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack rejects mismatched field-set {id: P2, productId: P1, updatedFields: [nameAr, nameEn]}
+00:00 +57: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack rejects mismatched field-set {productId: P1, updatedFields: null}
+00:00 +58: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack accepts exact field list without inventing value readback
+00:00 +59: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {variantId: I2}
+00:00 +60: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {amountMinor: 99}
+00:00 +61: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {amountMinor: 100.1}
+00:00 +62: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {amount_minor: 99}
+00:00 +63: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {currency: USD}
+00:00 +64: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {validFrom: tomorrow}
+00:00 +65: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {validFrom: 2026-11-06}
+00:00 +66: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {local_pending: true}
+00:00 +67: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price requires exact amount currency variant and effective timestamp
+00:00 +68: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: publish ack rejects incomplete transition {productId: P2, status: active, variantCount: 1}
+00:00 +69: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: publish ack rejects incomplete transition {productId: P1, status: draft, variantCount: 1}
+00:00 +70: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: publish ack rejects incomplete transition {productId: P1, status: active, variantCount: 0}
+00:00 +71: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: publish ack rejects incomplete transition {productId: P1, status: active, variantCount: 1.5}
+00:00 +72: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: publish ack rejects incomplete transition {productId: P1, status: active, variantCount: 1, local_pending: true}
+00:00 +73: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: publish only accepts exact active server transition
+00:00 +74: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.create lost acknowledgement never caches or submits twice
+00:00 +75: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.create replaced context cannot cache late response
+00:00 +76: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.create success caches only after valid acknowledgement
+00:00 +77: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.update lost acknowledgement never caches or submits twice
+00:00 +78: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.update replaced context cannot cache late response
+00:00 +79: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.update success caches only after valid acknowledgement
+00:00 +80: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.price lost acknowledgement never caches or submits twice
+00:00 +81: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.price replaced context cannot cache late response
+00:00 +82: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.price success caches only after valid acknowledgement
+00:00 +83: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.publish lost acknowledgement never caches or submits twice
+00:00 +84: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.publish replaced context cannot cache late response
+00:00 +85: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.publish success caches only after valid acknowledgement
+00:00 +86: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: screen command boundary blocks simultaneous submit and latches uncertainty
+00:00 +87: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: screen boundary never converts pending result to success
+00:00 +88: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: disposed boundary never returns late success
+00:00 +89: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart
+00:01 +89: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create missing authority aborts without IO
+00:02 +90: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create company replacement before guarded work aborts without IO
+00:02 +91: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create actor replacement before guarded work aborts without IO
+00:02 +92: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create network replacement before guarded work aborts without IO
+00:02 +93: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create endpoint replacement before guarded work aborts without IO
+00:02 +94: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create client replacement before guarded work aborts without IO
+00:02 +94 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create client replacement before guarded work aborts without IO [E]
+  Expected: throws <Instance of 'LocalWriteBlocked'>
+    Actual: <Instance of 'Future<Map<String, dynamic>>'>
+     Which: threw NoSuchMethodError:<NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+                  Receiver: Instance of '_NoDatabase'
+                  Tried calling: _closed>
+            stack test/features/catalog/r18_product_context_readonly_test.dart 11:7    _NoDatabase._closed
+                  package:app/core/database/local_database_write_guard.dart 26:9       LocalDatabaseWriteGuard._assertWriteAllowed
+                  package:app/core/database/local_database_write_guard.dart 83:5       LocalDatabaseWriteGuard.guardDeferredWrites
+                  package:app/core/database/repository_write_scope.dart 32:33          runRepositoryWork
+                  ===== asynchronous gap ===========================
+                  package:matcher                                                      expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+                  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+                  ===== asynchronous gap ===========================
+                  dart:async                                                           _CustomZone.registerUnaryCallback
+                  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+            which is not an instance of 'LocalWriteBlocked'
+
+  package:matcher                                                      expectLater
+  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                           _CustomZone.registerUnaryCallback
+  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+00:02 +94 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create database replacement before guarded work aborts without IO
+00:02 +94 -2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create database replacement before guarded work aborts without IO [E]
+  Expected: throws <Instance of 'LocalWriteBlocked'>
+    Actual: <Instance of 'Future<Map<String, dynamic>>'>
+     Which: threw NoSuchMethodError:<NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+                  Receiver: Instance of '_NoDatabase'
+                  Tried calling: _closed>
+            stack test/features/catalog/r18_product_context_readonly_test.dart 11:7    _NoDatabase._closed
+                  package:app/core/database/local_database_write_guard.dart 26:9       LocalDatabaseWriteGuard._assertWriteAllowed
+                  package:app/core/database/local_database_write_guard.dart 83:5       LocalDatabaseWriteGuard.guardDeferredWrites
+                  package:app/core/database/repository_write_scope.dart 32:33          runRepositoryWork
+                  ===== asynchronous gap ===========================
+                  package:matcher                                                      expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+                  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+                  ===== asynchronous gap ===========================
+                  dart:async                                                           _CustomZone.registerUnaryCallback
+                  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+            which is not an instance of 'LocalWriteBlocked'
+
+  package:matcher                                                      expectLater
+  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                           _CustomZone.registerUnaryCallback
+  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+00:02 +94 -2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update missing authority aborts without IO
+00:02 +95 -2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update company replacement before guarded work aborts without IO
+00:02 +96 -2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update actor replacement before guarded work aborts without IO
+00:02 +97 -2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update network replacement before guarded work aborts without IO
+00:02 +98 -2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update endpoint replacement before guarded work aborts without IO
+00:02 +99 -2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update client replacement before guarded work aborts without IO
+00:02 +99 -3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update client replacement before guarded work aborts without IO [E]
+  Expected: throws <Instance of 'LocalWriteBlocked'>
+    Actual: <Instance of 'Future<Map<String, dynamic>>'>
+     Which: threw NoSuchMethodError:<NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+                  Receiver: Instance of '_NoDatabase'
+                  Tried calling: _closed>
+            stack test/features/catalog/r18_product_context_readonly_test.dart 11:7    _NoDatabase._closed
+                  package:app/core/database/local_database_write_guard.dart 26:9       LocalDatabaseWriteGuard._assertWriteAllowed
+                  package:app/core/database/local_database_write_guard.dart 83:5       LocalDatabaseWriteGuard.guardDeferredWrites
+                  package:app/core/database/repository_write_scope.dart 32:33          runRepositoryWork
+                  ===== asynchronous gap ===========================
+                  package:matcher                                                      expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+                  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+                  ===== asynchronous gap ===========================
+                  dart:async                                                           _CustomZone.registerUnaryCallback
+                  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+            which is not an instance of 'LocalWriteBlocked'
+
+  package:matcher                                                      expectLater
+  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                           _CustomZone.registerUnaryCallback
+  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+00:02 +99 -3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update database replacement before guarded work aborts without IO
+00:02 +99 -4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update database replacement before guarded work aborts without IO [E]
+  Expected: throws <Instance of 'LocalWriteBlocked'>
+    Actual: <Instance of 'Future<Map<String, dynamic>>'>
+     Which: threw NoSuchMethodError:<NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+                  Receiver: Instance of '_NoDatabase'
+                  Tried calling: _closed>
+            stack test/features/catalog/r18_product_context_readonly_test.dart 11:7    _NoDatabase._closed
+                  package:app/core/database/local_database_write_guard.dart 26:9       LocalDatabaseWriteGuard._assertWriteAllowed
+                  package:app/core/database/local_database_write_guard.dart 83:5       LocalDatabaseWriteGuard.guardDeferredWrites
+                  package:app/core/database/repository_write_scope.dart 32:33          runRepositoryWork
+                  ===== asynchronous gap ===========================
+                  package:matcher                                                      expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+                  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+                  ===== asynchronous gap ===========================
+                  dart:async                                                           _CustomZone.registerUnaryCallback
+                  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+            which is not an instance of 'LocalWriteBlocked'
+
+  package:matcher                                                      expectLater
+  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                           _CustomZone.registerUnaryCallback
+  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+00:02 +99 -4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price missing authority aborts without IO
+00:02 +100 -4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price company replacement before guarded work aborts without IO
+00:02 +101 -4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price actor replacement before guarded work aborts without IO
+00:02 +102 -4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price network replacement before guarded work aborts without IO
+00:02 +103 -4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price endpoint replacement before guarded work aborts without IO
+00:02 +104 -4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price client replacement before guarded work aborts without IO
+00:02 +104 -5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price client replacement before guarded work aborts without IO [E]
+  Expected: throws <Instance of 'LocalWriteBlocked'>
+    Actual: <Instance of 'Future<Map<String, dynamic>>'>
+     Which: threw NoSuchMethodError:<NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+                  Receiver: Instance of '_NoDatabase'
+                  Tried calling: _closed>
+            stack test/features/catalog/r18_product_context_readonly_test.dart 11:7    _NoDatabase._closed
+                  package:app/core/database/local_database_write_guard.dart 26:9       LocalDatabaseWriteGuard._assertWriteAllowed
+                  package:app/core/database/local_database_write_guard.dart 83:5       LocalDatabaseWriteGuard.guardDeferredWrites
+                  package:app/core/database/repository_write_scope.dart 32:33          runRepositoryWork
+                  ===== asynchronous gap ===========================
+                  package:matcher                                                      expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+                  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+                  ===== asynchronous gap ===========================
+                  dart:async                                                           _CustomZone.registerUnaryCallback
+                  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+            which is not an instance of 'LocalWriteBlocked'
+
+  package:matcher                                                      expectLater
+  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                           _CustomZone.registerUnaryCallback
+  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+00:02 +104 -5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price database replacement before guarded work aborts without IO
+00:02 +104 -6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price database replacement before guarded work aborts without IO [E]
+  Expected: throws <Instance of 'LocalWriteBlocked'>
+    Actual: <Instance of 'Future<Map<String, dynamic>>'>
+     Which: threw NoSuchMethodError:<NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+                  Receiver: Instance of '_NoDatabase'
+                  Tried calling: _closed>
+            stack test/features/catalog/r18_product_context_readonly_test.dart 11:7    _NoDatabase._closed
+                  package:app/core/database/local_database_write_guard.dart 26:9       LocalDatabaseWriteGuard._assertWriteAllowed
+                  package:app/core/database/local_database_write_guard.dart 83:5       LocalDatabaseWriteGuard.guardDeferredWrites
+                  package:app/core/database/repository_write_scope.dart 32:33          runRepositoryWork
+                  ===== asynchronous gap ===========================
+                  package:matcher                                                      expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+                  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+                  ===== asynchronous gap ===========================
+                  dart:async                                                           _CustomZone.registerUnaryCallback
+                  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+            which is not an instance of 'LocalWriteBlocked'
+
+  package:matcher                                                      expectLater
+  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                           _CustomZone.registerUnaryCallback
+  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+00:02 +104 -6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish missing authority aborts without IO
+00:02 +105 -6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish company replacement before guarded work aborts without IO
+00:02 +106 -6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish actor replacement before guarded work aborts without IO
+00:02 +107 -6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish network replacement before guarded work aborts without IO
+00:02 +108 -6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish endpoint replacement before guarded work aborts without IO
+00:02 +109 -6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish client replacement before guarded work aborts without IO
+00:02 +109 -7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish client replacement before guarded work aborts without IO [E]
+  Expected: throws <Instance of 'LocalWriteBlocked'>
+    Actual: <Instance of 'Future<Map<String, dynamic>>'>
+     Which: threw NoSuchMethodError:<NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+                  Receiver: Instance of '_NoDatabase'
+                  Tried calling: _closed>
+            stack test/features/catalog/r18_product_context_readonly_test.dart 11:7    _NoDatabase._closed
+                  package:app/core/database/local_database_write_guard.dart 26:9       LocalDatabaseWriteGuard._assertWriteAllowed
+                  package:app/core/database/local_database_write_guard.dart 83:5       LocalDatabaseWriteGuard.guardDeferredWrites
+                  package:app/core/database/repository_write_scope.dart 32:33          runRepositoryWork
+                  ===== asynchronous gap ===========================
+                  package:matcher                                                      expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+                  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+                  ===== asynchronous gap ===========================
+                  dart:async                                                           _CustomZone.registerUnaryCallback
+                  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+            which is not an instance of 'LocalWriteBlocked'
+
+  package:matcher                                                      expectLater
+  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                           _CustomZone.registerUnaryCallback
+  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+00:02 +109 -7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish database replacement before guarded work aborts without IO
+00:02 +109 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish database replacement before guarded work aborts without IO [E]
+  Expected: throws <Instance of 'LocalWriteBlocked'>
+    Actual: <Instance of 'Future<Map<String, dynamic>>'>
+     Which: threw NoSuchMethodError:<NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+                  Receiver: Instance of '_NoDatabase'
+                  Tried calling: _closed>
+            stack test/features/catalog/r18_product_context_readonly_test.dart 11:7    _NoDatabase._closed
+                  package:app/core/database/local_database_write_guard.dart 26:9       LocalDatabaseWriteGuard._assertWriteAllowed
+                  package:app/core/database/local_database_write_guard.dart 83:5       LocalDatabaseWriteGuard.guardDeferredWrites
+                  package:app/core/database/repository_write_scope.dart 32:33          runRepositoryWork
+                  ===== asynchronous gap ===========================
+                  package:matcher                                                      expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+                  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+                  ===== asynchronous gap ===========================
+                  dart:async                                                           _CustomZone.registerUnaryCallback
+                  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+            which is not an instance of 'LocalWriteBlocked'
+
+  package:matcher                                                      expectLater
+  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+  test/features/catalog/r18_product_context_readonly_test.dart 122:17  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                           _CustomZone.registerUnaryCallback
+  test/features/catalog/r18_product_context_readonly_test.dart 119:27  main.<fn>
+
+00:02 +109 -8: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart
+00:03 +109 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: price remains open through pending acknowledgement and blocks duplicate/back/cancel
+00:03 +110 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: unconfirmed price retains value and cannot resend within dialog
+00:04 +111 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: late price after context replacement cannot close as saved
+00:04 +112 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: invalid amount cannot invoke price command
+00:04 +113 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: stale pre-submit context cannot invoke price command
+00:04 +114 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: RTL 320.0 at1.5x no overflow on uncertain price
+00:04 +115 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: RTL 360.0 at1.5x no overflow on uncertain price
+00:04 +116 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: RTL 480.0 at1.5x no overflow on uncertain price
+00:04 +117 -8: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create client replacement before guarded work aborts without IO
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create database replacement before guarded work aborts without IO
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price client replacement before guarded work aborts without IO
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price database replacement before guarded work aborts without IO
+  ... and 4 more

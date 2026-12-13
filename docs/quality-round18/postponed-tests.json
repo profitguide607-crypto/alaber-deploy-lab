@@ -1,0 +1,53 @@
+{
+  "tests": [
+    {
+      "test": "R18-P0-FISCAL",
+      "status": "NOT_RUN_NOT_PASSED",
+      "reason_and_requirement": "عقد إقفال وافتتاح وانتقال فروق غير محققة، مع لقطات نهاية السنة وإعادة تصنيف/عكس مدعومة ومقبولة من الواجهة",
+      "impact": "مانع S06/S07 والإصدار"
+    },
+    {
+      "test": "R18-P0-LEGACY",
+      "status": "NOT_RUN_NOT_PASSED",
+      "reason_and_requirement": "معالجة مخصصة للسداد التاريخي بعد إعادة التقييم دون إعادة تفسير البصمات",
+      "impact": "مانع قبول التاريخ المحاسبي الشامل"
+    },
+    {
+      "test": "R18-P0-SALES",
+      "status": "NOT_RUN_NOT_PASSED",
+      "reason_and_requirement": "مصالحة قرارات التجارة التاريخية وربط مزود الدفع والسندات والمرتجعات وقبول دورة البيع والتقارير",
+      "impact": "مانع إغلاق المبيعات والمتجر"
+    },
+    {
+      "test": "R18-P0-SYNC",
+      "status": "NOT_RUN_NOT_PASSED",
+      "reason_and_requirement": "هوية وخادم معتمدان وقبول push/pull والتعارض وإعادة المحاولة؛ يبقى حجر نسخة التجربة ولا يمسح",
+      "impact": "مانع S08"
+    },
+    {
+      "test": "R18-P0-WEB",
+      "status": "NOT_RUN_NOT_PASSED",
+      "reason_and_requirement": "عامل بناء بذاكرة مناسبة أو CI معتمد؛ غياب API credential وعدم اعتماد بوابات القبول. لم يكرر O1/O2 المحكوم عليهما بنفاد الذاكرة",
+      "impact": "مانع S09 وSurge"
+    },
+    {
+      "test": "R18-P0-ANDROID",
+      "status": "NOT_RUN_NOT_PASSED",
+      "reason_and_requirement": "keystore إنتاجي وكلمات مروره واسم alias في مخزن أسرار معتمد",
+      "impact": "مانع تسليم Android موقع"
+    },
+    {
+      "test": "R18-PLATFORM",
+      "status": "NOT_RUN_NOT_PASSED",
+      "reason_and_requirement": "macOS وXcode وتوقيع Apple عند شمول iOS، وأجهزة طباعة/مسح/هواتف وخدمات مزودين فعلية",
+      "impact": "مانع للمنصة/التكامل المعني، لا يمنع تعديل وظائف مستقلة"
+    },
+    {
+      "test": "R18-P0-REGRESSION",
+      "status": "NOT_RUN_NOT_PASSED",
+      "reason_and_requirement": "تشغيل نسخة تطبيق كاملة متوافقة واختبار الواجهات المتأثرة؛ اختبار وحدة القفل لا يغطيها",
+      "impact": "مانع إعلان قبول الإصلاحات الجديدة بالكامل"
+    }
+  ],
+  "prior_successful_tests_repeated": false
+}

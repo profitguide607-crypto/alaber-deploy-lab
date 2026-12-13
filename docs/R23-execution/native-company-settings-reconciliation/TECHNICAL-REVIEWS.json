@@ -1,0 +1,28 @@
+{
+  "independent_external_human_audit_claimed": false,
+  "owner_confirmations_required": 1,
+  "pass_1": {
+    "name": "Original source, identity and transport review",
+    "performed_by": "Assistant code inspection and negative metadata tests",
+    "result": "PASS_WITH_SCOPE",
+    "checks": [
+      "Same owner/workspace/company, exact original actor and tax audit data; storage ID anchored without rewriting source.",
+      "Private source staging hashes and strict 1MiB request/8KiB reply/4096-byte review-page limits unchanged.",
+      "No financial transaction, role grant, authority activation, schema or manifest v2 changes; logo bytes deferred.",
+      "Before and after awaits, reject local source/context/credential changes; technical preflight is not human consent."
+    ]
+  },
+  "pass_2": {
+    "name": "Canonical target, transaction and integration review",
+    "performed_by": "Assistant separate target/receipt/rollback and preservation pass",
+    "result": "PASS_FOR_METADATA_NOT_PRODUCTION",
+    "checks": [
+      "323 selected server and 261 Flutter checks; 33 new live/UI cases separately rerun after test lint fix.",
+      "Exact historical rule/version matching on nonempty targets, no removal of approved history or substitution of dates.",
+      "Single consent binds canonical source/target generations, all pages, both reviews and preflight; stale/replayed/forged commands fail closed.",
+      "Failure during any canonical/audit/seal/receipt write rolls back; an altered response after successful commit is unconfirmed, not falsely rolled back or replayed.",
+      "Profile overlays chain without reverting separately reviewed later definitions; tax consumers verify preserved original evidence.",
+      "Protected file hashes and 83 migration bytes checked against baseline; chart, branding, packages, workflow and authority controls preserved."
+    ]
+  }
+}

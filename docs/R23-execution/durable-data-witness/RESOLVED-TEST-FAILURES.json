@@ -1,0 +1,17 @@
+{
+  "all_final_suites_pass": true,
+  "early_failures_not_hidden": true,
+  "corrections": [
+    "Normalized malformed signature base64 failure to fail-closed StateError.",
+    "Corrected real SessionUser company membership accessor and secure-storage AppleOptions test-probe signature; compile/analyze now pass.",
+    "Corrected provider-factory testing so Riverpod error wrapping does not mask actual guard rejection.",
+    "Corrected flock invocation to FD-only mode; command form incorrectly created empty fixture cwd/3. Removed only that zero-byte generated file; added independent-root vs same-root lock regression. Final real SIGKILL tests pass.",
+    "Added original-base-expiry fence before retiring not-found intent to prevent in-flight delayed-COMMIT race.",
+    "Added retained ordered audit distinct from envelope MAC; actual audit-capacity failure verifies no local or remote partial commit.",
+    "Cleared all final lint info, preserving initial failure logs as historical evidence."
+  ],
+  "initial_failure_logs": [
+    "evidence/host-tests-first.txt",
+    "evidence/flutter-first-tests.txt"
+  ]
+}

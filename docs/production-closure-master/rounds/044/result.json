@@ -1,0 +1,14 @@
+{
+  "stage": "complete",
+  "checks": {
+    "ownerLogin": true,
+    "changedPassword": true,
+    "chooserAccepted": true,
+    "restored": true
+  },
+  "errors": [],
+  "failedRequests": [],
+  "bundleSha": "1994e370a65546bda9d8754896b3612d3ae4aca65e69502a685902d465a9072a",
+  "warehouse": "locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByText(/NOVA2|نوفا كلير/).last()\n",
+  "item": "locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByText(/NOV-AC-001/).last()\n"
+}

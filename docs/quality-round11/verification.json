@@ -1,0 +1,67 @@
+{
+  "phase": "R11-A",
+  "date": "2026-11-01",
+  "checks": {
+    "dart-format": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "flutter-static": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "server-static": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "clean-source": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "line-limits": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "diff": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "syntax-check-clean-product-source": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "syntax-check-production-artifacts": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "syntax-test-production-release": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "syntax-restore-sqlite": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "migration-fingerprints": {
+      "exit_code": 0,
+      "mode": "static_only",
+      "legacy_checksum": "380a37279eb5522f5c05de0674a37f13e99171e1a25a24f00a2bf7312f0932dc",
+      "canonical_checksum": "fbfca17dcf84001904bdac4b931b691094ccea54ff92a927d3cab0f977ed90f1",
+      "other_migrations_unchanged": true,
+      "opened_database": false
+    },
+    "yaml-syntax": {
+      "exit_code": 0,
+      "mode": "static_only"
+    }
+  },
+  "passed": true,
+  "behavioral_acceptance": "not_performed",
+  "new_sqlite_databases_created": 0,
+  "business_transactions_executed": 0,
+  "android_builds": 0,
+  "web_builds": 0,
+  "existing_device_or_server_data_deleted": false,
+  "sqlite_backup_created": false,
+  "removed_product_fixture_images": 53
+}

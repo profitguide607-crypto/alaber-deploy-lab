@@ -1,0 +1,56 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: preparation encrypts locally but writes no bytes/audit/receipt and has no network API
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: exact byte transfer, authenticated private read and durable local completion receipt are separately proven
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: identical bytes use distinct nonce/ciphertext, not convergent public-content encryption
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: false approval is not a completion receipt
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: same review cannot be committed twice
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: older prepared review fails after a later accepted head, preserving later data
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: review cannot be transplanted to another vault instance
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private read rejects foreign workspace even when test key bytes are identical
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private read rejects foreign principal even when test key bytes are identical
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private read rejects foreign company even when test key bytes are identical
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: missing key at prepare fails closed without auto-creation or plaintext fallback
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: missing key at commit fails closed without auto-creation or plaintext fallback
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: missing key at read fails closed without auto-creation or plaintext fallback
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: SQLite failure writing private_media_cipher_v1 rolls bytes, receipt and audit back together
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: missing private_media_cipher_v1 is not silently treated as a completed object
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: tampered private_media_cipher_v1 content fails evidence checks before plaintext is returned
+00:00 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: SQLite failure writing private_media_receipt_v1 rolls bytes, receipt and audit back together
+00:00 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: missing private_media_receipt_v1 is not silently treated as a completed object
+00:00 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: tampered private_media_receipt_v1 content fails evidence checks before plaintext is returned
+00:00 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: SQLite failure writing private_media_audit_v1 rolls bytes, receipt and audit back together
+00:00 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: missing private_media_audit_v1 is not silently treated as a completed object
+00:00 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: tampered private_media_audit_v1 content fails evidence checks before plaintext is returned
+00:00 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: scope change during prepare secure-key await does not return bytes or persist stale evidence
+00:00 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: scope change during commit secure-key await does not return bytes or persist stale evidence
+00:00 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: scope change during read secure-key await does not return bytes or persist stale evidence
+00:00 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: restored workspace cannot activate a write or private read by reusing an older receipt
+00:00 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: size 0 is rejected before key loading and disk writes
+00:00 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: size 4194305 is rejected before key loading and disk writes
+00:00 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private metadata rejects unsafe name without storing plaintext
+00:00 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private metadata rejects unsafe name without storing plaintext
+00:00 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private metadata rejects unsafe name without storing plaintext
+00:00 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private metadata rejects unsafe name without storing plaintext
+00:00 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private metadata rejects unsafe name without storing plaintext
+00:00 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: file bytes are snapshotted before the first await and never mutate caller-owned buffers
+00:00 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: wrong secure key cannot authenticate completion evidence
+00:00 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: four MiB upper-bound file is stored encrypted and read back byte-for-byte
+00:02 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: cipher bytes and completion evidence survive closing and reopening an isolated real SQLite file
+00:02 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: DIAGNOSTIC ONLY: complete attacker SQLite rollback has no independent durable key-store anchor yet
+00:02 +38: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart
+00:03 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: AES-GCM roundtrip authenticates exact bytes and context without a server
+00:03 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: tampered nonce cannot produce plaintext
+00:03 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: tampered ciphertext cannot produce plaintext
+00:03 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: tampered tag cannot produce plaintext
+00:03 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: different authenticated context fails closed
+00:03 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: oversized nonce is bounded before decoding
+00:03 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: oversized tag is bounded before decoding
+00:03 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: oversized ciphertext is bounded before decoding
+00:03 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: separate MAC purpose cannot impersonate a completion receipt
+00:03 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: secure adapter rejects missing or malformed provisioned key without writing a new one
+00:03 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: secure adapter rejects missing or malformed provisioned key without writing a new one
+00:03 +49: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: secure adapter rejects missing or malformed provisioned key without writing a new one
+00:03 +50: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: secure adapter rejects missing or malformed provisioned key without writing a new one
+00:03 +51: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: secure adapter rejects missing or malformed provisioned key without writing a new one
+00:03 +52: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: secure adapter reads only exact scope, returns fresh copies, and never reuses session tokens
+00:03 +53: All tests passed!

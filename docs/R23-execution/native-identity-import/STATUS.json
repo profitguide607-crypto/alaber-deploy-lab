@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "959aca9d449112c192e1c7f1f636affdb4d32649",
+  "implementation_commit": "f710972f19d8173b99e35ec446fef09004e4bfd6",
+  "scope": "CANONICAL_NATIVE_IDENTITY_IMPORT_NOT_ROLE_BUSINESS_AUTHORITY_ACCEPTANCE",
+  "status": "PARTIAL_CANONICAL_NATIVE_IDENTITY_IMPORT_VERIFIED_ROLES_AND_BUSINESS_AUTHORITY_OPEN",
+  "production_ready": false,
+  "functional_production_ready": false,
+  "all_project_gaps_closed": false,
+  "readiness_percent": null,
+  "verified": {
+    "flutter_passed": 540,
+    "new_native_flutter_tests": 29,
+    "preexisting_android_contract_tests_included": 10,
+    "server_selected_passed": 33,
+    "changed_dart_files_analyzed": 17,
+    "changed_file_diagnostics": 0,
+    "typescript_analysis_and_compile": true,
+    "source_gate_passed": true,
+    "line_limits_passed": true,
+    "prior_migration_files_byte_identical": 77,
+    "migration_count_now": 78,
+    "new_migration": "078_native_identity_import",
+    "new_dependencies": 0
+  },
+  "implemented": [
+    "Explicit existing local owner password verification and separate transfer confirmation inside the existing local-server package panel",
+    "Real atomic INSERT into canonical users/account_contacts, exact existing user IDs and login aliases, compatible existing Argon2id verifiers; no password reset, synthetic owner or merged contact identities",
+    "Original persisted company-role/permission snapshots retained immutably for later exact reconciliation; NO active company access or grants applied",
+    "Native-only endpoint requires loopback/no browser Origin or Fetch context and a valid MAC+AES-256-GCM frame bound to the private launch secret and workspace; raw launch secret NEVER sent over HTTP",
+    "Directional HMAC authenticates request and receipt; unknown/forged server or re-bound port cannot extract existing verifiers from the encrypted body or forge confirmation",
+    "Immutable receipt and identity audit commit with all imported users/contacts in one transaction; audit failure rolls back all inserts",
+    "Same source manifest/hash/operation survives a discarded acknowledgment; re-encryption can use a fresh IV without duplicate identities or audit",
+    "Existing accounts in target are not overwritten or merged; exact two closed disabled migration placeholders are preserved, never deleted; malformed, changed-source, cross-workspace or conflicting import fails closed",
+    "Context/credential snapshots rechecked before and after transfer; no local entity, session, credential, network, sync flag, outbox or restore-quarantine writes"
+  ],
+  "test_scope": {
+    "real_cross_runtime": "Dart AES-GCM/HMAC -> actual server/scripts/native-host-entry.mjs -> production AppModule with a temporary isolated metadata SQLite file. Imported exact IDs, same-key replay verified, normal /auth/login still HTTP 423.",
+    "imposter": "A test loopback server copied the PUBLIC health launchProof; captured request had ciphertext only, no plaintext verifier/password/login identifier/private nonce, and its forged receipt was rejected.",
+    "server": "Real HTTP import, atomic audit-failure rollback, retained contacts with shared phone, preserved verifiers, no role/permission promotion, immutable receipt; scratch v77->v78 preserves all old identities/checksums.",
+    "widgets": "5 actual Widget tap/layout tests: owner verification, separate confirmation, cancel, scope change and 390px ar/en. Mock process for Widgets, not published-web/device acceptance.",
+    "no_business_fixtures": true,
+    "physical_android_ios_native_acceptance": false,
+    "signed_runtime_capsule_acceptance": false,
+    "real_user_workspace_migrated": false
+  },
+  "remaining_software": [
+    "Company/account/warehouse ID reconciliation into canonical tables and least-privilege activation of preserved scope sets",
+    "Atomic import/reconciliation of existing business/history/media/outbox and durable unknown-result/conflict handling across all current domains",
+    "Guest cart/order/history/receipt/activation acceptance through actual original UI paths",
+    "Name+phone secure device enrollment, key challenge/revocation, biometric recovery and Passkeys",
+    "Complete chat share/forward/voice/media integration, reference-based assistant artwork and complete copy/dead-code audit"
+  ],
+  "remaining_acceptance": [
+    "Full project analyzer still unpassed due previously evidenced heap limit; 17 changed files clean is NOT full analysis",
+    "Actual owner UI commercial cycle; LAN/TLS two-device full-domain sync; verified SQLite+images backup/restore",
+    "Production environment, signed new candidates and accepted release/deployment gates"
+  ],
+  "limits": {
+    "native_scope_import_batch_users_max": 1000,
+    "manifest_bytes_max": 524288,
+    "larger_workspaces": "Bounded single identity batch only in this implementation; chunked/reconciled larger imports remain open, no partial/truncated import",
+    "imported_users_with_forced_password_change": "Stay pending; suspended users stay suspended; no active grant or usable normal auth until later accepted authority flow"
+  },
+  "only_deferred_task": "R23-CHAT-REFERRAL-REWARDS",
+  "referral_implemented": false,
+  "web_updated": false,
+  "backend_deployed": false,
+  "application_release_build": false,
+  "stores_published": false,
+  "signing_keys_changed": false,
+  "source_archive_uploaded": false,
+  "release_packages_uploaded": false,
+  "last_web_preview": {
+    "url": "https://alaber-v26.surge.sh/",
+    "version": "3.1.0+63",
+    "contains_this_checkpoint": false
+  },
+  "source_push": "PENDING_AT_DOCUMENTATION_CREATION; verify final push externally, do not assume success"
+}

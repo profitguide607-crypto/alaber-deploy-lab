@@ -1,0 +1,6 @@
+Analyzing app...                                                
+
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/account/currency_settings_editor_actions.dart:102:7 • curly_braces_in_flow_control_structures
+warning • The receiver can't be 'null' because of short-circuiting, so the null-aware operator '?.' can't be used. Try replacing the operator '?.' with '.' • lib/features/account/currency_settings_editor_actions.dart:129:68 • invalid_null_aware_operator
+
+2 issues found. (ran in 2.6s)

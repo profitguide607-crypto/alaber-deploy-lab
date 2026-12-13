@@ -1,0 +1,308 @@
+{
+  "static_only": true,
+  "source_commit": "7d4535919a296f4c871aadbb3398816e3dacc3a1",
+  "runtime_execution": false,
+  "dispatch_labels": [
+    "address",
+    "cart_line",
+    "order",
+    "inventory_receipt",
+    "inventory_adjustment",
+    "warehouse",
+    "payment_receipt",
+    "receipt",
+    "manual_sales_invoice",
+    "supplier_payment",
+    "purchase_receipt",
+    "purchase_operation",
+    "bank_account",
+    "company_profile",
+    "company_currency",
+    "exchange_rate",
+    "admin_category",
+    "admin_product",
+    "admin_price",
+    "admin_image",
+    "cost_center",
+    "cost_assignment",
+    "cost_access",
+    "connect_config",
+    "assistant_message"
+  ],
+  "dispatch_label_count": 25,
+  "full_transitive_domain_audit_complete": false,
+  "domain_business_transactions_executed": false,
+  "findings": [
+    {
+      "id": "RECOVERY-01",
+      "severity": "P0",
+      "finding": "domains.apply completes before BEGIN IMMEDIATE for sync_events and sync_push_idempotency; these are separate commit boundaries.",
+      "consequence": "A process stop or acknowledgement transaction failure can leave committed domain effects without transport acknowledgement.",
+      "evidence": [
+        {
+          "path": "server/src/sync/sync.service.ts",
+          "line": 97,
+          "anchor": "const domainResult = await this.domains.apply"
+        },
+        {
+          "path": "server/src/sync/sync.service.ts",
+          "line": 108,
+          "anchor": "this.database.database.exec('BEGIN IMMEDIATE')"
+        }
+      ]
+    },
+    {
+      "id": "RECOVERY-02",
+      "severity": "P0",
+      "finding": "Purchase submit and approve require pre-transition status; markOrdered requires approved. These adapter calls receive no operation id.",
+      "consequence": "Blind retry after committed transition can reject rather than reconstruct the missing acknowledgement.",
+      "evidence": [
+        {
+          "path": "server/src/purchasing/purchase-order.service.ts",
+          "line": 82,
+          "anchor": "  submit("
+        },
+        {
+          "path": "server/src/purchasing/purchase-order.service.ts",
+          "line": 95,
+          "anchor": "  approve("
+        },
+        {
+          "path": "server/src/purchasing/purchase-order.service.ts",
+          "line": 111,
+          "anchor": "  markOrdered("
+        },
+        {
+          "path": "server/src/sync/sync-domain-applier.ts",
+          "line": 156,
+          "anchor": "if (action === 'submit')"
+        }
+      ]
+    },
+    {
+      "id": "RECOVERY-03",
+      "severity": "REVIEW_REQUIRED",
+      "finding": "Inventory receive and adjust read a hash-bound stored result inside their own transaction; receipt recording compares stored request fields. This is domain replay evidence, not universal transport recovery acceptance.",
+      "consequence": "Preserve those transaction owners. Verify full response reconstruction and failure boundaries without generating commercial transactions in scripts.",
+      "evidence": [
+        {
+          "path": "server/src/accounting/inventory.service.ts",
+          "line": 13,
+          "anchor": "  receive("
+        },
+        {
+          "path": "server/src/accounting/inventory.service.ts",
+          "line": 107,
+          "anchor": "  adjust("
+        },
+        {
+          "path": "server/src/accounting/accounting.service.ts",
+          "line": 377,
+          "anchor": "  recordReceipt("
+        }
+      ]
+    },
+    {
+      "id": "RECOVERY-04",
+      "severity": "P0_REVIEW",
+      "finding": "Purchase create checks an existing company/key before BEGIN and returns its row without a request-hash comparison there. createManualInvoice appends an audit after create returns.",
+      "consequence": "A shared idempotency-key name is not proof of hash-bound replay or stable complete response shape. Review this route separately.",
+      "evidence": [
+        {
+          "path": "server/src/purchasing/purchase-order.service.ts",
+          "line": 44,
+          "anchor": "  create("
+        },
+        {
+          "path": "server/src/purchasing/purchase-order.service.ts",
+          "line": 76,
+          "anchor": "  createManualInvoice("
+        }
+      ]
+    },
+    {
+      "id": "RECOVERY-05",
+      "severity": "P0_REVIEW",
+      "finding": "saveStore awaits safePing before writing; chat calls asynchronous answerAndRecord. SyncDomainApplier.apply is async for all routes.",
+      "consequence": "Do not hold a generic SQLite transaction across this await chain or wrap services that already BEGIN. External effects need explicit recovery scope.",
+      "evidence": [
+        {
+          "path": "server/src/connect/alaber-connect.service.ts",
+          "line": 97,
+          "anchor": "  async saveStore("
+        },
+        {
+          "path": "server/src/connect/alaber-connect.service.ts",
+          "line": 144,
+          "anchor": "  async chat("
+        },
+        {
+          "path": "server/src/sync/sync-domain-applier.ts",
+          "line": 31,
+          "anchor": "  async apply("
+        }
+      ]
+    },
+    {
+      "id": "RECOVERY-06",
+      "severity": "P0_REVIEW",
+      "finding": "Order routes call domain mutation and then syncOrderSnapshot; snapshot uses orderDetailForManager. Customer receipt path first authorizes the order owner.",
+      "consequence": "Review permission and post-commit snapshot failure before claiming a retry-safe complete apply result. This is a static risk, not a reproduced device failure.",
+      "evidence": [
+        {
+          "path": "server/src/sync/commerce-sync-applier.ts",
+          "line": 39,
+          "anchor": "if (action === 'customer_receipt')"
+        },
+        {
+          "path": "server/src/commerce/commerce.service.ts",
+          "line": 138,
+          "anchor": "  syncOrderSnapshot("
+        },
+        {
+          "path": "server/src/commerce/customer-receipt.service.ts",
+          "line": 12,
+          "anchor": "  confirmUser("
+        }
+      ]
+    },
+    {
+      "id": "RECOVERY-07",
+      "severity": "P0_REVIEW",
+      "finding": "Lease heartbeat ignores update changes and catches renewal errors; no owner-token fencing assertion appears between await domains.apply and acknowledgement BEGIN.",
+      "consequence": "Before changing recovery, review multi-process lease ownership and operation identity collisions across different entity locks. Do not claim concurrency acceptance.",
+      "evidence": [
+        {
+          "path": "server/src/sync/sync.service.ts",
+          "line": 86,
+          "anchor": "heartbeat = setInterval("
+        },
+        {
+          "path": "server/src/sync/sync.service.ts",
+          "line": 97,
+          "anchor": "const domainResult = await this.domains.apply"
+        }
+      ]
+    },
+    {
+      "id": "RECOVERY-08",
+      "severity": "BOUNDARY_PRESERVED",
+      "finding": "address and cart_line generic adapters reject legacy writes; conflict resolve returns recorded; embedded authority guard still returns 423.",
+      "consequence": "Do not reopen canonical-endpoint bypasses, apply a recorded choice as business resolution, or lift host quarantine as a recovery workaround.",
+      "evidence": [
+        {
+          "path": "server/src/sync/commerce-sync-applier.ts",
+          "line": 30,
+          "anchor": "address_outbox_requires_canonical_endpoint_and_legacy_review"
+        },
+        {
+          "path": "server/src/sync/commerce-sync-applier.ts",
+          "line": 34,
+          "anchor": "cart_outbox_requires_canonical_endpoint_and_legacy_review"
+        },
+        {
+          "path": "server/src/sync/sync.service.ts",
+          "line": 321,
+          "anchor": "status: 'recorded'"
+        },
+        {
+          "path": "server/src/http/native-host-security.ts",
+          "line": 15,
+          "anchor": "reply.code(423)"
+        }
+      ]
+    }
+  ],
+  "source_manifest": [
+    {
+      "path": "server/src/sync/sync.service.ts",
+      "sha256": "2676f6d68086c078196d9a84ba0ada2d142cb74278524d9fcc764202bee47bdd",
+      "lines": 328
+    },
+    {
+      "path": "server/src/sync/sync-domain-applier.ts",
+      "sha256": "e6931ed3c1b8b9639a1199e26a2ce888d0e528091b351abd2983ad71fe2d2cfa",
+      "lines": 262
+    },
+    {
+      "path": "server/src/sync/commerce-sync-applier.ts",
+      "sha256": "880b668c38d4ebbbbb72e541179c1001a1fd16ea0ce6c2fd5ac1f162429f3421",
+      "lines": 80
+    },
+    {
+      "path": "server/src/database.service.ts",
+      "sha256": "14ffd77195ccbee79ba99977c182d467612cf5797cd994086e94d4f653ffe016",
+      "lines": 263
+    },
+    {
+      "path": "server/src/accounting/accounting-utils.ts",
+      "sha256": "278008a451ffb148ec50a57bcfce495662b002ffffc53c163f4173d997b6ebdb",
+      "lines": 44
+    },
+    {
+      "path": "server/src/accounting/inventory.service.ts",
+      "sha256": "4bc3542be2bf6aa49ac2a0a3e882e37bbb88fb237c59593af87a17d43a2d10d1",
+      "lines": 278
+    },
+    {
+      "path": "server/src/accounting/accounting.service.ts",
+      "sha256": "9ac5d2f31ed0fd57824ad9d32212a248e337a4c0eff0de3e688d79f9d12345c4",
+      "lines": 462
+    },
+    {
+      "path": "server/src/accounting/sales.service.ts",
+      "sha256": "18ca86915af4a17835aacd57ee0fde5b1555957fcc3187ab0ef828e2c8300ea7",
+      "lines": 397
+    },
+    {
+      "path": "server/src/purchasing/purchase-order.service.ts",
+      "sha256": "76a2ada858e26018f7dfde553bf708049803c56f2482feb36283ea4a820a73da",
+      "lines": 288
+    },
+    {
+      "path": "server/src/connect/alaber-connect.service.ts",
+      "sha256": "5572e61b96ace2f99683b6ec7171ce88be8a61d7c143755f89b4af6a809d85f6",
+      "lines": 355
+    },
+    {
+      "path": "server/src/commerce/commerce.service.ts",
+      "sha256": "1856a75d17a5a5d1391fae503d830403e97c07a4c66dfc76f887fc1cbab25497",
+      "lines": 430
+    },
+    {
+      "path": "server/src/commerce/customer-receipt.service.ts",
+      "sha256": "d28cd17067bf724361edb5e0f97b68ac6b2d4205403e057eb151ad7ade6b991a",
+      "lines": 67
+    },
+    {
+      "path": "server/src/accounting/currency.service.ts",
+      "sha256": "547bb46110db586e81b293a0063c0c6de065e584f4b9206d413a431178fb5d5b",
+      "lines": 151
+    },
+    {
+      "path": "server/src/accounting/bank-accounts.service.ts",
+      "sha256": "a4ef2932b165c866d92678b3a0117b951bc6ee41d59ff854670e6070a9fca135",
+      "lines": 84
+    },
+    {
+      "path": "server/src/accounting/cost-centers.service.ts",
+      "sha256": "0808e253c88074c99a9eda309191405a6d8d63c836012052fd63b8907127f7ad",
+      "lines": 151
+    },
+    {
+      "path": "server/src/catalog/catalog-admin.service.ts",
+      "sha256": "ec8e059e4c9645b14dc6ffa7b54f8c1f17d6777694cd5d6d9ef32502799777f9",
+      "lines": 220
+    },
+    {
+      "path": "server/src/catalog/catalog-image.service.ts",
+      "sha256": "57cdb5663b9da0f3c201399e8809746b0ea25c021ea50e43e893913a4b19c50a",
+      "lines": 99
+    },
+    {
+      "path": "server/src/http/native-host-security.ts",
+      "sha256": "98410c3782491ca49cebb0e986e55fbd23e1d018826a1ea40dd13fa7a02cd9d4",
+      "lines": 22
+    }
+  ]
+}

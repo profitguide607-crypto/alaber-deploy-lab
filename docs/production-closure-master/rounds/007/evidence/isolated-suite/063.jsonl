@@ -1,0 +1,17 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":24929,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_chat_widget_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_chat_widget_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":2}
+{"count":1,"time":10,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":5092}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":null,"column":null,"url":null},"type":"group","time":5095}
+{"test":{"id":3,"name":"context chips insert, never send; white chat survives dark host","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":56,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_chat_widget_readonly_test.dart"},"type":"testStart","time":5095}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9119}
+{"test":{"id":4,"name":"personalization is opt-in with explicit disclosure and clearing","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":83,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_chat_widget_readonly_test.dart"},"type":"testStart","time":9119}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9603}
+{"test":{"id":5,"name":"responsive keyboard layout 320.0 has no overflow","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":107,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_chat_widget_readonly_test.dart"},"type":"testStart","time":9603}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9836}
+{"test":{"id":6,"name":"responsive keyboard layout 390.0 has no overflow","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":107,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_chat_widget_readonly_test.dart"},"type":"testStart","time":9837}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":10028}
+{"test":{"id":7,"name":"responsive keyboard layout 900.0 has no overflow","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":107,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_chat_widget_readonly_test.dart"},"type":"testStart","time":10031}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":10181}
+{"success":true,"type":"done","time":10227}

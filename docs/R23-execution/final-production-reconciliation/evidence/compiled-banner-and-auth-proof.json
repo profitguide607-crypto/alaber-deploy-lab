@@ -1,0 +1,13 @@
+{
+  "apk_sha256": "b1e7fc9596cff2f1898d4e7e3ca2be4c8f94c4d6cf1ba403f513ffcd5ec966bf",
+  "compiled_libapp_sha256": "bf0031224c75fde92701f8f23aeff49f19b7842ab88093316c116c9e6bbadd47",
+  "new_remote_profile_guard_marker_present": false,
+  "preview_banner_english_text_found": false,
+  "preview_banner_P0_text_found": false,
+  "compiled_with_PREVIEW": false,
+  "physical_device_UI_tested": false,
+  "scope": "AOT string inspection + exact compile flag and widget tests, not physical device UI acceptance",
+  "marker_scan_is_not_behavioral_proof": true,
+  "auth_guard_proof_basis": "Exact checkout SHA plus 45 source-level auth tests; live auth is disabled in this offline-review build. A missing AOT text marker does NOT prove absence or presence of the guard.",
+  "banner_proof_basis": "Exact PREVIEW=false compile flag and passing no-banner widget case; binary text scan is supplementary only."
+}

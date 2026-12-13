@@ -1,0 +1,58 @@
+{
+  "checkpoint_source_commit": "8564029a86dcca9ec7567d9c106c0d4d7c5dcad0",
+  "current_priority": "1 witness-server rollback; remains OPEN for real infrastructure acceptance",
+  "completed_source": [
+    "Required pinned external-to-snapshot anchor contract with fresh checkpoint/generation and compare-and-advance. Missing provider fails closed; no second-file, second-DB or software fallback. No production hardware driver implemented.",
+    "Each encrypted journal state is bound to anchor identity/generation and exact state digest, not sequence alone. Full witness-directory restore/deletion is rejected against independently retained TEST anchor.",
+    "Validate audit/complete next state, persist and fsync exact encrypted candidate, then advance trusted checkpoint, then publish/fsync final journal. No success if anchor validation fails.",
+    "Failure before trusted advancement preserves previous committed journal and anchor; failure after advancement never decrements anchor or falsely claims rollback.",
+    "Uncertain anchor acknowledgement/final write/cleanup recovers only exact authenticated candidate matching retained checkpoint, without repeating anchor advancement or approval. Candidate never committed is discarded while old committed state is preserved. Missing/tampered/old candidate blocks.",
+    "All existing 64 witness/protocol/isolation/key/acceptance cases now explicitly inject TEST anchor; no path tests are accidentally satisfied merely by omitted anchor. Added 27 anchor/recovery cases."
+  ],
+  "proved_only_in_model": true,
+  "do_not_repeat": [
+    "Do not repeat current 91 cases unless changing affected source; preserve logs and hashes.",
+    "Do not retry the old file-only witness or add a software-file fallback.",
+    "Do not call a TPM simulator or a snapshot-restorable vTPM an independent hardware anchor.",
+    "Do not mix anchored candidate recovery with stale process-lock recovery.",
+    "Do not build, deploy, run migrations, encrypt media or modify business/history/outbox."
+  ],
+  "next_safe_work": [
+    "Read-only inventory/attestation on the actual authorized owner host, including whether a physical/root-pinned non-rollback primitive exists and what snapshots include.",
+    "With actual capability evidence, implement only the adapter/verification matching that existing primitive. No TPM create/clear/NV write or new external provider implicitly.",
+    "Test full filesystem/VM rollback while actual anchor remains outside it; signed freshness, identity replacement/reset, code/signing authorization, CAS/nonce and power-loss boundary tests.",
+    "After REAL item-1 acceptance report evidence, then proceed to actual durable Flutter storage, testable no-steal lock recovery, deployed permission evidence and key-path structure; rerun six groups after each fix."
+  ],
+  "needs_secure_access_or_explicit_decision": [
+    {
+      "topic": "Actual server audit access",
+      "need": "Verified owner host identity and authorized read-only audit session through secure channel. No secrets in chat.",
+      "currently_available": false
+    },
+    {
+      "topic": "Existing non-rollback root",
+      "need": "Capability/attestation of state outside whole server snapshot, with exact hash+generation and pinned identity. Local sandbox has no visible TPM tools/device, remote capability unverified.",
+      "currently_verified": false
+    },
+    {
+      "topic": "Threat boundary for host code/key snapshots",
+      "need": "Include or explicitly delimit verifier/config/server-signing-key rollback. No unconditional guarantee if old verifier can sign while bypassing anchor.",
+      "resolved": false
+    },
+    {
+      "topic": "If actual server lacks such root",
+      "need": "Record incompatibility; a new file/database is not a solution. Any additional trust source or scope change needs explicit approval; no change was made.",
+      "approved_new_provider": false
+    },
+    {
+      "topic": "Activation",
+      "need": "After genuine closure and later required items, two independent technical reviews and one written exact-SHA owner signature.",
+      "independent_reviews_completed": 0,
+      "owner_final_activation_approved": false
+    }
+  ],
+  "priority_1_closed": false,
+  "P0_closed": false,
+  "runtime_activated": false,
+  "next": "Stay on item 1. Obtain read-only owner-server capability evidence through secure authorized access, select an existing verified non-rollback primitive within allowed infrastructure, implement and attest actual adapter with crash tests. Do not label test model as hardware. No witness/owner final activation until gates and signatures."
+}

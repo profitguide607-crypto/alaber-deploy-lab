@@ -1,0 +1,17 @@
+{
+  "files": 1001,
+  "exact_duplicate_entire_files": [],
+  "exact_cross_file_20_line_windows": 1,
+  "candidate_file_groups": [
+    {
+      "files": [
+        "app/lib/features/account/local_user_management_screen.dart",
+        "app/lib/features/account/permissions_screen.dart"
+      ],
+      "overlapping_windows": 1
+    }
+  ],
+  "dynamic_reference_markers": 450,
+  "phrase_candidate_paths": [],
+  "limitations": "Heuristic only: exact trimmed lines, overlapping windows, not semantic duplication; Flutter routes, part files and channels cannot be inferred dead; source text match is not rendered proof. No deletes."
+}

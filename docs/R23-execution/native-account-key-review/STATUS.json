@@ -1,0 +1,100 @@
+{
+  "scope": "ITEM_1_ACCOUNTING_SYSTEM_KEYS_ONLY",
+  "status": "SOURCE_ADOPTED_KEY_PROVENANCE_AND_CANONICAL_ACCOUNT_GUARDS_VERIFIED_UI_NATIVE_ACCEPTANCE_OPEN",
+  "baseline_commit": "9a8a8a38276446315124d22debfa5740f39cf1d4",
+  "production_ready": false,
+  "readiness_percent": null,
+  "item_1_closed": false,
+  "independent_technical_reviews_completed": 0,
+  "explicit_human_owner_approvals_recorded": 1,
+  "mechanical_validation_passes": 2,
+  "mechanical_checks_are_not_independent_human_reviews": true,
+  "application_or_http_integration": false,
+  "business_transactions_generated": false,
+  "schema_082_sufficient_for_tested_primitive": true,
+  "migration_083_needed_for_tested_primitive": false,
+  "migration_083_approved": false,
+  "migration_083_executed_in_this_round": false,
+  "source_migration_files_present": 83,
+  "approved_baseline_migrations_tested": 82,
+  "all_existing_migration_files_byte_identical": 83,
+  "new_migrations": 0,
+  "v2_modified": false,
+  "source_transport_limits_changed": false,
+  "candidate_request_limit_bytes": 1048576,
+  "candidate_reply_limit_bytes": 8192,
+  "neutral_chart_accounts_tested": 1502,
+  "tests": {
+    "server_new_passed": 32,
+    "server_new_failed": 0,
+    "server_new_skipped": 0,
+    "typescript_lint_passed": true,
+    "typescript_compile_passed": true,
+    "prior_778_flutter_and_216_server_not_rerun_in_this_round": true,
+    "unified_flutter_analyze_run_this_round": true,
+    "full_flutter_analyze_passed": true
+  },
+  "no_release_build": true,
+  "no_web_v26_update": true,
+  "no_store_publish": true,
+  "no_quarantine_lift": true,
+  "remaining_item_1": [
+    "Integrate current owner UI with explicit account selection, fresh credential/session/company binding, one human confirmation and existing sealed transport; no duplicate screen or endpoint.",
+    "Actual native/application tests for the accounting action; current engine remains unexposed.",
+    "Definition overlay tested via direct metadata resolver and mocked staging only; real staging/commit is unverified and 083 remains explicitly unapproved/unexecuted.",
+    "Configured-account inventory guard is source/metadata verified only; financial commercial cycle acceptance must be through the ready application, not script/API.",
+    "Unchanged registry contains source migration 083 from previous work; resolve its owner approval/necessity gate explicitly before any actual native host acceptance."
+  ],
+  "items_2_through_9_started": false,
+  "next": "Continue item 1 UI/transport/native acceptance only. Source corrections adopted and verified; single owner confirmation is sufficient. No publishing, site removal or new build. Android only after all predecessors accepted. 083 remains unapproved and unexecuted.",
+  "latest_self_audit_baseline_commit": "65d83fb42371c8ab4cde7c8cbc115c773d99d8ba",
+  "self_audit": {
+    "independent": false,
+    "source_mutated": false,
+    "diagnostic_file": "evidence/provenance-diagnostic.json",
+    "reproducer": "evidence/probe-account-key-provenance.mjs",
+    "reproduced_provenance_flaw": true,
+    "finding_ids": [
+      "AK-SELF-01",
+      "AK-SELF-02",
+      "AK-SELF-03"
+    ],
+    "finding_types": [
+      "METADATA_REPRODUCTION",
+      "STATIC_CONTRACT_CONFLICT",
+      "STATIC_INTEGRATION_BLOCKER"
+    ],
+    "existing_32_checks_passed": true,
+    "existing_32_checks_cover_new_flaw": false,
+    "delegate_attempt": {
+      "created": false,
+      "reason": "IN_CHAT_DELEGATION_REQUIRES_PAID_MEMBERSHIP",
+      "no_review_report_produced": true
+    },
+    "candidate_security_accepted": false
+  },
+  "proposal": {
+    "status_file": "proposal/STATUS.json",
+    "patch_applied_to_main": true,
+    "proposal_checks": 71,
+    "additional_checks": 39,
+    "AK_SELF_01_rejected_in_proposal_only": true,
+    "original_main_flaw_remains": false,
+    "source_review_or_owner_approval_implied": false,
+    "adoption_commit": "26488fbb1e8ec59bd36968814ce6873a8ec4addf",
+    "historical_proposal_status_preserved": true
+  },
+  "unified_analysis_evidence": "proposal/unified-flutter-analyze.txt",
+  "latest_adoption_status": "../native-account-key-adoption/STATUS.json",
+  "implementation_commit": "26488fbb1e8ec59bd36968814ce6873a8ec4addf",
+  "source_engine_adopted": true,
+  "owner_authorization_kind": "Current owner expressly permits engineering continuation and one-owner approval, not actual runtime grant acceptance",
+  "independent_review_requirement_superseded_by_owner_discretion": true,
+  "account_key_http_route_enabled": false,
+  "current_tests": {
+    "server_selected_passed": 118,
+    "flutter_selected_passed": 7,
+    "server_failed": 0,
+    "migration_083_executed": false
+  }
+}

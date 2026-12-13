@@ -1,0 +1,73 @@
+{
+  "phase": "R11-E",
+  "inherits": "../quality-round11d/tasks.json",
+  "inherited_tasks_preserved": true,
+  "tasks": [
+    {
+      "id": "R11E-01",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "رفض انتقال سياق مؤجل أو صلاحية صيانة إلى instance قاعدة جديدة بعد إعادة الفتح"
+    },
+    {
+      "id": "R11E-02",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "نطاق موحد يربط قاعدة البيانات والجلسة والشركة قبل انتظار الأعمال ويعيد التحقق عند الحفظ والعودة"
+    },
+    {
+      "id": "R11E-03",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "تغليف واجهات كتالوج المتجر التسع مع refresh الصامت؛ نقل التنفيذ مرة واحدة إلى part خاص دون تكرار أو تغيير API"
+    },
+    {
+      "id": "R11E-04",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "الإشعارات: مفاتيح مخبأ للمستخدم والشركة، مستلم موثق، دفعة حفظ ذرية، رفض رد مخالف أو إلغاء صيانة"
+    },
+    {
+      "id": "R11E-05",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "واجهة الإشعارات: رفض refresh قديم وإخفاء صفوف/عداد/خطأ جلسة سابقة، وفحص الصلاحية قبل الإجراء أو فتح الرابط"
+    },
+    {
+      "id": "R11E-06",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "إعادة تهيئة database provider بعد الخروج من capability الصيانة لا داخلها"
+    },
+    {
+      "id": "R11E-07",
+      "priority": "P0",
+      "status": "inventory_recorded_review_pending",
+      "title": "حصر مرشحي الحفظ المؤجل؛ إدارة الكتالوج ورفع الصور والربط المؤسسي ومسارات التجارة المباشرة تبقى مفتوحة"
+    },
+    {
+      "id": "R11E-08",
+      "priority": "P0",
+      "status": "pending_review",
+      "title": "تحصين CatalogAdminRepository وعميل Dio المنفصل للرفع مع تثبيت سياق الجلسة والمصدر بلا تجاوز حظر الاتصال"
+    },
+    {
+      "id": "R11E-09",
+      "priority": "P0",
+      "status": "pending_existing_design",
+      "title": "مراجعة idempotency بين domain apply وسجل الخادم ثم بروتوكول المصالحة؛ إبقاء quarantine وعدم اعتماد ذاتي"
+    },
+    {
+      "id": "R11E-10",
+      "priority": "P0",
+      "status": "deferred_ui_acceptance",
+      "title": "قبول تبديل الجلسات والشركات والتحديث البطيء وصور الكتالوج ومخبأ الإشعارات والاستعادة على أجهزة حقيقية بعد الخطة"
+    },
+    {
+      "id": "R11E-11",
+      "priority": "P1",
+      "status": "pending_existing_plan",
+      "title": "R10 فشل التوصيل والاسترداد ومعرف الدخول الثانوي ثم الدليل الديناميكي والعملات ثم التوصيل والدفع والكتالوج والوثائق وواتساب"
+    }
+  ]
+}

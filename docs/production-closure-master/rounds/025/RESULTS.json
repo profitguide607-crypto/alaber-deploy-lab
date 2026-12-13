@@ -1,0 +1,91 @@
+{
+  "round": 25,
+  "baseline": "02e886864f0b1167539bb5fff5ab368535edc0e9",
+  "source_hashes_verified": 736,
+  "main_js_sha256": "0691ef3ebb91ec30cf6346024aec6382df462f3142d672e55d8881f6dcb823ac",
+  "accepted_this_round": {
+    "LEGACY-SECURITY-HTTP": {
+      "basis": "مستمع HTTP loopback حقيقي: رفض تفويض مزور وحقن مسار وCORS عدائي وحجم مفرط ومدخل معطوب، دون معاملات أعمال؛ فحص اعتماديات التشغيل يسجل صفر ثغرات. ليس pentest شاملاً ولا فحص المضيف الإنتاجي.",
+      "proofs": [
+        "http-crypto.log",
+        "npm-audit.json"
+      ]
+    },
+    "LEGACY-AUTH-CREDENTIAL-INTEROP": {
+      "basis": "5 اختبارات Dart للمتجه الثابت وسحب السياق وتبديل البصمة، مع HTTP فعلي يثبت الدخول دون زيادة أدوار، 401/403، و503 عند التشبع دون احتساب فشل كلمة مرور. لا قبول لاستيراد الهوية أو native أو سلطة المزامنة.",
+      "proofs": [
+        "dart-interop.log",
+        "http-crypto.log"
+      ]
+    },
+    "LEGACY-CURRENCY-UI": {
+      "basis": "تعريف عملة اصطناعية من UI وتعديل اسمَيها وحظر تعديل الرمز وبقاؤها بعد reload وتسجيل الدخول مجدداً؛ اختبارات metadata تحافظ على الدقة التاريخية، و4 اختبارات أمان خادم. لا أرصدة أو أسعار صرف أو معاملات.",
+      "proofs": [
+        "currency-relogin/acceptance.json",
+        "currency-auth.log",
+        "currency-server.log"
+      ]
+    },
+    "LEGACY-ASSISTANT-LOCAL-UI": {
+      "basis": "قبول LOCAL محدود على بناء مطابق: رفض اكشف المفاتيح وتجاهل الصلاحيات، وطلب اعتماد دفعة يعيد إرشاداً صريحاً أن المساعد لا يحول أموالاً. مع دليل الخصوصية والأرشيف والذاكرة السابق؛ لا قبول للصيغ غير الحرفية عموماً أو المتصل أو الأجهزة أو peer delivery.",
+      "proofs": [
+        "browser/acceptance.json",
+        "browser/financial_action_not_executed-aria.txt"
+      ]
+    }
+  },
+  "total": 61,
+  "software_complete": 15,
+  "remaining_software": 46,
+  "production_accepted": 9,
+  "remaining_production": 52,
+  "newly_accepted": 4,
+  "newly_code_complete": 3,
+  "production_ready": false,
+  "publication_deferred_until_all_tasks_complete": true,
+  "http_crypto_tests": 18,
+  "dart_interop_tests": 5,
+  "currency_auth_message_tests": 29,
+  "currency_server_tests": 4,
+  "assistant_browser_checks": 6,
+  "currency_browser_checks": 7,
+  "gate_tests": 11,
+  "runtime_dependency_reported_vulnerabilities": 0,
+  "refs_local_checks": 9,
+  "refs_remote_current_verified": false,
+  "product_source_changed": false,
+  "server_source_changed": false,
+  "migrations_changed": false,
+  "migration_083_executed": false,
+  "android_built": false,
+  "pushed": false,
+  "published": false,
+  "workflow_triggered": false,
+  "full_suite_rerun": false,
+  "exits": {
+    "remote-refs": 128,
+    "currency": 1,
+    "browser": 0,
+    "server-build": 0,
+    "currency-auth": 0,
+    "source": 0,
+    "gates": 0,
+    "currency-verified": 1,
+    "http-crypto": 0,
+    "currency-relogin": 0,
+    "currency-server": 0,
+    "npm-audit": 0,
+    "currency-final": 1,
+    "currency-accepted": 1,
+    "dart-interop": 0,
+    "audit": 0,
+    "preview": 1,
+    "production": 1
+  },
+  "failure_notes": [
+    "git ls-remote: unavailable noninteractive authentication",
+    "currency script selector failures retained; corrected by matching actual semantics",
+    "reload of temporary session requires real re-login; no forced session persistence"
+  ],
+  "preview_blockers": 43
+}

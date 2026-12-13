@@ -1,0 +1,64 @@
+{
+  "baseline_commit": "68f25e4049df083852da3c21988e5946fdd69f29",
+  "inherits": "../quality-round16-foreign-cash/tasks.json",
+  "prior_task_logs_preserved": true,
+  "tasks": [
+    {
+      "id": "R16-S07-PV01",
+      "task": "تحليل رفض المعاينة وتقديم سجل طلب ورصيد وصلاحية",
+      "status": "DONE_diagnosed_insufficient_funds"
+    },
+    {
+      "id": "R16-S07-PV02",
+      "task": "تمييز رسالة نقص الرصيد عن خطأ تجاوز الأرقام",
+      "status": "DONE_source_and_negative_UI"
+    },
+    {
+      "id": "R16-S07-PV03",
+      "task": "اختيار حساب مقابل سند القبض بكوده الحقيقي",
+      "status": "DONE_UI_capital_receipt"
+    },
+    {
+      "id": "R16-S07-PV04",
+      "task": "تسجيل تعريف العملة الناقص عند اعتماد معدلها دون تعديل دقة تاريخية",
+      "status": "DONE_UI_USD_acquisition"
+    },
+    {
+      "id": "R16-S07-PV05",
+      "task": "منع صرف مصروف عام إلى حساب مخزون/مورد/فروق مخصص",
+      "status": "DONE_source_NOT_full_business_acceptance"
+    },
+    {
+      "id": "R16-S07-PV06",
+      "task": "تصحيح إشارة رصيد المصروف في التقرير والتصدير",
+      "status": "DONE_rebuild_UI_CSV_reconciled"
+    },
+    {
+      "id": "R16-S07-PV07",
+      "task": "اقتناء 15 دولار ثم صرف 5 وتصريف المتبقي 10",
+      "status": "DONE_documents_and_ledger_reconciled_limited_scope"
+    },
+    {
+      "id": "R16-S07-PV08",
+      "task": "إعادة تقييم غير صفري ثم إعادة تصنيف وعكس",
+      "status": "OPEN"
+    },
+    {
+      "id": "R16-S07-PV09",
+      "task": "دورة المورد والمخزون ومردود ما بعد السداد والتقييم",
+      "status": "OPEN"
+    },
+    {
+      "id": "R16-S07-PV10",
+      "task": "معالجة السنوات والأقفال بدلاً من الحارس المؤقت",
+      "status": "OPEN"
+    },
+    {
+      "id": "R16-S07-PV11",
+      "task": "S08 ثم S09 والتسليم",
+      "status": "BLOCKED_prior_accounting_acceptance"
+    }
+  ],
+  "S06_closed": false,
+  "S07_closed": false
+}

@@ -1,0 +1,306 @@
+TAP version 13
+# (node:4688) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: legacy assistant batch (assistant_message) is rejected before registration, idempotency, locks or domain writes
+ok 1 - legacy assistant batch (assistant_message) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 1.515225
+  type: 'test'
+  ...
+# Subtest: legacy assistant batch (assistant_message,metadata_probe) is rejected before registration, idempotency, locks or domain writes
+ok 2 - legacy assistant batch (assistant_message,metadata_probe) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 0.243306
+  type: 'test'
+  ...
+# Subtest: legacy assistant batch (metadata_probe,assistant_message) is rejected before registration, idempotency, locks or domain writes
+ok 3 - legacy assistant batch (metadata_probe,assistant_message) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 0.122647
+  type: 'test'
+  ...
+# Subtest: direct domain dispatch cannot bypass explicit-only chat policy
+ok 4 - direct domain dispatch cannot bypass explicit-only chat policy
+  ---
+  duration_ms: 0.501302
+  type: 'test'
+  ...
+# Subtest: company manager feed excludes old assistant content without deleting records or hiding connection config
+ok 5 - company manager feed excludes old assistant content without deleting records or hiding connection config
+  ---
+  duration_ms: 2.907799
+  type: 'test'
+  ...
+# (node:4696) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: review plan preserves IDs and sums only reviewed bounded cart quantities
+ok 6 - review plan preserves IDs and sums only reviewed bounded cart quantities
+  ---
+  duration_ms: 2.834361
+  type: 'test'
+  ...
+# Subtest: authenticated guest ownership link is scoped, consented, atomic, idempotent and does not grant privileges
+ok 7 - authenticated guest ownership link is scoped, consented, atomic, idempotent and does not grant privileges
+  ---
+  duration_ms: 714.851476
+  type: 'test'
+  ...
+# (node:4708) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 077 upgrades v76 metadata without changing IDs, hashes, customers or any applied migration fingerprint
+ok 8 - 077 upgrades v76 metadata without changing IDs, hashes, customers or any applied migration fingerprint
+  ---
+  duration_ms: 727.491618
+  type: 'test'
+  ...
+# (node:4715) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Dart local verifier authenticates through real HTTP without granting administrative permission
+ok 9 - Dart local verifier authenticates through real HTTP without granting administrative permission
+  ---
+  duration_ms: 1278.33837
+  type: 'test'
+  ...
+# (node:4727) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Node CommonJS can load portable Argon2 and accepts unchanged Dart verifier
+ok 10 - Node CommonJS can load portable Argon2 and accepts unchanged Dart verifier
+  ---
+  duration_ms: 1058.133993
+  type: 'test'
+  ...
+# Subtest: existing scrypt hashes still verify without rehash or password change
+ok 11 - existing scrypt hashes still verify without rehash or password change
+  ---
+  duration_ms: 701.759512
+  type: 'test'
+  ...
+# Subtest: legacy passwords retain DTO Unicode emoji and presentation-selector length semantics
+ok 12 - legacy passwords retain DTO Unicode emoji and presentation-selector length semantics
+  ---
+  duration_ms: 764.696405
+  type: 'test'
+  ...
+# Subtest: malformed formats, arbitrary costs and oversized values fail before derivation
+ok 13 - malformed formats, arbitrary costs and oversized values fail before derivation
+  ---
+  duration_ms: 1.432071
+  type: 'test'
+  ...
+# Subtest: KDF admission is bounded, releases thrown work and never exceeds two derivations
+ok 14 - KDF admission is bounded, releases thrown work and never exceeds two derivations
+  ---
+  duration_ms: 318.540285
+  type: 'test'
+  ...
+# Subtest: real AuthService login preserves identifier verifier and grants no new roles
+ok 15 - real AuthService login preserves identifier verifier and grants no new roles
+  ---
+  duration_ms: 1220.201101
+  type: 'test'
+  ...
+# (node:4738) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: encrypted chunks stay noncanonical until an atomic definition commit, preserving IDs and currency support without grants
+ok 16 - encrypted chunks stay noncanonical until an atomic definition commit, preserving IDs and currency support without grants
+  ---
+  duration_ms: 560.887003
+  type: 'test'
+  ...
+# Subtest: audit failure rolls back every canonical definition while keeping durable chunks for an exact retry
+ok 17 - audit failure rolls back every canonical definition while keeping durable chunks for an exact retry
+  ---
+  duration_ms: 393.194017
+  type: 'test'
+  ...
+# Subtest: definition cycle is rejected without partial writes or overwritten target rows
+ok 18 - definition cycle is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 332.205392
+  type: 'test'
+  ...
+# Subtest: definition cross-company-parent is rejected without partial writes or overwritten target rows
+ok 19 - definition cross-company-parent is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 381.847446
+  type: 'test'
+  ...
+# Subtest: definition posting-parent is rejected without partial writes or overwritten target rows
+ok 20 - definition posting-parent is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 309.934019
+  type: 'test'
+  ...
+# Subtest: definition duplicate-code is rejected without partial writes or overwritten target rows
+ok 21 - definition duplicate-code is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 295.932519
+  type: 'test'
+  ...
+# Subtest: definition wrong-inventory is rejected without partial writes or overwritten target rows
+ok 22 - definition wrong-inventory is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 297.857413
+  type: 'test'
+  ...
+# Subtest: definition cost-center is rejected without partial writes or overwritten target rows
+ok 23 - definition cost-center is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 312.97984
+  type: 'test'
+  ...
+# Subtest: definition existing-company-code is rejected without partial writes or overwritten target rows
+ok 24 - definition existing-company-code is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 319.809794
+  type: 'test'
+  ...
+# Subtest: staging is bound to owner, identity, digest and index; transfer changes cannot replace an accepted workspace
+ok 25 - staging is bound to owner, identity, digest and index; transfer changes cannot replace an accepted workspace
+  ---
+  duration_ms: 355.3119
+  type: 'test'
+  ...
+# Subtest: a chart larger than the old single identity envelope transfers in bounded chunks without dropping definitions
+ok 26 - a chart larger than the old single identity envelope transfers in bounded chunks without dropping definitions
+  ---
+  duration_ms: 571.231193
+  type: 'test'
+  ...
+# (node:4746) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 079 appends to a real v78 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+ok 27 - 079 appends to a real v78 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+  ---
+  duration_ms: 748.756983
+  type: 'test'
+  ...
+# (node:4754) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: encrypted private native import commits exact existing identities once, rolls back atomically and never releases quarantine
+ok 28 - encrypted private native import commits exact existing identities once, rolls back atomically and never releases quarantine
+  ---
+  duration_ms: 1014.574131
+  type: 'test'
+  ...
+# (node:4766) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 078 appends to a real v77 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+ok 29 - 078 appends to a real v77 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+  ---
+  duration_ms: 732.460108
+  type: 'test'
+  ...
+# (node:4773) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: phone normalization never guesses country and rejects malformed identifiers
+ok 30 - phone normalization never guesses country and rejects malformed identifiers
+  ---
+  duration_ms: 2.516989
+  type: 'test'
+  ...
+# Subtest: real HTTP extends unchanged auth, profiles and sessions without contact-based identity merging
+ok 31 - real HTTP extends unchanged auth, profiles and sessions without contact-based identity merging
+  ---
+  duration_ms: 3447.760353
+  type: 'test'
+  ...
+# (node:4785) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: full AppModule boots with the additive wait controller; private authority stays quarantined
+ok 32 - full AppModule boots with the additive wait controller; private authority stays quarantined
+  ---
+  duration_ms: 463.707228
+  type: 'test'
+  ...
+# (node:4793) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: synchronous effect and acknowledgement commit together with service transaction calls unchanged
+ok 33 - synchronous effect and acknowledgement commit together with service transaction calls unchanged
+  ---
+  duration_ms: 2.910847
+  type: 'test'
+  ...
+# Subtest: failure after domain COMMIT but before acknowledgement rolls back the effect
+ok 34 - failure after domain COMMIT but before acknowledgement rolls back the effect
+  ---
+  duration_ms: 0.857836
+  type: 'test'
+  ...
+# Subtest: failure inside a service transaction does not persist an effect or an ack
+ok 35 - failure inside a service transaction does not persist an effect or an ack
+  ---
+  duration_ms: 0.606076
+  type: 'test'
+  ...
+# Subtest: existing command-local savepoints and recoverable nested rollbacks preserve original semantics
+ok 36 - existing command-local savepoints and recoverable nested rollbacks preserve original semantics
+  ---
+  duration_ms: 0.956735
+  type: 'test'
+  ...
+# Subtest: multiple synchronous service commits remain inside one atomic envelope
+ok 37 - multiple synchronous service commits remain inside one atomic envelope
+  ---
+  duration_ms: 0.666932
+  type: 'test'
+  ...
+# Subtest: async callbacks are rejected before invocation and custom thenables cannot commit
+ok 38 - async callbacks are rejected before invocation and custom thenables cannot commit
+  ---
+  duration_ms: 0.510472
+  type: 'test'
+  ...
+# Subtest: unbalanced service transaction is rolled back and the connection remains usable
+ok 39 - unbalanced service transaction is rolled back and the connection remains usable
+  ---
+  duration_ms: 0.61014
+  type: 'test'
+  ...
+# Subtest: outer transaction ownership is not stolen or rolled back
+ok 40 - outer transaction ownership is not stolen or rolled back
+  ---
+  duration_ms: 0.482387
+  type: 'test'
+  ...
+# Subtest: reentrant scope, bare COMMIT and compound transaction control fail closed
+ok 41 - reentrant scope, bare COMMIT and compound transaction control fail closed
+  ---
+  duration_ms: 0.907567
+  type: 'test'
+  ...
+# Subtest: comment-prefixed control and opaque exec cannot escape the envelope
+ok 42 - comment-prefixed control and opaque exec cannot escape the envelope
+  ---
+  duration_ms: 0.932612
+  type: 'test'
+  ...
+# Subtest: connection method descriptors are restored exactly after success and failure
+ok 43 - connection method descriptors are restored exactly after success and failure
+  ---
+  duration_ms: 0.498194
+  type: 'test'
+  ...
+# Subtest: audited domain allowlist excludes network/assistant and unknown operations before dispatch
+ok 44 - audited domain allowlist excludes network/assistant and unknown operations before dispatch
+  ---
+  duration_ms: 0.224641
+  type: 'test'
+  ...
+# (node:4801) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: real HTTP workspace scope is current, account-bound and read-only; no ownership by matching text
+ok 45 - real HTTP workspace scope is current, account-bound and read-only; no ownership by matching text
+  ---
+  duration_ms: 637.752673
+  type: 'test'
+  ...
+1..45
+# tests 45
+# suites 0
+# pass 45
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 23898.871087

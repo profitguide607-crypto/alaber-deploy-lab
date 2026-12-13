@@ -1,0 +1,238 @@
+{
+  "passed": true,
+  "static_only": true,
+  "runtime_business_transactions_executed": 0,
+  "financial_acceptance": false,
+  "checks": [
+    {
+      "name": "Position derives only from an existing posted credit invoice",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Original invoice and returns pass existing frozen evidence verification",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Supplier mapping and foreign currency support are checked",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Supplier source subledger amounts match original document bases",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Foreign quantity and carrying base remain independent",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "No opening balance is synthesized for monetary positions",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "All invoice ledger IDs are accounted for without orphan monetary rows",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Sequential events pin the previous position hash",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Replay validates frozen journal and supplier ledger evidence",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Whole supplier control reconciles against full journal account balance",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Stored journal line signs and exact declared totals are verified",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Foreign-currency legacy control journals cannot be silently combined",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Fingerprint serialization sorts map keys recursively",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Only settlement and revaluation operation kinds are accepted",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Future and backdated relative-to-position operations are rejected",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Snapshot currencies and minor precision match the monetary position",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Partial payments release proportional carrying value; full payment consumes residue",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "FX is converted amount minus released carrying, not converted principal",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Revaluation requires the entire remaining foreign quantity",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Realized and unrealized accounts use their existing dedicated roles",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "FX accounts cannot be current dedicated cost mappings",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Zero-difference revaluation does not generate a journal",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Settlement debits released liability and credits functional cash",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Revaluation changes liability and FX only",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Positive FX difference is a debit; negative difference is a credit",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "All plans pass strict existing journal/account validation",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Approved rate selection is reused rather than manual rate bypass",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Actual posted functional cash is sufficient before posting",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "All operation writes are in one database transaction",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Operation identity reason actor and reviewed company are mandatory",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Retry compares request and validates stored evidence before returning",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Live preview must equal reviewed bases before any journal write",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Only one monetary journal is written; no stock or fake balancing entries",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Supplier settlement changes foreign debt, revaluation does not",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Event journal ledger and audit are written atomically",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Post-write remaining balances are verified inside the transaction",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Authorization requires purchasing and accounting permissions in active context",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "No generic sync contract is claimed for monetary events",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Return after monetary events fails closed without rewriting history",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "UI is inside existing invoice detail",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "UI requires explicit preview and preserves an operation ID for retry",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "UI uses currency precision rather than raw integer money entry",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "UI clearly distinguishes functional cash from unimplemented foreign cash",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Supplier statement separates payments from returns",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Legacy fictitious FX helper stays blocked",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Cash availability cannot use later-dated journals to fund an earlier payment",
+      "passed": true,
+      "category": "static_source_contract"
+    }
+  ]
+}

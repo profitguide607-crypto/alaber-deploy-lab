@@ -1,0 +1,28 @@
+{
+  "phase": "R12",
+  "date": "2026-11-02",
+  "base_commit": "8180eb37cf3d9c880de30b831c5552ebc06d7e0a",
+  "status": "source-only static-verified; no business/UI acceptance; whole plan incomplete",
+  "next_steps": [
+    "Read AGENTS.md, R12 verification, source-review patch, tasks, closure-dashboard and complete inherited register before any follow-up.",
+    "Do not equate a review note, receipt presence or absence, correct static hash, elapsed lease or passed lexical check with actual settlement or acceptance. Never clear restore_review_required without an approved evidence-backed recovery implementation.",
+    "Priority: coherent server-owned cloud delivery fee/invoice/tax/shipping-revenue/refund contract using existing authoritative storage, preserving confirmed documents and canonical checkout keys; R12 intentionally blocks nonzero online fees until that exists.",
+    "Next: evidence-led reconciliation for historical operations/conflicts, shipment/status/receipt/refund idempotency, all remaining repository guards and functional requirements in every inherited task register.",
+    "Only after overall plan and matching environment approval: UI-only acceptance on browser/mobile/local, controlled backup SQLite+images, restore and reconnect evidence; then coordinated clean builds and staged deployment."
+  ],
+  "do_not": [
+    "No business database opening, API business execution, shadow DB, data seeding, builds, deployment, migrations or demo creation in source rounds.",
+    "No new key to bypass uncertain operation; no automatic local/remote winner; no deletion of unknown records, lease stealing or idempotency pruning.",
+    "No secrets or operation body in recovery receipt/UI logs; no made-up phone numbers or provider credentials.",
+    "Keep all old tasks, restore quarantine, manual release gates and source/build distinction."
+  ],
+  "historical_reconciliation_complete": false,
+  "restore_review_cleared": false,
+  "behaviorally_accepted": false,
+  "whole_plan_completed": false,
+  "production_ready": false,
+  "all_project_repositories_guarded": false,
+  "builds_executed": false,
+  "deployment_changed": false,
+  "sqlite_data_backup_created": false
+}

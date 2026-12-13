@@ -1,0 +1,12 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart
+00:00 +0: accepts only build-pinned process with launch proof and loopback endpoint
+00:00 +1: rejects forged or unsafe native reply {launchProof: forged} and confirms stop
+00:00 +2: rejects forged or unsafe native reply {manifestPin: forged} and confirms stop
+00:00 +3: rejects forged or unsafe native reply {authorityReady: true} and confirms stop
+00:00 +4: rejects forged or unsafe native reply {endpoint: http://192.168.1.5:3000/v1/} and confirms stop
+00:00 +5: rejects forged or unsafe native reply {endpoint: http://127.0.0.1:49191/v1/?secret=x} and confirms stop
+00:00 +6: rejects forged or unsafe native reply {runtimeVerified: false} and confirms stop
+00:00 +7: rejects forged or unsafe native reply {pid: -1} and confirms stop
+00:00 +8: failed native stop retains ownership and prevents a replacement host
+00:00 +9: invalid workspace/pin never reaches native bridge
+00:00 +10: All tests passed!

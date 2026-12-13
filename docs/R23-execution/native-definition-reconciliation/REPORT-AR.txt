@@ -1,0 +1,24 @@
+تقرير الاستمرارية: مصالحة التعريفات المعتمدة على هدف غير فارغ
+التنفيذ: 760c0acc0c8cb4249df411d2a4ed1c54258950de
+الأساس: 9dc0568d2a171b3e346687f23e807794655c17ca
+
+أُنجز مسار صريح وآمن لتحديث التعريفات المملوكة، باستعمال نافذة المالك والمسار المشفر القائمين، بلا شاشة أو HTTP أو قاعدة أعمال موازية. يسمح بتحديث الأسماء وإضافة حسابات دليل ومستودعات ومراكز تكلفة، وزيادة دعم العملات للحسابات المتعددة، وربط مركز تكلفة كان فارغاً، وترقية تعريف v1 المعتمد إلى v2 بموافقة مستقلة.
+
+لا يسمح بحذف سجلات أو سحب عملة أو تغيير بنية الحساب القائم أو نوعه أو أبوه أو مفتاحه أو طبيعة رصيده، ولا تغيير رمز/نشاط/افتراضية/ظهور/حساب مخزون قائم أو عملة الشركة أو مجموعة الشركات. السجلات الخارجية أو المتغيرة لا تُستبدل أو تُدمج. هذه حدود سياسة غير هدامة وليست إغلاقاً لجميع التعديلات البنيوية أو سياسات الأدوار الخارجية.
+
+تُجهز دفعات مشفرة ثابتة أولاً دون كتابة التعريفات الفعلية؛ ثم معاينة للقراءة فقط، موقعة ومربوطة بالمصدر والهوية والهدف وجيل قاعدة البيانات. تفاصيل المراجعة مجزأة إلى 4096 بايت مع تحقق كل بصمة والبصمة الكاملة. بقي حد الإيصال 8192 بايت وحد استجابة النقل 16384 بايت وحدود الطلب الأصلية دون تغيير. اختبرت إضافة 1502 حساب محايد، بإيصال موافقة صغير بدلاً من سقف حسابات خفي بسبب حجم الرد.
+
+بعد مراجعة الفروق يحدد المالك مربع قبول صريحاً ثم يؤكد التطبيق؛ لا موافقة افتراضية. تتغير التعريفات والعملات والروابط وإيصال المصدر والتدقيق في معاملة واحدة، وتتراجع جميعاً عند فشل التدقيق. الإيصالات القديمة تاريخية ولا تعكس تحديثاً أحدث. المعاينة لا تعتمد عند الالتزام على المخبأ المؤقت؛ يعاد حساب الحالة كاملة. لا بيانات محلية أو طابور أو حظر استعادة يتغير، ولا صلاحيات أو وصول مراكز تكلفة أو تفعيل أعمال.
+
+النتائج: 778 اختبار Flutter في 52 ملفاً و216 اختبار خادم في 25 ملفاً؛ صفر فشل أو تخطٍّ، والزيادة 38 و28. أسماء الاختبارات السابقة محفوظة بعد توحيد مسافات نهاية أسطر العرض فقط. النقل الفعلي من Dart إلى AppModule أثبت تحديث اسم شركة ثم معاينة لاحقة بلا تغيير. فحص شامل مجزأ لـ934 ملف Dart عبر 12 عملية مكتملة بلا تشخيصات، و57 استثناء قديماً بلا تخفيف قواعد. هذا ليس نجاح flutter analyze الموحد ولا قبول جهاز موقع أو تجربة أعمال فعلية.
+
+أضيف الترحيل 083، وحُفظت ملفات الترحيل الـ82 السابقة والاعتمادات وإعدادات التحليل والتشفير والنقل بايتياً. السجل 48 بنداً JSON/CSV دون مهام مكررة جديدة. لا بناء إصدار أو تحديث ويب أو نشر خادم/متاجر أو تغيير توقيع.
+
+الأولويات المتبقية:
+1. NEXT: explicit accounting system-key/role mapping and full company policy/profile/media/original-history adoption. Structural edits, changed company sets, code/functional-currency changes, deletes/merges/foreign records and manual-role replacement need separate reviewed policies; this metadata-only operation deliberately rejects them.
+2. Atomic original-ID business/history/media/outbox reconciliation and full domain authority. First adoption/identity/permission/owned metadata receipts must NOT unlock business or normal auth/sync on their own.
+3. Secure registration/device enrollment and key ownership, phone/biometric/passkey challenge, revocation/recovery, complete chat share/forward/voice, and complete dead-code/duplicate/product-copy and licensing reviews.
+4. All 934 in-scope Dart files now clean in 12 partitions under unchanged 57 existing exclusions. Standard flutter analyze on an adequately provisioned runner remains a separate unpassed gate; no repeated failed root scan or conflation of partition coverage with CLI success.
+5. After predecessor closure: ONE authorized ready-app business UI cycle and actual SQLite+images export/restore verification; physical signed native/multidevice LAN/TLS/sync; production server/domain/TLS/license/deployment/store/owner-environment acceptance. No script/API business acceptance.
+
+الجاهزية الإنتاجية و95% لم تثبتا. جميع الفجوات لم تغلق؛ الإحالة وحدها مؤجلة بقرار المالك.

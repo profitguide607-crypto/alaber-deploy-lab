@@ -1,0 +1,22 @@
+{
+  "source_commit": "4448b7ba8cf93005c1e51efbd6798db6e57defe4",
+  "workflow": "mobile-host-probe.yml",
+  "previous_failed_run": 43062748586,
+  "correction": "Node24/V8 headers require C++20; added local syntax proof, native preflight and automatic signed build-pin discovery",
+  "production_ready": false,
+  "runtime_device_acceptance": "PENDING",
+  "dispatch_accepted": true,
+  "run_id": 43072578570,
+  "run_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/43072578570",
+  "status": "completed",
+  "conclusion": "failure",
+  "jobs": [
+    {
+      "name": "runtime_probe",
+      "id": 130704057886,
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": []
+    }
+  ]
+}

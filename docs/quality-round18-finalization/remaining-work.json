@@ -1,0 +1,24 @@
+{
+  "source_commit": "5355228442921648284d1c5b515ad5d0dec4b934",
+  "production_release_allowed": false,
+  "G3_closed": false,
+  "accepted": 15,
+  "total": 38,
+  "previous_deferred_register": "docs/quality-round18-build-stage/deferred-work.json",
+  "not_closed_by_visual_update": [
+    "inventory runtime durability/reopen/crash/flush/rollback/lease/restore",
+    "authorized reconciliation and release of hold",
+    "matching payment GET backend/version/company isolation/lost response",
+    "local publish/import/media/SKU parity",
+    "server-side storefront migration 069 and authorized admin save runtime acceptance",
+    "cloud category rename remains existing read-only constraint",
+    "cloud image upload authority and storage-provider acceptance",
+    "Android assemble/signing/device acceptance awaiting user approval"
+  ],
+  "font_scope": "Literal 🔎 uses Flutter optional Google Noto/emoji font fallback GETs. Strict external-font blocking diagnostic preserved; final web smoke allows only HTTPS GET /s/*.woff2 from fonts.gstatic.com. Fully offline first-ever glyph coverage is NOT accepted. No financial/API request was allowed in browser checks.",
+  "trial_overlay": "No visible trial/version/debug overlay added. Machine release.json retains truthful review/production flags.",
+  "R18_closed": false,
+  "Android_user_approval_now_present": true,
+  "Android_build_blocker": "Owner release key and secure signing values absent; production acceptance/API approval still absent.",
+  "web_this_batch": "No web rebuild or deployment. Existing alaber-v24.surge.sh is prior e6f7af4 build; current fixes are in source only."
+}

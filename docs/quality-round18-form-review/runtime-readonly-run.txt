@@ -1,0 +1,88 @@
+{
+  "source_commit": "12281b0e949d1de359a23434e48e33c2019071cf",
+  "preview_only": true,
+  "expected_js_sha256": "f4116c3044c8954e89415b1707833d4cd75e335d73db05c4bbd72967e486130f",
+  "loaded_js_verified": true,
+  "existing_isolated_profile": true,
+  "production_runtime": false,
+  "new_orders": 0,
+  "financial_actions": 0,
+  "role_grants": 0,
+  "credential_resets": 0,
+  "G5_2_rerun": false,
+  "gate_accepted": false,
+  "routes": {
+    "account": {
+      "path": "/account",
+      "actual_url_fragment": "/account",
+      "requested_route_entered": true,
+      "redirected_to_account": false,
+      "denied_visible": false,
+      "order_ORD_0001_visible": false,
+      "ui_chars": 722,
+      "loading_visible": false
+    },
+    "orders": {
+      "path": "/admin/order-management",
+      "actual_url_fragment": "/admin/order-management",
+      "requested_route_entered": true,
+      "redirected_to_account": false,
+      "denied_visible": false,
+      "order_ORD_0001_visible": true,
+      "ui_chars": 867,
+      "loading_visible": false
+    },
+    "reports": {
+      "path": "/admin/reports",
+      "actual_url_fragment": "/account",
+      "requested_route_entered": false,
+      "redirected_to_account": true,
+      "denied_visible": false,
+      "order_ORD_0001_visible": false,
+      "ui_chars": 722,
+      "loading_visible": false
+    },
+    "currencies": {
+      "path": "/admin/currencies",
+      "actual_url_fragment": "/account",
+      "requested_route_entered": false,
+      "redirected_to_account": true,
+      "denied_visible": false,
+      "order_ORD_0001_visible": false,
+      "ui_chars": 722,
+      "loading_visible": false
+    },
+    "catalog": {
+      "path": "/admin/catalog",
+      "actual_url_fragment": "/account",
+      "requested_route_entered": false,
+      "redirected_to_account": true,
+      "denied_visible": false,
+      "order_ORD_0001_visible": false,
+      "ui_chars": 722,
+      "loading_visible": false
+    },
+    "company-profile": {
+      "path": "/admin/company-profile",
+      "actual_url_fragment": "/account",
+      "requested_route_entered": false,
+      "redirected_to_account": true,
+      "denied_visible": false,
+      "order_ORD_0001_visible": false,
+      "ui_chars": 722,
+      "loading_visible": false
+    }
+  },
+  "page_errors": [],
+  "non_static_requests_blocked": 6,
+  "initial_ready_seconds": 4.18,
+  "reviewer_authenticated": true,
+  "account_logout_buttons": 2,
+  "refund_readonly_text_available": true,
+  "refund_reserved_225_visible": false,
+  "refund_permission_block_visible": true,
+  "225_refers_to_return_not_verified_reservation": true,
+  "reservation_amount_not_visible_under_current_permissions": true,
+  "full_app_readonly_observation_complete": true,
+  "original_indexeddb_unchanged": true
+}

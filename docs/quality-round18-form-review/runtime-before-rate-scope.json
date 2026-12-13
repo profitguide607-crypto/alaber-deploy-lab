@@ -1,0 +1,76 @@
+{
+  "source_commit": "c484e2b75c43944e3bf26627e7b82a7164558b3e",
+  "preview_only": true,
+  "expected_js_sha256": "1402c48448d3dea399fadbba5b5a37e295594dac223673886de4c2e778e522c3",
+  "loaded_js_verified": true,
+  "existing_isolated_profile": true,
+  "production_runtime": false,
+  "new_orders": 0,
+  "financial_actions": 0,
+  "role_grants": 0,
+  "credential_resets": 0,
+  "G5_2_rerun": false,
+  "gate_accepted": false,
+  "routes": {
+    "account": {
+      "path": "/account",
+      "actual_url_fragment": "/account",
+      "denied_visible": false,
+      "order_ORD_0001_visible": false,
+      "ui_chars": 704,
+      "loading_visible": false
+    },
+    "orders": {
+      "path": "/admin/order-management",
+      "actual_url_fragment": "/admin/order-management",
+      "denied_visible": false,
+      "order_ORD_0001_visible": true,
+      "ui_chars": 867,
+      "loading_visible": false
+    },
+    "reports": {
+      "path": "/admin/reports",
+      "actual_url_fragment": "/account",
+      "denied_visible": false,
+      "order_ORD_0001_visible": false,
+      "ui_chars": 704,
+      "loading_visible": false
+    },
+    "currencies": {
+      "path": "/admin/currencies",
+      "actual_url_fragment": "/account",
+      "denied_visible": false,
+      "order_ORD_0001_visible": false,
+      "ui_chars": 704,
+      "loading_visible": false
+    },
+    "catalog": {
+      "path": "/admin/catalog",
+      "actual_url_fragment": "/account",
+      "denied_visible": false,
+      "order_ORD_0001_visible": false,
+      "ui_chars": 704,
+      "loading_visible": false
+    },
+    "company-profile": {
+      "path": "/admin/company-profile",
+      "actual_url_fragment": "/account",
+      "denied_visible": false,
+      "order_ORD_0001_visible": false,
+      "ui_chars": 704,
+      "loading_visible": false
+    }
+  },
+  "page_errors": [],
+  "non_static_requests_blocked": 6,
+  "initial_ready_seconds": 5.36,
+  "one_reviewer_authentication_attempt": true,
+  "auth_wait_seconds": 55.19,
+  "reviewer_authenticated": true,
+  "account_logout_buttons": 2,
+  "refund_readonly_text_available": true,
+  "refund_reserved_225_visible": false,
+  "refund_permission_block_visible": false,
+  "full_app_readonly_observation_complete": true,
+  "original_indexeddb_unchanged": true
+}

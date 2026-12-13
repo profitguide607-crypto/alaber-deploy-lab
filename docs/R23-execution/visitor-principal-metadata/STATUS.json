@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "1f28824c1965935ff46bc23cd798cb2c8b774e5a",
+  "implementation_commit": "8ab53bf678d59bec1307b528bd0658a2c310fae7",
+  "remote_push_verified": true,
+  "scope": "P1_LOCAL_GUEST_IDENTITY_METADATA_AND_SESSION_HARDENING_ONLY",
+  "P1": "PARTIAL_LOCAL_PRINCIPAL_PINNING_VERIFIED_SERVER_ACTIVATION_OPEN",
+  "P2_to_P5": "NOT_IMPLEMENTED",
+  "functional_production_ready": false,
+  "production_ready": false,
+  "all_requested_tasks_completed": false,
+  "changed_source_files": [
+    "app/lib/core/authorization/visitor_identity.dart",
+    "app/lib/core/database/local_database.dart",
+    "app/lib/core/database/local_database_maintenance.dart",
+    "app/lib/core/database/local_database_snapshot.dart",
+    "app/lib/core/session/session_providers.dart",
+    "app/test/core/offline_session_test.dart",
+    "app/test/core/visitor_identity_metadata_readonly_test.dart",
+    "app/test/identity_acceptance_test.dart"
+  ],
+  "new_runtime_files": [],
+  "new_tables": [],
+  "new_dependencies": [],
+  "new_migration_files": [],
+  "metadata_migration": {
+    "table_sync_metadata_key": "local_visitor_principal_v1",
+    "table_local_schema_meta_key": "visitor_principal_version",
+    "version": "1",
+    "transaction": "existing synchronous SAVEPOINT transaction",
+    "legacy_principal": "guest:<existing device id>, unchanged and then frozen",
+    "fresh_principal": "guest:v1:<256 random bits>, independent from transport device id",
+    "future_version_missing_or_corrupt_marker": "fails closed; no implicit reallocation",
+    "backup": "private principal and migration marker excluded from SQLite snapshot; restore retains destination principal and review quarantine"
+  },
+  "tests": {
+    "flutter_passed": 46,
+    "failed_final": 0,
+    "skipped_final": 0,
+    "new_metadata_cases": 13,
+    "new_session_restore_cases": 2,
+    "flutter_analysis": "No issues found",
+    "server_tests": "NOT_RUN_NO_SERVER_CHANGE",
+    "clean_product_source_passed": true,
+    "line_limits_passed": true,
+    "scope": "isolated identity metadata, session/authority regressions, existing login widgets; NOT full business UI or device acceptance",
+    "initial_fixture_failures": "2: incomplete legacy schema fixture and omitted suspendSync reset precondition; fixtures corrected, failed log retained",
+    "intermediate_lint": "Deprecated test teardown dispose corrected to close before final analysis"
+  },
+  "new_screenshots": [],
+  "assistant_assets_generated": false,
+  "web_updated": false,
+  "new_builds": false,
+  "stores_published": false,
+  "signing_keys_changed": false,
+  "paid_ai_used": false,
+  "open_items": [
+    "Local guest to existing server identity/data authority mapping and reviewed activation",
+    "Real UI full-cart/order/receipt conversion with retry recovery and unchanged IDs",
+    "Name/phone-only device-credential enrollment, optional actual SMS provider, verified ownership",
+    "Self-registration/review of merchant and agent requests without client-side role grants",
+    "Hardware-backed device keys, server challenges, revocation, consent and account recovery",
+    "Passkeys and multi-device separation/acceptance",
+    "Four assistant personas/assets and draggable per-user/per-device button acceptance",
+    "Secure LAN/sync conflict acceptance and actual SQLite-plus-images UI recovery",
+    "Update web only after required implementation/acceptance, then seek production-build approval"
+  ],
+  "environment": {
+    "free_space_approx_mib": 444,
+    "arm_biometric_hardware_acceptance": "NOT_EXECUTED"
+  }
+}

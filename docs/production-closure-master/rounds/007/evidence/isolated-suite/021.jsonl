@@ -1,0 +1,11 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":21930,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_auth_service_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_auth_service_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":7}
+{"count":1,"time":14,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2160}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":null,"column":null,"url":null},"type":"group","time":2162}
+{"test":{"id":3,"name":"stores only an Argon2id verifier and verifies the exact password","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":16,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_auth_service_test.dart"},"type":"testStart","time":2163}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2754}
+{"test":{"id":4,"name":"rejects malformed local credential records","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":28,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_auth_service_test.dart"},"type":"testStart","time":2755}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2758}
+{"success":true,"type":"done","time":2776}

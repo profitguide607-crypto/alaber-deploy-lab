@@ -1,0 +1,96 @@
+[
+  {
+    "account_label": "new",
+    "authentication_http": 200,
+    "repository": "yemenfasterb/Yemenfast11.11.2026",
+    "login": "yemenfasterb",
+    "repo_http": 200,
+    "repo": {
+      "private": true,
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
+    },
+    "actions_permissions_http": 200,
+    "actions_permissions": {
+      "enabled": false,
+      "sha_pinning_required": false
+    },
+    "variables_http": 200,
+    "variables": [],
+    "secrets_names_http": 200,
+    "secrets_names": [],
+    "latest_runs_http": 200,
+    "latest_runs": []
+  },
+  {
+    "account_label": "current",
+    "authentication_http": 200,
+    "repository": "worldtoday2026-coder/alaberphbgen27.9.2026",
+    "login": "worldtoday2026-coder",
+    "repo_http": 200,
+    "repo": {
+      "private": true,
+      "default_branch": "main",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
+    },
+    "actions_permissions_http": 200,
+    "actions_permissions": {
+      "enabled": true,
+      "allowed_actions": "all",
+      "sha_pinning_required": false
+    },
+    "variables_http": 200,
+    "variables": [
+      {
+        "name": "ALABER_CANDIDATES_APPROVED",
+        "value": "true"
+      }
+    ],
+    "secrets_names_http": 200,
+    "secrets_names": [
+      "R20_ANDROID_KEYSTORE_B64",
+      "R20_ANDROID_KEY_ALIAS",
+      "R20_SIGNING_PASSWORD",
+      "R20_WINDOWS_PFX_B64"
+    ],
+    "latest_runs_http": 200,
+    "latest_runs": [
+      {
+        "id": 43086438787,
+        "name": "Static Quality",
+        "status": "completed",
+        "conclusion": "failure",
+        "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/43086438787",
+        "head_sha": "7b7bd5e5b7ce506993833484ac7167fff926cf65"
+      },
+      {
+        "id": 43086438637,
+        "name": "Source Closure Gate",
+        "status": "completed",
+        "conclusion": "failure",
+        "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/43086438637",
+        "head_sha": "7b7bd5e5b7ce506993833484ac7167fff926cf65"
+      },
+      {
+        "id": 43086245834,
+        "name": "Static Quality",
+        "status": "completed",
+        "conclusion": "failure",
+        "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/43086245834",
+        "head_sha": "df3790f1e18b5b87d2b4ee4ae6952e53ac35d412"
+      }
+    ]
+  }
+]

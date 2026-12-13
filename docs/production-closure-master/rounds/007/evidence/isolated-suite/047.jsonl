@@ -1,0 +1,19 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":23997,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_mutation_contract_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_mutation_contract_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1914}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":6,"line":null,"column":null,"url":null},"type":"group","time":1917}
+{"test":{"id":3,"name":"queues atomically under user/company/warehouse scope","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":10,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_mutation_contract_test.dart"},"type":"testStart","time":1918}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1992}
+{"test":{"id":4,"name":"replaying identical operation id is idempotent and payload reuse is rejected","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":48,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_mutation_contract_test.dart"},"type":"testStart","time":1993}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2009}
+{"test":{"id":5,"name":"the same entity id remains isolated across companies and users","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":97,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_mutation_contract_test.dart"},"type":"testStart","time":2010}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2021}
+{"test":{"id":6,"name":"local projection and outbox survive closing and reopening SQLite","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":138,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_mutation_contract_test.dart"},"type":"testStart","time":2022}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2099}
+{"test":{"id":7,"name":"scope and idempotency identifiers reject empty/control values","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":175,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_mutation_contract_test.dart"},"type":"testStart","time":2099}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2102}
+{"test":{"id":8,"name":"refuses entity types not explicitly enabled for sync","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":186,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_mutation_contract_test.dart"},"type":"testStart","time":2102}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2111}
+{"success":true,"type":"done","time":2131}

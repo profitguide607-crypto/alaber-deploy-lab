@@ -1,0 +1,15 @@
+{
+  "baseline_commit": "76079b7938d592f57e809c640436c976d0b422ac",
+  "inherits": "../quality-round16-cost-basis/continuity.json",
+  "current": "source_checkpoint_NOT_delivery",
+  "next_order": [
+    "استكمال مصادر واقتناء وقيمة دفترية لمراكز النقد الأجنبية وإثبات مقابل الاقتناء دون افتتاح مصطنع.",
+    "توصيل صرف/سداد من المراكز الأجنبية والتحويل بين عملتين، ثم مردود ما بعد السداد وإعادة التقييم.",
+    "إكمال كل مسارات التكلفة والجرد والفترات ثم قبول الواجهة وتوثيق المستندات والتقارير.",
+    "إغلاق S06/S07 بالأدلة الفعلية فقط؛ ثم S08 ثم S09."
+  ],
+  "release_allowed": false,
+  "do_not_repeat_prior_accepted_work": true,
+  "do_not_run_business_scripts_or_APIs": true,
+  "source_commit": "aa7a1830d5353e00a89fbb75b15eea89251f923a"
+}

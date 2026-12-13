@@ -1,0 +1,39 @@
+TAP version 13
+# (node:26719) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: AK-SELF-01 manual key cannot gain approval provenance via mixed plan with client echo null
+ok 1 - AK-SELF-01 manual key cannot gain approval provenance via mixed plan with client echo null
+  ---
+  duration_ms: 215.196983
+  type: 'test'
+  ...
+# Subtest: AK-SELF-01 manual key cannot gain approval provenance via mixed plan with client echo assets
+not ok 2 - AK-SELF-01 manual key cannot gain approval provenance via mixed plan with client echo assets
+  ---
+  duration_ms: 205.381873
+  type: 'test'
+  location: '/home/user/account-key-baseline/server/test/native-account-keys-readonly.test.mjs:164:35'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  operator: 'throws'
+  stack: |-
+    rejectsWithoutWrite (file:///home/user/account-key-baseline/server/test/native-account-keys-readonly.test.mjs:38:67)
+    TestContext.<anonymous> (file:///home/user/account-key-baseline/server/test/native-account-keys-readonly.test.mjs:165:235)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 1
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1143.723597

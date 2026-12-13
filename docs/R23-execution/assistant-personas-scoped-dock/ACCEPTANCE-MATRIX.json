@@ -1,0 +1,44 @@
+[
+  {
+    "criterion": "four_personas_and_five_native_expression_states",
+    "result": "WIDGET_VERIFIED",
+    "limit": "not four generated portrait files or audio/voice implementation"
+  },
+  {
+    "criterion": "merchant_does_not_grant_report_permission",
+    "result": "REAL_DROPDOWN_AND_REFUSAL_WIDGET_VERIFIED"
+  },
+  {
+    "criterion": "drag_minimize_reset_and_RTL_LTR_safe_bands",
+    "result": "WIDGET_VERIFIED_320_390_900_1300",
+    "limit": "arbitrary in-content controls and physical-device acceptance open"
+  },
+  {
+    "criterion": "user_company_issuer_device_isolation",
+    "result": "METADATA_AND_WIDGET_VERIFIED"
+  },
+  {
+    "criterion": "maintenance_restore_revoked_local_actor_blocks_save",
+    "result": "METADATA_VERIFIED"
+  },
+  {
+    "criterion": "late_remote_reply_and_scope_restoration",
+    "result": "MOCK_TRANSPORT_WIDGET_VERIFIED_5_CASES"
+  },
+  {
+    "criterion": "business_snapshot_excludes_device_UI_preferences",
+    "result": "ISOLATED_SQLITE_SNAPSHOT_VERIFIED_NOT_OWNER_DATA_BACKUP"
+  },
+  {
+    "criterion": "complete_passwordless_registration_biometrics_recovery",
+    "result": "NOT_IMPLEMENTED_IN_THIS_BATCH"
+  },
+  {
+    "criterion": "legacy_remote_chat_no_automatic_later_sharing",
+    "result": "OPEN_OBSERVED_EXISTING_FALLBACK_NOT_CHANGED"
+  },
+  {
+    "criterion": "production_readiness",
+    "result": "NOT_APPROVED"
+  }
+]

@@ -1,0 +1,133 @@
+TAP version 13
+# Subtest: 1 same existing host anchor persists pinned CAS head across restart
+ok 1 - 1 same existing host anchor persists pinned CAS head across restart
+  ---
+  duration_ms: 165.621397
+  type: 'test'
+  ...
+# Subtest: 1 concurrent same-head CAS has exactly one successful writer
+ok 2 - 1 concurrent same-head CAS has exactly one successful writer
+  ---
+  duration_ms: 110.360245
+  type: 'test'
+  ...
+# Subtest: 1 refuses wrong-head without changing anchor
+ok 3 - 1 refuses wrong-head without changing anchor
+  ---
+  duration_ms: 120.850095
+  type: 'test'
+  ...
+# Subtest: 1 refuses wrong-generation without changing anchor
+ok 4 - 1 refuses wrong-generation without changing anchor
+  ---
+  duration_ms: 126.294634
+  type: 'test'
+  ...
+# Subtest: 1 refuses wrong-identity without changing anchor
+ok 5 - 1 refuses wrong-identity without changing anchor
+  ---
+  duration_ms: 142.572965
+  type: 'test'
+  ...
+# Subtest: 1 refuses same-head without changing anchor
+ok 6 - 1 refuses same-head without changing anchor
+  ---
+  duration_ms: 82.60822
+  type: 'test'
+  ...
+# Subtest: 1 missing anchor fails closed and enrollment cannot replace a head
+ok 7 - 1 missing anchor fails closed and enrollment cannot replace a head
+  ---
+  duration_ms: 85.3434
+  type: 'test'
+  ...
+# Subtest: 1 full-host rollback remains an explicitly demonstrated separate limitation
+ok 8 - 1 full-host rollback remains an explicitly demonstrated separate limitation
+  ---
+  duration_ms: 404.189168
+  type: 'test'
+  ...
+# Subtest: 3 active host lock cannot be stolen; existing lock inode retained
+ok 9 - 3 active host lock cannot be stolen; existing lock inode retained
+  ---
+  duration_ms: 56.685234
+  type: 'test'
+  ...
+# Subtest: 3 forced-killed lock owner recovers by kernel lock release, no stale-file delete
+not ok 10 - 3 forced-killed lock owner recovers by kernel lock release, no stale-file delete
+  ---
+  duration_ms: 79.064068
+  type: 'test'
+  location: '/home/user/proj/extracted/Alaber-A26.20.206-main/server/test/data-witness-host-readonly.test.mjs:22:1'
+  failureType: 'testCodeFailure'
+  error: 'lock child failed'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    ChildProcess.<anonymous> (file:///home/user/proj/extracted/Alaber-A26.20.206-main/server/test/data-witness-host-readonly.test.mjs:22:580)
+    Object.onceWrapper (node:events:634:26)
+    ChildProcess.emit (node:events:519:28)
+    ChildProcess._handle.onexit (node:internal/child_process:293:12)
+  ...
+# Subtest: 3 opt-in process lock wraps existing witness journal without altering protocol
+ok 11 - 3 opt-in process lock wraps existing witness journal without altering protocol
+  ---
+  duration_ms: 42.217456
+  type: 'test'
+  ...
+# Subtest: 5 runtime key witness-signing rejects substitution along actual disk-load path
+ok 12 - 5 runtime key witness-signing rejects substitution along actual disk-load path
+  ---
+  duration_ms: 11.524822
+  type: 'test'
+  ...
+# Subtest: 5 runtime key witness-audit rejects substitution along actual disk-load path
+ok 13 - 5 runtime key witness-audit rejects substitution along actual disk-load path
+  ---
+  duration_ms: 3.841826
+  type: 'test'
+  ...
+# Subtest: 5 runtime key witness-journal rejects substitution along actual disk-load path
+ok 14 - 5 runtime key witness-journal rejects substitution along actual disk-load path
+  ---
+  duration_ms: 5.337534
+  type: 'test'
+  ...
+# Subtest: 5 enrollment never overwrites and cannot run without owner approval
+ok 15 - 5 enrollment never overwrites and cannot run without owner approval
+  ---
+  duration_ms: 4.081068
+  type: 'test'
+  ...
+# Subtest: 4 local process boundary rejects symlink-root
+ok 16 - 4 local process boundary rejects symlink-root
+  ---
+  duration_ms: 2.032526
+  type: 'test'
+  ...
+# Subtest: 4 local process boundary rejects shared-mode
+ok 17 - 4 local process boundary rejects shared-mode
+  ---
+  duration_ms: 1.577665
+  type: 'test'
+  ...
+# Subtest: 4 local process boundary rejects overlap
+ok 18 - 4 local process boundary rejects overlap
+  ---
+  duration_ms: 2.084865
+  type: 'test'
+  ...
+# Subtest: 5 runtime key store refuses permissive file modes before material load
+ok 19 - 5 runtime key store refuses permissive file modes before material load
+  ---
+  duration_ms: 6.541167
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 18
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1712.843868

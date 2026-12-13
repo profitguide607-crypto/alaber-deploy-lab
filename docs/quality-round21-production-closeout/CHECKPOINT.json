@@ -1,0 +1,320 @@
+{
+  "round": "R21 source repair after R22 owner-UI evidence",
+  "date_utc": "2026-11-08",
+  "baseline_sha": "debf5d5e6a8c20f84f3e27e221852ecfd6dafab4",
+  "decision": "SOURCE_REPAIRS_VERIFIED_READONLY_UI_ACCEPTANCE_PENDING_NO_GO",
+  "production_allowed": false,
+  "built": false,
+  "deployed": false,
+  "business_writes_this_round": false,
+  "static_dart_analysis": "No issues found",
+  "readonly_flutter_tests": 42,
+  "license_readonly_tests": 22,
+  "node_release_contract_tests": 27,
+  "test_scope": "file/codecs/images/validation/provider source sentinels/cryptographic entitlement tests; no actual business DB operations",
+  "external_pack_preflight": {
+    "products": 53,
+    "images": 53,
+    "export_reimport_preserves_images": true,
+    "database_writes": 0,
+    "live_app_imported": false
+  },
+  "ui_version": "unchanged https://alaber-v24.surge.sh/; old v24-review-13e5473801fa0bbd, NOT repaired source",
+  "ui_observed": "Owner session still open; restored one product/image/10 units; purchase form opened then cancelled; no new business entries",
+  "new_company_created_in_live_app": false,
+  "new_default_company_seed": "source only; existing company preserved",
+  "backup_preserved_url": "https://www.genspark.ai/api/files/s/DP99eIsN",
+  "backup_recreated_this_round": false,
+  "private_keys_in_source": false,
+  "new_license_issued": false,
+  "tasks": 87,
+  "documentation_path": "docs/quality-round21-production-closeout",
+  "next_action": "Owner decision on explicit nonproduction candidate build/review gate. Continue remaining receipt/credit-note scope and corrected-app acceptance; no production release or bypass of workspace locks.",
+  "printing_reference_extension": {
+    "date_utc": "2026-11-08",
+    "continued_from_source_sha": "a06f5e24a6843934776af57a02a85799e7cb7ac0",
+    "scope": "print-only source refinement; not a new release",
+    "reference_url": "https://www.genspark.ai/api/files/s/tmubBDgK",
+    "reference_sha256": "5b81753d86e5139489c524c3d668b77281dc1678872a400746d7161927200a31",
+    "reference_measurement": "portrait screenshot 812x1414; no exact source font/physical paper dimensions available",
+    "visual_target": "100% design/philosophy match without reference data; acceptance target, not verified completion",
+    "title_color": "#16466B from AberPalette.navy",
+    "fonts": "Cairo-derived Alaber Print Regular 400 / Bold 750, SIL OFL 1.1",
+    "source_renderers": [
+      "local order receipt PDF",
+      "server shared sales/purchase PDF",
+      "local financial-report PDF"
+    ],
+    "new_print_tests": {
+      "reference_style": 6,
+      "financial_export_regression": 6,
+      "passed": 12
+    },
+    "receipt_regression": "NOT COMPLETED: loader/compiler did not finish within bounded run; not a passing business/UI test",
+    "proofs": {
+      "mobile_blank_design_pages": 1,
+      "server_blank_design_pages": 1,
+      "server_50_field_pagination_pages": 6,
+      "no_reference_values_used": true
+    },
+    "application_build_performed": false,
+    "deployed": false,
+    "database_opened_for_proofs": false,
+    "business_records_created": false,
+    "production_allowed": false,
+    "open_coverage": [
+      "all customer notices/vouchers/statements adapters",
+      "thermal 58/80mm/native printers",
+      "real customer PDF/PNG/share UI acceptance",
+      "full reference comparison",
+      "local receipt regression loader",
+      "existing category/import/business acceptance blockers"
+    ]
+  },
+  "a4_actions_extension": {
+    "date_utc": "2026-11-08",
+    "continued_from_source_sha": "68e8a2d24c16ab789611be7f2ff990eb83c6592c",
+    "owner_design_approved": true,
+    "page_standard": "A4 210x297 mm portrait; fixed for existing PDF renderers and preview",
+    "actions_location": "single production Flutter footer BELOW preview, not PDF content",
+    "buttons": {
+      "normal": [
+        "save PDF",
+        "share PDF",
+        "print A4",
+        "all page images"
+      ],
+      "mobile": [
+        "save or share",
+        "print A4 if supported",
+        "share all images if raster supported"
+      ],
+      "web": "save/download plus available print/raster; no duplicate share/download"
+    },
+    "actual_flutter_widget_tap_tests": 11,
+    "platform_support_policy_tests": 1,
+    "combined_output_tests_passed": 12,
+    "os_adapter_in_tap_tests": "explicit fake output boundary; NOT native save/share/print acceptance",
+    "format_and_export_regression_tests": 12,
+    "flutter_analyze": "No issues found",
+    "typescript_no_emit": "passed",
+    "source_policy": "passed",
+    "source_line_limit": "all below 500",
+    "ui_visual_proof": "real production footer below rasterized blank A4 design proof in Flutter test harness; not a new application screenshot",
+    "discovered_and_fixed": [
+      "eager initState snapshot required instead of late-initialized bytes; verified by mutation regression",
+      "Linux share_plus file sharing is unsupported: hidden in preview with explicit platform policy, retained usable save, regression tapped"
+    ],
+    "source_files_scanned_for_noop_callbacks": 722,
+    "empty_callback_pattern_findings": [],
+    "client_a4_pdf_points": [
+      595.276,
+      841.89
+    ],
+    "server_a4_pdf_points": [
+      595.28,
+      841.89
+    ],
+    "source_archive_created": false,
+    "source_uploaded_into_current_workspace": false,
+    "source_update_destination": "existing Git repository only",
+    "app_build_performed": false,
+    "app_deployed": false,
+    "business_records_created": false,
+    "production_allowed": false,
+    "not_accepted": [
+      "all live application buttons",
+      "native PDF preview plugin",
+      "real Android/iOS/Windows/web output dialogs",
+      "all vouchers/notices/input-document adapters",
+      "previous category/import/business-cycle blockers"
+    ],
+    "next_action": "Complete document adapter inventory and remaining P0 source fixes; live corrected-app tap acceptance requires an authorized candidate build, not testing old v24 as if repaired."
+  },
+  "latest_print_size_policy": {
+    "date_utc": "2026-11-08",
+    "continued_from_committed_source": "68e8a2d24c16ab789611be7f2ff990eb83c6592c",
+    "latest_owner_direction": "compact mobile/desktop documents, A4 reports; improve existing design, do not rewrite/redesign",
+    "overrides": "earlier all-documents-A4 instruction",
+    "individual_document_default": {
+      "paper": "A5 portrait",
+      "width_mm": 148,
+      "height_mm": 210,
+      "source_renderers": [
+        "local order receipt",
+        "server shared sales/purchase document renderer"
+      ]
+    },
+    "reports": {
+      "paper": "A4 portrait",
+      "width_mm": 210,
+      "height_mm": 297,
+      "format": "PDF; existing CSV/XLSX/JSON exports preserved"
+    },
+    "responsive_preview": "viewport-constrained, paper-specific maximum width; same immutable PDF on phone and desktop",
+    "same_format_carried_to_preview_footer_and_os_print": true,
+    "thermal_58_80mm": "not newly implemented or device-approved; separate acceptance required",
+    "approved_design_retained": {
+      "navy_title": "#16466B",
+      "fonts": "existing licensed print fonts",
+      "amount_card_and_dividers": true,
+      "compact_adjustment": "field padding 4pt and 14pt labels/values, 15pt prominent; existing report typography unaffected"
+    },
+    "footer": "superseded by latest_print_controls: export/print above, image-save/share below",
+    "tests": {
+      "format_and_export": 13,
+      "footer_and_platform": 13,
+      "total": 26,
+      "native_os_boundary": "fake in widget tests, not device acceptance",
+      "flutter_analysis": "No issues found",
+      "server_tsc": "pass",
+      "line_limit": "pass with 25 pre-existing warnings (<500 source lines)",
+      "server_paper_and_blank_pagination": "A5 and A4 dimensions checked, A5 long blank proof six pages"
+    },
+    "scope_limits": [
+      "remaining notice/voucher/input adapters not universally complete",
+      "purchase PDF renderer compact but its guarded client preview adapter still pending",
+      "physical printer/save/share acceptance and corrected app UI not performed",
+      "no 100% reference-match claim"
+    ],
+    "source_archive_created": false,
+    "source_uploaded_here": false,
+    "business_records_created": false,
+    "database_opened": false,
+    "built_or_deployed": false,
+    "production_allowed": false
+  },
+  "latest_print_controls": {
+    "date_utc": "2026-11-08",
+    "continued_from": "bcf1fabdadaa713fdbad4851b2da339a05bdee24",
+    "scope": "incremental refinement of existing design and actions; no rewrite of business logic",
+    "current_controls": {
+      "top_right": "تصدير PDF + small icon",
+      "top_left": "printer icon only, accessible tooltip, no paper label",
+      "bottom": "حفظ + image icon; مشاركة + share icon",
+      "one_shared_busy_guard": true,
+      "physical_positions": "tested RTL and LTR",
+      "printer": "OS selection, printer not pinned, usePrinterSettings=true, forceCustomPrintPaper=false, PDF bytes stay frozen"
+    },
+    "paper": "A5 compact documents / A4 analytical reports unchanged; not proof of 58/80mm support",
+    "polish": "12px preview corner/shadow, 15px button corners, 14pt amount-card radius in both renderers, no identity/font/color redesign",
+    "gap_closed_in_source": [
+      "server purchase PDF now connects to the same guarded preview without a new screen",
+      "purchase file request verifies selected company, actor, network generation, backend permission; no cache/write/queue/fake offline PDF",
+      "unsupported raster/output path hidden",
+      "mobile PDF export uses supported share adapter with button anchor, not unsupported file-save dialog",
+      "purchase detail hides technical exception text"
+    ],
+    "coverage_limits": [
+      "local-only purchase invoice PDF still needs its own adapter",
+      "remaining voucher/notice/input and customer-statement coverage not universally complete",
+      "source purchase wiring and source contracts only; no live request or business transaction made",
+      "native printer/share/gallery/save acceptance and corrected-app UI still pending",
+      "no full-production or exact-reference-match acceptance"
+    ],
+    "checks": {
+      "action_and_platform_tests": 17,
+      "printer_adapter_and_source_contract_tests": 4,
+      "format_and_export_tests": 13,
+      "total_passed": 34,
+      "native_printer_boundary": "mock platform, not a real printer",
+      "analysis": "No issues found",
+      "tsc": "pass",
+      "source_line_limits": "pass; all source <500 lines; 26 warnings including current UI test at 469 lines",
+      "clean_source": "pass; no business data or DB opened"
+    },
+    "built_or_deployed": false,
+    "production_allowed": false,
+    "source_archive_created": false,
+    "source_uploaded_here": false
+  },
+  "latest_remaining_source_closeout": {
+    "date_utc": "2026-11-08",
+    "continued_from": "618b8d9004538941f49057b9e2da60a23e142f85",
+    "decision": "SOURCE_COVERAGE_EXTENDED_CORRECTED_CANDIDATE_GATE_REQUIRED_NO_GO",
+    "adapters": [
+      "local purchase invoice",
+      "purchase return",
+      "receipt voucher",
+      "customer statement A4",
+      "supplier statement A4 with separate currency sections",
+      "recipient-bound user notification",
+      "saved journal entry",
+      "stock movement with separate valuation permission",
+      "sales-return notice with explicit pending/posted state",
+      "confirmed administrative invoice via existing server PDF action"
+    ],
+    "preserved": [
+      "approved design",
+      "A5 compact documents and A4 analytical reports",
+      "top-right PDF export / top-left printer icon / bottom image-save and share",
+      "immutable money snapshots; no generated financial records",
+      "no business code rewrite or migrations changed",
+      "no source archive upload"
+    ],
+    "source_fixes": [
+      "supplier-statement late responses fenced by actor/company/supplier/generation",
+      "local document read permission and maintenance checks",
+      "new category origin flag plus safe actionable failure diagnostics",
+      "notification/receipt/journal raw errors hidden",
+      "explicit CORS origin validation: no wildcard/userinfo/path/query/fragment; HTTPS in production except loopback"
+    ],
+    "category_root_cause": "NOT PROVEN: historical failed live save still needs corrected-candidate UI reproduction and read-back; diagnostics are not an accepted fix",
+    "tests": {
+      "coverage_and_category": 57,
+      "printing_import_license_regression": 75,
+      "source_http_security": 4,
+      "release_contracts": 9,
+      "total_passed": 145,
+      "flutter_analysis": "No issues found",
+      "server_tsc": "pass",
+      "npm_known_vulnerabilities": 0,
+      "line_limits": "pass; all <500, 26 warnings",
+      "no_business_database_opened": true
+    },
+    "remaining_acceptance": [
+      "category create/read/reload on corrected candidate",
+      "53-item/53-image import and link/publish read-back",
+      "complete authorized UI purchase/receive/sale/collect/return cycle",
+      "backup file verification then reset/restore and review lock",
+      "OS save/share and physical/native/thermal printers",
+      "live backend multi-company security and deployed hosting headers",
+      "workspace-bound entitlements and private owner key handoff",
+      "Android/Windows/Web candidate builds gated; no production signoff"
+    ],
+    "remaining_source_scope": [
+      "standalone tax-certified debit/credit notes not fabricated; printed sales-return notice explicitly not a certified tax note",
+      "final customer receipt/undertaking evidence adapter still requires verified persisted ownership contract",
+      "native support, complete report layout on actual long business data, and remaining error/dead-code audit are not certified complete"
+    ],
+    "application_build_performed": false,
+    "deployed": false,
+    "source_archive_created": false,
+    "source_uploaded_here": false,
+    "business_records_created": false,
+    "production_allowed": false
+  },
+  "latest_followup": {
+    "version": "3.1.0+37",
+    "compiled_source_commit": "6c7f3ae00d1272daf00dfe987729845d977948d1",
+    "evidence": "v25-usability-cycle/B37-FINAL-CHECKPOINT.json",
+    "root_fields_scope": "historical R21; latest followup is authoritative for current candidates",
+    "web_built_and_deployed_for_review": true,
+    "android_built_and_signature_verified": true,
+    "business_trial_writes_via_ui": true,
+    "new_company_created": false,
+    "task_count": 118,
+    "production_allowed": false
+  },
+  "latest_authoritative_checkpoint": "shipping-local-round/B42-FINAL-CHECKPOINT.json",
+  "latest_candidate_version": "3.1.0+42",
+  "latest_source_compiled_commit": "2e1e8151a4dedbefb3bbecf9bb1001128723bce9",
+  "historical_top_level_fields_preserved": true,
+  "latest_web_and_android_built": true,
+  "latest_assistant_round_started": false,
+  "latest_web_built": true,
+  "latest_matching_android_built": true,
+  "latest_round_closed": false,
+  "latest_local_scope_closed": true,
+  "latest_all_historical_tasks_closed": false
+}

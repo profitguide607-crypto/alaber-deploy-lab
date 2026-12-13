@@ -1,0 +1,162 @@
+TAP version 13
+# (node:14340) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sealed identity preview is read-only; selected canonical login/contact change preserves IDs, grants and immutable imports
+ok 1 - sealed identity preview is read-only; selected canonical login/contact change preserves IDs, grants and immutable imports
+  ---
+  duration_ms: 506.214344
+  type: 'test'
+  ...
+# Subtest: login change revokes actual access and refresh families; historical replay cannot revoke newly issued sessions or roll back later identity changes
+ok 2 - login change revokes actual access and refresh families; historical replay cannot revoke newly issued sessions or roll back later identity changes
+  ---
+  duration_ms: 1868.417328
+  type: 'test'
+  ...
+# Subtest: credential delta is boolean only in preview, immutable receipt and audit; atomic update revokes sessions without exposing verifier
+ok 3 - credential delta is boolean only in preview, immutable receipt and audit; atomic update revokes sessions without exposing verifier
+  ---
+  duration_ms: 1075.410041
+  type: 'test'
+  ...
+# Subtest: contact-only change does not revoke sessions or grant phone ownership
+ok 4 - contact-only change does not revoke sessions or grant phone ownership
+  ---
+  duration_ms: 701.911926
+  type: 'test'
+  ...
+# Subtest: identity reconciliation foreign-workspace rejects without mutation
+ok 5 - identity reconciliation foreign-workspace rejects without mutation
+  ---
+  duration_ms: 299.16985
+  type: 'test'
+  ...
+# Subtest: identity reconciliation wrong-owner rejects without mutation
+ok 6 - identity reconciliation wrong-owner rejects without mutation
+  ---
+  duration_ms: 280.161916
+  type: 'test'
+  ...
+# Subtest: identity reconciliation new-user-id rejects without mutation
+ok 7 - identity reconciliation new-user-id rejects without mutation
+  ---
+  duration_ms: 325.0783
+  type: 'test'
+  ...
+# Subtest: identity reconciliation owner-promotion rejects without mutation
+ok 8 - identity reconciliation owner-promotion rejects without mutation
+  ---
+  duration_ms: 333.771729
+  type: 'test'
+  ...
+# Subtest: identity reconciliation unselected-unknown-id rejects without mutation
+ok 9 - identity reconciliation unselected-unknown-id rejects without mutation
+  ---
+  duration_ms: 347.117536
+  type: 'test'
+  ...
+# Subtest: identity reconciliation duplicate-target rejects without mutation
+ok 10 - identity reconciliation duplicate-target rejects without mutation
+  ---
+  duration_ms: 286.354789
+  type: 'test'
+  ...
+# Subtest: identity reconciliation unsorted-target rejects without mutation
+ok 11 - identity reconciliation unsorted-target rejects without mutation
+  ---
+  duration_ms: 270.007396
+  type: 'test'
+  ...
+# Subtest: identity reconciliation empty-target rejects without mutation
+ok 12 - identity reconciliation empty-target rejects without mutation
+  ---
+  duration_ms: 279.341657
+  type: 'test'
+  ...
+# Subtest: identity reconciliation unknown-field rejects without mutation
+ok 13 - identity reconciliation unknown-field rejects without mutation
+  ---
+  duration_ms: 265.152658
+  type: 'test'
+  ...
+# Subtest: identity reconciliation missing-confirmation rejects without mutation
+ok 14 - identity reconciliation missing-confirmation rejects without mutation
+  ---
+  duration_ms: 297.951074
+  type: 'test'
+  ...
+# Subtest: identity reconciliation proof rejects without mutation
+ok 15 - identity reconciliation proof rejects without mutation
+  ---
+  duration_ms: 279.726903
+  type: 'test'
+  ...
+# Subtest: identity reconciliation edited-delta rejects without mutation
+ok 16 - identity reconciliation edited-delta rejects without mutation
+  ---
+  duration_ms: 266.411079
+  type: 'test'
+  ...
+# Subtest: identity reconciliation stale-target rejects without mutation
+ok 17 - identity reconciliation stale-target rejects without mutation
+  ---
+  duration_ms: 257.504467
+  type: 'test'
+  ...
+# Subtest: identity reconciliation new-session rejects without mutation
+ok 18 - identity reconciliation new-session rejects without mutation
+  ---
+  duration_ms: 613.410015
+  type: 'test'
+  ...
+# Subtest: identity reconciliation expired-proof rejects without mutation
+ok 19 - identity reconciliation expired-proof rejects without mutation
+  ---
+  duration_ms: 262.422344
+  type: 'test'
+  ...
+# Subtest: identity reconciliation no-change rejects without mutation
+ok 20 - identity reconciliation no-change rejects without mutation
+  ---
+  duration_ms: 262.162648
+  type: 'test'
+  ...
+# Subtest: identity reconciliation alias-collision rejects without mutation
+ok 21 - identity reconciliation alias-collision rejects without mutation
+  ---
+  duration_ms: 261.039285
+  type: 'test'
+  ...
+# Subtest: identity reconciliation numeric-phone-collision rejects without mutation
+ok 22 - identity reconciliation numeric-phone-collision rejects without mutation
+  ---
+  duration_ms: 270.444526
+  type: 'test'
+  ...
+# Subtest: audit failure rolls back credentials, contacts, session revocation and reconciliation receipt
+ok 23 - audit failure rolls back credentials, contacts, session revocation and reconciliation receipt
+  ---
+  duration_ms: 636.262035
+  type: 'test'
+  ...
+# Subtest: last effective active company manager cannot be suspended by identity reconciliation
+ok 24 - last effective active company manager cannot be suspended by identity reconciliation
+  ---
+  duration_ms: 295.287738
+  type: 'test'
+  ...
+# Subtest: immutable identity reconciliation receipts cannot be changed or deleted
+ok 25 - immutable identity reconciliation receipts cannot be changed or deleted
+  ---
+  duration_ms: 279.499737
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11411.243348

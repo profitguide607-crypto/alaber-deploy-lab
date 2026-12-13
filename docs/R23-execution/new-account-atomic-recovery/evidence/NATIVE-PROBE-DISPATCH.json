@@ -1,0 +1,18 @@
+{
+  "repository": "yemenfasterb/Yemenfast11.11.2026",
+  "workflow_id": 415121626,
+  "workflow_path": ".github/workflows/mobile-host-probe.yml",
+  "source_commit": "57020ebde4b00d0d6afab9a513090ce1b3ce5e97",
+  "dispatch_accepted": true,
+  "other_workflows_disabled": true,
+  "production_ready": false,
+  "billing_changed": false,
+  "signing_secrets_transferred": false,
+  "previous_failed_run": 43110567411,
+  "previous_failure": "Emulator booted and instrumentation ran but private host returned native_runtime_start_failed",
+  "correction": "Canonicalize only the OS-trusted Android private root, retain strict child checks, add redacted stage/class diagnostics",
+  "run_id": 43113770759,
+  "run_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/43113770759",
+  "status": "queued",
+  "conclusion": null
+}

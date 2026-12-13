@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "23085cd0f6b2ce17ca3f57dccc17db9250769cfd",
+  "implementation_commit": "1d6eadab42a30eb62c9ff60f204d3ca59acdfc6a",
+  "status": "PARTIAL_CANONICAL_NATIVE_DEFINITIONS_VERIFIED_GRANTS_AND_BUSINESS_OPEN",
+  "production_ready": false,
+  "functional_production_ready": false,
+  "all_project_gaps_closed": false,
+  "readiness_percent": null,
+  "verified": {
+    "flutter_passed": 560,
+    "new_definition_flutter_tests": 20,
+    "server_selected_passed": 45,
+    "new_definition_server_tests": 12,
+    "changed_dart_files_clean": 10,
+    "typescript_analysis_and_compile": true,
+    "source_gate_passed": true,
+    "line_limits_passed": true,
+    "prior_migrations_byte_identical": 78,
+    "migrations_now": 79,
+    "new_migration": "079_native_definition_import",
+    "new_dependencies": 0
+  },
+  "implemented": [
+    "Actual canonical companies/accounts/account_currency_support/warehouses import with preserved IDs, account parent tree, currencies and reviewed warehouse inventory links",
+    "Existing owner password proof and separate definition consent in SAME local runtime panel; no duplicate screen/session/database or general cloud upload path",
+    "Explicit owner entry for missing or conflicting target company codes; source IDs remain unchanged; missing warehouse inventory accounts are never guessed",
+    "Reuse AES-GCM/directional-HMAC native private channel; immutable staged chunks <=65536 bytes; authenticated status allows skipping confirmed chunks after re-verification",
+    "Single atomic canonical commit after all chunks, full digest, identity binding, field validation, acyclic same-company non-posting account parents and valid warehouse posting asset references",
+    "Existing target definitions must match exactly in imported core fields or reject; no UPSERT overwrite or automatic deletion",
+    "Immutable commit receipt/audit; audit failure rolls back all canonical inserts but preserves pending chunks; same hash/transfer recovers discarded chunk/commit replies without duplicates",
+    "Original source payloads are retained in immutable chunk data; local_only flags, local IDs, accounts, credentials, outbox, network settings and restore/authority quarantine unchanged"
+  ],
+  "scope_boundaries": {
+    "canonical": "Core company/chart/currency-support/warehouse fields only, NOT operational acceptance of all company settings or fiscal accounting policy",
+    "source_metadata": "Unmapped original fields including source role labels, FX hints, profile/media/settings are retained, not silently claimed operational. No guessed translation of source role labels into server system_key.",
+    "cost_centers": "A referenced warehouse cost center must already exist in the same company as an active branch. Automatic cost-center creation/import is not included.",
+    "capacity": "Up to 64 MiB per definition transfer, <=1024 chunks; no artificial 1000-account chart limit. A 1502-account neutral chart was tested on Dart and server. Larger transfers/very large runtime-memory acceptance remain open.",
+    "identity_dependency": "Target must have immutable matching identity receipt; changed users/aliases/credential manifest requires explicit reconciliation, not implicit rebind.",
+    "roles_and_business": "No user_company_access, role grants, balances, financial transactions, business documents or activation; normal auth remains HTTP 423 under quarantine."
+  },
+  "test_scope": {
+    "real_cross_runtime": "Dart owner service -> existing AES-GCM/HMAC transport -> actual native-host-entry.mjs -> AppModule -> temporary metadata SQLite; identity then canonical definition commit and replay; auth still 423.",
+    "widgets": "5 new actual Widget tests for explicit code/inventory choices, second consent, cancel, context switch and 390px ar/en; mocked process in Widget tests, not physical signed runtime acceptance.",
+    "server": "11 definition HTTP tests plus real v78->v79 preservation test. Includes incomplete staging, cycles, cross-company parents, posting parents, duplicate codes, inventory mismatch, unsupported cost center, existing target collision, audit rollback, digest/owner/index binding and large chart.",
+    "financial_transactions_generated": false,
+    "real_user_data_migrated": false,
+    "physical_device_acceptance": false,
+    "signed_capsule_acceptance": false
+  },
+  "remaining_software": [
+    "Least-privilege activation/reconciliation of exact preserved role/permission sets; unknown permission aliases require explicit mapping, never guessed or silently dropped",
+    "Account system-role mappings, cost centers, company policies/profile/media and all remaining current domain definitions",
+    "Atomic business/history/media/outbox reconciliation and actual cart/order/receipt/customer activation UI acceptance",
+    "Secure name+phone enrollment/device keys, biometric/recovery/passkeys, complete voice/forward/share chat, reference assistant artwork and full copy/dead-code cleanup"
+  ],
+  "remaining_acceptance": [
+    "Full-project analysis still unpassed; changed-file-only analysis is not full Flutter analyze",
+    "Real UI commercial cycle, LAN/TLS/two-device synchronization, verified SQLite+images backup/restore, signed package and production deployment gates"
+  ],
+  "only_deferred_task": "R23-CHAT-REFERRAL-REWARDS",
+  "referral_implemented": false,
+  "web_updated": false,
+  "backend_deployed": false,
+  "application_release_build": false,
+  "stores_published": false,
+  "signing_keys_changed": false,
+  "source_archive_uploaded": false,
+  "release_packages_uploaded": false,
+  "last_web_preview": {
+    "url": "https://alaber-v26.surge.sh/",
+    "version": "3.1.0+63",
+    "contains_this_checkpoint": false
+  },
+  "source_push": "PENDING_AT_DOCUMENTATION_CREATION; verify final push separately"
+}

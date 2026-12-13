@@ -1,0 +1,52 @@
+{
+  "stage": "done",
+  "checks": {
+    "owner_signed_in": true,
+    "local_inbox_notice": true,
+    "local_conversation_notice": true,
+    "draft_visible_before_send": true,
+    "composer_cleared_after_save": true,
+    "single_saved_question": true,
+    "saved_question_survives_reopen": true,
+    "theme_survives_reopen": true,
+    "assistant_modal_available": true,
+    "persona_مساعد المبيعات": true,
+    "persona_مساعدك الشخصي": true,
+    "persona_مساعد التاجر": true,
+    "persona_خدمة العملاء": true,
+    "personalization_default_off": true,
+    "unsafe_financial_instruction_refused": true,
+    "personalization_resets_after_close": true,
+    "prior_question_absent_after_close": true,
+    "no_page_errors": true,
+    "no_missing_assets": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [],
+  "source_commit": "0ceffd105f92e77239324f0bf8a2566a6b3bd305",
+  "main_js_sha256": "3367d4a92007aeed25ccc9e92e73f6fc5b78788ae49b89f6c721d7af597f7709",
+  "limits": {
+    "profile_build": true,
+    "optimization": 0,
+    "local_only": true,
+    "physical_android": false,
+    "external_sync": false,
+    "business_transactions_created": false,
+    "fixture_injection": false
+  },
+  "font_fallback": [
+    "/font-fallback/notosanssymbols2/v25/I_uyMoGduATTei9eI8daxVHDyfisHr71-vrgfE71.woff2",
+    "/font-fallback/notosansmath/v19/7Aump_cpkSecTWaHRlH2hyV5UHkD-V048PW0.woff2",
+    "/font-fallback/notocoloremoji/v39/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+  ],
+  "detail_mint_roles": 1,
+  "theme_controls": [
+    {
+      "role": "checkbox",
+      "checked": "true",
+      "selected": null
+    }
+  ],
+  "ok": true
+}

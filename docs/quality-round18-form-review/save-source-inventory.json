@@ -1,0 +1,1179 @@
+{
+  "source_commit": "12281b0e949d1de359a23434e48e33c2019071cf",
+  "scope": "Lexical candidates under app/lib/features only; navigation and comments may match; no claim of complete save-control coverage or full semantic review.",
+  "candidate_files": 68,
+  "files": [
+    {
+      "path": "app/lib/features/account/company_admin_screen.dart",
+      "lines": 176,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 134,
+          "snippet": "TextButton(onPressed: () => Navigator.pop(dialogContext), child: Text(arabic ? 'إلغاء' : 'Cancel')),"
+        },
+        {
+          "line": 138,
+          "snippet": "Navigator.pop(dialogContext, {"
+        },
+        {
+          "line": 144,
+          "snippet": "child: Text(arabic ? 'حفظ محلياً' : 'Save locally'),"
+        },
+        {
+          "line": 165,
+          "snippet": "SnackBar(content: Text(arabic ? 'تم حفظ الشركة على هذا الجهاز فقط.' : 'Company saved on this device only.')),"
+        },
+        {
+          "line": 171,
+          "snippet": "SnackBar(content: Text(arabic ? 'تعذر حفظ الشركة: $error' : 'Could not save company: $error')),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/company_policy_panel.dart",
+      "lines": 306,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 295,
+          "snippet": "SaveFeedbackButton("
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/company_profile_screen.dart",
+      "lines": 324,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 241,
+          "snippet": "SaveFeedbackButton("
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/currency_settings_screen.dart",
+      "lines": 286,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 161,
+          "snippet": "SaveFeedbackButton("
+        },
+        {
+          "line": 235,
+          "snippet": "final button = SaveFeedbackButton("
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/foreign_cash_panel.dart",
+      "lines": 444,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 366,
+          "snippet": "child: Text(_busy ? 'جارٍ الحفظ…' : 'اعتماد سند النقد المعاين'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/local_data_management_actions.dart",
+      "lines": 317,
+      "group": "deferred_import_export_or_backup_review",
+      "matches": [
+        {
+          "line": 112,
+          "snippet": "onPressed: () => Navigator.pop(context, false),"
+        },
+        {
+          "line": 116,
+          "snippet": "onPressed: () => Navigator.pop(context, true),"
+        },
+        {
+          "line": 309,
+          "snippet": "onPressed: () => Navigator.pop(context),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/local_data_management_screen.dart",
+      "lines": 218,
+      "group": "deferred_import_export_or_backup_review",
+      "matches": [
+        {
+          "line": 136,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext),"
+        },
+        {
+          "line": 141,
+          "snippet": "? () => Navigator.pop(dialogContext, password.text)"
+        },
+        {
+          "line": 197,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, false),"
+        },
+        {
+          "line": 202,
+          "snippet": "? () => Navigator.pop(dialogContext, true)"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/local_data_restore_review_actions.dart",
+      "lines": 43,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 35,
+          "snippet": "onPressed: () => Navigator.pop(context),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/local_fiscal_review_panel.dart",
+      "lines": 277,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 100,
+          "snippet": "onPressed: () => Navigator.pop(c, false),"
+        },
+        {
+          "line": 104,
+          "snippet": "onPressed: () => Navigator.pop(c, true),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/local_operation_review_actions.dart",
+      "lines": 204,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 46,
+          "snippet": "Navigator.pop(dialog);"
+        },
+        {
+          "line": 56,
+          "snippet": "onPressed: () => Navigator.pop(dialog),"
+        },
+        {
+          "line": 120,
+          "snippet": "onPressed: () => Navigator.pop(dialog, false),"
+        },
+        {
+          "line": 124,
+          "snippet": "onPressed: () => Navigator.pop(dialog, true),"
+        },
+        {
+          "line": 186,
+          "snippet": "onPressed: () => Navigator.pop(dialog),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/local_user_editor.dart",
+      "lines": 248,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 178,
+          "snippet": "onPressed: () => Navigator.pop(sheetContext),"
+        },
+        {
+          "line": 206,
+          "snippet": "Navigator.pop(sheetContext, input);"
+        },
+        {
+          "line": 226,
+          "snippet": ": strings.saveLocally,"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/local_user_management_screen.dart",
+      "lines": 403,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 156,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, false),"
+        },
+        {
+          "line": 160,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, true),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/permissions_cloud_mutations.dart",
+      "lines": 206,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 44,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext),"
+        },
+        {
+          "line": 50,
+          "snippet": "Navigator.pop("
+        },
+        {
+          "line": 81,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, false),"
+        },
+        {
+          "line": 85,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, true),"
+        },
+        {
+          "line": 121,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, option),"
+        },
+        {
+          "line": 149,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, false),"
+        },
+        {
+          "line": 153,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, true),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/permissions_screen.dart",
+      "lines": 475,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 321,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, false),"
+        },
+        {
+          "line": 325,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, true),"
+        },
+        {
+          "line": 401,
+          "snippet": "_notice(context.strings.savedLocally);"
+        },
+        {
+          "line": 413,
+          "snippet": "if (mounted) _notice(context.strings.savedLocally);"
+        },
+        {
+          "line": 462,
+          "snippet": "return strings.saveError;"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/sales_tax_rule_dialog.dart",
+      "lines": 224,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 180,
+          "snippet": "onPressed: () => Navigator.pop(dialog),"
+        },
+        {
+          "line": 186,
+          "snippet": "Navigator.pop(dialog, {"
+        },
+        {
+          "line": 202,
+          "snippet": "child: const Text('حفظ مسودة فقط'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/account/tax_policy_screen.dart",
+      "lines": 356,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 181,
+          "snippet": "onPressed: () => Navigator.pop(dialog, false),"
+        },
+        {
+          "line": 186,
+          "snippet": "if (reason.text.trim().length >= 5) Navigator.pop(dialog, true);"
+        },
+        {
+          "line": 327,
+          "snippet": "child: const Text('حفظ إعدادات المبيعات'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/accounting/account_currency_dialog.dart",
+      "lines": 138,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 79,
+          "snippet": "onPressed: busy ? null : () => Navigator.pop(dialog),"
+        },
+        {
+          "line": 95,
+          "snippet": "Navigator.pop(dialog);"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/accounting/bank_accounts_dialogs.dart",
+      "lines": 285,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 133,
+          "snippet": "onPressed: () => Navigator.pop(context),"
+        },
+        {
+          "line": 139,
+          "snippet": "Navigator.pop(context, {"
+        },
+        {
+          "line": 228,
+          "snippet": "onPressed: saving ? null : () => Navigator.pop(context),"
+        },
+        {
+          "line": 274,
+          "snippet": "onPressed: () => Navigator.pop(c),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/accounting/chart_of_accounts_dialog.dart",
+      "lines": 171,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 136,
+          "snippet": "onPressed: () => Navigator.pop(context),"
+        },
+        {
+          "line": 161,
+          "snippet": "Navigator.pop(context, {"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/accounting/chart_of_accounts_edit_dialog.dart",
+      "lines": 24,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 17,
+          "snippet": "actions: [TextButton(onPressed: () => Navigator.pop(dialog), child: const Text('إلغاء')), FilledButton(onPressed: () { if (!form.currentState!.validate()) return; Navigator.pop(dialog, {'nameAr': ar.t"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/accounting/collection_receipt_dialog.dart",
+      "lines": 257,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 168,
+          "snippet": ": () => Navigator.pop(context),"
+        },
+        {
+          "line": 211,
+          "snippet": "if (mounted) Navigator.pop(context, result);"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/accounting/payment_account_dialog.dart",
+      "lines": 263,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 163,
+          "snippet": "onPressed: () => Navigator.pop(context),"
+        },
+        {
+          "line": 168,
+          "snippet": "child: const Text('حفظ'),"
+        },
+        {
+          "line": 243,
+          "snippet": "onPressed: () => Navigator.pop(c),"
+        },
+        {
+          "line": 253,
+          "snippet": "Navigator.pop(context, <String, dynamic>{"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/accounting/receipt_voucher_dialog.dart",
+      "lines": 308,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 209,
+          "snippet": "onPressed: _busy ? null : () => Navigator.pop(context, false),"
+        },
+        {
+          "line": 298,
+          "snippet": "if (mounted) Navigator.pop(context, true);"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/auth/sessions_screen.dart",
+      "lines": 171,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 132,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, false),"
+        },
+        {
+          "line": 136,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, true),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/cart/cart_checkout_panel.dart",
+      "lines": 349,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 197,
+          "snippet": "label: const Text('محفظة'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/cart/cart_checkout_review.dart",
+      "lines": 297,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 133,
+          "snippet": "onPressed: () => Navigator.of(dialogContext).pop(),"
+        },
+        {
+          "line": 138,
+          "snippet": "Navigator.of(dialogContext).pop();"
+        },
+        {
+          "line": 201,
+          "snippet": "onPressed: () => Navigator.pop(c),"
+        },
+        {
+          "line": 285,
+          "snippet": "onPressed: () => Navigator.pop(dialog, false),"
+        },
+        {
+          "line": 289,
+          "snippet": "onPressed: () => Navigator.pop(dialog, true),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/cart/cart_local_tax_review.dart",
+      "lines": 82,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 62,
+          "snippet": "onPressed: () => Navigator.pop(dialog, false),"
+        },
+        {
+          "line": 66,
+          "snippet": "onPressed: () => Navigator.pop(dialog, true),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/amazon/catalog_editor_screen.dart",
+      "lines": 406,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 396,
+          "snippet": "label: const Text('حفظ'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_admin_forms.dart",
+      "lines": 281,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 237,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext),"
+        },
+        {
+          "line": 243,
+          "snippet": "Navigator.pop(dialogContext, {"
+        },
+        {
+          "line": 249,
+          "snippet": "child: Text(context.strings.save),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_admin_screen.dart",
+      "lines": 357,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 99,
+          "snippet": ": context.strings.save,"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_admin_screen_price.dart",
+      "lines": 155,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 122,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext),"
+        },
+        {
+          "line": 127,
+          "snippet": "Navigator.pop(dialogContext, controller.text.trim()),"
+        },
+        {
+          "line": 128,
+          "snippet": "child: Text(context.strings.save),"
+        },
+        {
+          "line": 148,
+          "snippet": "context.strings.save,"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_admin_screen_view.dart",
+      "lines": 254,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 222,
+          "snippet": "submitLabel: draft == null ? s.createProduct : context.strings.saveChanges,"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_hub_editor_actions.dart",
+      "lines": 184,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 50,
+          "snippet": "if (!_saving) Navigator.of(context).pop();"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_hub_editor_dialog.dart",
+      "lines": 393,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 388,
+          "snippet": "SaveFeedbackButton(controller: _feedback, onSave: _save),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_hub_screen.dart",
+      "lines": 495,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 122,
+          "snippet": "onPressed: () => Navigator.of(ctx).pop(),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_image_panel.dart",
+      "lines": 401,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 326,
+          "snippet": "onPressed: () => Navigator.pop(context),"
+        },
+        {
+          "line": 332,
+          "snippet": "Navigator.pop(context, {"
+        },
+        {
+          "line": 339,
+          "snippet": "child: Text(context.strings.save),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_product_media.dart",
+      "lines": 67,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 63,
+          "snippet": "actions:[TextButton(onPressed:()=>Navigator.pop(ctx),child:const Text('حسناً'))]));"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/inventory_admin_screen.dart",
+      "lines": 403,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 360,
+          "snippet": "onPressed: () => Navigator.pop(dialog),"
+        },
+        {
+          "line": 366,
+          "snippet": "Navigator.pop(dialog, {"
+        },
+        {
+          "line": 373,
+          "snippet": "child: Text(context.strings.save),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/inventory_movement_dialog.dart",
+      "lines": 385,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 322,
+          "snippet": "Navigator.pop(dialog);"
+        },
+        {
+          "line": 351,
+          "snippet": "Navigator.pop("
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/inventory_operations_panel.dart",
+      "lines": 204,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 109,
+          "snippet": "onPressed: () => Navigator.pop(dialog, false),"
+        },
+        {
+          "line": 113,
+          "snippet": "onPressed: () => Navigator.pop(dialog, true),"
+        },
+        {
+          "line": 114,
+          "snippet": "child: Text(strings.save),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/catalog/store_filter_sheet.dart",
+      "lines": 288,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 93,
+          "snippet": "Navigator.pop(context, const CatalogStoreFilters()),"
+        },
+        {
+          "line": 236,
+          "snippet": "Navigator.pop("
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/company/company_categories_screen.dart",
+      "lines": 205,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 92,
+          "snippet": "onPressed: () => Navigator.of(ctx).pop(false),"
+        },
+        {
+          "line": 96,
+          "snippet": "onPressed: () => Navigator.of(ctx).pop(true),"
+        },
+        {
+          "line": 97,
+          "snippet": "child: const Text('حفظ'),"
+        },
+        {
+          "line": 133,
+          "snippet": "onPressed: () => Navigator.of(ctx).pop(false),"
+        },
+        {
+          "line": 137,
+          "snippet": "onPressed: () => Navigator.of(ctx).pop(true),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/connect/connect_chat_sheet.dart",
+      "lines": 327,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 223,
+          "snippet": "Navigator.of(context).pop();"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/customers/duplicate_contact_prompt.dart",
+      "lines": 12,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 9,
+          "snippet": "TextButton(onPressed: () => Navigator.of(context).pop(false), child: const Text('رجوع')),"
+        },
+        {
+          "line": 10,
+          "snippet": "FilledButton(onPressed: () => Navigator.of(context).pop(true), child: const Text('المتابعة بحساب مستقل')),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/orders/account_screen.dart",
+      "lines": 351,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 251,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, false),"
+        },
+        {
+          "line": 277,
+          "snippet": "if (dialogContext.mounted) Navigator.pop(dialogContext, true);"
+        },
+        {
+          "line": 286,
+          "snippet": "child: Text(context.strings.save),"
+        },
+        {
+          "line": 311,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, false),"
+        },
+        {
+          "line": 315,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext, true),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/orders/customer_receipt_screen.dart",
+      "lines": 258,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 112,
+          "snippet": "Navigator.of(context).pop();"
+        },
+        {
+          "line": 142,
+          "snippet": "if (mounted) Navigator.of(context).pop();"
+        },
+        {
+          "line": 249,
+          "snippet": "label: Text(_busy ? 'جارٍ الحفظ…' : 'تم الاستلام'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/orders/local_order_receipt_actions.dart",
+      "lines": 156,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 137,
+          "snippet": "label: const Text('حفظ الصفحة الأولى كصورة'),"
+        },
+        {
+          "line": 142,
+          "snippet": "label: const Text('حفظ PDF محلي'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/orders/order_desk_collection.dart",
+      "lines": 275,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 105,
+          "snippet": "onPressed: () => Navigator.pop(ctx),"
+        },
+        {
+          "line": 257,
+          "snippet": "onPressed: () => Navigator.pop(context),"
+        },
+        {
+          "line": 265,
+          "snippet": "Navigator.pop(context, ("
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/orders/order_desk_routing.dart",
+      "lines": 355,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 184,
+          "snippet": "onPressed: () => Navigator.pop(ctx),"
+        },
+        {
+          "line": 264,
+          "snippet": "onPressed: () => Navigator.pop(ctx, false),"
+        },
+        {
+          "line": 268,
+          "snippet": "onPressed: () => Navigator.pop(ctx, true),"
+        },
+        {
+          "line": 269,
+          "snippet": "child: const Text('حفظ التوجيه'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/orders/order_desk_tax.dart",
+      "lines": 165,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 113,
+          "snippet": "onPressed: () => Navigator.pop(dialog, false),"
+        },
+        {
+          "line": 118,
+          "snippet": "if (form.currentState!.validate()) Navigator.pop(dialog, true);"
+        },
+        {
+          "line": 120,
+          "snippet": "child: const Text('حفظ الخصم وإعادة احتساب الضريبة'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/orders/sales_aftercare_panel.dart",
+      "lines": 345,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 234,
+          "snippet": "child: const Text('حفظ المهلة'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/orders/sales_aftercare_settlement_ui.dart",
+      "lines": 463,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 405,
+          "snippet": "onPressed: () => Navigator.pop(dialog, false),"
+        },
+        {
+          "line": 413,
+          "snippet": "Navigator.pop(dialog, true);"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/orders/sales_return_inspection_ui.dart",
+      "lines": 172,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 40,
+          "snippet": "onPressed: () => Navigator.pop(ctx, false),"
+        },
+        {
+          "line": 44,
+          "snippet": "onPressed: () => Navigator.pop(ctx, true),"
+        },
+        {
+          "line": 140,
+          "snippet": "onPressed: () => Navigator.pop(ctx, false),"
+        },
+        {
+          "line": 146,
+          "snippet": "Navigator.pop(ctx, true);"
+        },
+        {
+          "line": 149,
+          "snippet": "child: const Text('حفظ الفحص فقط'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/payments/customer_payment_app_launch.dart",
+      "lines": 193,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 109,
+          "snippet": "onTap: () => Navigator.pop(context, item),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/payments/payment_destination_profile_dialog.dart",
+      "lines": 179,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 156,
+          "snippet": "onPressed: () => Navigator.pop(context),"
+        },
+        {
+          "line": 162,
+          "snippet": "Navigator.pop("
+        },
+        {
+          "line": 175,
+          "snippet": "child: const Text('حفظ'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/payments/payment_proof_review_panel.dart",
+      "lines": 273,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 255,
+          "snippet": "onPressed: () => Navigator.pop(dialogContext),"
+        },
+        {
+          "line": 261,
+          "snippet": "Navigator.pop(dialogContext, controller.text.trim());"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/payments/transfer_arrival_dialog.dart",
+      "lines": 85,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 69,
+          "snippet": "onPressed: () => Navigator.pop(context),"
+        },
+        {
+          "line": 75,
+          "snippet": ": () => Navigator.pop(context, _reference.text.trim()),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/purchasing/purchase_invoice_supplier.dart",
+      "lines": 117,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 71,
+          "snippet": "onPressed: () => Navigator.pop(dialog),"
+        },
+        {
+          "line": 77,
+          "snippet": "Navigator.pop(dialog, {"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/purchasing/purchase_invoice_totals.dart",
+      "lines": 414,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 405,
+          "snippet": "Navigator.of(dialog).pop();"
+        },
+        {
+          "line": 406,
+          "snippet": "if (done) Navigator.of(context).pop();"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/purchasing/purchase_monetary_panel.dart",
+      "lines": 337,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 306,
+          "snippet": "child: Text(_busy ? 'جارٍ الحفظ…' : 'اعتماد القيد المعاين'),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/purchasing/purchase_order_dialog.dart",
+      "lines": 90,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 42,
+          "snippet": "onPressed: () => Navigator.pop(dialog),"
+        },
+        {
+          "line": 48,
+          "snippet": "Navigator.pop(dialog, {"
+        },
+        {
+          "line": 58,
+          "snippet": "child: Text(context.strings.save),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/purchasing/purchasing_operation_dialog.dart",
+      "lines": 66,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 34,
+          "snippet": "TextButton(onPressed: () => Navigator.pop(dialog), child: Text(context.strings.cancel)),"
+        },
+        {
+          "line": 46,
+          "snippet": "Navigator.pop(dialog, body);"
+        },
+        {
+          "line": 47,
+          "snippet": "}, child: Text(context.strings.save)),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/purchasing/purchasing_screen.dart",
+      "lines": 464,
+      "group": "financial_or_irreversible_requires_individual_review_no_generic_autosave",
+      "matches": [
+        {
+          "line": 332,
+          "snippet": "content: Text('تم حفظ فاتورة المشتريات اليدوية كمسودة'),"
+        },
+        {
+          "line": 339,
+          "snippet": ".showSnackBar(SnackBar(content: Text('تعذر حفظ الفاتورة: $error')));"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/reports/cost_center_admin_dialogs.dart",
+      "lines": 175,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 104,
+          "snippet": "onPressed: () => Navigator.pop(dialog),"
+        },
+        {
+          "line": 110,
+          "snippet": "Navigator.pop(dialog, {"
+        },
+        {
+          "line": 118,
+          "snippet": "child: Text(context.strings.save),"
+        },
+        {
+          "line": 159,
+          "snippet": "onPressed: () => Navigator.pop(dialog),"
+        },
+        {
+          "line": 165,
+          "snippet": "Navigator.pop(dialog, controller.text.trim());"
+        },
+        {
+          "line": 168,
+          "snippet": "child: Text(context.strings.save),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/search/search_details.dart",
+      "lines": 46,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 36,
+          "snippet": "Navigator.pop(sheet);"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/search/search_screen.dart",
+      "lines": 380,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 338,
+          "snippet": "Navigator.pop(context, hit);"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/shipping/delivery_categories_screen.dart",
+      "lines": 332,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 273,
+          "snippet": "onPressed: () => Navigator.pop(ctx, false),"
+        },
+        {
+          "line": 304,
+          "snippet": "Navigator.pop(ctx, true);"
+        },
+        {
+          "line": 311,
+          "snippet": "child: const Text('حفظ'),"
+        },
+        {
+          "line": 323,
+          "snippet": "const SnackBar(content: Text('تم الحفظ محليًا — فئة التوصيل')),"
+        }
+      ]
+    },
+    {
+      "path": "app/lib/features/shipping/delivery_category_cloud_editor.dart",
+      "lines": 266,
+      "group": "candidate_for_individual_form_review_not_yet_accepted",
+      "matches": [
+        {
+          "line": 182,
+          "snippet": "onPressed: busy ? null : () => Navigator.pop(dialog, false),"
+        },
+        {
+          "line": 231,
+          "snippet": "Navigator.pop(dialog, true);"
+        },
+        {
+          "line": 262,
+          "snippet": "const SnackBar(content: Text('تم الحفظ — تأكيد فئة التوصيل من الخادم')),"
+        }
+      ]
+    }
+  ]
+}

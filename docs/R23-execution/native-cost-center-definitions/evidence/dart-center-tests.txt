@@ -1,0 +1,32 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center-free definitions retain v1 shape; costs extend the existing transfer only when present
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center cycle requires review before any transfer
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center missing-parent requires review before any transfer
+00:01 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center inactive-parent requires review before any transfer
+00:01 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center duplicate-code requires review before any transfer
+00:01 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center wrong-type requires review before any transfer
+00:01 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center long-code requires review before any transfer
+00:01 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center short-name requires review before any transfer
+00:02 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center pending requires review before any transfer
+00:02 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center numeric-pending requires review before any transfer
+00:02 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center ambiguous-pending requires review before any transfer
+00:02 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center scope-conflict requires review before any transfer
+00:02 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center foreign-primary-scope requires review before any transfer
+00:03 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center missing-branch requires review before any transfer
+00:03 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: center wrong-branch-type requires review before any transfer
+00:03 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: cost center change invalidates prior owner consent without sending a request
+00:03 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: missing=false center receipt count cannot publish success
+00:03 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: missing=true center receipt count cannot publish success
+00:03 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: missing commit reply is recoverable only by fresh verification and the identical v2 transfer key
+00:04 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_cost_center_definition_readonly_test.dart: deep neutral center graph is iterative and keeps original identifiers
+00:04 +20: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart
+00:05 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart: real Dart encrypted transfer to actual native entry imports existing IDs and replays once while auth stays quarantined
+00:08 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart: real Dart encrypted transfer to actual native entry imports existing IDs and replays once while auth stays quarantined with cost centers
+00:11 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart: an imposter that copies the PUBLIC launchProof receives ciphertext only and cannot forge a receipt
+00:11 +23: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart
+00:12 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart: owner reviews cost-center count and no access grants in the existing definition action
+00:15 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart: cancel cost-center definitions sends no chunk
+00:16 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart: scope change cancels cost-center definition consent
+00:17 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart: 390px ar explicit mapping fields do not overflow
+00:17 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart: 390px en explicit mapping fields do not overflow
+00:18 +28: All tests passed!

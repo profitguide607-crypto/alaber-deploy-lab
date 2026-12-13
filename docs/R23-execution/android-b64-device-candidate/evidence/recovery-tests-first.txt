@@ -1,0 +1,44 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart: missing native key repairs with the saved secret and fresh platform proof, without a code UI
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart: ordinary user cancellation never creates a replacement key or consumes recovery
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart: revocation cannot be bypassed by a remaining stored recovery secret
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart: legacy account without stored secret is not silently repaired or downgraded
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart: another account secret cannot authorize native key repair
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart: failed secure secret journal leaves the old binding unchanged and no session
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart: lost trust acknowledgment retains both secrets and resumes only the matching committed candidate
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart: account or company switch during repair never publishes the new identity
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart: lost trust pin cannot be replaced merely because a recovery secret exists
+00:01 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart: malformed native signature is never treated as hardware-key loss
+00:01 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/stored_device_recovery_readonly_test.dart: platform adapter converts only the explicit unavailable code to a repair signal
+00:01 +11: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart
+00:01 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: real P-256 verifier accepts DER and rejects changed payload/key/signature
+00:02 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: name and contact enrollment persists identity, audit and independent pin without roles or session
+00:02 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: ""
+00:02 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: "12"
+00:02 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: "abc"
+00:02 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: "+012345678"
+00:02 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: "1\n2345678"
+00:02 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: no country guessed for contacts; 00 prefix canonicalized
+00:02 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: duplicate contact requires explicit consent and never merges accounts
+00:02 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: no hardware or cancelled biometric creates no account
+00:02 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: secure trust write failure never publishes an account
+00:02 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: enrollment audit failure rolls identity writes back atomically
+00:02 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: changed context during biometric wait rejects enrollment
+00:02 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: changed restore during biometric wait rejects enrollment
+00:02 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: changed maintenance during biometric wait rejects enrollment
+00:02 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: changed expiry during biometric wait rejects enrollment
+00:02 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: fresh nonce on every login and old proof cannot be replayed
+00:02 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: full SQLite record rollback cannot overwrite an independent trust pin
+00:02 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: missing pin is never re-created or rebound on login
+00:02 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: local privilege or company-role injection rejected before signature
+00:02 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: revocation stops the old device key without deleting account data
+00:02 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: recovery rotates key and one-use recovery code without granting roles
+00:02 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: wrong recovery code performs no native operation
+00:02 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: lost trust write acknowledgment resumes committed recovery without old-code replay
+00:02 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: failure before trust advance aborts pending recovery and preserves prior usable key
+00:02 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: forced stop after pin advance and before final SQLite commit is recoverable
+00:03 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: concurrent identity work across service instances fails closed
+00:03 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: recovery code can be renewed using the current biometric key without exposing an old secret
+00:03 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: lost rotation response is recoverable with the active key and another signed rotation
+00:03 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: revoked key cannot renew recovery credentials
+00:03 +41: All tests passed!

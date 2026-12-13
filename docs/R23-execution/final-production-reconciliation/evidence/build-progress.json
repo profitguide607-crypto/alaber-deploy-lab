@@ -1,0 +1,82 @@
+{
+  "source_commit": "bc05a25116e36f83c170a19c279aec4cb7da47d1",
+  "run_id": 44028645493,
+  "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/44028645493",
+  "status": "completed",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 133854964539,
+      "name": "android",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run android-actions/setup-android@v3",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run subosito/flutter-action@v2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Pin merged source and verify source gates",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Verify actual API 37 SDK and runner memory configuration",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Compile maximum owner-signed release candidate without production activation",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Preserve private unpublished draft outputs and evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run subosito/flutter-action@v2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}

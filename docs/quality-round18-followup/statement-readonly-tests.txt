@@ -1,0 +1,17 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_customer_statement_readonly_test.dart
+00:00 +0: opening plus movement equals closing without writes
+00:00 +1: excludes other customers companies and future period entries
+00:00 +2: empty evidence does not imply accepted reconciliation
+00:00 +3: reject invalid date without writes
+00:00 +4: reject mutable journal without writes
+00:00 +5: reject draft journal without writes
+00:00 +6: reject malformed currency without writes
+00:00 +7: reject unbalanced detail without writes
+00:00 +8: reject wrong header without writes
+00:00 +9: reject negative detail without writes
+00:00 +10: reject floating amount without writes
+00:00 +11: reject unsafe amount without writes
+00:00 +12: reject missing line without writes
+00:00 +13: reject duplicate source identity
+00:00 +14: never sums two currencies
+00:00 +15: All tests passed!

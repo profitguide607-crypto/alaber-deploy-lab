@@ -1,0 +1,170 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: neutral defaults are presentation only and empty catalog has no cards
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: settings round trip detaches immutable card and image lists
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects list
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects null
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects unknown field
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects wrong title
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects long title
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects long subtitle
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects control text
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects bidi override
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects bad primary
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects bad accent
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects wrong motion
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects too many cards
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects too many login images
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects unknown card key
+00:00 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects duplicate IDs
+00:00 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects invalid card ID
+00:00 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects empty card title
+00:00 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects javascript image
+00:00 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects http image
+00:00 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects credential image
+00:00 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects signed URL
+00:00 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects fragment URL
+00:00 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: rejects cloud base64
+00:00 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: local image validation rejects broken bytes and SVG
+00:00 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: readback rejects pending
+00:00 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: readback rejects local_pending
+00:00 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: readback rejects requires_online_commit
+00:00 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: document rejects malformed identity/revision {"companyId":"other","revision":1,"settings":{}}
+00:00 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: document rejects malformed identity/revision {"companyId":"c","revision":-1,"settings":{}}
+00:00 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: document rejects malformed identity/revision {"companyId":"c","revision":1.2,"settings":{}}
+00:00 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: document rejects malformed identity/revision {"companyId":"c","revision":9007199254740992,"settings":{}}
+00:00 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: accepted public document has no actor or credential properties
+00:00 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: foreground passes 4.5 contrast on #FFFFFF
+00:00 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: foreground passes 4.5 contrast on #000000
+00:00 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: foreground passes 4.5 contrast on #194C70
+00:00 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: foreground passes 4.5 contrast on #E3BD44
+00:00 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: neutral cards never create fake product types
+00:00 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: category card passes the actual catalog slug
+00:00 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: missing category is not represented as a clickable live card
+00:00 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: RTL cards at 320.0 and large text fit without overflow
+00:01 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: RTL cards at 390.0 and large text fit without overflow
+00:01 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: RTL cards at 800.0 and large text fit without overflow
+00:01 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: reduced motion exposes one static announcement
+00:01 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: announcement can pause moving presentation
+00:01 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: editor never returns an invalid empty title
+00:01 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_readonly_test.dart: new admin path remains company-permission guarded
+00:01 +48: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart
+00:02 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: missing company authority rejects save before IO
+00:02 +48 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: missing company authority rejects save before IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7   _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24           LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13          StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10          StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 75:44  main.<fn>
+
+00:02 +48 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: invalid revision -1 rejects before IO
+00:02 +48 -2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: invalid revision -1 rejects before IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7   _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24           LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13          StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10          StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 84:46  main.<fn>
+
+00:02 +48 -2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: invalid revision 9007199254740991 rejects before IO
+00:02 +48 -3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: invalid revision 9007199254740991 rejects before IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7   _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24           LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13          StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10          StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 84:46  main.<fn>
+
+00:02 +48 -3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: stale company rejects before guarded IO
+00:02 +48 -4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: stale company rejects before guarded IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7    _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24            LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13           StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10           StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 101:59  main.<fn>
+
+00:02 +48 -4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: stale session rejects before guarded IO
+00:02 +48 -5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: stale session rejects before guarded IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7    _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24            LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13           StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10           StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 101:59  main.<fn>
+
+00:02 +48 -5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: stale database rejects before guarded IO
+00:02 +48 -6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: stale database rejects before guarded IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7    _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24            LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13           StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10           StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 101:59  main.<fn>
+
+00:02 +48 -6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: stale network rejects before guarded IO
+00:02 +48 -7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: stale network rejects before guarded IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7    _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24            LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13           StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10           StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 101:59  main.<fn>
+
+00:02 +48 -7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: stale client rejects before guarded IO
+00:02 +48 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: stale client rejects before guarded IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7    _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24            LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13           StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10           StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 101:59  main.<fn>
+
+00:02 +48 -8: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart
+00:03 +48 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: unknown engine never displays green
+00:03 +49 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: offline never displays green
+00:03 +50 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: failed sync is red
+00:03 +51 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: running sync is distinct from settled
+00:03 +52 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: unsettled operations are amber not green
+00:03 +53 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: only known online idle empty queue is green
+00:03 +54 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: neutral login contains no product image or image asset
+00:03 +55 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: empty real categories do not invent starter types
+00:03 +56 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: category callback passes original ID and actual store slug
+00:04 +57 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: query filters actual stored names without creating categories
+00:04 +58 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: busy category list cannot trigger navigation
+00:04 +59 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: saved address is same ID used for server checkout
+00:04 +60 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: pending address forbidden for remote order
+00:04 +61 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: local saved address remains usable without network
+00:04 +62 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: missing address cannot be replaced by first available one
+00:04 +63 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: duplicate address identity fails closed
+00:04 +64 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: absent selection stays absent
+00:04 +65 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: real categories RTL 320.0 at 1.5x fit without fake data
+00:04 +66 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: saved address picker RTL 320.0 fits and preserves pending state
+00:04 +67 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: real categories RTL 360.0 at 1.5x fit without fake data
+00:04 +68 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: saved address picker RTL 360.0 fits and preserves pending state
+00:04 +69 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: real categories RTL 480.0 at 1.5x fit without fake data
+00:04 +70 -8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r19_catalog_shell_readonly_test.dart: saved address picker RTL 480.0 fits and preserves pending state
+00:04 +71 -8: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: invalid revision -1 rejects before IO
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: invalid revision 9007199254740991 rejects before IO
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: missing company authority rejects save before IO
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: stale client rejects before guarded IO
+  ... and 4 more

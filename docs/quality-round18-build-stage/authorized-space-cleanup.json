@@ -1,0 +1,146 @@
+{
+  "authorization": "User explicitly allowed removal of unused older source copies when newer verified source exists; not an in-place source deletion.",
+  "latest_git_HEAD": "f245c1669fc90580e6801877636273b7682106b0",
+  "free_before_bytes": 309182464,
+  "free_after_bytes": 1177202688,
+  "reclaimed_archive_bytes": 867965371,
+  "kept_newest_source_archives": [
+    {
+      "path": "/home/user/delivery-r18-inventory-review/Alaber-R18-source-4981401.zip",
+      "commit": "49814015e214773d144b1190236c294a9cc16fbc",
+      "bytes": 85200720,
+      "sha256": "df0a1c5efc72a0d5b7b0e537b3d770fc0927be060ae85a99eedfc558fcf85de0",
+      "verified_git_blob_files": 3567,
+      "recoverable_from_current_git_history": true
+    },
+    {
+      "path": "/home/user/delivery-r18-durable-readback/Alaber-R18-source-7f5332e.zip",
+      "commit": "7f5332e16205ee5edafe163e8125d0150d894f32",
+      "bytes": 84778574,
+      "sha256": "f79ec83e56eff5c8c5eeece4aa101480baace28b3431bc22315788c8a666bc5f",
+      "verified_git_blob_files": 3533,
+      "recoverable_from_current_git_history": true
+    }
+  ],
+  "removed_superseded_git_recoverable_source_archives": [
+    {
+      "path": "/home/user/delivery-r18-stock-payment/Alaber-R18-source-a46ee50.zip",
+      "commit": "a46ee504af414669a0900408f70b789cec95876c",
+      "bytes": 84359430,
+      "sha256": "394d32bd14daaf28e58a7c8ad3fc4ffc4287c3c26cb43385d02fff97765e7688",
+      "verified_git_blob_files": 3500,
+      "recoverable_from_current_git_history": true
+    },
+    {
+      "path": "/home/user/delivery-r18-product-commands/Alaber-R18-source-8ae63e5.zip",
+      "commit": "8ae63e5aa0bdb073eff0dd1d15914d25140f63cb",
+      "bytes": 83928528,
+      "sha256": "e01063eb468f676088a41cca9acad937858628ce7b4d48af60155754aaf443f8",
+      "verified_git_blob_files": 3462,
+      "recoverable_from_current_git_history": true
+    },
+    {
+      "path": "/home/user/delivery-r18-catalog-category/Alaber-R18-source-1efa27d.zip",
+      "commit": "1efa27d594c46cbc11fd2fd8bfd982aa7afa196a",
+      "bytes": 83499630,
+      "sha256": "b22d41e6dcba897bcc3784cc98717e8f4f1174c543c1021676b93f78e1adf406",
+      "verified_git_blob_files": 3425,
+      "recoverable_from_current_git_history": true
+    },
+    {
+      "path": "/home/user/delivery-r18-metadata/Alaber-R18-source-6cc90e8.zip",
+      "commit": "6cc90e8fa1d33e14dc5e424baa325ca8244081fb",
+      "bytes": 83121161,
+      "sha256": "db60de4c8d0ab1ee7cb37b7b944c73a1ccfadab0d5e7dec9a24f914187ff3dcd",
+      "verified_git_blob_files": 3394,
+      "recoverable_from_current_git_history": true
+    },
+    {
+      "path": "/home/user/delivery-r18-company-safety/Alaber-R18-source-7496aef.zip",
+      "commit": "7496aefcf63c702244676b243c8d4d34db5ce6c5",
+      "bytes": 81661881,
+      "sha256": "f736e866bf8346575b8f60f4b7ba8339a4461bf035c0645c08ede3161c605630",
+      "verified_git_blob_files": 3341,
+      "recoverable_from_current_git_history": true
+    },
+    {
+      "path": "/home/user/delivery-r18-recovery/Alaber-R18-source-f6a86e9.zip",
+      "commit": "f6a86e92ac520b6d4c8e3f653b6e9d9aa5a4dba8",
+      "bytes": 80164154,
+      "sha256": "b60c5fe9abbe4bc7431d77ae0a5326b3ffbd22fddfed2f6c6aaac7c1807eb350",
+      "verified_git_blob_files": 3203,
+      "recoverable_from_current_git_history": true
+    },
+    {
+      "path": "/home/user/delivery-r18-analytics/Alaber-R18-source-defa4c0.zip",
+      "commit": "defa4c049fc497e7ad53fb34258ee04e46286fac",
+      "bytes": 77624422,
+      "sha256": "eb4bcc46bea5fc7505d062f7c5d75de5b209285ae9b62a2728584d92fd94d71b",
+      "verified_git_blob_files": 3133,
+      "recoverable_from_current_git_history": true
+    },
+    {
+      "path": "/home/user/delivery-r18-completion/Alaber-R18-source-c56b5a0.zip",
+      "commit": "c56b5a04c1a8aabc59335b8e94fe0cf5de99362e",
+      "bytes": 76070194,
+      "sha256": "1149aee40af3fb5165297549f1617b93f5f66ebf9ab5fbc58aabe5735c166cce",
+      "verified_git_blob_files": 3078,
+      "recoverable_from_current_git_history": true
+    },
+    {
+      "path": "/home/user/delivery-r18-hardening/Alaber-R18-source-c5147b6.zip",
+      "commit": "c5147b625503bd6f518f2c84d55fee2df3626020",
+      "bytes": 74533540,
+      "sha256": "a3463c93daf51d51c0859cfba03a384c216cd0d3efb24ca768bb93d330d93d18",
+      "verified_git_blob_files": 2993,
+      "recoverable_from_current_git_history": true
+    },
+    {
+      "path": "/home/user/delivery-r18-sales/Alaber-R18-source-607cfd7.zip",
+      "commit": "607cfd7e30c2f9494728525f48594b303eb151ca",
+      "bytes": 73972497,
+      "sha256": "c423da6ad875344211de4a5944119d95d855c0412f8a0340f0d91392e7717b26",
+      "verified_git_blob_files": 2958,
+      "recoverable_from_current_git_history": true
+    },
+    {
+      "path": "/home/user/delivery-r18-integration/Alaber-R18-source-bd746b6.zip",
+      "commit": "bd746b66e269fee532bf22da94c10f49a3f543d6",
+      "bytes": 69029934,
+      "sha256": "fab6476f9972de0379c480c6e3b6f4d8228ba112ca4e21efcaf59abc9ce88f36",
+      "verified_git_blob_files": 2808,
+      "recoverable_from_current_git_history": true
+    }
+  ],
+  "skipped": [
+    {
+      "path": "/home/user/delivery-r18-address-network/Alaber-R18-source-c8b7f84.zip",
+      "reason": "archive path set differs from historical tracked source"
+    },
+    {
+      "path": "/home/user/delivery-r18-editor-feedback/Alaber-R18-source-6069ff9.zip",
+      "reason": "archive path set differs from historical tracked source"
+    },
+    {
+      "path": "/home/user/delivery-r18-execution/Alaber-R18-source-9c29152.zip",
+      "reason": "archive path set differs from historical tracked source"
+    },
+    {
+      "path": "/home/user/delivery-r18-followup/Alaber-R18-source-6f4634c.zip",
+      "reason": "archive path set differs from historical tracked source"
+    },
+    {
+      "path": "/home/user/delivery-r18-form-review/Alaber-R18-source-7e2e56d.zip",
+      "reason": "archive path set differs from historical tracked source"
+    },
+    {
+      "path": "/home/user/delivery-r18-payment-delivery/Alaber-R18-source-273feae.zip",
+      "reason": "archive path set differs from historical tracked source"
+    }
+  ],
+  "active_source_changed": false,
+  "user_data_deleted": false,
+  "historical_evidence_or_reports_deleted": false,
+  "historical_source_versions_recoverable_from_git": true,
+  "AI_Drive_or_uploaded_files_deleted": false
+}

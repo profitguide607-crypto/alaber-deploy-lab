@@ -1,0 +1,33 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart: one biometric approval saves local secret automatically and starts isolated customer session
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart: cancelled biometric verification creates no account and never substitutes password login
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart: unsupported hardware leaves password registration as an explicit independent option
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart: password customer signs in with the same phone field without biometric keys or inherited tokens
+00:01 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart: delayed password proof cannot overwrite a replacement customer session
+00:01 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart: merchant choice is a pending request only and never gives staff or payment powers
+00:01 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart: password customer cannot be promoted to administrator by the existing owner editor
+00:02 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart: existing phone cannot create a second password account or overwrite a biometric account
+00:02 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart: tampered password customer with staff roles is rejected before password verification
+00:02 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart: registration audit failure rolls password account publication back atomically
+00:02 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart: same-device import secret is automatic and bound to owner device and complete file digest
+00:02 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/simple_customer_registration_readonly_test.dart: missing same-device secret cannot bypass encryption or fall back to an empty secret
+00:02 +12: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart
+00:03 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart: model preserves unique login phone separately from shared contact
+00:03 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart: offline phone alias uses only the bound existing credential and never the shared contact
+00:05 +14: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart
+00:06 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: real notifier enrolls and signs in with device key without remote request or inherited visitor roles
+00:06 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: real notifier refuses enrollment while an existing account owns the session
+00:06 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: actual company switch while native signer awaits prevents registration writes
+00:06 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: password login cannot bypass a device-bound account, even with the credential flag tampered
+00:06 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: device account cannot create a password fallback through the existing change-password entry
+00:06 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: registration saves biometric credentials automatically and enters account width=360.0
+00:08 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: registration saves biometric credentials automatically and enters account width=1024.0
+00:08 +21: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart
+00:09 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: (setUpAll)
+00:09 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: anonymous sign-in never reads the company directory
+00:11 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: customer never sees managed company selection even if directory provider has other companies
+00:11 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: verified manager sees only authorized IDs and equal names do not collapse distinct companies
+00:11 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: narrow sign-in is readable in ar without horizontal overflow
+00:11 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: narrow sign-in is readable in en without horizontal overflow
+00:12 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: (tearDownAll)
+00:12 +26: All tests passed!

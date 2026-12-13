@@ -1,0 +1,24 @@
+تقرير استمرارية: مصالحة الهوية الأصلية مع إبطال الجلسات
+التنفيذ: 8c6cb03ba35ed7f5b912f59fa8cb4b3307a9fcf7
+الأساس: b823e1f0b7f7d80b0458a6f9ea0470f80d8a0a82
+
+تم استكمال تحديث بيانات الدخول والاعتمادات والاتصال والاسم والحالة للحسابات الأصلية المختارة داخل جداول الخادم القائمة؛ لا قاعدة أو شاشة أو مسار HTTP موازٍ. المعرّفات وملكية مساحة العمل ثابتة، ولا دمج أو مستخدم جديد أو منح صلاحيات أو إثبات ملكية هاتف. المراجعة تحذر أن التغيير عام للحساب عبر الشركات.
+
+يتحقق التطبيق من كلمة مرور المالك المحلي الحالية، وتبدأ الأهداف بلا تحديد. معاينة موقعة للحقول السابقة واللاحقة، وتغيير الاعتماد يظهر كعلامة فقط بلا بصمة أو سر، ثم موافقة مستقلة. تغير المصدر أو الاعتماد أو الهدف أو الجلسات يبطل المراجعة؛ التنفيذ داخل معاملة واحدة مع التدقيق وإيصال لا يقبل التعديل أو الحذف. عند فشل التدقيق تتراجع بيانات الدخول والاتصال وإبطال الجلسات والإيصال معاً.
+
+تغييرات الدخول أو الاعتماد أو الحالة تُبطل جلسات الخادم السابقة؛ تغيير الاتصال وحده لا يبطلها. اختبرت خدمة المصادقة الحقيقية: التوكنات القديمة تفشل ولا تعود بعد الإيقاف وإعادة التفعيل، وإعادة الإيصال التاريخي لا تعكس تغييراً أحدث ولا تبطل جلسات جديدة. حماية آخر مدير فعلي قائمة. إعادة تفعيل حساب قد تعيد وصوله الممنوح سابقاً دون إنشاء روابط صلاحيات جديدة؛ لهذا تظهر الحالة ضمن فروق الموافقة.
+
+التحقق: 740 اختبار Flutter في 50 ملفاً، و188 اختبار خادم في 23 ملفاً؛ صفر فشل أو تخطٍّ، والزيادة 40 و27. أسماء الاختبارات السابقة محفوظة بعد توحيد مسافات عرض السجل النهائية فقط. النقل المشفر الفعلي من Dart إلى AppModule اختبر التحديث والإعادة التاريخية والمعاينة اللاحقة بلا تغيير. فحص 929 ملف Dart عبر 12 عملية مكتملة بلا تشخيصات، مع 57 استثناء قديماً بلا تغيير قواعد. هذا ليس نجاح أمر flutter analyze الموحد ولا قبول أجهزة أو تجربة أعمال فعلية.
+
+أضيف الترحيل 082؛ الترحيلات الـ81 السابقة والاعتمادات وإعدادات التحليل محفوظة بايتياً. لم تتغير بيانات التطبيق المحلية أو الطابور أو حظر مراجعة الاستعادة. بعد إرسال موافقة بالفعل قد تصبح نتيجتها غير معروفة عند الإلغاء أو تغير السياق؛ لا يعني ذلك إلغاء معاملة خادم اكتملت، بل يلزم تحقق مالك ومعاينة حالة جديدة.
+
+سجل المهام 48 بنداً متطابقاً JSON/CSV دون مهام مكررة جديدة. لا بناء إصدار أو تحديث ويب أو نشر خادم/متاجر أو تغيير توقيع. بقي الحجر على المصادقة والمزامنة والأعمال.
+
+المتبقي حسب الأولوية:
+1. NEXT functional gap: explicit committed company/chart/warehouse/cost-center definition update reconciliation, including v1-to-v2 first-import receipts and nonempty targets, with reviewed conflicts/ownership and no data loss. Foreign/manual-role replacement policy still open; no arbitrary new-principal creation or merge.
+2. Accounting system-key mapping, full company policies/profile/media/original-history definitions and atomic original-ID business/history/media/outbox reconciliation. Domain authority is NOT enabled by identity/permission receipts.
+3. Secure registration/enrollment and device-key ownership, biometric/passkey challenge, phone proof, revocation/recovery and complete chat share/forward/voice; full dead-code/duplicate/production-copy and licensing reviews.
+4. Whole in-scope Dart partition analysis now covers 929 files clean under unchanged 57 existing exclusions. Standard flutter analyze on a sufficiently provisioned runner is still a separate unpassed gate; do not repeat failed root scans or call partition success a CLI pass.
+5. Only after predecessor closure: ONE authorized ready-app business UI cycle; real physical/signed native and LAN/TLS/multidevice sync acceptance; verified actual SQLite+images backup/restore; production server/domain/TLS/license/deployment/store/owner-environment acceptance.
+
+لم تُغلق جميع الفجوات، ولم تثبت جاهزية إنتاجية أو نسبة 95%. الإحالة وحدها مؤجلة بقرار المالك.

@@ -1,0 +1,21 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: every PDF output button is present once and actually hit-tests its handler
+00:01 +1: footer actions lie below preview on a narrow phone without overflow
+00:01 +2: busy state rejects repeated taps and disables every output
+00:01 +3: cancelled save cannot show a success message
+00:01 +4: unknown OS handoff is not promoted to completed output
+00:01 +5: platform failure releases controls for a deliberate retry
+00:01 +6: session change blocks output before crossing the OS boundary
+00:01 +7: unsupported actions are absent rather than clickable dead controls
+00:01 +8: mobile export uses supported handoff while bottom labels remain concise
+00:01 +9: Linux hides unsupported file share while save remains usable
+00:02 +10: save and file-share support is explicit across every platform
+00:02 +11: reports dispatch A4 without changing compact document defaults
+00:02 +12: physical top-right export and top-left print survive RTL and LTR
+00:02 +13: image save and PDF export call different outputs exactly once
+00:02 +14: mobile PDF export uses share adapter rather than unsupported save dialog
+00:02 +15: compact actions fit a small phone and desktop with large text
+00:02 +16: output uses the frozen preview bytes, not a mutated caller buffer
+00:02 +17: (tearDownAll)
+00:02 +17: All tests passed!

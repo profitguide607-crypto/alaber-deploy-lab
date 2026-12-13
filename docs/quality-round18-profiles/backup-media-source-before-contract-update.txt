@@ -1,0 +1,170 @@
+{
+  "mode": "static_source_contracts_only",
+  "behavioral_acceptance": false,
+  "opened_database": false,
+  "executed_business_transactions": false,
+  "passed": false,
+  "checks": [
+    {
+      "name": "Real SQLite snapshot, not JSON renamed",
+      "passed": true
+    },
+    {
+      "name": "Export excludes auth/config, metadata and authenticated cache",
+      "passed": true
+    },
+    {
+      "name": "Incoming schema, rows, JSON and integrity validated",
+      "passed": true
+    },
+    {
+      "name": "Owner revalidation and idle sync before UI work",
+      "passed": true
+    },
+    {
+      "name": "Saved file reopened and verified before reset authorization",
+      "passed": true
+    },
+    {
+      "name": "Restore quarantine gates network and sync; reset retains it",
+      "passed": true
+    },
+    {
+      "name": "Image completeness bound to SQLite references and SHA-256",
+      "passed": true
+    },
+    {
+      "name": "Stored ZIP only, bounded metadata, CRC, names and duplicates",
+      "passed": true
+    },
+    {
+      "name": "Snapshot memory is ephemeral and released",
+      "passed": true
+    },
+    {
+      "name": "Provenance review is read-only and not selective financial deletion",
+      "passed": true
+    },
+    {
+      "name": "Generation rotates on maintenance start/end and SQLite close",
+      "passed": true
+    },
+    {
+      "name": "Web workspace locks before IndexedDB; unavailable lock fails closed",
+      "passed": true
+    },
+    {
+      "name": "Web close barrier preserves persistence errors and serializes reopening",
+      "passed": true
+    },
+    {
+      "name": "Token refresh is fenced, offline-aware, and drained before maintenance work",
+      "passed": true
+    },
+    {
+      "name": "Sync validates generation after push and pull even for custom transports",
+      "passed": true
+    },
+    {
+      "name": "Restore review cannot approve reconnect or mutate business records",
+      "passed": true
+    },
+    {
+      "name": "Provider disposal closes a connection opened after its cancellation",
+      "passed": true
+    },
+    {
+      "name": "Public local mutation entry points guard before accessing SQLite",
+      "passed": true
+    },
+    {
+      "name": "Maintenance capability expires and ordinary writes cannot enter the lease",
+      "passed": true
+    },
+    {
+      "name": "Interrupted outbox release has a narrowly scoped pre-maintenance fence",
+      "passed": true
+    },
+    {
+      "name": "Deferred refresh and receipt acknowledgement retain commit generation",
+      "passed": true
+    },
+    {
+      "name": "Rejected asynchronous transaction children lose write authority",
+      "passed": true
+    },
+    {
+      "name": "Native owner gates precede database open and fail closed without a shadow DB",
+      "passed": true
+    },
+    {
+      "name": "Legacy restore quarantines and metadata setter cannot self-approve reconnect",
+      "passed": true
+    },
+    {
+      "name": "Deferred contexts reject foreign database instances and expired actor predicates",
+      "passed": true
+    },
+    {
+      "name": "Repository work binds database, actor and selected company before returning",
+      "passed": true
+    },
+    {
+      "name": "Catalogue public API and quiet refresh entrypoints have one scoped implementation",
+      "passed": true
+    },
+    {
+      "name": "Notifications isolate account/company cache and reject mismatched server scope",
+      "passed": true
+    },
+    {
+      "name": "Notification async public operations share a scope and local updates preserve terminal states",
+      "passed": true
+    },
+    {
+      "name": "Provider invalidation occurs outside the privileged maintenance callback",
+      "passed": true
+    },
+    {
+      "name": "Notification UI excludes stale actor/company rows and superseded refresh results",
+      "passed": true
+    },
+    {
+      "name": "Admin catalogue keeps one guarded public API with current write permission",
+      "passed": true
+    },
+    {
+      "name": "Storage session binds PUT, HTTPS, expiry, key, MIME and backup-compatible size",
+      "passed": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(session.includes(token))\n"
+    },
+    {
+      "name": "Storage transport is credential-free, fenced, bounded and never follows redirects",
+      "passed": true
+    },
+    {
+      "name": "Queued image sync uses injected guarded uploader, never raw Dio PUT",
+      "passed": true
+    },
+    {
+      "name": "Image cache uses per-image IDs and a confirmed server delete does not enqueue again",
+      "passed": true
+    },
+    {
+      "name": "Local catalogue groups projections atomically and preserves real wire DTOs",
+      "passed": true
+    },
+    {
+      "name": "Upload cancellation and security errors cannot become offline writes",
+      "passed": true
+    },
+    {
+      "name": "Inline paste and local product updates cannot bypass scope and size validation",
+      "passed": true
+    },
+    {
+      "name": "Maintenance cancels and drains tracked storage transfers before privileged work",
+      "passed": true
+    }
+  ]
+}

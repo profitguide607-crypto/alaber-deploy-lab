@@ -1,0 +1,46 @@
+{
+  "policy": "keep latest 3 published releases; no source/history/tags or Actions artifact deletion",
+  "before_published": 4,
+  "kept": [
+    {
+      "id": 441392653,
+      "tag": "alaber-review-b59-df49ff3a37c6",
+      "url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/tag/alaber-review-b59-df49ff3a37c6",
+      "asset_count": 19
+    },
+    {
+      "id": 440889958,
+      "tag": "alaber-r23-b56",
+      "url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/tag/alaber-r23-b56",
+      "asset_count": 20
+    },
+    {
+      "id": 440606129,
+      "tag": "alaber-chat-b54",
+      "url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/tag/alaber-chat-b54",
+      "asset_count": 13
+    }
+  ],
+  "delete_plan": [
+    {
+      "id": 437279075,
+      "tag": "alaber-3.1.0-r20-owner-candidate-b32",
+      "assets": 16,
+      "bytes": 207399324
+    }
+  ],
+  "deleted": [
+    {
+      "id": 437279075,
+      "tag": "alaber-3.1.0-r20-owner-candidate-b32",
+      "verified_absent": true
+    }
+  ],
+  "applied": true,
+  "after_published": 3,
+  "remaining_drafts": [
+    "alaber-review-b59-056c2f15eaa2",
+    "alaber-review-b59-056c2f15eaa2",
+    "alaber-review-b59-056c2f15eaa2"
+  ]
+}

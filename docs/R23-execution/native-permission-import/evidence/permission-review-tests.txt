@@ -1,0 +1,35 @@
+
+┌─────────────────────────────────────────────────────────┐
+│ A new version of Flutter is available!                  │
+│                                                         │
+│ To update to the latest version, run "flutter upgrade". │
+└─────────────────────────────────────────────────────────┘
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: permission consent is separate, bound to definition and identity hashes, and never changes local authority or outbox
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt workspace_id is not confirmed
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt owner_user_id is not confirmed
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt protocol is not confirmed
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt operation_id is not confirmed
+00:01 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt request_hash is not confirmed
+00:01 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt identity_request_hash is not confirmed
+00:01 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt definition_manifest_hash is not confirmed
+00:01 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt catalog_hash is not confirmed
+00:01 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt imported_scope_count is not confirmed
+00:01 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt imported_permission_rows is not confirmed
+00:02 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt permissions_imported is not confirmed
+00:02 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt grants_permissions is not confirmed
+00:02 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt authority_activated is not confirmed
+00:02 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: malformed permission receipt business_data_imported is not confirmed
+00:02 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: lost permission receipt can be retried only after fresh owner proof using the identical operation key
+00:03 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: warehouse changes during permission request cannot publish success
+00:03 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: changed source permission snapshot invalidates consent without sending
+00:03 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: legacy nonboolean active flag requires explicit review instead of making a suspended user active
+00:03 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: regular user with owner and admin role labels receives the original set only
+00:03 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_import_readonly_test.dart: permission mode requires the exact reviewed company definitions
+00:03 +21: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart
+00:04 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart: separate permission mode requires explicit owner consent and preserves quarantine
+00:07 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart: cancel permission consent sends no grants
+00:07 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart: scope change invalidates permission consent before sending
+00:08 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart: 390px ar explicit mapping fields do not overflow
+00:09 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart: 390px en explicit mapping fields do not overflow
+00:10 +26: All tests passed!

@@ -1,0 +1,111 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>R11-J — توحيد إرسال السلة والطلبات</title><style>body{font-family:Arial,sans-serif;max-width:1150px;margin:32px auto;padding:0 20px;line-height:1.9;color:#203747}h1{border:1px solid #abc;border-radius:14px;padding:18px}.notice{background:#fff1d6;padding:16px;border-radius:12px}td,th{border:1px solid #ccd;padding:9px;text-align:right}table{border-collapse:collapse;width:100%}pre{white-space:pre-wrap;direction:ltr;text-align:left}code{direction:ltr;display:inline-block}</style><h1>الجولة R11-J: مرسل واحد للسلة والطلب ونية طلب ثابتة</h1><p>2026-11-02 — متابعة الالتزام <code>34f82f1de96b6fe0ad205017ea88fa89c8f0a736</code></p><p class="notice"><strong>الإغلاق الكلي لم يكتمل.</strong> هذه جولة مصدر وفحص ساكن فقط: لا قاعدة مفتوحة أو معاملات أو اختبار أعمال أو بناء أو نشر أو نسخة SQLite فعلية. لا تقييم 10/10 أو جاهزية إنتاج دون أدلتها.</p><h2>التنفيذ</h2><p>أزيل الإرسال الكتابي المباشر من مستودع السلة وcheckout. تُحفظ العملية والطلب الكامل قبل الإرسال وتُرسل عبر محرك واحد ومسارات REST القائمة. إرسال الواجهة يستهدف العملية المطلوبة ولا يسحب بيانات generic sync أو يصرف معاملات غير مرتبطة. التعطيل والصيانة وحظر الاستعادة باقية، وصفوف مستخدم أو شركة أو مستودع آخر تؤجل دون إرسال.</p><p>تُقرأ السلة وبصمتها في معاملة واحدة ورأس Fastify مكشوف للمتصفح. أمر السلة يربط المالك والسياق والكمية وبصمة النسخة ومفتاحاً ثابتاً؛ التعديل وسجل منع التكرار والاستجابة داخل معاملة أساسية واحدة باستعمال الجدول القائم. إعادة المفتاح والبصمة تعيد النتيجة، والنسخة المتغيرة تتطلب مراجعة.</p><p>يحفظ checkout جسم الطلب والأسعار والعملات والعناصر والقسيمة ومفتاحه ونسخة السلة قبل الإرسال. إعادة طلب مؤكد تبحث سجل العملية أولاً؛ لا تعيد إنشاء سلة قديمة من reviewedItems، ولا تقبل طلباً جديداً بسلة غير مطابقة. بقيت بصمة مفاتيح الطلبات القديمة المؤكدة محفوظة دون إعادة تفسير مستنداتها. إقرار العميل وإسقاط معرّف الطلب وتنظيف نفس إصدارات السطور عمل ذري.</p><p>أي عملية سلة/طلب غير مؤكدة، بما فيها التعارض أو dead_letter، توقف نية جديدة بدلاً من مفتاح جديد يتجاوزها. القديم لا يعاد إرساله عبر generic sync، ولا تغير معرفاته وبصماته. العربة المحلية فقط لا تنتج أوامر سحابية جديدة. تعرض الواجهة الحفظ المحلي بانتظار التأكيد لا نجاحاً مؤكداً أو إجمالياً نهائياً صفرياً.</p><h2>موانع باقية</h2><p class="notice">الترقية تتطلب عميل وخادم متطابقين؛ العملاء القديمة دون البروتوكول/نسخة السلة لا تستطيع كتابة أوامر جديدة. الإرسال المقاطع وleases والمصالحة وCORS والأجهزة والـUnicode تحتاج قبول واجهة لاحقاً. هذه ليست دعوى exactly-once موزع أو إغلاق شامل.</p><p>التحرير السحابي عند عدم تأكيد عملية سابقة متحفظ عمداً: لا إعادة تأسيس تلقائية أو أمر تابع بلا مراجعة. واجهة مصالحة مالك وسياسة تعافٍ صريحة ما زالت مانعاً قبل الإصدار. تحديث الأسعار لا تغطيه بصمة محتويات السلة وحدها؛ فحوص أسعار checkout المراجعة لا تزال ملزمة. الاحتفاظ بعلامات idempotency ضروري؛ لا حذف/ضغط تلقائي لها معتمد.</p><h2>الفحوص والسجل</h2><p>نجحت 13 خطوة فحص ساكن تشمل 156 عقد مصدر، منها 31 جديدة. Flutter وTypeScript ناجحان؛ 16 تحذيراً غير مانع لطول الملفات، وكل ملف مصدر أقل من 500 سطر. العقود نصية لا تشغل SQL أو التطبيق. حُفظت 173 مهمة تاريخية بمسارها وحالتها الأصلية دون إسقاط.</p><h2>مهام الجولة</h2><table><tr><th>المهمة</th><th>النطاق</th><th>الحالة</th></tr><tr><td>R11J-01</td><td>إزالة HTTP الكتابي للسلة/checkout من المستودع؛ مرسل واحد عبر SyncEngine/CommerceSyncTransport ومسارات REST الموجودة، مع إبقاء العناوين وفق R11-H</td><td>implemented_source_static_verified</td></tr><tr><td>R11J-02</td><td>GET السلة وصفوفها وبصمتها ضمن معاملة قراءة واحدة، ورأس X-Cart-Revision متوافق Fastify ومكشوف لـCORS دون فتح origins جديدة</td><td>implemented_source_static_verified</td></tr><tr><td>R11J-03</td><td>أمر السلة مربوط بالمالك والشركة والمستودع والكمية وبصمة النسخة، ومفتاح عشوائي ثابت؛ منع lost-ack replay من تطبيق تعديل مرة أخرى أو الكتابة فوق نسخة أحدث</td><td>implemented_source_static_verified</td></tr><tr><td>R11J-04</td><td>تعديل السلة وسجل منع التكرار والاستجابة ضمن BEGIN IMMEDIATE واحدة في القاعدة الأساسية وبـidempotency_records القائمة؛ لا ترحيل أو قاعدة موازية</td><td>implemented_source_static_verified</td></tr><tr><td>R11J-05</td><td>حفظ طلب checkout الكامل ثابتاً مع النسخة المراجعة والأسعار والعملة والعناصر وبصمة السلة والمفتاح قبل الإرسال، بما فيه مسار القسيمة، دون fallback بسعر مخترع</td><td>implemented_source_static_verified</td></tr><tr><td>R11J-06</td><td>إعادة الطلب المؤكد تبحث سجل المفتاح قبل شرط النسخة وتعيد الطلب الموجود؛ الطلب الجديد يشترط النسخة الحالية ولا يعيد بناء سلة قديمة من reviewedItems</td><td>implemented_source_static_verified</td></tr><tr><td>R11J-07</td><td>إرسال العملية المطلوبة من الواجهة بمحرك المزامنة نفسه دون سحب أو تصريف عمليات غير مرتبطة، مع احترام تعطيل المزامنة والصيانة وحظر الاستعادة</td><td>implemented_source_static_verified</td></tr><tr><td>R11J-08</td><td>حجز شرطي للإرسال وإقرار محلي ذري، وإسقاط معرّف الطلب المؤكد بدل المؤقت وتنظيف سطور بنفس الإصدار فقط؛ لا مسح لتعديل أحدث أو عملية معلقة</td><td>implemented_source_static_verified</td></tr><tr><td>R11J-09</td><td>منع الإرسال الآلي للقديم الغامض عبر generic sync، وحفظ ID/hash/payload الأصلية؛ تعليق النوايا الجديدة عند unresolved/conflict/dead_letter وإرجاء صفوف حساب/شركة/مستودع آخر دون إرسالها</td><td>implemented_source_static_verified</td></tr><tr><td>R11J-10</td><td>واجهة الطلب تفرّق بين الحفظ المحلي والتأكيد ولا تعرض إجمالياً نهائياً صفرياً أو نجاحاً مؤكداً للمعلّق؛ العربة المحلية فقط لا تنتج أوامر سحابية جديدة</td><td>implemented_source_static_verified</td></tr><tr><td>R11J-11</td><td>اختبارات قبول واجهة للتزامن وفقد التأكيد والتعطل وإعادة الفتح والتعارض واللغة العربية وCORS وتثبيت المراجع وتدفق القسائم؛ الفحص النصي ليس exactly-once أو قبول SQL/HTTP</td><td>pending_behavioral_release_gate</td></tr><tr><td>R11J-12</td><td>واجهة مالك معتمدة لمصالحة عمليات legacy/نتائج غامضة وحالات رفض أو انتهاء lease؛ لا اختيار تلقائي للحالة ولا إعادة مفتاح جديد لتجاوز عملية قائمة</td><td>pending_owner_reconciliation_ui</td></tr><tr><td>R11J-13</td><td>عميل وخادم متطابقان قبل الإصدار؛ الكتابات الجديدة بلا revision/protocol تُرفض، مع الاحتفاظ بإعادة قراءة مفاتيح طلبات قديمة مؤكدة ببصمتها السابقة دون تغيير مستنداتها</td><td>pending_coordinated_upgrade</td></tr><tr><td>R11J-14</td><td>القبول التشغيلي لاستعادة الإرسال المقاطع والفلترة والـproviders والمزامنة بين الأجهزة وتفويض التخزين وتنظيف orphan واعتمادات كلمات المرور المرحلية وتحديثات الحالة/الاستلام وبقية المستودعات</td><td>pending_auth_and_transport_review</td></tr><tr><td>R11J-15</td><td>الدليل الديناميكي والعملات والتوصيل وفلاتر السلة والبنوك والمحافظ والكتالوج والبحث وواتساب والإشعارات والطباعة وفشل التسليم والاسترداد وفق السجلات السابقة؛ لم تعتبر منجزة بهذه الجولة</td><td>pending_inherited_feature_closure</td></tr><tr><td>R11J-16</td><td>بناء v23 نظيف وتجربة واجهة اصطناعية واحدة وSQLite مع الصور ثم استعادتها مستقبلاً؛ لا بناء أو نشر أو قاعدة مفتوحة أو بيانات تجربة في هذه الجولة</td><td>deferred_until_overall_approval</td></tr></table><h2>لوحة الإغلاق الكامل</h2><table><tr><th>المجال</th><th>الحالة</th></tr><tr><td>Local write context guards and canonical address/cart/new-checkout sender</td><td>implemented_in_source_partial_system_coverage</td></tr><tr><td>Historical reconciliation and interrupted-send recovery UX</td><td>pending_release_blocker</td></tr><tr><td>Accounting chart dynamic accounts and multiple isolated currencies per account</td><td>inherited_pending_not_reassessed_this_round</td></tr><tr><td>Authoritative delivery/admin filters, local/server fee consistency</td><td>inherited_pending_not_reassessed_this_round</td></tr><tr><td>Bank/wallet payment restrictions and automatic accounting</td><td>inherited_pending_not_reassessed_this_round</td></tr><tr><td>Catalog optional fields, country/unit management and dimensions</td><td>inherited_pending_not_reassessed_this_round</td></tr><tr><td>Generic search widget/service and autocomplete</td><td>inherited_pending_not_reassessed_this_round</td></tr><tr><td>WhatsApp assistant/config and role-aware documents/printing</td><td>inherited_partial_or_pending_not_reassessed_this_round</td></tr><tr><td>Licensing, storage provider, auth lifecycle, locks and security release controls</td><td>requires_verified_evidence</td></tr><tr><td>Clean v23 web/Android/local builds and real-device UI acceptance</td><td>deferred_until_whole_plan_approval</td></tr><tr><td>One synthetic UI experiment and real SQLite+images backup/restore</td><td>not_executed</td></tr><tr><td>Production/staging migrations and incremental live deployment</td><td>not_executed</td></tr></table><p>دليل الحسابات والعملات والتوصيل والدفع والكتالوج والبحث وواتساب والطباعة والإشعارات وسائر مهام الخطة ليست مغلقة بهذه الجولة. البناء النظيف والتجربة الوحيدة وSQLite مع الصور والنشر لا تزال مؤجلة حسب التعليمات. النقطة التالية: المصالحة المعتمدة والتعافي، ثم إغلاقات المجالات الوظيفية، دون تكرار الحراسات والمرسل الحاليين.</p><h2>دليل التحقق</h2><pre>{
+  &quot;phase&quot;: &quot;R11-J&quot;,
+  &quot;date&quot;: &quot;2026-11-02&quot;,
+  &quot;base_commit&quot;: &quot;34f82f1de96b6fe0ad205017ea88fa89c8f0a736&quot;,
+  &quot;mode&quot;: &quot;static_source_only&quot;,
+  &quot;checks&quot;: [
+    {
+      &quot;name&quot;: &quot;dart-format&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;dart-format.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;flutter-analyze&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;flutter-analyze.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;typescript&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;typescript.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;clean-source&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;clean-source.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;backup-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;backup-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;company-commerce-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;company-commerce-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;address-outbox-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;address-outbox-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;cart-user-guards-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;cart-user-guards-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;commerce-replay-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;commerce-replay-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;new-contract-syntax&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;new-contract-syntax.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;line-limits&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;line-limits.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;diff-check&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;diff-check.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;scope-invariants&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;scope-invariants.log&quot;
+    }
+  ],
+  &quot;static_checks_passed&quot;: true,
+  &quot;source_contracts_total&quot;: 156,
+  &quot;source_contracts_by_suite&quot;: {
+    &quot;backup&quot;: 40,
+    &quot;company-commerce&quot;: 26,
+    &quot;address-outbox&quot;: 28,
+    &quot;cart-user-guards&quot;: 31,
+    &quot;commerce-replay&quot;: 31
+  },
+  &quot;line_limit_warnings&quot;: 16,
+  &quot;canonical_cart_checkout_sender_implemented_in_source&quot;: true,
+  &quot;cart_CAS_and_atomic_idempotency_implemented_in_source&quot;: true,
+  &quot;opened_database&quot;: false,
+  &quot;business_transactions_executed&quot;: false,
+  &quot;behavioral_tests_executed&quot;: false,
+  &quot;ui_acceptance_executed&quot;: false,
+  &quot;builds_executed&quot;: false,
+  &quot;deployed&quot;: false,
+  &quot;sqlite_data_backup_created&quot;: false,
+  &quot;demo_data_created&quot;: false,
+  &quot;historical_reconciliation_complete&quot;: false,
+  &quot;restore_review_cleared&quot;: false,
+  &quot;all_project_repositories_guarded&quot;: false,
+  &quot;production_ready&quot;: false,
+  &quot;whole_plan_completed&quot;: false
+}</pre></html>

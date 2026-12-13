@@ -1,0 +1,28 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart
+00:00 +0: explicit online send is a single request and does not retain conversation on disk
+00:00 +1: HTTP 401 never creates a delayed conversation retry
+00:00 +2: HTTP 403 never creates a delayed conversation retry
+00:00 +3: HTTP 408 never creates a delayed conversation retry
+00:00 +4: HTTP 409 never creates a delayed conversation retry
+00:00 +5: HTTP 429 never creates a delayed conversation retry
+00:00 +6: HTTP 500 never creates a delayed conversation retry
+00:00 +7: HTTP 502 never creates a delayed conversation retry
+00:00 +8: HTTP 503 never creates a delayed conversation retry
+00:00 +9: transport DioExceptionType.connectionError does not save or queue chat text
+00:00 +10: transport DioExceptionType.connectionTimeout does not save or queue chat text
+00:00 +11: transport DioExceptionType.receiveTimeout does not save or queue chat text
+00:00 +12: transport DioExceptionType.cancel does not save or queue chat text
+00:00 +13: offline cannot submit an explicit remote question
+00:00 +14: restore cannot submit an explicit remote question
+00:00 +15: maintenance cannot submit an explicit remote question
+00:00 +16: local_account cannot submit an explicit remote question
+00:00 +17: wrong_customer cannot submit an explicit remote question
+00:00 +18: wrong_company cannot submit an explicit remote question
+00:00 +19: delayed response after account does not publish an answer or persist text
+00:00 +20: delayed response after company does not publish an answer or persist text
+00:00 +21: delayed response after warehouse does not publish an answer or persist text
+00:00 +22: delayed response after authority does not publish an answer or persist text
+00:00 +23: delayed response after maintenance does not publish an answer or persist text
+00:00 +24: legacy queued chat is preserved byte-for-byte and never pushed even by a standalone engine
+00:00 +25: a full legacy chat backlog cannot starve unrelated metadata sync
+00:00 +26: All tests passed!

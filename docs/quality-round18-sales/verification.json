@@ -1,0 +1,33 @@
+{
+  "baseline_commit": "bd746b66e269fee532bf22da94c10f49a3f543d6",
+  "source_commit": "5dc7ab66730d1c669357a0c4fda717bae8fca735",
+  "accepted_gates": 15,
+  "total_gates": 38,
+  "acceptance_percent": 39.5,
+  "newly_accepted_gates": 0,
+  "release_allowed": false,
+  "product_completion_percent": null,
+  "all_possible_developer_work_complete": false,
+  "g5_2_evidence_unchanged": true,
+  "g5_2_sha256": "4c802a6eaf1c6b54d93fe4375d1ffeecd5223b78fd886dcddb8142552b6058cf",
+  "new_readonly_tests_passed": {
+    "reservation_and_checkout": 9,
+    "customer_credit_scope": 4,
+    "image_content": 3
+  },
+  "tests_not_sales_acceptance": true,
+  "production_builds": 0,
+  "production_signatures": 0,
+  "test_builds": 2,
+  "latest_media_code_runtime_verified": false,
+  "tested_app_source": "1f263b9",
+  "original_browser_unchanged": true,
+  "live_server_migrations_applied": false,
+  "known_failures_preserved": [
+    "menu diacritic locator before submit",
+    "checkbox mouse semantics changed to verified keyboard activation before save",
+    "overpayment assertion matched success snackbar after collection; collection NOT retried",
+    "missing provider import in b6115bc corrected by1f263b9",
+    "reviewer login failed verification then timed out/EPIPE; no payout"
+  ]
+}

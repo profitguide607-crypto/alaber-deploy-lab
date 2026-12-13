@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "preflight_rows": 2,
+  "new_row_first": true,
+  "duplicate_existing_sku_second": "NOV-AC-001",
+  "existing_products_before": 53,
+  "existing_products_after": 53,
+  "new_sku_absent_after_failure": true,
+  "existing_price_and_cost_retained": true,
+  "real_ui_path": true,
+  "no_script_database_access": true,
+  "no_financial_transactions_created": true,
+  "errors": [],
+  "coverage": "UI rejected mixed batch with no partial product persisted; exact transaction failure point inferred from reviewed source, not instrumented"
+}

@@ -1,0 +1,261 @@
+[
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-05T16:17:48.432593+00:00",
+    "stage": "aging",
+    "gate": "G4",
+    "preceding_commit": "c56b5a04c1a8aabc59335b8e94fe0cf5de99362e",
+    "branch": "main",
+    "state": "programmatically_implemented_readonly_tests_passed_not_business_acceptance",
+    "changes": [
+      "Local customer balance aging at posting date with 0-30/31-60/61-90/91+ buckets and separate customer credit",
+      "Pure complete-history control-account arithmetic validation and reporting-only FIFO; no actual receipt allocation or due dates fabricated",
+      "Existing report screen/point-in-time date/customer filter/exports reused; foreign currency, missing customer links and unsupported cloud contract fail closed",
+      "Type picker extracted below source length limit; report-only approval remains false"
+    ],
+    "changed_files": [
+      "app/lib/features/reports/financial_report_results.dart",
+      "app/lib/features/reports/financial_reports_repository.dart",
+      "app/lib/features/reports/financial_reports_screen.dart",
+      "app/lib/features/reports/financial_reports_screen_export.dart",
+      "app/lib/features/reports/local_financial_reports.dart",
+      "app/lib/features/reports/customer_aging_evidence.dart",
+      "app/lib/features/reports/customer_aging_results.dart",
+      "app/lib/features/reports/financial_report_type_picker.dart",
+      "app/lib/features/reports/local_customer_aging.dart",
+      "app/test/features/reports/r18_customer_aging_readonly_test.dart"
+    ],
+    "new_readonly_tests_passed": 9,
+    "evidence": [
+      {
+        "path": "analyze-aging-first.txt",
+        "sha256": "81afe578dfa4b83d6d15108988e1accf85173321be696c8289fc2efdd48bccfa"
+      },
+      {
+        "path": "analyze-aging.txt",
+        "sha256": "8e40dec7eb5e369d3e40fd9e286b7aae6465f24307661a342c52e20c9c0a9746"
+      },
+      {
+        "path": "aging-tests.txt",
+        "sha256": "cd839c675c14c97d379ed7bd36bc705f49afdeb6888be2093156096d919bba25"
+      },
+      {
+        "path": "aging-lint-fix.txt",
+        "sha256": "9f15fee315f517e0ee06ee05f7203f8d0e0a9b29139716fda51b2c2d3cbfe1d2"
+      },
+      {
+        "path": "line-limits-aging.txt",
+        "sha256": "d4ce4ead55f2da0038270706ab917acdd3759ff36ecf76326391b1e495e18e54"
+      },
+      {
+        "path": "inactive-build-cache-cleanup.txt",
+        "sha256": "93dd9723e38cea1599bacbb38b966d96cf11c0f43ed876b8a87db00f0256f5bc"
+      }
+    ],
+    "deferred_tests": [
+      "Contractual overdue aging requires actual due dates and payment allocations; not computed",
+      "Full-app report filter/amount/export acceptance on existing business data not yet performed"
+    ],
+    "deferred_owner": "developer and authorized accounting reviewer",
+    "financial_actions_executed": 0,
+    "refund_reservation_225_YER_changed": false,
+    "G5_2_repeated": false,
+    "new_gates_accepted": 0,
+    "accepted_gates": 15,
+    "total_gates": 38,
+    "release_allowed": false,
+    "pushed_implementation_commit": "2ff8e27eed107b451e5173fdf3271299f704cc86"
+  },
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-05T16:21:22.618979+00:00",
+    "stage": "startup",
+    "gate": "G3/G5",
+    "preceding_commit": "2ff8e27eed107b451e5173fdf3271299f704cc86",
+    "branch": "main",
+    "state": "programmatically_implemented_readonly_tests_passed_not_business_acceptance",
+    "changes": [
+      "Non-secret in-memory generation-fenced session bootstrap stages rendered in existing sign-in UI",
+      "Explicit delayed-wait warning without resetting data, stealing workspace locks or changing authentication parameters",
+      "Duplicate-submit fence in both form and session controller; credential text captured before route/focus await"
+    ],
+    "changed_files": [
+      "app/lib/core/session/session_providers.dart",
+      "app/lib/features/auth/sign_in_screen.dart",
+      "app/lib/core/session/session_startup_progress.dart",
+      "app/lib/features/auth/session_startup_panel.dart",
+      "app/test/features/orders/r18_startup_progress_readonly_test.dart"
+    ],
+    "new_readonly_tests_passed": 4,
+    "evidence": [
+      {
+        "path": "analyze-startup-first.txt",
+        "sha256": "ae7c21b32eb607ee024c535eca06d9fe801f0a3d03b36d7776168e859d53b4c6"
+      },
+      {
+        "path": "analyze-startup.txt",
+        "sha256": "64e254b58ba18edcbe45aaae89d41f992474885827b8b7876671974ef8027cbe"
+      },
+      {
+        "path": "startup-tests.txt",
+        "sha256": "4feb330c61f6cc44e154deb289df95e09d0d7d7152a98f82b8ae1047c1e65d72"
+      },
+      {
+        "path": "startup-lint-fix.txt",
+        "sha256": "6128e05a782b632f67da0bdba3abfd7363939d09622313d58a5a13cefc630e12"
+      },
+      {
+        "path": "line-limits-startup.txt",
+        "sha256": "d4ce4ead55f2da0038270706ab917acdd3759ff36ecf76326391b1e495e18e54"
+      }
+    ],
+    "deferred_tests": [
+      "Initialization root cause and independent reviewer login require new instrumented full-app run; instrumentation itself is not a fix or successful authentication",
+      "No new refund approval/disbursement/reconciliation executed"
+    ],
+    "deferred_owner": "developer and authorized accounting reviewer",
+    "financial_actions_executed": 0,
+    "refund_reservation_225_YER_changed": false,
+    "G5_2_repeated": false,
+    "new_gates_accepted": 0,
+    "accepted_gates": 15,
+    "total_gates": 38,
+    "release_allowed": false,
+    "pushed_implementation_commit": "35341ea5270f78c1d6555679e8b84ca7942cf5bd"
+  },
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-05T16:30:15.288730+00:00",
+    "stage": "bounded",
+    "gate": "G3/G5",
+    "preceding_commit": "35341ea5270f78c1d6555679e8b84ca7942cf5bd",
+    "branch": "main",
+    "state": "programmatically_implemented_readonly_tests_passed_not_business_acceptance",
+    "changes": [
+      "Confirmed latest main.dart.js hash; pre-auth network-settings stage remained waiting while workspace lock was held, wasm loaded successfully and existing IndexedDB metadata was visible",
+      "Web opening wait bounded to 90 seconds; timeout is terminal for this page and cannot enable a second database or steal the lock",
+      "Abandoned late-open resources are closed; cleanup failure remains fail-closed; credentials and financial data are not logged"
+    ],
+    "changed_files": [
+      "app/lib/core/database/local_database_factory_web.dart",
+      "app/lib/core/database/workspace_access_error.dart",
+      "app/lib/features/auth/sign_in_screen.dart",
+      "app/lib/core/database/bounded_resource_open.dart",
+      "app/test/features/orders/r18_bounded_open_readonly_test.dart"
+    ],
+    "new_readonly_tests_passed": 5,
+    "evidence": [
+      {
+        "path": "analyze-bounded-first.txt",
+        "sha256": "0f549bb7fcaf557de9a4b3f879c232eccee7dc11c83dbf101d333f0ba2e71105"
+      },
+      {
+        "path": "analyze-bounded.txt",
+        "sha256": "c7204f248efb5e81623cb608c170fba8eed12bdc9e2d5bb064d42f00a8e3cc76"
+      },
+      {
+        "path": "bounded-open-tests.txt",
+        "sha256": "7a5d3fa6d46961bc8a633ee2a39641f23cec667353699ebc8101ebe2dbf1e4e8"
+      },
+      {
+        "path": "bounded-lint-fix.txt",
+        "sha256": "aed2054ef5af48123949d5bc76ee1de479533efa29ff5f50cf8926140f4ae6f2"
+      },
+      {
+        "path": "line-limits-bounded.txt",
+        "sha256": "d4ce4ead55f2da0038270706ab917acdd3759ff36ecf76326391b1e495e18e54"
+      },
+      {
+        "path": "bootstrap-stage-result.json",
+        "sha256": "e36b5e6cae4479f884ba1ed1f2925bb7c75294c91fc21b9a6abd595456b2b793"
+      },
+      {
+        "path": "bootstrap-metadata-result.json",
+        "sha256": "29e3b088d7b13bfc18d580da73b9b8d25a40d1d8431f4752414295aae29d7070"
+      }
+    ],
+    "deferred_tests": [
+      "Underlying browser/VFS readiness for the existing isolated profile remains unresolved; timing out safely is not data recovery or authentication acceptance",
+      "Independent refund and full business acceptance remain blocked; test the new specific error in full app before claiming runtime mitigation"
+    ],
+    "deferred_owner": "developer and authorized accounting reviewer",
+    "financial_actions_executed": 0,
+    "refund_reservation_225_YER_changed": false,
+    "G5_2_repeated": false,
+    "new_gates_accepted": 0,
+    "accepted_gates": 15,
+    "total_gates": 38,
+    "release_allowed": false,
+    "pushed_implementation_commit": "ffd4d3a6366e442d44bf85c265e5c89efb7c801c"
+  },
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-05T16:35:20.222405+00:00",
+    "stage": "preferences",
+    "gate": "G3/G5",
+    "preceding_commit": "ffd4d3a6366e442d44bf85c265e5c89efb7c801c",
+    "branch": "main",
+    "state": "programmatically_implemented_readonly_tests_passed_not_business_acceptance",
+    "changes": [
+      "Observed safe runtime timeout and no alternate IndexedDB, but detected two unhandled page errors; evidence retained without claiming error-free success",
+      "Observe fire-and-forget company/warehouse restoration errors while retaining null unavailable selections",
+      "Observe network bootstrap failure without replacing the original failure awaited by authentication; no false readiness or network fallback"
+    ],
+    "changed_files": [
+      "app/lib/core/routing/app_preferences.dart",
+      "app/test/features/orders/r18_failed_workspace_preferences_readonly_test.dart"
+    ],
+    "new_readonly_tests_passed": 3,
+    "evidence": [
+      {
+        "path": "analyze-preferences.txt",
+        "sha256": "03da083ad8a3fee55dc96094d600bf7b73f31a79e55ae442aa8079d7b314c24b"
+      },
+      {
+        "path": "failed-preferences-tests.txt",
+        "sha256": "c6df7f57527919e64816691a8641c5152ba693a97f857495dd05e919d50f6a75"
+      },
+      {
+        "path": "line-limits-preferences.txt",
+        "sha256": "d4ce4ead55f2da0038270706ab917acdd3759ff36ecf76326391b1e495e18e54"
+      },
+      {
+        "path": "bounded-runtime-result.json",
+        "sha256": "3e89fc294eb6474abca286714481e579fd819f6e39e0fbd66270ee14b3c9d9eb"
+      }
+    ],
+    "deferred_tests": [
+      "Run final current preview to confirm timeout message remains and unhandled page errors are gone",
+      "Underlying existing profile opening, independent reviewer and financial acceptance remain unresolved"
+    ],
+    "deferred_owner": "developer and authorized accounting reviewer",
+    "financial_actions_executed": 0,
+    "refund_reservation_225_YER_changed": false,
+    "G5_2_repeated": false,
+    "new_gates_accepted": 0,
+    "accepted_gates": 15,
+    "total_gates": 38,
+    "release_allowed": false,
+    "pushed_implementation_commit": "7c648306375dcbc77a0e3847ebad4925eae9bc43"
+  },
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-05T16:40:23.644787+00:00",
+    "stage": "final full-app failure-path verification",
+    "source_commit": "7c648306375dcbc77a0e3847ebad4925eae9bc43",
+    "state": "runtime_safe_failure_verified_not_profile_recovery_or_authentication",
+    "scope": "existing isolated profile; same origin and existing DB only; service workers blocked solely to ensure new preview assets; lock unchanged",
+    "expected_and_served_js_hash": "b3531aff2b3462768009b461b0ac5da20d8d6d8e12f4ddc07ab15550506a7ae5",
+    "safe_timeout_message_visible": true,
+    "no_alternate_database_observed": true,
+    "unhandled_page_errors": [],
+    "original_indexeddb_unchanged": true,
+    "financial_actions_executed": 0,
+    "credentials_read_or_entered": false,
+    "refund_reservation_225_YER_changed": false,
+    "G5_2_repeated": false,
+    "new_gates_accepted": 0,
+    "release_allowed": false,
+    "deferred": "remaining-work.json"
+  }
+]

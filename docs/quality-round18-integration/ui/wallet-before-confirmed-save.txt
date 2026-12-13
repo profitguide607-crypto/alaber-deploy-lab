@@ -1,0 +1,22 @@
+- alertdialog:
+  - text: إضافة محفظة
+  - group:
+    - textbox "اسم المحفظة"
+    - button "بحث اسم المحفظة"
+    - textbox "الرمز"
+    - button "بحث الرمز"
+    - textbox "اسم الحساب"
+    - button "بحث اسم الحساب"
+    - textbox "الاسم بالإنجليزية"
+    - button "بحث الاسم بالإنجليزية"
+    - textbox "آخر أربعة أرقام"
+    - button "ربط حساب دليل الحسابات 1130 · محفظة رقم 1"
+    - text: عملات الحساب
+    - checkbox "USD"
+    - checkbox "YER"
+    - textbox "رابط فتح التطبيق"
+    - textbox "رابط متجر التطبيقات"
+    - textbox "الأيقونة"
+    - button "اختيار الأيقونة"
+  - button "إلغاء"
+  - button "حفظ"

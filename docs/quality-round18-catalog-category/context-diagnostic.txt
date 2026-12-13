@@ -1,0 +1,63 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_context_readonly_test.dart
+00:00 +0: wrong selected company cannot reach database or network
+00:00 +0 -1: wrong selected company cannot reach database or network [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r18_category_context_readonly_test.dart 11:7   _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24         LocalDatabaseLifecycle.isClosed
+  test/features/catalog/r18_category_context_readonly_test.dart 80:15  main.setup
+
+00:00 +0 -1: missing catalog authority cannot reach database or network
+00:00 +0 -2: missing catalog authority cannot reach database or network [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r18_category_context_readonly_test.dart 11:7   _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24         LocalDatabaseLifecycle.isClosed
+  test/features/catalog/r18_category_context_readonly_test.dart 80:15  main.setup
+
+00:00 +0 -2: company switch during initial await cannot install deferred writes
+00:00 +0 -3: company switch during initial await cannot install deferred writes [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r18_category_context_readonly_test.dart 11:7   _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24         LocalDatabaseLifecycle.isClosed
+  test/features/catalog/r18_category_context_readonly_test.dart 80:15  main.setup
+
+00:00 +0 -3: session replacement during initial await cannot install deferred writes
+00:00 +0 -4: session replacement during initial await cannot install deferred writes [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r18_category_context_readonly_test.dart 11:7   _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24         LocalDatabaseLifecycle.isClosed
+  test/features/catalog/r18_category_context_readonly_test.dart 80:15  main.setup
+
+00:00 +0 -4: network object replacement during initial await invalidates pending context
+00:00 +0 -5: network object replacement during initial await invalidates pending context [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r18_category_context_readonly_test.dart 11:7   _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24         LocalDatabaseLifecycle.isClosed
+  test/features/catalog/r18_category_context_readonly_test.dart 80:15  main.setup
+
+00:00 +0 -5: API base mutation during initial await cannot reach guarded work
+00:00 +0 -6: API base mutation during initial await cannot reach guarded work [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r18_category_context_readonly_test.dart 11:7   _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24         LocalDatabaseLifecycle.isClosed
+  test/features/catalog/r18_category_context_readonly_test.dart 80:15  main.setup
+
+00:00 +0 -6: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_context_readonly_test.dart: API base mutation during initial await cannot reach guarded work
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_context_readonly_test.dart: company switch during initial await cannot install deferred writes
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_context_readonly_test.dart: missing catalog authority cannot reach database or network
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_context_readonly_test.dart: network object replacement during initial await invalidates pending context
+  ... and 2 more

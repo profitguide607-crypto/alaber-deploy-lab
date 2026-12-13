@@ -1,0 +1,34 @@
+{
+  "source_sha": "0ceffd105f92e77239324f0bf8a2566a6b3bd305",
+  "partial": true,
+  "checks": {
+    "owner_signed_in": true,
+    "local_inbox_notice": true,
+    "local_conversation_notice": true,
+    "draft_visible_before_send": true,
+    "composer_cleared_after_save": true,
+    "single_saved_question": true,
+    "saved_question_survives_reopen": true,
+    "theme_survives_reopen": true,
+    "assistant_modal_available": true,
+    "persona_مساعد المبيعات": true,
+    "persona_مساعدك الشخصي": true,
+    "persona_مساعد التاجر": true,
+    "persona_خدمة العملاء": true,
+    "personalization_default_off": true,
+    "unsafe_financial_instruction_refused": true,
+    "personalization_resets_after_close": true,
+    "prior_question_absent_after_close": true,
+    "no_page_errors": true,
+    "no_missing_assets": true
+  },
+  "remaining": [
+    "logout/session restore",
+    "business CRUD and full reload",
+    "recovery/offline reconnect",
+    "filters/search/paging",
+    "reports/print",
+    "tablet/desktop RTL",
+    "full network checks and published preview verification"
+  ]
+}

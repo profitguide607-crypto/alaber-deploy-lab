@@ -1,0 +1,27 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: existing scoped remove sends only encoded DELETE, never changes local identities or outbox
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: imported private roles are never assignable even for a full company manager
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: malformed or reserved role admin cannot leave the client
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: malformed or reserved role native:v1:short cannot leave the client
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: malformed or reserved role native:v1:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA cannot leave the client
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: malformed or reserved role native:v2:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa cannot leave the client
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: malformed or reserved role native:v1:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/../admin cannot leave the client
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: malformed or reserved role native:v1:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+ cannot leave the client
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: view-only cannot revoke company imported permissions
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: local cannot revoke company imported permissions
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: guest cannot revoke company imported permissions
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: inactive cannot revoke company imported permissions
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: password cannot revoke company imported permissions
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: foreign-company cannot revoke company imported permissions
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_role_revocation_readonly_test.dart: server revocation denial stays an error without local success or offline fallback
+00:00 +15: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_role_revocation_ui_readonly_test.dart
+00:01 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_role_revocation_ui_readonly_test.dart: view-only manager sees localized native permission name and no revoke button or hash
+00:03 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_role_revocation_ui_readonly_test.dart: revocation requires separate confirmation and refreshes only after success
+00:03 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_role_revocation_ui_readonly_test.dart: cancel never submits native role removal
+00:03 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_role_revocation_ui_readonly_test.dart: changed account before confirmation invalidates old consent even when the new account also has both permissions
+00:04 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_role_revocation_ui_readonly_test.dart: changed scope during the request cannot publish old-context success
+00:04 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_role_revocation_ui_readonly_test.dart: server conflict leaves native role visible and never reports success
+00:04 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_role_revocation_ui_readonly_test.dart: 390px ar role label and confirmation contain no internal hash and do not overflow
+00:04 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_role_revocation_ui_readonly_test.dart: 390px en role label and confirmation contain no internal hash and do not overflow
+00:04 +23: All tests passed!

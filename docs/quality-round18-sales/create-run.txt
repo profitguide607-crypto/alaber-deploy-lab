@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/user/round18-sales/ui_sales_create.py", line 14, in <module>
+    u.pick('فئة التوصيل المعتمدة','توصيل معزول معدل')
+  File "/home/user/round18-integration/ui_common.py", line 34, in pick
+    assert o.count()==1,(text,self.g.locator('body').aria_snapshot());o.click();self.g.wait_for_timeout(250)
+           ^^^^^^^^^^^^
+AssertionError: ('توصيل معزول معدل', '- button "الرئيسية علامة التبويب 1 من 5"\n- button "التصنيفات علامة التبويب 2 من 5"\n- button "طلباتي علامة التبويب 3 من 5"\n- button "السلة علامة التبويب 4 من 5"\n- button "حسابي علامة التبويب 5 من 5"\n- button "محلي / دون اتصال محلي / دون اتصال"\n- button "البحث الشامل"\n- menu "قائمة منبثقة":\n  - group:\n    - menuitem "توصيل معزول معدّل R18 · 25 ر.ي"')

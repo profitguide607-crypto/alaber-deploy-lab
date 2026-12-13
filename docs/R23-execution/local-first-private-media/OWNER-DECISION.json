@@ -1,0 +1,15 @@
+{
+  "architecture_approved": true,
+  "architecture_owner_approvals_count": 1,
+  "duplicate_user_restatement_does_not_add_second_approval": true,
+  "runtime_activation_approval_for_reviewed_release": false,
+  "requirements": [
+    "Primary private media remains encrypted on the user device, no permanent application-server media and no public image URLs.",
+    "Any optional future multi-device copy is encrypted on device before leaving it and relayed temporarily through owner-controlled storage/private server; no new provider.",
+    "Future chat content and application metadata encrypted on device; separate private logical/physical store on existing server, never the current chat store explicitly or implicitly.",
+    "Short days-scale retention and deletion after verified delivery; numeric retention value and delivery-proof protocol not invented, no TTL worker enabled.",
+    "Two independent technical reviews plus one owner final approval bound to reviewed release before runtime activation.",
+    "Atomic bytes/audit/receipt and rollback on audit failure; stale receipts rejected. No new server migration or 083 activation.",
+    "No keys in chat; read-only platform key adapter has no auto-provisioning, export, recovery or server secret transport."
+  ]
+}

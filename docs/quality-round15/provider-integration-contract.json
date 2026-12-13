@@ -1,0 +1,70 @@
+{
+  "phase": "R15",
+  "implemented_mode": "notice_evidence_only_not_accounting_posting",
+  "server_configuration": [
+    {
+      "name": "PAYMENT_WEBHOOK_PROVIDER",
+      "required": true,
+      "secret": false,
+      "value_included": false,
+      "meaning": "Exactly one approved provider route identity; must be confirmed against the real partner."
+    },
+    {
+      "name": "PAYMENT_WEBHOOK_SECRET",
+      "required": true,
+      "secret": true,
+      "value_included": false,
+      "meaning": "Server-side signing secret, never put in Flutter or exported client configuration."
+    }
+  ],
+  "signature": {
+    "algorithm": "HMAC-SHA256",
+    "header": "x-payment-signature",
+    "encoding": "64 hexadecimal characters",
+    "payload_fields_in_order": [
+      "eventId",
+      "intentId",
+      "status",
+      "amountMinor or empty",
+      "currency or empty",
+      "externalReference or empty"
+    ],
+    "separator": "|",
+    "reject_separator_in_string_fields": true,
+    "provider_must_equal_configured_identity": true,
+    "legacy_sha256_payload_encoding_supported_for_read_only_duplicate_comparison": true
+  },
+  "event_persistence": "Event identity/hash, monotonic intent state, attempts and notification outbox written in one immediate transaction; changed event-key payload refused.",
+  "successful_notice_requires": [
+    "positive_safe_amount_matching_intent",
+    "matching_currency",
+    "nonblank_external_reference"
+  ],
+  "launch_hold": "Device-local payment_app_launch before attempt request; scoped by company/actor/intent, stores invoice/package/origin; no return-based release.",
+  "not_completed": [
+    "real_partner_signature_acceptance",
+    "provider_notice_to_immutable_receipt_link",
+    "independent_no_effect_or_paid_reconciliation",
+    "external_payout_and_refund_adapter",
+    "cross_device_launch_resolution",
+    "durable_launch_hold_release_contract"
+  ],
+  "opened_database": false,
+  "business_transactions_executed": false,
+  "business_tests_executed": false,
+  "ui_acceptance_executed": false,
+  "migrations_executed": false,
+  "builds_executed": false,
+  "deployed": false,
+  "sqlite_data_backup_created": false,
+  "restore_review_cleared": false,
+  "historical_reconciliation_complete": false,
+  "whole_plan_completed": false,
+  "production_ready": false,
+  "all_repository_guards_complete": false,
+  "external_provider_transfer_initiated": false,
+  "external_refund_provider_integration_complete": false,
+  "runtime_command_decisions_accepted": false,
+  "provider_intent_ledger_linking_complete": false,
+  "payment_launch_hold_release_contract_complete": false
+}

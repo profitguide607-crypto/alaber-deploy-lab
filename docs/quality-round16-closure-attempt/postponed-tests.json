@@ -1,0 +1,134 @@
+{
+  "inherits": "../quality-round16-supplier-cash-link/postponed-tests.json",
+  "original_case_count": 12,
+  "cases": [
+    {
+      "id": "UI-M01",
+      "scenario": "شراء آجل أجنبي بعد الخصم وضريبة المدخلات ثم قراءة دفترية الذمة",
+      "status": "PARTIAL_FOREIGN_INVOICE_AND_STOCK_RECEIPT_ACCEPTED",
+      "reason_and_impact": "نفذت فاتورة 10USD بلا خصم/ضريبة، قيد120YER واستلام10 بوحدة12؛ لا قبول للتقريب والضريبة غير الصفرية.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M02",
+      "scenario": "سداد جزئي ثم نهائي بالعملة الوظيفية",
+      "status": "PARTIAL_FOREIGN_CASH_SETTLEMENT_ACCEPTED_FUNCTIONAL_VARIANT_NOT_TESTED",
+      "reason_and_impact": "سداد جزئي5USD ثم كامل5USD من النقد الأجنبي بقيد واحد لكل عملية. كشف المورد صفر ومطابق؛ هذا لا يدعي اختبار السداد بالعملة الوظيفية.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M03",
+      "scenario": "إعادة تقييم ذمة أجنبية صعوداً وهبوطاً ثم سدادها",
+      "status": "NOT_EXECUTED",
+      "reason_and_impact": "إعادة تقييم النقد الأجنبي منفذة بفرق 20 YER، لكنها ليست إعادة تقييم ذمة المورد ولا تثبت سدادها.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M04",
+      "scenario": "ضغط حفظ متكرر وإعادة محاولة بعد انقطاع",
+      "status": "NOT_EXECUTED",
+      "reason_and_impact": "لم يُختبر انقطاع وقت الحفظ أو إعادة المحاولة أو النقر المكرر؛ حفظ علامات محاولة النقر في الأدوات ليس قبول idempotency.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M05",
+      "scenario": "رفض تغيير السعر/الشركة/الجلسة/الحساب بين المعاينة والحفظ",
+      "status": "NOT_EXECUTED",
+      "reason_and_impact": "تغيير السعر والشركة والجلسة بين المعاينة والحفظ لم يختبر فعلياً.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M06",
+      "scenario": "صرف نقد أجنبي وتحويل بين عملتين وسداد من مركز أجنبي",
+      "status": "PARTIAL_FOREIGN_CONVERSION_AND_DIRECT_CASH_ACCEPTED_REFUND_OPEN",
+      "reason_and_impact": "التحويل بعد اعتمادEUR والشراء النقدي الأجنبي المباشر نُفذا فعلياً. المردود والاسترداد المرتبط لم يقبلا.",
+      "actual_documents": [
+        "R16-USD-REVERSE-FULL-01",
+        "R16-USD-REVALUE-12-01",
+        "R16-USD-RENT-REVALUED-01",
+        "R16-USD-SELL-REVALUED-01"
+      ],
+      "actual_journal_ids": [
+        "cash:local-admin-company:cash-reverse-1793717718647000",
+        "cash:local-admin-company:cash-1793717745013000",
+        "cash:local-admin-company:cash-1793717825590000",
+        "cash:local-admin-company:cash-1793717854529000"
+      ],
+      "screenshots": [
+        "ui/trial-balance.png",
+        "ui/currency-position.png",
+        "ui/journals-expanded.png"
+      ]
+    },
+    {
+      "id": "UI-M07",
+      "scenario": "مردود مورد بتكلفة مختلفة وتقريب قبل الأحداث النقدية",
+      "status": "NOT_EXECUTED",
+      "reason_and_impact": "فروق تكلفة المردود والتقريب قبل الأحداث النقدية لها إصلاح مصدر محفوظ فقط؛ لا مستند مردود/حركات مخزون مقبولة.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M08",
+      "scenario": "مردود واسترداد بعد السداد أو إعادة التقييم",
+      "status": "FAILED_UI_SOFTWARE_BLOCKER",
+      "reason_and_impact": "الواجهة ترفض المردود بعد السداد؛ لم يُحفظ مستند. الحارس ليس إنجازاً لمعالجة المردود.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M09",
+      "scenario": "جرد زيادة/نقص وتسوية الكتالوج وصرف المشتريات",
+      "status": "NOT_ACCEPTED_COUNT_AUTOMATION_INCOMPLETE",
+      "reason_and_impact": "محاولة الجرد لم تصل للحفظ؛ لا نجاح ولا دليل قيود. الاستلامات12بقيمة152 لا تعادل قبول جرد.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M10",
+      "scenario": "ترحيل تاريخي ومصالحة مستقلة",
+      "status": "NOT_EXECUTED",
+      "reason_and_impact": "لا قبول لترحيل تاريخي؛ مصالحة القيود التسعة الحالية لا تعادل اختبار قاعدة تاريخية معتمدة. يلزم بيانات ترحيل مرجعية، مع بقاء السجلات السابقة دون تغيير.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M11",
+      "scenario": "أجهزة فعلية ومزامنة وانقطاع وتعارض وإعادة محاولة",
+      "status": "DEFERRED_EXTERNAL_ENVIRONMENT",
+      "reason_and_impact": "يلزم جهازان/عميلان وخادم اختبار معزول وصلاحيات وبيانات معتمدة لاختبار المزامنة والانقطاع والتعارض؛ لم ينفذ.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M12",
+      "scenario": "مزود تحويل واسترداد خارجي معتمد",
+      "status": "DEFERRED_EXTERNAL_ENVIRONMENT",
+      "reason_and_impact": "لا بيانات اعتماد وكشوف مزود تحويل/استرداد اختباري معتمد؛ لم ينفذ. التحويل المحلي بين حسابين ليس اعتماداً للمزود.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    }
+  ],
+  "all_12_scenarios_accepted": false,
+  "same_year_cash_subcycle_accepted": true,
+  "cross_year_unrealized_rollforward": "BLOCKED_SOFTWARE_NOT_IMPLEMENTED",
+  "closed_period_UI_test": "NOT_EXECUTED",
+  "S06_closed": false,
+  "S07_closed": false
+}

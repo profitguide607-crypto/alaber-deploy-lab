@@ -1,0 +1,355 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_scope_edges_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_scope_edges_readonly_test.dart: receipt edge {posted: false} is not acknowledged
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_scope_edges_readonly_test.dart: receipt edge {status: pending} is not acknowledged
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_scope_edges_readonly_test.dart: receipt edge {status: rejected} is not acknowledged
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_scope_edges_readonly_test.dart: receipt edge {local_only: true} is not acknowledged
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_scope_edges_readonly_test.dart: receipt edge {invoiceId: OTHER} is not acknowledged
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_scope_edges_readonly_test.dart: receipt edge {customerId: OTHER} is not acknowledged
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_scope_edges_readonly_test.dart: receipt edge {amountMinor: 2} is not acknowledged
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_scope_edges_readonly_test.dart: receipt edge {proofId: OTHER} is not acknowledged
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_scope_edges_readonly_test.dart: proof decoder never rounds a fractional amount into a review amount
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_scope_edges_readonly_test.dart: local wallet method is derived only from exact retained destination enum
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_scope_edges_readonly_test.dart: legacy proof with no submitter cannot pass independent-review validation
+00:00 +11: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects empty id
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects wrong company
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects conflicting scope
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects wrong warehouse
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects wrong currency
+00:00 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects wrong type
+00:00 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects no number
+00:00 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects pending only
+00:00 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects ambiguous pending
+00:00 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects not posted
+00:00 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects wrong key
+00:00 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects noninteger total
+00:00 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects wrong tax total
+00:00 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects wrong net
+00:00 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects negative tax
+00:00 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects empty lines
+00:00 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects wrong quantity
+00:00 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects wrong cost
+00:00 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects other variant
+00:00 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: receipt reply rejects duplicate lines
+00:00 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: exact source-shaped reply is distinguished from pending
+00:00 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: explicit pending is not posted
+00:00 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: pending scope and original key must match {companyId: B}
+00:00 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: pending scope and original key must match {warehouseId: X}
+00:00 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: pending scope and original key must match {idempotencyKey: other}
+00:00 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: pending scope and original key must match {posted: true}
+00:00 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: unposted local draft never becomes official stock
+00:00 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: unposted local draft requires explicit false posted and retained key
+00:00 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: adjustment contract rejects {direction: increase}
+00:00 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: adjustment contract rejects {variantId: OTHER}
+00:00 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: adjustment contract rejects {quantity: 3}
+00:00 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: adjustment contract rejects {unitCostMinor: -1}
+00:00 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: adjustment contract rejects {totalMinor: 5}
+00:00 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: adjustment contract rejects {currency: USD}
+00:00 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: adjustment uses server-returned carrying cost rather than inventing a decrease cost
+00:00 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: pending preserves original key and locks alternate or duplicate submit
+00:00 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: lost response preserves key, does not automatically retry or clear on error
+00:00 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: unposted local response retains key and review latch
+00:00 +49: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: only exact acknowledged posted result consumes key
+00:00 +50: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: in-flight duplicate cannot mint another key
+00:00 +51: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: context replacement retains key and cannot report posting
+00:00 +52: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: snapshot is deep immutable even if source or transport callback attempts mutation
+00:00 +53: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: stale pre-submit context mints no key and sends nothing
+00:00 +54: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_attempt_readonly_test.dart: disposal cannot publish a late confirmed result
+00:00 +55: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart
+00:01 +55: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-receive-preflight missing authority aborts without IO
+00:01 +56: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-receive-preflight company replacement before guarded work aborts without IO
+00:01 +57: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-receive-preflight actor replacement before guarded work aborts without IO
+00:01 +58: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-receive-preflight network replacement before guarded work aborts without IO
+00:01 +59: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-receive-preflight endpoint replacement before guarded work aborts without IO
+00:01 +60: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-receive-preflight client replacement before guarded work aborts without IO
+00:01 +61: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-receive-preflight database replacement before guarded work aborts without IO
+00:01 +62: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-adjust-preflight missing authority aborts without IO
+00:01 +63: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-adjust-preflight company replacement before guarded work aborts without IO
+00:01 +64: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-adjust-preflight actor replacement before guarded work aborts without IO
+00:01 +65: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-adjust-preflight network replacement before guarded work aborts without IO
+00:01 +66: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-adjust-preflight endpoint replacement before guarded work aborts without IO
+00:01 +67: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-adjust-preflight client replacement before guarded work aborts without IO
+00:01 +68: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: stock-adjust-preflight database replacement before guarded work aborts without IO
+00:01 +69: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-accept-preflight missing authority aborts without IO
+00:01 +70: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-accept-preflight company replacement before guarded work aborts without IO
+00:01 +71: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-accept-preflight actor replacement before guarded work aborts without IO
+00:01 +72: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-accept-preflight network replacement before guarded work aborts without IO
+00:01 +73: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-accept-preflight endpoint replacement before guarded work aborts without IO
+00:01 +74: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-accept-preflight client replacement before guarded work aborts without IO
+00:01 +75: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-accept-preflight database replacement before guarded work aborts without IO
+00:01 +76: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-reject-preflight missing authority aborts without IO
+00:01 +77: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-reject-preflight company replacement before guarded work aborts without IO
+00:01 +78: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-reject-preflight actor replacement before guarded work aborts without IO
+00:01 +79: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-reject-preflight network replacement before guarded work aborts without IO
+00:01 +80: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-reject-preflight endpoint replacement before guarded work aborts without IO
+00:01 +81: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-reject-preflight client replacement before guarded work aborts without IO
+00:01 +82: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_stock_payment_context_readonly_test.dart: payment-reject-preflight database replacement before guarded work aborts without IO
+00:01 +83: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart
+00:02 +83: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects empty
+00:02 +84: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects null
+00:02 +85: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects list
+00:02 +86: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects wrong invoice
+00:02 +87: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects wrong customer
+00:02 +88: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects wrong company
+00:02 +89: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects conflicting scope
+00:02 +90: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects wrong amount
+00:02 +91: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects fraction amount
+00:02 +92: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects wrong currency
+00:02 +93: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects wrong method
+00:02 +94: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects wrong proof link
+00:02 +95: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects missing receipt
+00:02 +96: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects empty number
+00:02 +97: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects missing journal
+00:02 +98: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects pending
+00:02 +99: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects ambiguous pending
+00:02 +100: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects online commit required
+00:02 +101: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects no destination
+00:02 +102: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: receipt acknowledgement rejects two destinations
+00:02 +103: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: exact receipt link returns typed confirmation, not independent bank evidence
+00:02 +104: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: rejection must acknowledge original proof and reason {proofId: OTHER}
+00:02 +105: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: rejection must acknowledge original proof and reason {companyId: B}
+00:02 +106: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: rejection must acknowledge original proof and reason {status: pending}
+00:02 +107: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: rejection must acknowledge original proof and reason {reason: different}
+00:02 +108: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: rejection must acknowledge original proof and reason {local_pending: true}
+00:02 +109: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: rejected review does not claim a linked receipt
+00:02 +110: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: no independent reviewer or no manual reference fails pre-submit validation
+00:02 +111: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: late receipt after context switch is never surfaced as success
+00:02 +112: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: stale before send invokes no callback
+00:02 +113: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: lost transport reply propagates without automatic retry
+00:02 +114: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_ack_readonly_test.dart: blank200 cannot become linked receipt success
+00:02 +115: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart
+00:03 +115: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: readback requires linked proof collection voucher journal values
+00:03 +116: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {amount_minor: 13} cannot claim receipt
+00:03 +117: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {company_id: B} cannot claim receipt
+00:03 +118: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {invoice_id: OTHER} cannot claim receipt
+00:03 +119: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {customer_id: OTHER} cannot claim receipt
+00:03 +120: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {owner_account_id: OTHER} cannot claim receipt
+00:03 +121: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {verified_received: false} cannot claim receipt
+00:03 +122: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {status: pending} cannot claim receipt
+00:03 +123: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {received_reference: OTHER} cannot claim receipt
+00:03 +124: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {reviewed_by: display-sender} cannot claim receipt
+00:03 +125: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {receipt_id: OTHER} cannot claim receipt
+00:03 +126: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {collection_id: OTHER} cannot claim receipt
+00:03 +127: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {verification_contract: screenshot-only} cannot claim receipt
+00:03 +128: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local proof mismatch {destination_id: OTHER} cannot claim receipt
+00:03 +129: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local collection mismatch {amount_minor: 13} cannot claim receipt
+00:03 +130: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local collection mismatch {order_id: OTHER} cannot claim receipt
+00:03 +131: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local collection mismatch {receipt_id: OTHER} cannot claim receipt
+00:03 +132: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local collection mismatch {destination_type: wallet_account} cannot claim receipt
+00:03 +133: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local collection mismatch {voucher_number: OTHER} cannot claim receipt
+00:03 +134: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local voucher mismatch {id: OTHER} cannot claim receipt
+00:03 +135: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local voucher mismatch {invoice_id: OTHER} cannot claim receipt
+00:03 +136: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local voucher mismatch {journal_id: OTHER} cannot claim receipt
+00:03 +137: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local voucher mismatch {source: administrative} cannot claim receipt
+00:03 +138: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local voucher mismatch {company_id: B} cannot claim receipt
+00:03 +139: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local voucher mismatch {currency: USD} cannot claim receipt
+00:03 +140: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local journal mismatch {id: OTHER} cannot claim receipt
+00:03 +141: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local journal mismatch {company_id: B} cannot claim receipt
+00:03 +142: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local journal mismatch {currency: USD} cannot claim receipt
+00:03 +143: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local journal mismatch {total_debit: 11} cannot claim receipt
+00:03 +144: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local journal mismatch {total_credit: 11} cannot claim receipt
+00:03 +145: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_payment_local_readback_readonly_test.dart: local rejected readback cannot claim a posted receipt
+00:03 +146: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_review_dialogs_readonly_test.dart
+00:03 +146: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_review_dialogs_readonly_test.dart: reason route owns controller through exit; no financial operation
+00:04 +147: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_review_dialogs_readonly_test.dart: manual arrival requires both checkbox and original reference input
+00:05 +148: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_review_dialogs_readonly_test.dart: reason dialog RTL width 320.0 does not overflow
+00:05 +149: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_review_dialogs_readonly_test.dart: reason dialog RTL width 360.0 does not overflow
+00:05 +150: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_review_dialogs_readonly_test.dart: reason dialog RTL width 480.0 does not overflow
+00:05 +151: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart
+00:05 +151: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects empty
+00:05 +152: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects no variants
+00:05 +153: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects empty variants
+00:05 +154: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects too many
+00:05 +155: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects duplicate sku
+00:05 +156: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects unknown company alias
+00:05 +157: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects injected posted
+00:05 +158: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects injected id
+00:05 +159: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects negative price
+00:05 +160: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects fraction price
+00:05 +161: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects unsafe price
+00:05 +162: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects bad kind
+00:05 +163: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects variant id
+00:05 +164: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects long variant name
+00:05 +165: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects bad barcode
+00:05 +166: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects bad qr
+00:05 +167: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects bad date
+00:05 +168: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects null date
+00:05 +169: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects blank category
+00:05 +170: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects long category
+00:05 +171: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects bad slug
+00:05 +172: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects long slug
+00:05 +173: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects name type
+00:05 +174: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects long name
+00:05 +175: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: request rejects long description
+00:05 +176: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: deep request snapshot cannot mutate variant list or maps after first await
+00:05 +177: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: separate price rejects -1 before command
+00:05 +178: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: separate price rejects 0.5 before command
+00:05 +179: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: separate price rejects 9007199254740992 before command
+00:05 +180: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: separate price rejects null before command
+00:05 +181: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: separate price rejects 100 before command
+00:05 +182: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update cannot silently set prices or variants and publish accepts no draft fields
+00:05 +183: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects empty
+00:05 +184: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects null
+00:05 +185: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects list
+00:05 +186: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects missing identity
+00:05 +187: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects blank identity
+00:05 +188: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects other company
+00:05 +189: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects alias conflict
+00:05 +190: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects pending
+00:05 +191: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects ambiguous pending
+00:05 +192: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects local substitute
+00:05 +193: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects active before publish
+00:05 +194: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects wrong currency
+00:05 +195: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects missing variants
+00:05 +196: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects missing variant
+00:05 +197: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects duplicate ids
+00:05 +198: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects unknown sku
+00:05 +199: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects wrong price
+00:05 +200: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects invented default zero
+00:05 +201: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create ack rejects wrong variant scope
+00:05 +202: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: create acknowledgement matches unordered sku identities and price presence
+00:05 +203: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack rejects mismatched field-set {productId: P2, updatedFields: [nameAr, nameEn]}
+00:05 +204: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack rejects mismatched field-set {productId: P1, updatedFields: [nameAr]}
+00:05 +205: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack rejects mismatched field-set {productId: P1, updatedFields: [nameAr, nameAr]}
+00:05 +206: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack rejects mismatched field-set {productId: P1, updatedFields: [nameAr, priceMinor]}
+00:05 +207: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack rejects mismatched field-set {id: P2, productId: P1, updatedFields: [nameAr, nameEn]}
+00:05 +208: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack rejects mismatched field-set {productId: P1, updatedFields: null}
+00:05 +209: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: update ack accepts exact field list without inventing value readback
+00:05 +210: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {variantId: I2}
+00:05 +211: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {amountMinor: 99}
+00:05 +212: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {amountMinor: 100.1}
+00:05 +213: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {amount_minor: 99}
+00:05 +214: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {currency: USD}
+00:05 +215: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {validFrom: tomorrow}
+00:05 +216: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {validFrom: 2026-11-06}
+00:05 +217: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price ack rejects independent contract mismatch {local_pending: true}
+00:05 +218: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: price requires exact amount currency variant and effective timestamp
+00:05 +219: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: publish ack rejects incomplete transition {productId: P2, status: active, variantCount: 1}
+00:05 +220: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: publish ack rejects incomplete transition {productId: P1, status: draft, variantCount: 1}
+00:05 +221: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: publish ack rejects incomplete transition {productId: P1, status: active, variantCount: 0}
+00:05 +222: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: publish ack rejects incomplete transition {productId: P1, status: active, variantCount: 1.5}
+00:05 +223: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: publish ack rejects incomplete transition {productId: P1, status: active, variantCount: 1, local_pending: true}
+00:05 +224: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: publish only accepts exact active server transition
+00:05 +225: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.create lost acknowledgement never caches or submits twice
+00:05 +226: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.create replaced context cannot cache late response
+00:05 +227: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.create success caches only after valid acknowledgement
+00:05 +228: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.update lost acknowledgement never caches or submits twice
+00:05 +229: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.update replaced context cannot cache late response
+00:05 +230: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.update success caches only after valid acknowledgement
+00:05 +231: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.price lost acknowledgement never caches or submits twice
+00:05 +232: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.price replaced context cannot cache late response
+00:05 +233: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.price success caches only after valid acknowledgement
+00:05 +234: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.publish lost acknowledgement never caches or submits twice
+00:05 +235: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.publish replaced context cannot cache late response
+00:05 +236: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: CatalogProductCommand.publish success caches only after valid acknowledgement
+00:06 +237: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: screen command boundary blocks simultaneous submit and latches uncertainty
+00:06 +238: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: screen boundary never converts pending result to success
+00:06 +239: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_contract_readonly_test.dart: disposed boundary never returns late success
+00:06 +240: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart
+00:06 +240: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: ISO must not normalize invalid calendar value 2026-02-30
+00:06 +241: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: ISO must not normalize invalid calendar value 2026-13-01
+00:06 +242: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: ISO must not normalize invalid calendar value 2026-11-06T24:00:00Z
+00:06 +243: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: ISO must not normalize invalid calendar value 2026-11-06T00:60:00Z
+00:06 +244: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: ISO must not normalize invalid calendar value 2026-11-06T00:00:60Z
+00:06 +245: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: ISO must not normalize invalid calendar value 2026-11-06T00:00:00+30:00
+00:06 +246: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: valid ISO calendar 2024-02-29 stays accepted
+00:06 +247: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: valid ISO calendar 2026-11-06 stays accepted
+00:06 +248: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: valid ISO calendar 2026-11-06T00:00:00.000Z stays accepted
+00:06 +249: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: valid ISO calendar 2026-11-06T00:00:00+03:00 stays accepted
+00:06 +250: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: create cannot accept nested local_pending variant substitute
+00:06 +251: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: create cannot accept nested pending variant substitute
+00:06 +252: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: create cannot accept nested local_only variant substitute
+00:06 +253: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: publication count must remain a safe integer
+00:06 +254: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: unavailable context blocks action before invocation
+00:06 +255: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: context callback errors fail closed and latch review
+00:06 +256: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: success permits another explicit action rather than automatic replay
+00:06 +257: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: cache failure propagates and prevents misleading success
+00:06 +258: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_edges_readonly_test.dart: late current-context failure cannot escape via a different explicit action
+00:06 +259: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart
+00:07 +259: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create missing authority aborts without IO
+00:07 +260: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create company replacement before guarded work aborts without IO
+00:07 +261: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create actor replacement before guarded work aborts without IO
+00:07 +262: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create network replacement before guarded work aborts without IO
+00:07 +263: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create endpoint replacement before guarded work aborts without IO
+00:07 +264: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create client replacement before guarded work aborts without IO
+00:07 +265: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: create database replacement before guarded work aborts without IO
+00:07 +266: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update missing authority aborts without IO
+00:07 +267: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update company replacement before guarded work aborts without IO
+00:07 +268: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update actor replacement before guarded work aborts without IO
+00:07 +269: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update network replacement before guarded work aborts without IO
+00:07 +270: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update endpoint replacement before guarded work aborts without IO
+00:07 +271: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update client replacement before guarded work aborts without IO
+00:07 +272: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: update database replacement before guarded work aborts without IO
+00:07 +273: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price missing authority aborts without IO
+00:07 +274: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price company replacement before guarded work aborts without IO
+00:07 +275: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price actor replacement before guarded work aborts without IO
+00:07 +276: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price network replacement before guarded work aborts without IO
+00:07 +277: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price endpoint replacement before guarded work aborts without IO
+00:07 +278: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price client replacement before guarded work aborts without IO
+00:07 +279: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: price database replacement before guarded work aborts without IO
+00:07 +280: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish missing authority aborts without IO
+00:07 +281: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish company replacement before guarded work aborts without IO
+00:07 +282: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish actor replacement before guarded work aborts without IO
+00:07 +283: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish network replacement before guarded work aborts without IO
+00:07 +284: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish endpoint replacement before guarded work aborts without IO
+00:07 +285: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish client replacement before guarded work aborts without IO
+00:07 +286: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_context_readonly_test.dart: publish database replacement before guarded work aborts without IO
+00:07 +287: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart
+00:08 +287: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: price remains open through pending acknowledgement and blocks duplicate/back/cancel
+00:09 +288: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: unconfirmed price retains value and cannot resend within dialog
+00:09 +289: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: late price after context replacement cannot close as saved
+00:09 +290: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: invalid amount cannot invoke price command
+00:09 +291: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: stale pre-submit context cannot invoke price command
+00:09 +292: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: RTL 320.0 at1.5x no overflow on uncertain price
+00:09 +293: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: RTL 360.0 at1.5x no overflow on uncertain price
+00:09 +294: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_price_dialog_readonly_test.dart: RTL 480.0 at1.5x no overflow on uncertain price
+00:09 +295: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart
+00:10 +295: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: server exact declared fields accepted without invented translation
+00:10 +296: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects missing slug
+00:10 +297: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects invalid slug
+00:10 +298: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects long slug
+00:10 +299: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects blank name
+00:10 +300: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects short name
+00:10 +301: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects long name
+00:10 +302: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects wrong name type
+00:10 +303: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects long translation
+00:10 +304: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects translation type
+00:10 +305: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects scope mismatch
+00:10 +306: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects scope alias contradiction
+00:10 +307: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects financial key
+00:10 +308: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects invented identity
+00:10 +309: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects parent transition
+00:10 +310: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects negative sort
+00:10 +311: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects fractional sort
+00:10 +312: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft rejects excessive sort
+00:10 +313: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: draft trims names and strips routing aliases using declared DTO limits
+00:10 +314: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects null
+00:10 +315: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects list
+00:10 +316: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects non string key
+00:10 +317: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects empty
+00:10 +318: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects missing id
+00:10 +319: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects blank id
+00:10 +320: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects whitespace id
+00:10 +321: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects non string id
+00:10 +322: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects other slug
+00:10 +323: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects other name
+00:10 +324: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects conflicting name alias
+00:10 +325: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects other company
+00:10 +326: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects other cache scope
+00:10 +327: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects contradictory scope
+00:10 +328: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects pending
+00:10 +329: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects numeric pending
+00:10 +330: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects ambiguous pending flag
+00:10 +331: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects pending alternate
+00:10 +332: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects local substitution
+00:10 +333: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: ack rejects inactive
+00:10 +334: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: optional returned translation must match when provided
+00:10 +335: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: local readback requires explicit local company and local flag
+00:10 +336: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: empty requested company cannot authorize even valid ack
+00:10 +337: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: late response cannot cache or report success in replaced context
+00:10 +338: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: invalid pre-await context cannot send or cache
+00:10 +339: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: lost response sends once with no fallback callback or cache
+00:10 +340: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: mismatched acknowledgement never reaches cache
+00:10 +341: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: cache failure propagates rather than claims success
+00:10 +342: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_ack_readonly_test.dart: source input cannot mutate submitted body while response is pending
+00:10 +343: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_dialog_readonly_test.dart

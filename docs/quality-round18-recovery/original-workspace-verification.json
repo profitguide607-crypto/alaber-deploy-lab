@@ -1,0 +1,23 @@
+{
+  "original_indexeddb_bytes_match_prior_baseline": true,
+  "original_profile_opened": false,
+  "test_profile_reused_without_database_replacement": true,
+  "workspace_lock_not_stolen": true,
+  "restore_quarantine_not_cleared": true,
+  "API_network_blocked_in_runtime": true,
+  "new_financial_UI_actions": 0,
+  "live_migrations_applied": false,
+  "server_database_rehashed_this_batch": false,
+  "prior_accepted_evidence_checked": [
+    {
+      "gate": "G5.1",
+      "path": "docs/quality-round17-closure-progress/verification.json",
+      "sha256": "a6ceb40eb107f83fa2a514569c2742756851d1cf2fe6e6b57501590829e833d3"
+    },
+    {
+      "gate": "G5.2",
+      "path": "docs/quality-round18-followup/full-app-lock-acceptance.json",
+      "sha256": "4c802a6eaf1c6b54d93fe4375d1ffeecd5223b78fd886dcddb8142552b6058cf"
+    }
+  ]
+}

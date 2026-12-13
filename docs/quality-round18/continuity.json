@@ -1,0 +1,31 @@
+{
+  "round": "R18",
+  "date": "2026-11-03",
+  "baseline_commit": "b0ef61d71f5f5d66ffa320e02e04c6c575259029",
+  "remote_verified": true,
+  "initial_worktree_clean": true,
+  "previous_evidence_retained": [
+    {
+      "path": "docs/quality-round17-closure-progress/closure-decision.json",
+      "sha256": "4dbb232a7efebba095c378fadedf5e898a5937630b437889d4984b190ba09352"
+    },
+    {
+      "path": "docs/quality-round17-closure-progress/verification.json",
+      "sha256": "a6ceb40eb107f83fa2a514569c2742756851d1cf2fe6e6b57501590829e833d3"
+    },
+    {
+      "path": "docs/quality-round17-closure-progress/reconciliation.json",
+      "sha256": "091508ea270c01ab31269acffa821864b105b45cf9b746263d0857e27dc802c7"
+    },
+    {
+      "path": "docs/quality-round16/acceptance-matrix.json",
+      "sha256": "86e8f61e7499628d98338ceed30bb2d1f12d99059aea36eef8db0208f55ca4eb"
+    },
+    {
+      "path": "docs/quality-round15/closure-dashboard.json",
+      "sha256": "22ce58fd46512ccf5a470eea41106c94262c4356c2aae2a6b3a938bac1838f5a"
+    }
+  ],
+  "no_business_transactions_generated": true,
+  "accepted_R17_transactions_will_not_be_repeated": true
+}

@@ -1,0 +1,24 @@
+{
+  "task_id": "PCM-QA-01",
+  "baseline_sha": "7b92755c953ab41585f4c548e39ddb7e3cde702e",
+  "commit_sha": "7b92755c953ab41585f4c548e39ddb7e3cde702e",
+  "artifact_sha256": "cd537af2e6e7afa00a839b58f64d86b592e925785cc1abc9b3fd815464e96ed4",
+  "environment": {
+    "browser": "Chromium",
+    "viewport": "430x950",
+    "locale": "ar",
+    "mode": "loopback; external requests blocked"
+  },
+  "commands_run": [
+    "node browser-probe.cjs"
+  ],
+  "artifacts": [
+    "probes/"
+  ],
+  "owner_signature_line": "",
+  "acceptance_pass": 0,
+  "acceptance_total": 26,
+  "probe_count": 6,
+  "ui_clicks": 2,
+  "scope": "partial evidence only; no production acceptance"
+}

@@ -1,0 +1,23 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":24249,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":12,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":4863}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":8,"line":null,"column":null,"url":null},"type":"group","time":4865}
+{"test":{"id":3,"name":"existing design adapter uses compact customer paper and A4 report paper","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":22,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart"},"type":"testStart","time":4866}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4883}
+{"test":{"id":4,"name":"snapshot freezes caller lists before an asynchronous PDF render","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":29,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart"},"type":"testStart","time":4883}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4888}
+{"test":{"id":5,"name":"blank adapter produces embedded-font A5 and A4 PDF without records","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":36,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart"},"type":"testStart","time":4888}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5398}
+{"test":{"id":6,"name":"overlong snapshot input is rejected rather than truncated or partially printed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":55,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart"},"type":"testStart","time":5399}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5408}
+{"test":{"id":7,"name":"category failure mapping is actionable without leaking error strings","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":61,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart"},"type":"testStart","time":5408}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5412}
+{"test":{"id":8,"name":"local document projection contains no posting, mutation or queue calls","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":78,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart"},"type":"testStart","time":5412}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5419}
+{"test":{"id":9,"name":"remaining real document screens all use the shared preview boundary","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":100,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart"},"type":"testStart","time":5419}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5427}
+{"test":{"id":10,"name":"supplier statement rejects stale company actor supplier and generation results","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":124,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart"},"type":"testStart","time":5427}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5430}
+{"success":true,"type":"done","time":5447}

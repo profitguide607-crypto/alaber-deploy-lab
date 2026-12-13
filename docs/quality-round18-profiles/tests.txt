@@ -1,0 +1,30 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: public account is opt-in and hidden settings emit no account data
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: profile follows stable destination without changing financial method fields
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: legacy response keeps reference mandatory label default
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: administrator can edit and save display flags without editing ledger or currency
+00:01 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: company session accepts exact company purpose destination prefix
+00:01 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: company session rejects wrong or traversal scope company-media/other/bank/b1/asset
+00:01 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: company session rejects wrong or traversal scope company-media/c/wallet/b1/asset
+00:01 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: company session rejects wrong or traversal scope company-media/c/bank/other/asset
+00:01 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: company session rejects wrong or traversal scope company-media/c/bank/b1/../asset
+00:01 +9: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart
+00:02 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: device image accepted only for local destination
+00:02 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: manual HTTPS remains supported
+00:02 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: unsupported schemes and URL credentials rejected
+00:02 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: invalid image signature and huge draft fail closed
+00:02 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: bank display changes follow stable destination id without collection
+00:02 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: wallet display changes follow stable destination id without collection
+00:02 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: projection excludes different company or destination
+00:02 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: placeholder remains available on focus and hides on input
+00:03 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: pick preview replace and manual link leave no hidden image data field
+00:04 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: cancel file selection preserves current value
+00:04 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: cloud picker disabled without approved upload contract
+00:04 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: image field fits 320.0 at doubled text
+00:04 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: image field fits 390.0 at doubled text
+00:04 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_display_test.dart: image field fits 768.0 at doubled text
+00:04 +23: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_checkout_binding_test.dart
+00:05 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_checkout_binding_test.dart: bank checkout reflects response update with same method id
+00:06 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_checkout_binding_test.dart: wallet checkout reflects response update with same method id
+00:06 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_annex_checkout_binding_test.dart: shipping dropdown follows renamed fees and removes archived selection
+00:06 +26: All tests passed!

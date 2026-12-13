@@ -1,0 +1,87 @@
+{
+  "phase": "R16 same-year foreign cash revaluation actual UI acceptance subset",
+  "baseline_commit": "ce2691042bd65972e6a9db258428d23a82989ac6",
+  "checks": [
+    {
+      "name": "read-only-UI-artifact-numeric-reconciliation",
+      "passed": true,
+      "scope": "9 UI journals, 22 journal lines, trial balance, income statement, balance sheet and currency position"
+    },
+    {
+      "name": "actual-artifact-sha256-integrity",
+      "passed": true,
+      "file_count": 38
+    },
+    {
+      "name": "four-distinct-new-UI-documents-not-nine-new-tests",
+      "passed": true
+    },
+    {
+      "name": "previous-five-UI-documents-still-visible",
+      "passed": true
+    },
+    {
+      "name": "tested-core-source-unchanged-after-local-O0-build",
+      "passed": true,
+      "tested_source_commit": "90501489086b34f176253d5476e17a3649799639"
+    },
+    {
+      "name": "all-prior-recorded-docs-byte-preserved",
+      "passed": true,
+      "file_count": 622
+    },
+    {
+      "name": "twelve-original-scenarios-retained-with-no-full-closure",
+      "passed": true
+    },
+    {
+      "name": "external-environment-gaps-distinct-from-software-blockers",
+      "passed": true
+    },
+    {
+      "name": "failed-automation-attempt-kept-not-relabelled-success",
+      "passed": true
+    },
+    {
+      "name": "same-year-FX-gain-reclassified-not-duplicated",
+      "passed": true
+    },
+    {
+      "name": "no-supplier-inventory-or-cross-year-acceptance-claim",
+      "passed": true
+    },
+    {
+      "name": "git-diff-check",
+      "passed": true
+    },
+    {
+      "name": "verification-scripts-syntax",
+      "passed": true
+    },
+    {
+      "name": "prior-static-source-verification-retained",
+      "passed": true
+    }
+  ],
+  "evidence_verification_gate_count": 14,
+  "all_executed_checks_passed": true,
+  "inherited_static_source_verification": {
+    "path": "../quality-round16-preview-acceptance/verification.json",
+    "gates": 31,
+    "source_contracts": 759,
+    "rerun_this_batch": false
+  },
+  "actual_new_UI_documents": 4,
+  "actual_UI_documents_total": 9,
+  "runtime_business_transactions_executed_by_this_script": 0,
+  "numeric_reconciliation_passed": true,
+  "same_year_cash_subcycle_accepted": true,
+  "financial_acceptance": false,
+  "S06_closed": false,
+  "S07_closed": false,
+  "S08_started": false,
+  "S09_started": false,
+  "surge_v24_deployed": false,
+  "final_delivery_completed": false,
+  "release_allowed": false
+}

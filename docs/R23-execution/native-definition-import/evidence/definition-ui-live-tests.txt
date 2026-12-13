@@ -1,0 +1,26 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: explicit company/inventory mapping projects original IDs, currencies and raw role metadata without local writes
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: code cannot be silently invented or guessed
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: inventory cannot be silently invented or guessed
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: wrong-company cannot be silently invented or guessed
+00:01 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: changed company invalidates pending approval before sending any chunk
+00:01 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: changed ledger_account invalidates pending approval before sending any chunk
+00:01 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: changed warehouse invalidates pending approval before sending any chunk
+00:01 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: lost chunk acknowledgment resumes from server indices with identical hash and no resent chunk
+00:01 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: discarded commit reply is recovered by same transfer and commit without duplicate staging
+00:02 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: malformed chunk manifest_hash prevents canonical commit
+00:02 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: malformed chunk chunk_index prevents canonical commit
+00:02 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: malformed chunk chunk_hash prevents canonical commit
+00:02 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: malformed chunk canonical_committed prevents canonical commit
+00:02 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: warehouse context changes during status await cannot send a chunk
+00:03 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: large local chart is split into bounded payloads with no dropped account or invented balance
+00:07 +15: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart
+00:07 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart: real Dart encrypted transfer to actual native entry imports existing IDs and replays once while auth stays quarantined
+00:10 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart: an imposter that copies the PUBLIC launchProof receives ciphertext only and cannot forge a receipt
+00:10 +17: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart
+00:12 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart: owner selects missing links and approves canonical definitions in the reused action
+00:14 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart: cancel after reviewing links sends no chunk
+00:15 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart: scope change hides prior definition approval and prevents all uploads
+00:16 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart: 390px ar explicit mapping fields do not overflow
+00:16 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart: 390px en explicit mapping fields do not overflow
+00:16 +22: All tests passed!

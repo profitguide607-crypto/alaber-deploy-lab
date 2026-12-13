@@ -1,0 +1,43 @@
+{
+  "normalization_with_raw_logs_preserved": [
+    {
+      "readable": "evidence/typescript-analysis.txt",
+      "original_gzip": "evidence/typescript-analysis.txt.gz",
+      "original_sha256": "ce9ea94e5084192277c515260d38972beb0fd9e6f739f3a123be60a4882723d2",
+      "normalization": "trailing whitespace/empty EOF lines only"
+    },
+    {
+      "readable": "evidence/typescript-build.txt",
+      "original_gzip": "evidence/typescript-build.txt.gz",
+      "original_sha256": "e219eaba09f0c10749693956b37d943b3cfd11bbbb3bc12b8d6a0fbe24568965",
+      "normalization": "trailing whitespace/empty EOF lines only"
+    },
+    {
+      "readable": "evidence/unified-flutter-analyze.txt",
+      "original_gzip": "evidence/unified-flutter-analyze.txt.gz",
+      "original_sha256": "98a18feeaced0b53ced20a5cf9087435f583900c2a9c7f140fec028db7ca53b6",
+      "normalization": "trailing whitespace/empty EOF lines only"
+    }
+  ],
+  "files": {
+    "CLOSURE-SEQUENCE.json": "f62e15799291fdaa98afeef12c2152ee8e89d0b205ffc4b7c19f19d421613026",
+    "ITEM-2-POLICY-ASSESSMENT.json": "fa0aa127722d2f612d416f180e2bd1df9c9b1c6c04dcc3c9552b1c2678594635",
+    "PRESERVATION.json": "3c30de79264a47742a87377cf1eff6fb8b71ed2b12f9d1a2301c9b0ed1733aad",
+    "REPORT-AR.txt": "82ba00fee50370ffa7e00c072fd74325d8d48f045617f7613f80232079ec0481",
+    "STATUS.json": "4a90b528cde86f8c10d1acc7efc8ef8427710ba60b941fc7f492c071c704ba28",
+    "TECHNICAL-REVIEWS.json": "37a41311bd05cb156ece8b97dda851a8f85666e5ac79c500ef80adca3442604d",
+    "TEST-SUMMARY.json": "37c3ca198cafa8b711ac3421100f0f752a3500e21040e436f15e86139b623a9c",
+    "evidence/clean-source.json": "777bafc4c768a2424a5849d8349a578377f686e6c5bf54c48f571d5d144eb04d",
+    "evidence/dart-format.txt": "cb2f8b6fbd261c6ecb88c16b17348706aad0685a3c835fc140e55c703c9b5997",
+    "evidence/final-verification.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "evidence/flutter-final-tests.txt": "417a0820de4c6f66ea290358939c1d8834915cb60450e5b079c958a6b59d60c2",
+    "evidence/line-limits.txt": "824f40c3a582811b963243cc95bf1eefdb5a6282a1fb740c581a252226e12015",
+    "evidence/server-final-tests.txt": "1bda6853e77ae6c24920205ae6ae53250e4670a14ce19dc23902e112cf0bd5bc",
+    "evidence/typescript-analysis.txt": "96743eeb998e0b0a8118de85fe4fdb8c593591775a058e62fb3f5702c37b921c",
+    "evidence/typescript-analysis.txt.gz": "0ea19c5e16dd95d916750a4553b1eaa7a8b4a7b9c710c5bc66d9765f6fc1b0fc",
+    "evidence/typescript-build.txt": "0b1d40315898e4706696c3057e933b408be89c6aeb262f75afb61df8c2c957d5",
+    "evidence/typescript-build.txt.gz": "9913c87bcb69f046d3149ebe8df77cfd9b1e5edda08413360ec9f41a9408e07c",
+    "evidence/unified-flutter-analyze.txt": "e8cc6d93f83343a029c9f004484ad2c2acd8ab3f47c332c2d9fe58dc9b8fc0fe",
+    "evidence/unified-flutter-analyze.txt.gz": "9487ed26d6721810624512d015ca14ab07990fd3239bd3ed4fc0607122f5a88a"
+  }
+}

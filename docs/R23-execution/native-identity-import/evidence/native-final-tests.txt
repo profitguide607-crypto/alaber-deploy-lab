@@ -1,0 +1,33 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: owner verification and separate consent transfer exact existing identity without local writes or grants
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: password cannot transfer identity
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: offline cannot transfer identity
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: restore cannot transfer identity
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: maintenance cannot transfer identity
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: not-owner cannot transfer identity
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed account invalidates unsent consent
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed company invalidates unsent consent
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed warehouse invalidates unsent consent
+00:01 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed settings invalidates unsent consent
+00:01 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed source invalidates unsent consent
+00:01 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed credential invalidates unsent consent
+00:01 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed owner_user_id receipt cannot publish successful import
+00:01 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed workspace_id receipt cannot publish successful import
+00:01 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed request_hash receipt cannot publish successful import
+00:01 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed imported_users receipt cannot publish successful import
+00:02 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed authority_activated receipt cannot publish successful import
+00:02 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed grants_permissions receipt cannot publish successful import
+00:02 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed business_data_imported receipt cannot publish successful import
+00:02 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: unknown committed result reuses identical manifest hash and operation after re-verifying owner
+00:02 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed credential during a transfer rejects late success without pretending server rollback
+00:03 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: failed re-review cancels prior opaque consent
+00:03 +22: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart
+00:03 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart: real Dart encrypted transfer to actual native entry imports existing IDs and replays once while auth stays quarantined
+00:05 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart: an imposter that copies the PUBLIC launchProof receives ciphertext only and cannot forge a receipt
+00:05 +24: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_import_action_readonly_test.dart
+00:07 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_import_action_readonly_test.dart: real owner verification plus separate consent transfers once without changing original local records
+00:09 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_import_action_readonly_test.dart: cancelling approval sends no verifier or account to the native process
+00:09 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_import_action_readonly_test.dart: scope switch clears input and disables open consent without controller disposal errors
+00:10 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_import_action_readonly_test.dart: 390px ar transfer action has no overflow or technical error label
+00:10 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_import_action_readonly_test.dart: 390px en transfer action has no overflow or technical error label
+00:10 +29: All tests passed!

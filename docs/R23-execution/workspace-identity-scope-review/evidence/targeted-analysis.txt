@@ -1,0 +1,20 @@
+{
+  "scope": "EXPLICIT_CHANGED_FILES_ONLY_NOT_FULL_PROJECT_ANALYSIS",
+  "heap_limit_mib": 1350,
+  "completed": true,
+  "roots": [
+    "lib/features/account/workspace_scope_review.dart",
+    "lib/features/account/workspace_scope_review_model.dart",
+    "lib/features/account/workspace_scope_review_panel.dart",
+    "lib/features/account/network_settings_screen.dart",
+    "test/core/workspace_scope_test_support.dart",
+    "test/core/workspace_scope_review_readonly_test.dart",
+    "test/core/guest_authority_test_support.dart",
+    "test/features/auth/workspace_scope_review_panel_readonly_test.dart"
+  ],
+  "diagnostics": [],
+  "files_with_diagnostics_events": 8,
+  "exit_code": 0,
+  "duration_seconds": 23.67,
+  "full_project_analysis_passed": false
+}

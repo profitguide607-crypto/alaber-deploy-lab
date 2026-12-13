@@ -1,0 +1,94 @@
+[
+  {
+    "component": "تسجيل الدخول",
+    "paths": [
+      "app/lib/features/auth/sign_in_screen.dart",
+      "app/lib/features/auth/sign_in_portal_widgets.dart",
+      "app/lib/core/session/session_providers.dart",
+      "app/lib/features/auth/auth_repository.dart"
+    ],
+    "classification": "موجود ويعاد استخدامه",
+    "gap": "التسجيل الذاتي والاسترداد والبصمة غير مربوطة؛ سجل الشركات يخضع الآن لتحقق صلاحية المدير."
+  },
+  {
+    "component": "الزائر المحلي",
+    "paths": [
+      "app/lib/core/authorization/visitor_identity.dart",
+      "app/lib/features/cart/commerce_repository_helpers.dart",
+      "app/lib/features/cart/commerce_local_checkout.dart"
+    ],
+    "classification": "موجود ويحتاج ربطاً",
+    "gap": "هوية legacy من نمط guest:deviceId ونطاق السلة المحلي لا يساويان guest_sessions الخادمي. لا إعادة تسمية ولا نسبة تلقائية إلى حساب خادمي."
+  },
+  {
+    "component": "ربط الزائر الخادمي",
+    "paths": [
+      "server/src/migrations/077_guest_account_links.ts",
+      "server/src/commerce/guest-account-link.ts",
+      "server/src/commerce/guest.controller.ts"
+    ],
+    "classification": "موجود ويحتاج ربطاً",
+    "gap": "معطل افتراضياً؛ موافقة الربط لا تساوي تفعيل حساب تلقائي بعد الاستلام. لم تكتمل رحلة Flutter أو سلة ممتلئة وطلب فعلي."
+  },
+  {
+    "component": "الاستلام والمرتجعات",
+    "paths": [
+      "server/src/commerce/customer-receipt.service.ts",
+      "server/src/commerce/customer-return.service.ts",
+      "app/lib/features/orders/customer_receipt_service.dart",
+      "app/lib/features/orders/customer_receipt_remote.dart"
+    ],
+    "classification": "موجود ويعاد استخدامه",
+    "gap": "أصلحت قنوات مفتاح الزائر وتوحيد صاحب الطلب وإعادة التحقق داخل القفل؛ البصمة كتوقيع جهاز ما زالت ناقصة."
+  },
+  {
+    "component": "العضوية وموافقة العميل",
+    "paths": [
+      "app/lib/features/customers/customer_membership_repository.dart",
+      "app/lib/features/customers/customer_membership_offer.dart",
+      "app/lib/features/customers/collection_membership_prompt.dart",
+      "app/lib/features/customers/account_membership_card.dart"
+    ],
+    "classification": "موجود ويحتاج ربطاً",
+    "gap": "يتطلب الحساب القائم الموثق؛ لا ينشئ اعتماد دخول جديداً للزائر ولا يجيز كلمة مرور موحدة."
+  },
+  {
+    "component": "المستندات والتسجيل القديم",
+    "paths": [
+      "app/lib/features/customers/customer_registration.dart",
+      "app/lib/features/customers/customer_registration_screen.dart",
+      "server/src/migrations/060_customer_whatsapp_registration.ts"
+    ],
+    "classification": "موجود ويحتاج ربطاً",
+    "gap": "الحقول القديمة نقدي/آجل وبعض المستندات؛ OTP المحلي ليس إثبات هاتف. لم أجد عقد طلبات تاجر/وكيل قابلًا للاستخدام في مسارات التسجيل المفحوصة، ولا أعيد توظيف نوع العميل كصلاحية تجارية."
+  },
+  {
+    "component": "المصادقة البيومترية والاسترداد",
+    "paths": [
+      "app/lib/core/session/local_auth_service.dart",
+      "app/lib/core/session/session_storage.dart",
+      "server/src/auth/auth.service.ts"
+    ],
+    "classification": "ناقص فعلياً",
+    "gap": "كلمات المرور والتخزين الآمن والجلسات قائمة، لكن مفاتيح الجهاز والتحديات الموقعة والاسترداد وPasskeys غير منفذة. لا صور بصمات أو أوجه مخزنة."
+  },
+  {
+    "component": "شخصيات المساعد",
+    "paths": [
+      "app/lib/modules/assistant/domain/assistant_intent.dart",
+      "app/lib/modules/assistant/presentation/assistant_avatar.dart",
+      "app/lib/modules/assistant/presentation/local_assistant_chat.dart"
+    ],
+    "classification": "موجود ويحتاج ربطاً",
+    "gap": "ثلاث شخصيات semantic، وتمثيل مرئي محدود؛ شخصية التاجر والأصول الأربع المستقلة والحالات التعبيرية لم تنفذ بعد."
+  },
+  {
+    "component": "الزر العائم",
+    "paths": [
+      "app/lib/modules/assistant/presentation/local_assistant_entry.dart",
+      "app/lib/features/connect/connect_assistant.dart"
+    ],
+    "classification": "موجود ويحتاج ربطاً",
+    "gap": "المساران الحاليان يتناوبان دون تشغيل محرك مساعد ثانٍ؛ السحب وحفظ الموضع والتصغير ومناطق الحماية غير منفذة."
+  }
+]

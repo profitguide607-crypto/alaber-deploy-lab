@@ -1,0 +1,11 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":3421,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/chat_emoji_offline_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/chat_emoji_offline_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":4,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":4625}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":null,"column":null,"url":null},"type":"group","time":4628}
+{"test":{"id":3,"name":"quick emoji controls use the packaged font without system fallback","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":9,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/chat_emoji_offline_readonly_test.dart"},"type":"testStart","time":4629}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5662}
+{"test":{"id":4,"name":"composer and stored emoji messages use a bundled glyph fallback","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":30,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/chat_emoji_offline_readonly_test.dart"},"type":"testStart","time":5663}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6084}
+{"success":true,"type":"done","time":6112}

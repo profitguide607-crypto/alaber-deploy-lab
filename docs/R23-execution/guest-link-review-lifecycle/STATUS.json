@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "5d9595a53a14e15a2720d7f1bbffeea3bb1b0fbe",
+  "implementation_commit": "d56b385da123f38f146b3cd1128ee360ef1ab1b2",
+  "remote_push_verified": true,
+  "scope": "STALE_UNSAVED_CONSENT_INVALIDATION_AND_PREVIEW_CONCURRENCY_ONLY",
+  "P1": "PARTIAL_REVIEW_LIFECYCLE_HARDENED_LOCAL_BUSINESS_AUTHORITY_OPEN",
+  "production_ready": false,
+  "functional_production_ready": false,
+  "all_requested_tasks_completed": false,
+  "changed_source_files": [
+    "app/lib/features/cart/guest_authority_bridge.dart",
+    "app/lib/features/orders/guest_authority_card.dart",
+    "app/test/core/guest_link_review_lifecycle_readonly_test.dart",
+    "app/test/features/auth/guest_authority_card_readonly_test.dart"
+  ],
+  "implemented": [
+    "Every preview attempt invalidates earlier unsaved consent before busy, context or asynchronous gates",
+    "An attempt identity prevents an older in-flight preview publishing consent after a newer rejected attempt",
+    "Captured consent fence is checked after secure storage awaits; superseded consent cannot enter the queue",
+    "The existing account card clears the previous action before an accepted re-review and exposes it only after a new successful preview",
+    "Frozen canonical operations and secure guest proof remain intact; their existing replay path is unchanged"
+  ],
+  "tests": {
+    "flutter_passed": 133,
+    "failed_final": 0,
+    "skipped_final": 0,
+    "new_lifecycle_tests": 9,
+    "new_widget_tests": 1,
+    "flutter_analysis_clean": true,
+    "real_dart_nest_loopback_regression": true,
+    "separate_node_test_suite_rerun": false,
+    "business_rows_manufactured": false,
+    "initial_test_compile_failure": "Missing local_database.dart extension import; corrected, failed log retained",
+    "scope": "identity metadata, mock race injection, real widget taps, existing loopback regression; NOT full business UI acceptance"
+  },
+  "new_tables": [],
+  "new_dependencies": [],
+  "database_schema_changed": false,
+  "ids_changed": false,
+  "prior_migrations_byte_identical": 77,
+  "server_sources_byte_identical": true,
+  "web_updated": false,
+  "new_builds": false,
+  "stores_published": false,
+  "paid_ai_used": false,
+  "P2_to_P5": "NOT_IMPLEMENTED_IN_THIS_BATCH",
+  "open": [
+    "Owner-reviewed mapping of local workspace/company identity to server business authority remains incomplete; matching IDs do not authorize migration",
+    "Adoption of local guest cart, orders and history with receipt/customer activation from actual UI",
+    "Phone/name enrollment, safe merchant/agent review and optional server SMS verification",
+    "Cryptographic device keys, challenge verification, biometric enrollment, revocation, recovery and passkeys",
+    "Four assistant personas and draggable position persistence",
+    "Secure multi-device sync and SQLite-plus-images recovery acceptance",
+    "New production candidates after implementation and approved release gates"
+  ]
+}

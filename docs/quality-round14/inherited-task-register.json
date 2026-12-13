@@ -1,0 +1,2404 @@
+{
+  "historical_statuses_preserved": true,
+  "no_historical_task_silently_closed": true,
+  "source_registers": [
+    "docs/quality-round10/tasks.json",
+    "docs/quality-round11/tasks.json",
+    "docs/quality-round11b/tasks.json",
+    "docs/quality-round11c/tasks.json",
+    "docs/quality-round11d/tasks.json",
+    "docs/quality-round11e/tasks.json",
+    "docs/quality-round11f/tasks.json",
+    "docs/quality-round11g/tasks.json",
+    "docs/quality-round11h/tasks.json",
+    "docs/quality-round11i/tasks.json",
+    "docs/quality-round4/tasks.json",
+    "docs/quality-round5/tasks.json",
+    "docs/quality-round6/tasks.json",
+    "docs/quality-round7/tasks.json",
+    "docs/quality-round11j/tasks.json",
+    "docs/quality-round12/tasks.json",
+    "docs/quality-round13/tasks.json"
+  ],
+  "prior_register_count": 211,
+  "task_count": 232,
+  "tasks": [
+    {
+      "source": "docs/quality-round10/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R10-01",
+        "status": "closed",
+        "description": "Review existing order tracking, posting, identity and scopes before additions"
+      }
+    },
+    {
+      "source": "docs/quality-round10/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R10-02",
+        "status": "closed",
+        "description": "Separate tracking and customer receipt screens using existing order providers"
+      }
+    },
+    {
+      "source": "docs/quality-round10/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R10-03",
+        "status": "closed",
+        "description": "Paid, partial and credit receipt validation against actual payment ledger"
+      }
+    },
+    {
+      "source": "docs/quality-round10/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R10-04",
+        "status": "closed",
+        "description": "Deferred revenue, advances, transit stock and receipt COGS; preserve legacy journals"
+      }
+    },
+    {
+      "source": "docs/quality-round10/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R10-05",
+        "status": "closed",
+        "description": "Guest-token and authenticated receipt endpoints with typed sync action"
+      }
+    },
+    {
+      "source": "docs/quality-round10/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R10-06",
+        "status": "closed",
+        "description": "Phone or email, scoped autofill, explicit duplicate registration acknowledgement"
+      }
+    },
+    {
+      "source": "docs/quality-round10/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R10-07",
+        "status": "closed",
+        "description": "Atomic local storage, company isolation, permissions, rollback and idempotency"
+      }
+    },
+    {
+      "source": "docs/quality-round10/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R10-08",
+        "status": "closed",
+        "description": "Automated and widget interactions, responsive screenshots and code review"
+      }
+    },
+    {
+      "source": "docs/quality-round10/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R10-09",
+        "status": "blocked_by_round_scope",
+        "description": "Physical-device acceptance and new Android/Web runtime: no build authorized"
+      }
+    },
+    {
+      "source": "docs/quality-round10/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R10-10",
+        "status": "not_implemented",
+        "description": "Outbound email/SMS tracking link and secure OTP recovery integration"
+      }
+    },
+    {
+      "source": "docs/quality-round10/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R10-11",
+        "status": "continuation",
+        "description": "Dedicated return/refund for an unrecognized failed-delivery order"
+      }
+    },
+    {
+      "source": "docs/quality-round11/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "P0-CLEAN",
+        "status": "source_complete_ui_acceptance_pending",
+        "description": "أولوية صفر: إزالة البذور والأسماء والعمليات التجريبية من مصدر التشغيل؛ إبقاء الهيكل العام وحماية قواعد المستخدمين.",
+        "acceptance_note": "مصدر التشغيل اجتاز الفحص الساكن. تنظيف أي بيانات موجودة فعلياً وقبول الاستعادة يتمان من واجهة التطبيق لاحقاً، لا من الخلفية."
+      }
+    },
+    {
+      "source": "docs/quality-round11/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "P0-RESTORE",
+        "status": "planned",
+        "description": "تطوير نسخ SQLite الأصلية مع الصور والتحقق والاستعادة من الواجهة نفسها؛ لا إنشاء بيانات تجريبية الآن."
+      }
+    },
+    {
+      "source": "docs/quality-round11/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R11-CONT",
+        "status": "planned",
+        "description": "إغلاق الاستمرارية: فشل التوصيل قبل الاعتراف، رد الدفعات، هوية الدخول الثانية، التتبع واستعادة الوصول الآمنة."
+      }
+    },
+    {
+      "source": "docs/quality-round11/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R12-LEDGER",
+        "status": "planned",
+        "description": "جولة عميقة لدليل الحسابات وواجهات الإضافة والتعديل وتعدد الشركات والعملات والحسابات الديناميكية دون تعداد ثابت."
+      }
+    },
+    {
+      "source": "docs/quality-round11/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R13-DELIVERY",
+        "status": "planned",
+        "description": "التوصيل من إدارة الشحن: قائمة واحدة باسم التوصيل، إظهار/إخفاء الفئات، مصدر سعر واحد، إجمالي الطلب = السلع الصافية + سعر الفئة مرة واحدة."
+      }
+    },
+    {
+      "source": "docs/quality-round11/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R14-PAYMENTS",
+        "status": "planned",
+        "description": "البنوك والمحافظ بأي عدد، ربط تلقائي بالحساب التحليلي، إثبات تحويل وموافقة وسند وقيد دون تكرار."
+      }
+    },
+    {
+      "source": "docs/quality-round11/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R15-CATALOG",
+        "status": "planned",
+        "description": "محرر الكتالوج المتجاوب، حقول إضافية اختيارية، الدول والوحدات والتعبئة والتواريخ عبر التصنيفات القائمة."
+      }
+    },
+    {
+      "source": "docs/quality-round11/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R16-NOTIFY",
+        "status": "planned",
+        "description": "المستند الأصلي من الإشعار وفق الصلاحيات، وإشعارات متسقة محلياً وبعد المزامنة."
+      }
+    },
+    {
+      "source": "docs/quality-round11/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R17-REPORTS",
+        "status": "planned",
+        "description": "العناوين الموحدة والتقارير الرسمية وأيقونات الطباعة والمشاركة وPDF دون أسماء ظاهرة ومع إتاحة الوصول."
+      }
+    },
+    {
+      "source": "docs/quality-round11/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R18-CONNECT",
+        "status": "planned",
+        "description": "امتداد المساعد الذكي وواتساب، أرقام قابلة للتخصيص، معالج Meta والموصلات بنصوص إرشادية وخيارات جاهزة آمنة."
+      }
+    },
+    {
+      "source": "docs/quality-round11/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R19-READY",
+        "status": "blocked_until_plan_complete",
+        "description": "بناء نظيف بعد اكتمال التطوير، ثم تجربة واحدة من النسخة الجاهزة، وتصدير SQLite والصور؛ التجارب التالية بالاستعادة فقط."
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R11C-01",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "قفل Web Locks حصري قبل فتح IndexedDB، تبويب واحد لكل origin وبلا steal أو fallback DB"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R11C-02",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "منع اتصال ويب موازٍ وحاجز flush/close قبل إعادة الفتح وعدم إخفاء خطأ الحفظ"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R11C-03",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "تدوير generation عند بدء/انتهاء الصيانة والإغلاق ورفض الردود القديمة بعد انتهاء الصيانة"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R11C-04",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "حماية عميل تجديد الدخول المستقل وانتظار عمليات المصادقة قبل الاستعادة بلا اعتبار إلغاء الصيانة انتهاء جلسة"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R11C-05",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "تحقق مستقل بعد push/pull حتى للنواقل المخصصة، وإبقاء معرّف العملية عند عدم تأكد الإقرار"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R11C-06",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "إغلاق الاتصال إذا اكتمل الفتح بعد إلغاء provider؛ مهلة 45 ثانية قبل أي عملية صيانة"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R11C-07",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "مراجعة حظر المزامنة داخل الشاشة الحالية للمالك فقط، بلا اتصال أو إزالة حظر أو كشف أسرار الوجهة"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R11C-08",
+        "priority": "P0",
+        "status": "blocked_pending_reconciliation_design",
+        "title": "اعتماد إعادة الاتصال الفعلي: هوية المصدر والشركات والعملات ومصالحة الطلبات المحتمل استلامها بالخادم؛ لا زر تجاوز"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R11C-09",
+        "priority": "P0",
+        "status": "deferred_ui_acceptance_after_plan",
+        "title": "قبول حقيقي للويب وAndroid، تبويبين، غياب Web Locks، انقطاع الحفظ ومرحلة refresh، دون تجارب خلفية"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R11C-10",
+        "priority": "P0",
+        "status": "pending_review",
+        "title": "إغلاق تبويبات الإصدارات القديمة قبل ترقية مستقبلية؛ القفل التعاوني لا يتحكم في كود قديم لا يطلبه"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R11C-11",
+        "priority": "P0",
+        "status": "pending_review",
+        "title": "تعدد نوافذ/عمليات native والكتابات المحلية المؤجلة بعد رد سبق قبوله؛ لا ادعاء تغطية شاملة"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R11C-12",
+        "priority": "P0",
+        "status": "pending_existing_plan",
+        "title": "R10 فشل التوصيل والاسترداد قبل الاعتراف بالإيراد وعرض معرف الدخول الثانوي"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 12,
+      "task": {
+        "id": "R11C-13",
+        "priority": "P1",
+        "status": "pending_existing_plan",
+        "title": "جولة الدليل الديناميكي والشركات والبنوك والمحافظ والعملاء والعملات دون حدود ثابتة أو جمع عملات"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 13,
+      "task": {
+        "id": "R11C-14",
+        "priority": "P1",
+        "status": "pending_existing_plan",
+        "title": "فلاتر التوصيل ومصدر السعر الواحد والإجمالي ثم توسيع الدفع عبر البنك والمحفظة"
+      }
+    },
+    {
+      "source": "docs/quality-round11c/tasks.json",
+      "index": 14,
+      "task": {
+        "id": "R11C-15",
+        "priority": "P2",
+        "status": "pending_existing_plan",
+        "title": "الكتالوج والحقول الإضافية والإشعارات والمستندات والطباعة والواتساب والمساعد، مع عدم تكرار البحث القائم"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R11D-01",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "قفل native قبل فتح القاعدة: حجز isolate وقفل ملف بلا انتظار وحصرية اتصال SQLite؛ بلا قاعدة بديلة"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R11D-02",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "حاجز أمام نقاط الكتابة العامة والمعاملات والصفوف والcache وoutbox أثناء الصيانة"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R11D-03",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "صلاحية صيانة مرتبطة بالlease الحية؛ سحب صلاحية descendants المؤجلة بعد نهاية العملية"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R11D-04",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "generation للكتابات المؤجلة في المساعد المشترك وإقرار استلام العميل؛ رفض الحفظ بعد الصيانة أو الإغلاق"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R11D-05",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "رفض كتابة أطفال callback async لمعاملة متزامنة بعد نهايتها، حتى عند رفض Future"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R11D-06",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "تحرير حالة إرسال غير مؤكد فقط للحارس السابق للصيانة دون تطبيق رد أو تعديل operation ID"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R11D-07",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "استيراد الصفوف القديم يفرض quarantine؛ setter يرفض إزالة الحظر دون مسار اعتماد منفذ"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R11D-08",
+        "priority": "P0",
+        "status": "design_recorded_not_implemented",
+        "title": "شروط المصالحة ومصدر الخادم والشركات والعملات ونتائج العمليات؛ لا endpoint أو زر تفعيل جديد"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R11D-09",
+        "priority": "P0",
+        "status": "pending_source_inventory",
+        "title": "تغطية المستودعات المباشرة غير المغلفة، خصوصاً الكتالوج والإشعارات؛ الحاجز أثناء الصيانة لا يكفي لحفظ متأخر بعدها"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R11D-10",
+        "priority": "P0",
+        "status": "deferred_ui_acceptance",
+        "title": "قبول أقفال native/web وحفظ WASM والمعاملات والنسخ والاستعادة على الأجهزة بعد الخطة؛ لم ينفذ"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R11D-11",
+        "priority": "P0",
+        "status": "pending_server_review",
+        "title": "مراجعة الفاصل بين معاملة خدمة الدومين وتسجيل sync_push_idempotency قبل ادعاء exactly-once"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R11D-12",
+        "priority": "P0",
+        "status": "pending_existing_plan",
+        "title": "فشل التوصيل والاسترداد قبل الاعتراف بالإيراد ومعرف الدخول الثانوي؛ بعدها جولة الدليل الديناميكي متعدد العملات"
+      }
+    },
+    {
+      "source": "docs/quality-round11d/tasks.json",
+      "index": 12,
+      "task": {
+        "id": "R11D-13",
+        "priority": "P1",
+        "status": "pending_existing_plan",
+        "title": "التوصيل والدفع والكتالوج والإشعارات والطباعة والواتساب والمساعد وفق السجل الموروث دون تكرار"
+      }
+    },
+    {
+      "source": "docs/quality-round11e/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R11E-01",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "رفض انتقال سياق مؤجل أو صلاحية صيانة إلى instance قاعدة جديدة بعد إعادة الفتح"
+      }
+    },
+    {
+      "source": "docs/quality-round11e/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R11E-02",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "نطاق موحد يربط قاعدة البيانات والجلسة والشركة قبل انتظار الأعمال ويعيد التحقق عند الحفظ والعودة"
+      }
+    },
+    {
+      "source": "docs/quality-round11e/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R11E-03",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "تغليف واجهات كتالوج المتجر التسع مع refresh الصامت؛ نقل التنفيذ مرة واحدة إلى part خاص دون تكرار أو تغيير API"
+      }
+    },
+    {
+      "source": "docs/quality-round11e/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R11E-04",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "الإشعارات: مفاتيح مخبأ للمستخدم والشركة، مستلم موثق، دفعة حفظ ذرية، رفض رد مخالف أو إلغاء صيانة"
+      }
+    },
+    {
+      "source": "docs/quality-round11e/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R11E-05",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "واجهة الإشعارات: رفض refresh قديم وإخفاء صفوف/عداد/خطأ جلسة سابقة، وفحص الصلاحية قبل الإجراء أو فتح الرابط"
+      }
+    },
+    {
+      "source": "docs/quality-round11e/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R11E-06",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "إعادة تهيئة database provider بعد الخروج من capability الصيانة لا داخلها"
+      }
+    },
+    {
+      "source": "docs/quality-round11e/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R11E-07",
+        "priority": "P0",
+        "status": "inventory_recorded_review_pending",
+        "title": "حصر مرشحي الحفظ المؤجل؛ إدارة الكتالوج ورفع الصور والربط المؤسسي ومسارات التجارة المباشرة تبقى مفتوحة"
+      }
+    },
+    {
+      "source": "docs/quality-round11e/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R11E-08",
+        "priority": "P0",
+        "status": "pending_review",
+        "title": "تحصين CatalogAdminRepository وعميل Dio المنفصل للرفع مع تثبيت سياق الجلسة والمصدر بلا تجاوز حظر الاتصال"
+      }
+    },
+    {
+      "source": "docs/quality-round11e/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R11E-09",
+        "priority": "P0",
+        "status": "pending_existing_design",
+        "title": "مراجعة idempotency بين domain apply وسجل الخادم ثم بروتوكول المصالحة؛ إبقاء quarantine وعدم اعتماد ذاتي"
+      }
+    },
+    {
+      "source": "docs/quality-round11e/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R11E-10",
+        "priority": "P0",
+        "status": "deferred_ui_acceptance",
+        "title": "قبول تبديل الجلسات والشركات والتحديث البطيء وصور الكتالوج ومخبأ الإشعارات والاستعادة على أجهزة حقيقية بعد الخطة"
+      }
+    },
+    {
+      "source": "docs/quality-round11e/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R11E-11",
+        "priority": "P1",
+        "status": "pending_existing_plan",
+        "title": "R10 فشل التوصيل والاسترداد ومعرف الدخول الثانوي ثم الدليل الديناميكي والعملات ثم التوصيل والدفع والكتالوج والوثائق وواتساب"
+      }
+    },
+    {
+      "source": "docs/quality-round11f/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R11F-01",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "تغليف API إدارة الكتالوج الثلاث عشرة بصلاحية catalog:write الحالية ونطاق قاعدة/جلسة/شركة؛ تنفيذ واحد موزع إلى parts دون واجهات جديدة"
+      }
+    },
+    {
+      "source": "docs/quality-round11f/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R11F-02",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "تحقق company/product في المدخلات والردود وحذف metadata الداخلية من wire DTO وتجنب تفكيك companyId بالفاصل colon"
+      }
+    },
+    {
+      "source": "docs/quality-round11f/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R11F-03",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "رفع مستقل بلا بيانات دخول API أو redirects، مع حارس الصيانة والشبكة وانتهاء جلسة الرفع وحدودها وأخطاء بلا عنوان أو بيانات طلب"
+      }
+    },
+    {
+      "source": "docs/quality-round11f/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R11F-04",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "إلغاء النقل النشط وانتظار توقفه قبل الصيانة؛ الإلغاء/خطأ الشهادة/الرفض ليس fallback لكتابة offline"
+      }
+    },
+    {
+      "source": "docs/quality-round11f/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R11F-05",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "إزالة Dio().put الخام من sync وحقن uploader محروس مشترك يدعم companyId وcompany_id؛ غيابه يرفض الرفع"
+      }
+    },
+    {
+      "source": "docs/quality-round11f/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R11F-06",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "حد 4 MiB متوافق مع backup وتحقق توقيع أولي JPEG/PNG/WebP قبل الرفع واللصق؛ XFile بدلاً من dart:io المباشر"
+      }
+    },
+    {
+      "source": "docs/quality-round11f/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R11F-07",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "معرّف مخبأ مستقل لكل صورة وعمليات إسقاط محلية ذرية وعدم إعادة queue حذف مؤكد من الخادم"
+      }
+    },
+    {
+      "source": "docs/quality-round11f/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R11F-08",
+        "priority": "P0",
+        "status": "pending_storage_provider_review",
+        "title": "تفويض/توقيع التخزين وCORS وقيود المضيف وتنظيف orphan بعد نقل غير مؤكد؛ عقد upload-session الحالي لا يثبت مصادقة مزود التخزين"
+      }
+    },
+    {
+      "source": "docs/quality-round11f/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R11F-09",
+        "priority": "P0",
+        "status": "pending_existing_design",
+        "title": "مراجعة domain apply/idempotency وإعادة الرفع عند retry قبل المصالحة أو ادعاء exactly-once؛ لا تغيير id أو hash لعمليات قائمة"
+      }
+    },
+    {
+      "source": "docs/quality-round11f/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R11F-10",
+        "priority": "P0",
+        "status": "deferred_ui_acceptance",
+        "title": "قبول الرفع والإلغاء وتبديل الصلاحيات والأقفال والنسخ والاستعادة على الويب وAndroid؛ لم ينفذ"
+      }
+    },
+    {
+      "source": "docs/quality-round11f/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R11F-11",
+        "priority": "P0",
+        "status": "pending_next_source_round",
+        "title": "CompanyAdminRepository وcommerce المباشر ثم مراجعة بقية inventory؛ لا ادعاء تغطية جميع المستودعات"
+      }
+    },
+    {
+      "source": "docs/quality-round11f/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R11F-12",
+        "priority": "P1",
+        "status": "pending_existing_plan",
+        "title": "R10 فشل التوصيل والاسترداد ومعرف الدخول الثانوي، ثم دليل ديناميكي/عملات ثم التوصيل والدفع والكتالوج والإشعارات والطباعة وواتساب"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R11G-01",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "التقاط المستخدم والشركة قبل انتظار قاعدة البيانات في runRepositoryWork؛ إبقاء حواجز الجيل والقاعدة والسياق الموروث"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R11G-02",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "واجهة إدارة شركات واحدة محروسة؛ قراءة المستخدمين بصلاحية companies:manage وتغييرات العضويات والأدوار بصلاحيتي companies:manage وusers:manage وفق الخادم"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R11G-03",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "التحقق من الحساب المحلي المحفوظ قبل إنشاء/تعديل الشركات وجمع إنشاء الشركة وصلاحيات المالك في معاملة واحدة؛ قائمة شركات مرتبطة بجلسة المستخدم"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R11G-04",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "أسماء وعملة تأسيسية متحققة بلا سقف ثابت للشركات؛ رفض تحديث شركة سحابية محلياً أو تغيير عملة الأساس عند وجود تبعيات مالية دون ترحيل معتمد؛ لا تحويل أرصدة"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R11G-05",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "تغليف العناوين والطلبات وتحديثاتها الصامتة والملفات وتغييرات الحالات بنطاق المستخدم والشركة والمستودع والقاعدة مع بقاء توقيعات الاستدعاء العامة"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R11G-06",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "التحقق من معرف/مالك الرد قبل إسقاطه، عدم إدخال id في DTO تعديل العنوان، وذرية تأكيد العنوان واستبدال معرفه المؤقت دون تعديل معرف عملية قائمة"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R11G-07",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "حماية العناوين والطلبات ذات العمليات المعلقة من تحديثات القراءة، الحفاظ على تفاصيل الطلب وسياسة الاستلام عند دمج ملخص القائمة، وفصل معرف الشحنة عن الطلب"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R11G-08",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "التحقق من شركة الطلب المحمل قبل تغيير حالته، عدم إعادة إضافة نفس الحالة المعلقة، وعدم تحويل الإلغاء/الشهادة إلى fallback أو dead_letter في المسارات المعدلة"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R11G-09",
+        "priority": "P0",
+        "status": "pending_release_blocker",
+        "title": "منع إعادة إنشاء العنوان بين POST المباشر وoutbox عند ضياع التأكيد أو سباق المرسل؛ توحيد عقد الإرسال والمعرف الثابت مع حفظ العمليات القائمة؛ لا ادعاء exactly-once"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R11G-10",
+        "priority": "P0",
+        "status": "pending_next_source_round",
+        "title": "تغليف بقية عمليات السلة checkout/add/remove/setQuantity وLocalUserAdminRepository ومسارات الحفظ المباشر الأخرى؛ تقسيم الملفات وحده لا يعني حمايتها"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R11G-11",
+        "priority": "P0",
+        "status": "pending_existing_plan",
+        "title": "مصالحة العمليات غير المؤكدة وفق R11-D بلا اعتماد ذاتي، تفويض التخزين وتنظيف الرفع غير المؤكد وCORS وفق R11-F، وقبول الأقفال والنسخ والاستعادة الفعلي"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R11G-12",
+        "priority": "P1",
+        "status": "pending_existing_plan",
+        "title": "إغلاق R10 فشل التوصيل والاسترداد ومعرف الدخول الثانوي؛ جولة دليل الحسابات الديناميكي والعملات المستقلة لكل حساب ثم التوصيل والدفع والكتالوج والبحث العام وواتساب والطباعة"
+      }
+    },
+    {
+      "source": "docs/quality-round11g/tasks.json",
+      "index": 12,
+      "task": {
+        "id": "R11G-13",
+        "priority": "P1",
+        "status": "deferred_until_overall_approval",
+        "title": "إصدار v23 نظيف وتجربة اصطناعية واحدة من الواجهة ثم حفظ SQLite مع الصور والتحقق منها؛ لم يحدث بناء أو تجربة أو نسخ بيانات أو نشر في هذه الجولة"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R11H-01",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "مستودع العناوين يحفظ محلياً ويضيف outbox فقط؛ ناقل واحد يستعمل POST/PATCH/DELETE الموجودة ولا يرسل العنوان عبر /sync/push"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R11H-02",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "هوية عنوان ومفتاح عملية عشوائيان ثابتان ومحدودان بعقد endpoint وبصمة SHA-256؛ لا تغيير لمعرفات أو بصمات العمليات القديمة"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R11H-03",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "تسجيل الاستجابة وسجل منع التكرار وتعديل العنوان في معاملة خادم واحدة باستعمال idempotency_records الحالية؛ لا قاعدة أو ترحيل جديد"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R11H-04",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "ربط المالك بحساب المصادقة والتحقق من DTO وبصمة البيانات؛ تعديل/حذف العنوان مشروط ببصمة المحتوى الحالية، وإنشاء جديد لا يتحول إلى upsert"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R11H-05",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "عزل إرسال legacy غير المؤكد أو الرد الغامض أو اختلاف المالك/الحالة كمراجعة/تعارض دون حذف سجل أو تخمين تأكيد؛ generic sync القديم لا يكتب عنواناً"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R11H-06",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "حجز محلي شرطي للمرسل وتطبيق إقرار outbox وإسقاط الرد ضمن معاملة محلية؛ ربط المحرك بالمستخدم والشركة ورفض النتائج القديمة"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R11H-07",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "إظهار بانتظار المزامنة للعنوان وتحديث الواجهة بعد الإقرار/التعارض؛ منع استخدام/تعديل عنوان غير مؤكد والحفاظ على dead_letter/conflict أثناء التحديث؛ العناوين المحلية فقط لا تُرسل"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R11H-08",
+        "priority": "P0",
+        "status": "pending_behavioral_release_gate",
+        "title": "قبول واجهة بعد اعتماد الخطة والبناء: ضياع التأكيد والتكرار المتزامن وتعطل الحفظ وتغيير المستخدم وتعارض المحتوى والحذف؛ فحوص المصدر ليست إثبات exactly-once"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R11H-09",
+        "priority": "P0",
+        "status": "pending_human_reconciliation",
+        "title": "مصالحة العمليات القديمة الغامضة وأي تكرار قائم؛ لا اعتماد ذاتي ولا إعادة إرسال تلقائية ولا تغيير operationId/requestHash؛ إنشاء واجهة مصالحة معتمدة في جولة لاحقة"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R11H-10",
+        "priority": "P0",
+        "status": "pending_coordinated_upgrade",
+        "title": "الخادم والعميل يجب ترقيتهما معاً قبل الإصدار؛ العملاء القديمة بلا envelope/headers صالحة تُرفض كتاباتها، وsync/push لم يعد مسار كتابة عناوين؛ الإصدارات القديمة تغلق قبل الترقية"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R11H-11",
+        "priority": "P0",
+        "status": "pending_next_source_round",
+        "title": "تغليف بقية cart CRUD وcheckout بمعاملات السياق والصلاحيات ثم LocalUserAdminRepository ومراجعة بقية الحفظ المباشر؛ حارس العنوان في checkout ليس تغليفاً كاملاً"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R11H-12",
+        "priority": "P0",
+        "status": "pending_inherited",
+        "title": "مراجعة النقل والتخزين CORS والرفع orphan والأقفال والمصالحة المحجوبة وفق R11-B..G وR10 فشل التسليم والاسترداد؛ إبقاء restore_review_required"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 12,
+      "task": {
+        "id": "R11H-13",
+        "priority": "P1",
+        "status": "pending_inherited",
+        "title": "دليل الحسابات والعملات المستقلة والتوصيل والدفع وفلاتر السلة وحقول الكتالوج والبحث وواتساب والطباعة والإشعارات وفق الخطة دون إسقاط"
+      }
+    },
+    {
+      "source": "docs/quality-round11h/tasks.json",
+      "index": 13,
+      "task": {
+        "id": "R11H-14",
+        "priority": "P1",
+        "status": "deferred_until_overall_approval",
+        "title": "بناء v23 النظيف وتجربة واجهة اصطناعية واحدة ثم حفظ SQLite مع الصور واستعادتها مستقبلاً؛ لا بناء أو بيانات أو قاعدة فعلية أُنشئت هنا"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R11I-01",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "حراسة cart/addToCart/remove/setQuantity/checkout/localCheckout والتحديث الصامت بنفس مسار runRepositoryWork؛ تثبيت المستخدم والشركة والمستودع والقاعدة وإعادة فحص الصلاحيات عند الحفظ"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R11I-02",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "قراءة الموظف المحلي أو سياسة الزائر من المصدر المحفوظ؛ رفض حساب معطل/ملزم بتغيير كلمة المرور أو شركة/مستودع مخالفين؛ قراءة السلة من نطاق واحد لا جميع المستودعات"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R11I-03",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "فحص كامل لاستجابة السلة قبل الإسقاط أو التأكيد ومعاملات محلية ذرية لإقرار التعديل والمخبأ؛ أخطاء التفويض لا تتحول إلى سلة فارغة، ومعرف الحذف يرمز ويشترط سطراً في النطاق الحالي"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R11I-04",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "نسخة مستقلة لمدخلات مراجعة الطلب قبل الانتظار وفحص شركة/هوية الاستجابة قبل تأكيد الطلب أو الحذف؛ إقرار الطلب واستبدال المؤقت وتنظيف السطور في معاملة واحدة دون تغيير المفاتيح السابقة"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R11I-05",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "تنظيف سلة الإتمام مشروط بنفس كمية وإصدار السطر المراجعين وبلا عملية أحدث معلقة؛ حجز إتمام واحد متزامن لكل نطاق في القاعدة الحية، يشمل الإتمام المحلي والسحابي"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R11I-06",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "واجهة واحدة محروسة لإدارة المستخدمين المحليين وقائمة الأعضاء وإنشاء/تعديل/تفعيل المستخدم؛ المالك الفعلي النشط من الجلسة والسجل المحفوظ، دون استخدام مالك القرص عند غياب الجلسة"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R11I-07",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "إعادة تحقق مالك السياق وسجل المستخدم الهدف وتفرد المعرف وقواعد آخر مدير عند الالتزام بعد اشتقاق كلمة المرور؛ سياسة الزائر وسجل تدقيقها معاملة واحدة؛ منع تحويل نسخة مستخدم سحابي إلى محلي"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R11I-08",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "تجهيز اعتماد كلمة المرور بمفتاح عشوائي غير مستخدم ثم نشر مؤشّره داخل سجل المستخدم فقط عند نجاح الالتزام؛ الدخول والتغيير الذاتي يستخدمان المؤشر الملتزم مع مسار توافق للسجلات القديمة ومراجعة السياق بعد الانتظار"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R11I-09",
+        "priority": "P1",
+        "status": "source_fixture_aligned_not_executed",
+        "title": "مواءمة ملف اختبار المستخدمين المحليين مع جلسة مالك صريحة وشركة مختارة ومؤشر الاعتماد الجديد؛ لم تُشغّل اختبارات أعمال أو قواعد اختبار"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R11I-10",
+        "priority": "P0",
+        "status": "pending_behavioral_acceptance",
+        "title": "قبول واجهة لاحق لتبديل المستخدم/الشركة/المستودع وسحب الصلاحيات أثناء الانتظار والصيانة وردود خادم غير صالحة وفشل الالتزام وكلمة المرور القديمة/الجديدة والإتمام المتزامن"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R11I-11",
+        "priority": "P0",
+        "status": "pending_replay_review",
+        "title": "منطق الإرسال المباشر/outbox للسلة والطلب ما زال يحتاج مراجعة ترتيب وتكرار عبر الأجهزة/إعادة التشغيل وفقد التأكيد؛ حجز الإتمام المؤقت ليس exactly-once ولا مصالحة العمليات السابقة"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R11I-12",
+        "priority": "P0",
+        "status": "pending_security_lifecycle_review",
+        "title": "تنظيف آمن معتمد للاعتمادات المرحلية غير المرتبطة، ودورة حياة التسجيل/المصادقة السحابية وبقية المستودعات؛ لم تُضف إزالة تلقائية لأسرار قائمة ولم يُدعَ تغليف النظام كاملاً"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 12,
+      "task": {
+        "id": "R11I-13",
+        "priority": "P0",
+        "status": "pending_inherited",
+        "title": "كل مهام R11-H للعناوين والمصالحة والترقية المتزامنة وقبول الأجهزة وCORS والأقفال والتخزين والرفع وفشل التسليم والاسترداد حسب السجلات السابقة؛ restore_review_required باقٍ"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 13,
+      "task": {
+        "id": "R11I-14",
+        "priority": "P1",
+        "status": "pending_inherited",
+        "title": "دليل الحسابات متعدد العملات والبنوك والمحافظ والعملاء والتوصيل وفلاتر السلة والدفع وحقول الكتالوج والبحث وواتساب والإشعارات والطباعة والإغلاق العالمي كما هي دون إسقاط"
+      }
+    },
+    {
+      "source": "docs/quality-round11i/tasks.json",
+      "index": 14,
+      "task": {
+        "id": "R11I-15",
+        "priority": "P1",
+        "status": "deferred_until_overall_approval",
+        "title": "بناء v23 نظيف وتجربة واجهة اصطناعية واحدة ثم نسخة SQLite مع الصور والتحقق منها؛ لا بناء أو نشر أو بيانات تجريبية أو قاعدة مفتوحة في الجولة"
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R4-01",
+        "task": "جرد الموجود وحفظ خط أساس وعدم إنشاء نماذج أو شاشات موازية",
+        "acceptance": "جرد المكونات والتبعيات وخط أساس اختبارات وحدود الملفات",
+        "status": "closed",
+        "commit": "5dc03f5ebb2715ca8f3871ddbcd53f591a99599a",
+        "evidence": [
+          "فحص المستودع وواجهاته الحالية؛ سجل 18 مهمة؛ خط أساس يكشف أربع مخالفات للحد الأقصى."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R4-02",
+        "task": "توحيد الهوية والثيم النهاري والليلي",
+        "acceptance": "كحلي أزرق أوضح للهيدر والتنقل؛ خط مقروء وتباين مثبت؛ عناوين مؤطرة",
+        "status": "closed",
+        "commit": "5dc03f5ebb2715ca8f3871ddbcd53f591a99599a",
+        "evidence": [
+          "كحلي أزرق #16466B مركزي للهيدر والتنقل، ذهب النهار وأبيض الليل، إطار العنوان. اختُبر التباين عند 7:1 للأبيض/الكحلي و4.5:1 للذهب/الكحلي ودلالات الإجراءات."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R4-03",
+        "task": "توحيد الأزرار والفلاتر والدلالات",
+        "acceptance": "مساحة لمس 52 على الأقل؛ رفض أحمر/انتظار برتقالي/اعتماد أخضر مع نص وأيقونة؛ اختبار 390/768/1440 والنص المكبر",
+        "status": "in_progress",
+        "commit": "5dc03f5ebb2715ca8f3871ddbcd53f591a99599a",
+        "evidence": [
+          "مقاس مشترك 52x52 للأزرار والأيقونات والفلاتر، مسافة 12؛ قبول أخضر ورفض أحمر وانتظار برتقالي. طُبقت دلالات الإجراءات على الموافقات. يلزم حصر بقية التجاوزات المحلية في الشاشات."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R4-04",
+        "task": "مرونة النوافذ المنبثقة والإرشادات",
+        "acceptance": "نافذة قابلة للتمرير؛ لا قص على شاشة ضيقة أو نص مكبر؛ تلميح يختفي عند التركيز",
+        "status": "in_progress",
+        "commit": "a6efad80ed24d3e1a134aafddc5ea38c231bf0d0",
+        "evidence": [
+          "نوافذ البنوك والمحافظ وعملاتها وطرق الدفع أصبحت قابلة للتمرير بعنوان مؤطر؛ تلميحات الحقول المشتركة تختفي عند التركيز. لا ادعاء بتحويل كل نافذة قديمة."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R4-05",
+        "task": "منتقي عملات مركزي من السجل الحقيقي",
+        "acceptance": "لا كتابة يدوية لرمز عملة في الشاشات التي تُحوّل؛ لا عملات وهمية عند فشل التحميل",
+        "status": "in_progress",
+        "commit": "f8ac645cb97150508ffc0b0d9a9cb1a6572c1212",
+        "evidence": [
+          "منتقٍ مركزي بلا كتابة حرة في السلة والتقارير والمشتريات وطرق الدفع وعملات الحساب. ما زال تعميمه وتوحيد سجل العملات مع شاشة إعدادات الصرف ذات القائمة القديمة مطلوباً."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R4-06",
+        "task": "تنسيق وإدخال أرقام آمن مركزي",
+        "acceptance": "الأصفار الزائدة اختيار عرض لا تعديل أرصدة؛ الكميات أعداد صحيحة؛ المال وفق دقة العملة؛ الحقول الجديدة فارغة",
+        "status": "in_progress",
+        "commit": "f8ac645cb97150508ffc0b0d9a9cb1a6572c1212",
+        "evidence": [
+          "أداة إدخال وتنسيق آمنة: أرقام عربية مطبّعة، منع كسور الكمية، تحقق من دقة المال ورفض التجاوز بدلاً من البتر، إزالة أصفار العرض في المشتريات دون مس الأرصدة. إعدادات العرض العامة وتعميم الحقول الفارغة لم تكتمل."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R4-07",
+        "task": "اختيار عدة عملات للحساب البنكي والمحفظة",
+        "acceptance": "اختيار عملات موجودة يدعمها حساب الأستاذ؛ منع التكرار والعزل بين الشركات؛ حساب واحد بأرصدة مفصولة بالعملة",
+        "status": "in_progress",
+        "commit": "5dc03f5ebb2715ca8f3871ddbcd53f591a99599a",
+        "evidence": [
+          "اختيار عدة عملات في النافذة نفسها وحساب محلي واحد؛ التحقق من السجل والعملات التي يدعمها الأستاذ؛ منع تكرار الربط؛ منع حذف عملة مرتبطة بطريقة منشورة. لم يُعتمد عقد إنشاء ذري على الخادم ولا كشف الأستاذ المستقل لكل عملة على جميع الشاشات."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R4-08",
+        "task": "خصوصية إسقاط طرق الدفع على العميل",
+        "acceptance": "الاسم والعملة والمبلغ ورقم العملية وحساب الاستلام المنشور فقط؛ لا أرصدة أو حسابات أستاذ داخلية",
+        "status": "open",
+        "commit": null,
+        "evidence": [
+          "اختبار العزل العام القديم ناجح. لم يُضف بعد حقل رقم حساب استلام عام بموافقة الإدارة إلى عقد الخادم والمحلي معاً؛ لن يُنشر رقم خاص افتراضياً."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R4-09",
+        "task": "استكمال صرف عملة السلة للدفع",
+        "acceptance": "سعر 1 لنفس العملة؛ سعر فعال مسجل للأجنبية؛ تثبيت المصدر والوقت والتقريب؛ اختبار الترحيل بالعملتين وعدم مضاعفة التحصيل",
+        "status": "in_progress",
+        "commit": "a6efad80ed24d3e1a134aafddc5ea38c231bf0d0",
+        "evidence": [
+          "أضيف quotePayment إلى CurrencySettingsSnapshot الموجود: 1 لنفس العملة، حساب صحيح باستخدام BigInt، سعر سارٍ غير معلق من الشركة نفسها، تاريخ وتقريب مثبتان. ستة اختبارات ناجحة. غير مربوط بترحيل السلة؛ منع التسوية الأجنبية قائم لحماية الأرصدة."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R4-10",
+        "task": "ضمان وعهدة الدفع عند الاستلام",
+        "acceptance": "ضامن أو موصل مع حساب معتمد؛ مهلة قابلة للإدارة؛ لا اعتبار مرور الوقت تحصيلاً نقدياً؛ ترحيل قابل للعكس مرة واحدة",
+        "status": "open",
+        "commit": null,
+        "evidence": [
+          "غير منفذ بعد: ربط الضامن بالعهدة ومدة الإدارة ومعالجة الاستحقاق مرة واحدة؛ مرور 24 ساعة لا يعد تحصيلاً نقدياً."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R4-11",
+        "task": "مسؤول تجهيز وربط الموظف",
+        "acceptance": "اختياري مربوط بموظف الشركة؛ صلاحيات وتدقيق؛ لا اسم حر بديلاً عن ربط الحساب",
+        "status": "open",
+        "commit": null,
+        "evidence": [
+          "غير منفذ بعد: اختيار مسؤول تجهيز اختياري من موظفي الشركة وربطه بحساب الموظف والتدقيق."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R4-12",
+        "task": "ربط الموصل وشركة التوصيل بالشحن الموجود",
+        "acceptance": "استخدام شاشة الشحن الحالية وربط الطلب والمسؤول؛ لا إنشاء شحنة أو مهمة مكررة",
+        "status": "open",
+        "commit": null,
+        "evidence": [
+          "غير منفذ بعد: ربط الموصل الداخلي أو شركة التوصيل بشاشة /shipments وبيانات الطلب الحالية دون سجل موازٍ."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 12,
+      "task": {
+        "id": "R4-13",
+        "task": "دورة المرتجع وتأكيد المستودع",
+        "acceptance": "مرتجع مرتبط بأصله؛ تأكيد الاستلام من المستودع؛ عكس العهدة والقيود والمخزون دون تجاوز الكميات",
+        "status": "open",
+        "commit": null,
+        "evidence": [
+          "غير منفذ بعد: دورة مردود المبيعات في سيناريو العهدة/التوصيل مع تأكيد المخزن وعكس القيود؛ الاختبارات الحالية للمشتريات ليست دليلاً على هذه الدورة."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 13,
+      "task": {
+        "id": "R4-14",
+        "task": "إزالة مخالفات حدود الملفات",
+        "acceptance": "كل ملف مصدر أقل من 500 سطر، تحذير 450؛ تشغيل الحارس دون استثناء ملفات متضررة",
+        "status": "closed",
+        "commit": "5dc03f5ebb2715ca8f3871ddbcd53f591a99599a",
+        "evidence": [
+          "تقسيم مكتبات app، إيصال الطلب، فاتورة وترحيل المشتريات، وشاشات البنوك والمشتريات إلى parts مع بقاء الواجهات. الحارس يمر على المشروع كله: لا ملف 500 أو أكثر، 15 تحذيراً عند 450."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 14,
+      "task": {
+        "id": "R4-15",
+        "task": "إغلاق دقة مردود المشتريات المتبقية",
+        "acceptance": "لا قسمة ثابتة على 100؛ اختبارات منازل 0/2/3 وعدم تغيير أرصدة قديمة",
+        "status": "closed",
+        "commit": "5dc03f5ebb2715ca8f3871ddbcd53f591a99599a",
+        "evidence": [
+          "إزالة القسمة الثابتة على 100؛ اختبار الشاشة الفعلية لكلفة 1250 بوحدة صغرى: YER=1250 وUSD=12.5 وJOD=1.25. إظهار ضريبة 1500 نقطة أساس كـ15%."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 15,
+      "task": {
+        "id": "R4-16",
+        "task": "التحقق الآلي والبصري والنقر",
+        "acceptance": "تحليل واختبارات، صور نهاري/ليلي، ضغطات فعلية؛ التمييز بين المعاينة السابقة والسورس الحالي",
+        "status": "in_progress",
+        "commit": "5dc03f5ebb2715ca8f3871ddbcd53f591a99599a",
+        "evidence": [
+          "507 Flutter في 98 ملفاً و234 خادم، تحليل بلا مشكلات. صور نهاري/ليلي 390/768/1440 ونص 130%. نقر فعلي لنافذة الحساب بعُملتين في الوضعين. المتصفح السابق: 28 مساراً وستة إجراءات؛ ليس دمجاً للسورس الجديد."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 16,
+      "task": {
+        "id": "R4-17",
+        "task": "بناء ونشر ويب v23 والتحقق بعد البناء",
+        "acceptance": "فقط بعد إغلاق البنود الوظيفية؛ تطابق commit والمخرجات؛ فحص بصري ونقر بعد النشر؛ أندرويد مؤجل",
+        "status": "blocked",
+        "commit": null,
+        "evidence": [
+          "محجوب ببوابة الوظائف المفتوحة. لم يُنفذ flutter build web ولا Android ولا نشر أو حذف مواقع. بعد إغلاق الوظائف فقط: بناء v23 ثم نقر ومعاينة وتسجيل ملاحظات الجولة التالية."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round4/tasks.json",
+      "index": 17,
+      "task": {
+        "id": "R4-18",
+        "task": "تقرير الإنجاز ونقطة الاستمرارية والسورس",
+        "acceptance": "كل بند حالته ودليله وهاشه؛ رفع التقارير والسورس هنا وإلى المستودع؛ لا إعلان إغلاق لبند غير مختبر",
+        "status": "closed",
+        "commit": "b0d6374de5adb07534c5b0d706117007dc8533fa",
+        "evidence": [
+          "تقرير مصور وسجل مهام وملف استمرارية وحزمة سورس نظيفة، مع هاشات الأدلة والالتزامات. هذا تسليم مرحلي لا إغلاق نهائي للجولة."
+        ]
+      }
+    },
+    {
+      "source": "docs/quality-round5/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R5-01",
+        "task": "حاجز تعليق الفاتورة داخل خدمة التحصيل والإلغاء والشحن",
+        "status": "closed",
+        "evidence_or_reason": "round5_routing_safety_test: hold blocks workflow receipt cancellation and shipment",
+        "commit": "5dc4e5e96a9e3479f53a3ed3a850f17446c6297a"
+      }
+    },
+    {
+      "source": "docs/quality-round5/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R5-02",
+        "task": "توجيه المحصل والموصل وحساب الاستلام مع حفظ النطاق عند وجود عملية معلقة",
+        "status": "closed",
+        "evidence_or_reason": "round5_routing_safety_test: scoped order routing survives an outstanding operation",
+        "commit": "5dc4e5e96a9e3479f53a3ed3a850f17446c6297a"
+      }
+    },
+    {
+      "source": "docs/quality-round5/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R5-03",
+        "task": "تسجيل المسارات في حارس الصلاحيات والتحقق من الشركة والمستخدم عند الكتابة",
+        "status": "closed",
+        "evidence_or_reason": "new admin routes registered; unauthorized routing denied; cloud routing fails closed",
+        "commit": "5dc4e5e96a9e3479f53a3ed3a850f17446c6297a"
+      }
+    },
+    {
+      "source": "docs/quality-round5/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R5-04",
+        "task": "دقة المبالغ في حوار تحصيل الطلب وسند القبض والعملة المسجلة",
+        "status": "closed",
+        "evidence_or_reason": "FinancialNumbers exact minor units; receiving account never converts invoice currency",
+        "commit": "5dc4e5e96a9e3479f53a3ed3a850f17446c6297a"
+      }
+    },
+    {
+      "source": "docs/quality-round5/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R5-05",
+        "task": "منع تكرار حسابات المحصلين والموصلين مع حفظ الأسماء المعدلة",
+        "status": "closed",
+        "evidence_or_reason": "initial seed 9; repeat 0; imported noncanonical code remains one",
+        "commit": "5dc4e5e96a9e3479f53a3ed3a850f17446c6297a"
+      }
+    },
+    {
+      "source": "docs/quality-round5/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R5-06",
+        "task": "اختبار السند والقيود وفئات التوصيل بالنقر والمقاسات والثيمين",
+        "status": "closed",
+        "evidence_or_reason": "round5_visual_interactions_test.dart: all six viewport/theme click cases pass",
+        "commit": "5dc4e5e96a9e3479f53a3ed3a850f17446c6297a"
+      }
+    },
+    {
+      "source": "docs/quality-round5/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R5-07",
+        "task": "سند القبض المستقل وربطه التلقائي بالفواتير",
+        "status": "blocked",
+        "evidence_or_reason": "السند مستقل وغير موزع: لا يُعتبر سداد فاتورة ولا يتغير رصيدها إلا بمسار التحصيل المرتبط الحالي. واجهة تخصيص السند لم تُنفذ."
+      }
+    },
+    {
+      "source": "docs/quality-round5/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R5-08",
+        "task": "مزامنة توجيه الطلب والتعليق والسند والفئات إلى الخادم",
+        "status": "blocked",
+        "evidence_or_reason": "الخادم لا يملك عقداً لهذه الإجراءات؛ واجهة الكتابة الجديدة تقبل الشركات المحلية فقط؛ لا يُدعى نجاح المزامنة السحابية."
+      }
+    },
+    {
+      "source": "docs/quality-round5/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R5-09",
+        "task": "تفعيل دفع عملة أجنبية بغير عملة الفاتورة",
+        "status": "blocked",
+        "evidence_or_reason": "اختيار حساب الاستلام ليس تحويل عملة؛ الترحيل يحتفظ بعملة الفاتورة ويشترط دعم الحساب لها. التسوية بعملة أخرى تتطلب عقد تحويل وترحيل معتمد."
+      }
+    },
+    {
+      "source": "docs/quality-round5/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R5-10",
+        "task": "ضمان وعهدة COD لمدة 24 ساعة ومرتجع مبيعات مؤكد من المستودع",
+        "status": "blocked",
+        "evidence_or_reason": "وجود حسابات الموصلين ليس تنفيذ استحقاق الضمان أو عملية المرتجع. تبقى R4-10 وR4-13 مفتوحتين."
+      }
+    },
+    {
+      "source": "docs/quality-round5/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R5-11",
+        "task": "بناء ويب v23 للمعاينة منخفض الاستهلاك",
+        "status": "in_progress",
+        "evidence_or_reason": "بعد نجاح التحقق فقط: no wasm dry run، O1، إصدار 1.0.23+23؛ نسخة مراجعة وليست اعتماد إنتاج 9/10."
+      }
+    },
+    {
+      "source": "docs/quality-round5/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R5-12",
+        "task": "Android",
+        "status": "blocked",
+        "evidence_or_reason": "مؤجل حسب طلب المستخدم؛ المصدر يحتوي منصة Android دون APK جديد."
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R6-01",
+        "task": "ثبات الموجّه وتسجيل الدخول وتغيير كلمة المرور واستعادة المسار",
+        "status": "closed",
+        "evidence_or_blocker": "round6_router_lifetime_test + browser-results.json: 7 checks passed on compiled JS"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R6-02",
+        "task": "حماية آخر تعديل أثناء رد المزامنة وإيقاف إشعارات runtime بعد التخلص",
+        "status": "closed",
+        "evidence_or_blocker": "round6_sync_race_test: old ACK preserves newer outbox; disposed runtime completes safely"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R6-03",
+        "task": "دورة الضامن والعهدة المحلية",
+        "status": "partial",
+        "evidence_or_blocker": "24h policy, assigned guarantor, documented management override, collection clearing, balanced journals tested; manually invoked, no automatic cash disbursement or online contract"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R6-04",
+        "task": "مرتجع المبيعات المحلي ورد الرصيد",
+        "status": "partial",
+        "evidence_or_blocker": "request then warehouse confirmation, original cost reversal, custody relief and customer credit/refund tested; untaxed local invoices only; no tax return contract or cloud integration"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R6-05",
+        "task": "واجهة ما بعد البيع المحلية",
+        "status": "closed_local_scope",
+        "evidence_or_blocker": "6 viewport/theme click tests at 390/768/1440; warehouse confirmation before posting; online companies rejected"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R6-06",
+        "task": "منع الإلغاء المباشر بعد الشحن",
+        "status": "closed",
+        "evidence_or_blocker": "round6_aftercare_test: warehouse return required; rollback tested on inactive COGS account"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R6-07",
+        "task": "فصل أصول العرض عن الإنتاج دون فقد الصور",
+        "status": "closed",
+        "evidence_or_blocker": "53 product fixture photos moved to fixtures/catalog-products; production pubspec excludes demo/products; explicit demo preparation script; artifact scan passes"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R6-08",
+        "task": "إصلاح مسار الإصدار القديم وتوحيد بوابته",
+        "status": "closed_local_scope",
+        "evidence_or_blocker": "canonical protected workflow reused; 14 release/artifact policy tests pass locally; remote CI execution not certified"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R6-09",
+        "task": "إعادة البناء والتحقق في متصفح محلي",
+        "status": "closed_review_scope",
+        "evidence_or_blocker": "v1.0.23+23 build exit 0; actual served JS SHA matches; 7 browser acceptance checks; not a live deployment"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R6-10",
+        "task": "تخصيص سند القبض المستقل للفواتير",
+        "status": "open",
+        "evidence_or_blocker": "requires transactional allocations, idempotency, over-allocation rejection and prevention of duplicate cash posting"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R6-11",
+        "task": "عقود ومزامنة الخادم للدورات الجديدة",
+        "status": "open",
+        "evidence_or_blocker": "routing/holds/categories/vouchers/custody/returns require authoritative server contracts and multi-tenant authorization/idempotency tests; new aftercare is local-only"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R6-12",
+        "task": "التسوية بعملة مختلفة وفروق الصرف",
+        "status": "open",
+        "evidence_or_blocker": "receiving-account selection does not change invoice currency; exact-rate quote foundation exists but foreign settlement posting is not integrated"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 12,
+      "task": {
+        "id": "R6-13",
+        "task": "جاهزية التشغيل الفعلي",
+        "status": "blocked_external",
+        "evidence_or_blocker": "protected production settings/API hostname, TLS/server deployment and signed Android release unavailable/unverified; no deployment claimed"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 13,
+      "task": {
+        "id": "R6-14",
+        "task": "تراخيص وحقوق المكونات والأصول",
+        "status": "partial",
+        "evidence_or_blocker": "228 enumerated installed/resolved components with available texts; 8 package locations lack a local license file; legal/branding rights review pending"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 14,
+      "task": {
+        "id": "R6-15",
+        "task": "تدوير بيانات الاعتماد التي ظهرت سابقًا",
+        "status": "blocked_external",
+        "evidence_or_blocker": "previously exposed repository credential must be revoked/rotated in the owner account; no token is reproduced in reports or archives"
+      }
+    },
+    {
+      "source": "docs/quality-round6/tasks.json",
+      "index": 15,
+      "task": {
+        "id": "R6-16",
+        "task": "اختبارات التحمل والتعافي والمراقبة على بيئة مستهدفة",
+        "status": "open",
+        "evidence_or_blocker": "load/latency targets, restore drill on deployment data, alert delivery and rollback need real environment evidence"
+      }
+    },
+    {
+      "source": "docs/quality-round7/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R7-01",
+        "task": "تثبيت نسختَي سند القبض حسب التوضيح الجديد",
+        "status": "closed_local_scope",
+        "evidence_or_blocker": "سند الفاتورة تلقائي ومربوط برقمها؛ الإداري مستقل لا يخصص تلقائيًا ولا يعدّل رصيد أي فاتورة. هذا يحل محل مطلب تخصيص السند الإداري السابق R6-10."
+      }
+    },
+    {
+      "source": "docs/quality-round7/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R7-02",
+        "task": "دفتر وتتابع موحدان للسندات",
+        "status": "closed_local_scope",
+        "evidence_or_blocker": "ترقيم RV بالسنة داخل الشركة؛ تسجيل السند الآلي يستعمل قيد التحصيل ذاته بلا قيد نقدي مكرر؛ أُبقيت المستندات القديمة بأرقامها."
+      }
+    },
+    {
+      "source": "docs/quality-round7/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R7-03",
+        "task": "الحساب المقابل للسند الإداري",
+        "status": "closed_local_scope",
+        "evidence_or_blocker": "اختيار حساب مقابل تحليلي نشط متوافق مع العملة، وافتراضيًا رصيد عميل/التزام. لا تتحول الفاتورة إلى مدفوعة لمجرد وجود سند إداري."
+      }
+    },
+    {
+      "source": "docs/quality-round7/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R7-04",
+        "task": "النماذج العرضية المتجاوبة",
+        "status": "closed_tested",
+        "evidence_or_blocker": "الكتالوج والسند الإداري والبنك والمحفظة ونوافذ التحصيل تستعمل النواة المشتركة؛ عمود للجوال وعمودان عند اتساع العرض؛ الإجراءات خارج منطقة تمرير الحقول."
+      }
+    },
+    {
+      "source": "docs/quality-round7/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R7-05",
+        "task": "لوحة المفاتيح واستمرار القيم",
+        "status": "closed_tested",
+        "evidence_or_blocker": "اختبارات الكتالوج الفعلي 390/768/1440 في الوضعين؛ حفظ القيم أثناء التمرير وزر الحفظ متاح مع محاكاة لوحة المفاتيح على الجوال. اختبارات البنوك متعددة العروض ناجحة."
+      }
+    },
+    {
+      "source": "docs/quality-round7/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R7-06",
+        "task": "بناء ويب v23 جديد",
+        "status": "closed_review_scope",
+        "evidence_or_blocker": "بناء فعلي 1.0.23+23، فحص الأصول، تحقق متصفح محلي مع مطابقة SHA للملف المُقدّم."
+      }
+    },
+    {
+      "source": "docs/quality-round7/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R7-07",
+        "task": "أيقونة هوية التطبيق",
+        "status": "review_only",
+        "evidence_or_blocker": "أيقونة أصلية مولدة واحدة بحرف A وكحلي وذهبي؛ استبدلت أيقونة Flutter في الويب وAndroid. المصدر المولد يحمل علامة Genspark ولم تُحذف؛ يلزم اعتماد أصل نهائي تجاري."
+      }
+    },
+    {
+      "source": "docs/quality-round7/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R7-08",
+        "task": "Android Release ARM32/ARM64",
+        "status": "closed_review_scope",
+        "evidence_or_blocker": "توقيع debug تجريبي، وضع مراجعة محلي، ليس إصدار متجر. يُتحقق من الحزمة والإصدار والتوقيع والأيقونة ومكتبات ABI. لم يُجرّب على هاتف فعلي."
+      }
+    },
+    {
+      "source": "docs/quality-round7/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R7-09",
+        "task": "استبدال الإصدار المنشور دون حذف الموقع",
+        "status": "blocked_external",
+        "evidence_or_blocker": "موافقة المستخدم على الاستبدال فقط بعد نجاح النسخة. الاستضافة غير مسجّلة الدخول ولا يوجد تفويض متاح؛ لم يُحذف الموقع أو أي ملف منشور."
+      }
+    },
+    {
+      "source": "docs/quality-round7/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R7-10",
+        "task": "توقيع وإعداد Android للإنتاج",
+        "status": "blocked_external",
+        "evidence_or_blocker": "تحتاج مفاتيح الإنتاج المحمية وAPI معتمدًا. التوقيع التجريبي ليس توقيع متجر ولا يضمن تحديث تطبيق موقّع بمفتاح مختلف."
+      }
+    },
+    {
+      "source": "docs/quality-round7/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R7-11",
+        "task": "اكتمال الإنتاج السحابي والمحاسبي",
+        "status": "open",
+        "evidence_or_blocker": "عقود الخادم للدورات المحلية الجديدة، التسوية الأجنبية وفروق الصرف، المرتجع الضريبي، واختبارات التكامل والأداء والتعافي تبقى مفتوحة."
+      }
+    },
+    {
+      "source": "docs/quality-round7/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R7-12",
+        "task": "المراجعة الأمنية والقانونية النهائية",
+        "status": "open",
+        "evidence_or_blocker": "نجاح فحص npm لا يعادل اختبار اختراق. مراجعة نواقص التراخيص وحقوق الأصول، وتدوير بيانات الاعتماد التي ظهرت سابقًا، لازمة قبل اعتماد الإنتاج."
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R11J-01",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "إزالة HTTP الكتابي للسلة/checkout من المستودع؛ مرسل واحد عبر SyncEngine/CommerceSyncTransport ومسارات REST الموجودة، مع إبقاء العناوين وفق R11-H"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R11J-02",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "GET السلة وصفوفها وبصمتها ضمن معاملة قراءة واحدة، ورأس X-Cart-Revision متوافق Fastify ومكشوف لـCORS دون فتح origins جديدة"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R11J-03",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "أمر السلة مربوط بالمالك والشركة والمستودع والكمية وبصمة النسخة، ومفتاح عشوائي ثابت؛ منع lost-ack replay من تطبيق تعديل مرة أخرى أو الكتابة فوق نسخة أحدث"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R11J-04",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "تعديل السلة وسجل منع التكرار والاستجابة ضمن BEGIN IMMEDIATE واحدة في القاعدة الأساسية وبـidempotency_records القائمة؛ لا ترحيل أو قاعدة موازية"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R11J-05",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "حفظ طلب checkout الكامل ثابتاً مع النسخة المراجعة والأسعار والعملة والعناصر وبصمة السلة والمفتاح قبل الإرسال، بما فيه مسار القسيمة، دون fallback بسعر مخترع"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R11J-06",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "إعادة الطلب المؤكد تبحث سجل المفتاح قبل شرط النسخة وتعيد الطلب الموجود؛ الطلب الجديد يشترط النسخة الحالية ولا يعيد بناء سلة قديمة من reviewedItems"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R11J-07",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "إرسال العملية المطلوبة من الواجهة بمحرك المزامنة نفسه دون سحب أو تصريف عمليات غير مرتبطة، مع احترام تعطيل المزامنة والصيانة وحظر الاستعادة"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R11J-08",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "حجز شرطي للإرسال وإقرار محلي ذري، وإسقاط معرّف الطلب المؤكد بدل المؤقت وتنظيف سطور بنفس الإصدار فقط؛ لا مسح لتعديل أحدث أو عملية معلقة"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R11J-09",
+        "priority": "P0",
+        "status": "implemented_source_static_verified",
+        "title": "منع الإرسال الآلي للقديم الغامض عبر generic sync، وحفظ ID/hash/payload الأصلية؛ تعليق النوايا الجديدة عند unresolved/conflict/dead_letter وإرجاء صفوف حساب/شركة/مستودع آخر دون إرسالها"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R11J-10",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "واجهة الطلب تفرّق بين الحفظ المحلي والتأكيد ولا تعرض إجمالياً نهائياً صفرياً أو نجاحاً مؤكداً للمعلّق؛ العربة المحلية فقط لا تنتج أوامر سحابية جديدة"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R11J-11",
+        "priority": "P0",
+        "status": "pending_behavioral_release_gate",
+        "title": "اختبارات قبول واجهة للتزامن وفقد التأكيد والتعطل وإعادة الفتح والتعارض واللغة العربية وCORS وتثبيت المراجع وتدفق القسائم؛ الفحص النصي ليس exactly-once أو قبول SQL/HTTP"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R11J-12",
+        "priority": "P0",
+        "status": "pending_owner_reconciliation_ui",
+        "title": "واجهة مالك معتمدة لمصالحة عمليات legacy/نتائج غامضة وحالات رفض أو انتهاء lease؛ لا اختيار تلقائي للحالة ولا إعادة مفتاح جديد لتجاوز عملية قائمة"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 12,
+      "task": {
+        "id": "R11J-13",
+        "priority": "P0",
+        "status": "pending_coordinated_upgrade",
+        "title": "عميل وخادم متطابقان قبل الإصدار؛ الكتابات الجديدة بلا revision/protocol تُرفض، مع الاحتفاظ بإعادة قراءة مفاتيح طلبات قديمة مؤكدة ببصمتها السابقة دون تغيير مستنداتها"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 13,
+      "task": {
+        "id": "R11J-14",
+        "priority": "P0",
+        "status": "pending_auth_and_transport_review",
+        "title": "القبول التشغيلي لاستعادة الإرسال المقاطع والفلترة والـproviders والمزامنة بين الأجهزة وتفويض التخزين وتنظيف orphan واعتمادات كلمات المرور المرحلية وتحديثات الحالة/الاستلام وبقية المستودعات"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 14,
+      "task": {
+        "id": "R11J-15",
+        "priority": "P1",
+        "status": "pending_inherited_feature_closure",
+        "title": "الدليل الديناميكي والعملات والتوصيل وفلاتر السلة والبنوك والمحافظ والكتالوج والبحث وواتساب والإشعارات والطباعة وفشل التسليم والاسترداد وفق السجلات السابقة؛ لم تعتبر منجزة بهذه الجولة"
+      }
+    },
+    {
+      "source": "docs/quality-round11j/tasks.json",
+      "index": 15,
+      "task": {
+        "id": "R11J-16",
+        "priority": "P1",
+        "status": "deferred_until_overall_approval",
+        "title": "بناء v23 نظيف وتجربة واجهة اصطناعية واحدة وSQLite مع الصور ثم استعادتها مستقبلاً؛ لا بناء أو نشر أو قاعدة مفتوحة أو بيانات تجربة في هذه الجولة"
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R12-01",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "مراجعة جميع أنواع العمليات غير المعتمدة في القاعدة القائمة، مع عزل المالك والشركة وعدم نسبة القديم مجهول المالك إلى المستخدم الحالي."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R12-02",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "توثيق المراجعة في سجل مستقل دون إعادة كتابة مفاتيح العمليات أو بصماتها أو بياناتها؛ رفض الملاحظة إذا تغيرت الحالة أو النطاق."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R12-03",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "إعادة محاولة صريحة ومحدودة للأوامر القياسية ذات البصمة الصحيحة لنفس المالك وبعد فشل عابر/تفويض أو انتهاء lease؛ منع التعارض غير المحلول والدائم والقديم."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R12-04",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "قراءة إيصال خادم للمفتاح من نطاق المستخدم الموثق فقط؛ SELECT دون بيانات الطلب أو استجابة أعمال، ودون اعتماد تلقائي للدفع أو التعافي."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R12-05",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "حراسة دليل الحسابات على الجلسة والشركة وقاعدة البيانات والتفويض؛ الإلغاء والشهادة ليسا fallback محلياً."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R12-06",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "إضافة عملات للحساب التحليلي نفسه عبر واجهة الحسابات وخدمة account_currency_support الموجودة؛ حفظ الإضافة والتدقيق بمعاملة واحدة دون ترحيل قاعدة."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R12-07",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "حراسة النشر والإثبات والمراجعة الإدارية للدفع بسياق حي، وقراءة currencies/supported_currencies دون اعتبار مرجع التحويل تسوية."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R12-08",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "قراءة فئة التوصيل الفعالة وعملتها وسعرها من إدارة الشحن، وفحصها قبل إنشاء الطلب المحلي وإضافة السعر مرة واحدة مع snapshot؛ رفض تغير الفئة أو تجاوز الحد العددي."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R12-09",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "حراسة تعديل وأرشفة فئات الشحن بعد await وتبديل المستخدم والشركة والقاعدة، ورفض العملات غير المسجلة."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R12-10",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "تعليق إنشاء الطلب السحابي برسوم توصيل غير صفرية عند غياب عقد إدراج الرسوم في الفاتورة؛ منع إظهار إجمالي يدوي غير مسجل بالخادم."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R12-11",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "حقول العلامة والخصائص والأبعاد من نموذج الكتالوج نفسه، مع رفض المفاتيح المكررة والخاصية الفارغة؛ لا شاشة أو نموذج مكرر."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R12-12",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "تجميع أرقام مخزون الكتالوج بحسب الشركة والعملة، ورفض الجمع العددي المختلط؛ dashboard يحمل journalByCurrency بدلاً من انهيار المجاميع عند تعدد العملات."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 12,
+      "task": {
+        "id": "R12-13",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "إبطال خدمة البحث والاقتراحات واختيارها عند تغير الجلسة أو الشركة أو المستودع أو قاعدة البيانات والتفويض."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 13,
+      "task": {
+        "id": "R12-14",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "واتساب اليدوي يستخدم رقم الشركة المقدم فقط مع تحقق طوله، ويحترم منع الشبكة؛ إزالة وعود الدوام والإرجاع ومدة الشحن المخترعة وشرح حدود إعداد Meta."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 14,
+      "task": {
+        "id": "R12-15",
+        "priority": "P1",
+        "status": "implemented_source_static_verified",
+        "title": "حراسة تقارير الشركات والتصدير على جميع الشركات المطلوبة والعملة وتبديل الجلسة؛ تقوية معادلات CSV ذات بادئة تحكم وتنسيق عنوان مستند الأعمال."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 15,
+      "task": {
+        "id": "R12-16",
+        "priority": "P0",
+        "status": "pending_real_operations_reconciliation",
+        "title": "مصالحة العمليات التاريخية والمالية والتعارضات ذات نتائج غير مؤكدة بأدلة خادم/مستخدم حقيقية. لم تُفتح قاعدة أعمال ولم تُجرَ مصالحة بيانات فعلية."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 16,
+      "task": {
+        "id": "R12-17",
+        "priority": "P0",
+        "status": "pending_ui_acceptance",
+        "title": "قبول فقد التأكيد وتعطل العميل وإعادة التشغيل وانتهاء lease والتعارض واستعادة SQLite والصور وقفل التبويبات/الأجهزة عبر التطبيق الجاهز فقط."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 17,
+      "task": {
+        "id": "R12-18",
+        "priority": "P0",
+        "status": "pending_cloud_delivery_invoice_contract",
+        "title": "دمج رسوم فئات إدارة الشحن في الخادم والطلب والفاتورة والضريبة وإيراد الشحن والاسترداد دون تسعير موازٍ؛ المسار المدفوع محجوب صراحة حتى ذلك."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 18,
+      "task": {
+        "id": "R12-19",
+        "priority": "P1",
+        "status": "pending_feature_acceptance_and_remaining_backlog",
+        "title": "قبول الحسابات والعملات والبنوك والمحافظ ووجهات الدفع والكتالوج والبحث وواتساب والتقارير؛ ودعم بقية المستودعات والاستلام وحالات الشحن وفشل التسليم والاسترداد وكل المهام الموروثة."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 19,
+      "task": {
+        "id": "R12-20",
+        "priority": "P1",
+        "status": "pending_external_integration",
+        "title": "اعتمادات Meta وwebhook والتحقق وحساب التخزين وسياسات تنظيف الرفع وخدمات الدفع الخارجية واختبارات التكامل؛ لا معلومات ربط أو أرقام وهمية."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 20,
+      "task": {
+        "id": "R12-21",
+        "priority": "P0",
+        "status": "blocked_until_evidence_and_approval",
+        "title": "اعتماد التعافي وإعادة الربط بعد مراجعة مصدر البيانات والوجهة والملكية ومطابقة كل العمليات. لا مسح restore_review_required من تقرير أو ملاحظة."
+      }
+    },
+    {
+      "source": "docs/quality-round12/tasks.json",
+      "index": 21,
+      "task": {
+        "id": "R12-22",
+        "priority": "P1",
+        "status": "deferred_until_overall_approval",
+        "title": "بناءات v23 نظيفة متطابقة للويب والتطبيق والمحلي، تجربة واجهة واحدة وSQLite حقيقي مع الصور، بوابات الأمان والتراخيص والخصوصية والإتاحة والأداء ثم نشر مرحلي مع rollback."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 0,
+      "task": {
+        "id": "R13-01",
+        "status": "implemented_source_static_verified",
+        "priority": "P1",
+        "title": "تمديد جدول x7_delivery_methods القائم بعملة وربط خدمة كتالوج وحساب إيراد وإصدار؛ ترحيل 064 إضافة مصدر فقط، دون تعديل بصمات الترحيلات الـ63 السابقة."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 1,
+      "task": {
+        "id": "R13-02",
+        "status": "implemented_source_static_verified",
+        "priority": "P1",
+        "title": "إدارة فئات التوصيل من الشاشة القائمة؛ الخدمة والحساب والعملة من بيانات فعلية، لا منتجات أو حسابات أو أسعار تأسيسية وهمية."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 2,
+      "task": {
+        "id": "R13-03",
+        "status": "implemented_source_static_verified",
+        "priority": "P0",
+        "title": "حفظ الفئة السحابية بمعاملة وتدقيق وCAS ومفتاح idempotency مرتبط بالمستخدم والشركة والبيانات؛ إعادة المفتاح قبل فحص الإصدار."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 3,
+      "task": {
+        "id": "R13-04",
+        "status": "implemented_source_static_verified",
+        "priority": "P0",
+        "title": "نية تعديل فئة على الجهاز قبل الشبكة؛ منع نية بديلة بالتزامن، وإعادة الطلب الأصلي فقط عند فقد التأكيد؛ ربط النية بوجهة API وعدم حذفها تلقائياً."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 4,
+      "task": {
+        "id": "R13-05",
+        "status": "implemented_source_static_verified",
+        "priority": "P0",
+        "title": "مسار معاينة خادم للقراءة فقط يشترك مع تأكيد الطلب في مخطط واحد للأسعار والخصم والضريبة وفئة التوصيل وبصمة السياق."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 5,
+      "task": {
+        "id": "R13-06",
+        "status": "implemented_source_static_verified",
+        "priority": "P0",
+        "title": "حوار مراجعة إجمالي الخادم قبل إرسال الطلب، وإبطال الاعتماد عند تبديل الجلسة/الشركة/المستودع/القاعدة/العنوان/الفئة/القسيمة/طريقة الدفع."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 6,
+      "task": {
+        "id": "R13-07",
+        "status": "implemented_source_static_verified",
+        "priority": "P0",
+        "title": "تمرير نسخة عميقة فعلية من مراجعة المبلغ إلى الأمر المحفوظ، وربط البصمة بالوجهة والمجاميع؛ نقل الإرسال القياسي الوحيد دون HTTP مباشر في مستودع الأمر."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 7,
+      "task": {
+        "id": "R13-08",
+        "status": "implemented_source_static_verified",
+        "priority": "P0",
+        "title": "بند خدمة توصيل فعلي مرة واحدة في الطلب والفاتورة ولقطة غير قابلة للتعديل؛ تحقق القاعدة من الفئة المعتمدة والكمية والإيراد والعملة وبصمة المراجعة."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 8,
+      "task": {
+        "id": "R13-09",
+        "status": "implemented_source_static_verified",
+        "priority": "P0",
+        "title": "فصل الخصم على البضائع عن رسم التوصيل، وتوزيع تراكمي BigInt يحافظ على الصفر والمجاميع؛ حساب ضريبة half-up صحيح دون تجاوز الأعداد الوسيطة."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 9,
+      "task": {
+        "id": "R13-10",
+        "status": "implemented_source_static_verified",
+        "priority": "P0",
+        "title": "تطابق صافي/ضريبة/إجمالي الفاتورة مع العرض المعتمد وبنفس تاريخ السياسة داخل المعاملة؛ استخدام إجمالي الفاتورة في الطلب وعرض العملة."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 10,
+      "task": {
+        "id": "R13-11",
+        "status": "implemented_source_static_verified",
+        "priority": "P1",
+        "title": "تخصيص صافي التوصيل لحساب الإدارة عند الإصدار وعند الاعتراف بالاستلام؛ حسابات إيراد البضائع منفصلة، وعمولات البضائع لا تتضخم برسوم التوصيل والضريبة."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 11,
+      "task": {
+        "id": "R13-12",
+        "status": "implemented_source_static_verified",
+        "priority": "P0",
+        "title": "المرتجع يحتسب صافي الفاتورة وضريبتها المحفوظين توزيعاً تراكمياً، ويتحقق من الرصيد والكمية وصلاحية المستودع؛ خط التوصيل يعكس حساب الإيراد المحفوظ."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 12,
+      "task": {
+        "id": "R13-13",
+        "status": "implemented_source_static_verified",
+        "priority": "P1",
+        "title": "تحديث قيد تحقق سطر المرتجع في مصدر الترحيل الجديد ليتوافق مع صافي المستند بدلاً من سعر الوحدة الخام، دون تعديل مردودات قديمة أو إسقاط قيود عدم التعديل."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 13,
+      "task": {
+        "id": "R13-14",
+        "status": "implemented_source_static_verified",
+        "priority": "P1",
+        "title": "الطباعة توضح الفئة والخصم ومجموع البنود والصافي والضريبة؛ بند التوصيل لا يضاف إلى الإجمالي مرة ثانية؛ إخفاء روابط الدفاتر الداخلية من قراءة العميل."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 14,
+      "task": {
+        "id": "R13-15",
+        "status": "implemented_source_static_verified",
+        "priority": "P0",
+        "title": "الطلبات القديمة المؤكدة تعيد مفتاحها وبصمتها الأصليين قبل فحص الأسعار الجديدة؛ القديم غير المؤكد بلا مراجعة توصيل يظل للتسوية ولا يُرقى أو يعاد إنشاؤه تلقائياً."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 15,
+      "task": {
+        "id": "R13-16",
+        "status": "pending_behavioral_and_migration_acceptance",
+        "priority": "P0",
+        "title": "قبول ترحيل 064 والخادم والعميل المتطابقين، ثم سيناريوهات الواجهة الحقيقية للخصم والضريبة الشاملة/غير الشاملة وفقد التأكيد والاستلام والمرتجعات؛ لم يُنفذ شيء منها."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 16,
+      "task": {
+        "id": "R13-17",
+        "status": "pending_real_data_reconciliation",
+        "priority": "P0",
+        "title": "مصالحة العمليات القديمة غير المؤكدة والتعارضات ونيات إدارة الشحن التي يرفضها الخادم بأدلة مناسبة؛ لا حذف ولا رفع لحظر الاستعادة."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 17,
+      "task": {
+        "id": "R13-18",
+        "status": "pending_failed_delivery_and_cash_refund",
+        "priority": "P0",
+        "title": "إكمال دورة فشل التوصيل قبل الاعتراف المالي مع رد المدفوعات الفعلية ومراجعة الدفع. المردود الحالي رصيد دائن/تخفيض ذمم وليس إثبات تحويل نقدي للعميل."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 18,
+      "task": {
+        "id": "R13-19",
+        "status": "pending_full_repository_and_feature_acceptance",
+        "priority": "P1",
+        "title": "تغطية بقية مستودعات الحفظ المؤجل وقبول الحسابات والعملات والدفع والكتالوج والبحث وواتساب والتقارير وجميع المتطلبات الموروثة؛ لا اعتماد شامل للمنصة."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 19,
+      "task": {
+        "id": "R13-20",
+        "status": "pending_external_configuration",
+        "priority": "P1",
+        "title": "ضبط واعتماد حسابات Meta وwebhook والتخزين وخدمات الدفع والتوقيع والتسويات ومراجعة الخصوصية والتراخيص؛ لا بيانات اعتماد أو أرقام وهمية."
+      }
+    },
+    {
+      "source": "docs/quality-round13/tasks.json",
+      "index": 20,
+      "task": {
+        "id": "R13-21",
+        "status": "blocked_manual_release",
+        "priority": "P0",
+        "title": "بعد اكتمال الخطة واعتماد البوابات: تجربة واجهة جاهزة فقط وSQLite حقيقي مع الصور وقبول التعافي والتزامن ثم بناءات ويب/تطبيق/محلي نظيفة وإصدار مرحلي؛ لا بناء أو نشر الآن."
+      }
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+TAP version 13
+# (node:4986) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sealed v2 adopts exact parent-first cost centers and warehouse link in the existing definition transaction without access grants
+ok 1 - sealed v2 adopts exact parent-first cost centers and warehouse link in the existing definition transaction without access grants
+  ---
+  duration_ms: 545.621305
+  type: 'test'
+  ...
+# Subtest: cost-center cycle rejects without canonical partial definitions
+ok 2 - cost-center cycle rejects without canonical partial definitions
+  ---
+  duration_ms: 377.982874
+  type: 'test'
+  ...
+# Subtest: cost-center cross-parent rejects without canonical partial definitions
+ok 3 - cost-center cross-parent rejects without canonical partial definitions
+  ---
+  duration_ms: 336.410045
+  type: 'test'
+  ...
+# Subtest: cost-center missing-parent rejects without canonical partial definitions
+ok 4 - cost-center missing-parent rejects without canonical partial definitions
+  ---
+  duration_ms: 363.279757
+  type: 'test'
+  ...
+# Subtest: cost-center inactive-parent rejects without canonical partial definitions
+ok 5 - cost-center inactive-parent rejects without canonical partial definitions
+  ---
+  duration_ms: 313.249864
+  type: 'test'
+  ...
+# Subtest: cost-center duplicate-id rejects without canonical partial definitions
+ok 6 - cost-center duplicate-id rejects without canonical partial definitions
+  ---
+  duration_ms: 325.177469
+  type: 'test'
+  ...
+# Subtest: cost-center duplicate-code rejects without canonical partial definitions
+ok 7 - cost-center duplicate-code rejects without canonical partial definitions
+  ---
+  duration_ms: 307.200841
+  type: 'test'
+  ...
+# Subtest: cost-center invalid-type rejects without canonical partial definitions
+ok 8 - cost-center invalid-type rejects without canonical partial definitions
+  ---
+  duration_ms: 423.95546
+  type: 'test'
+  ...
+# Subtest: cost-center long-name rejects without canonical partial definitions
+ok 9 - cost-center long-name rejects without canonical partial definitions
+  ---
+  duration_ms: 372.24899
+  type: 'test'
+  ...
+# Subtest: cost-center source-company rejects without canonical partial definitions
+ok 10 - cost-center source-company rejects without canonical partial definitions
+  ---
+  duration_ms: 316.661244
+  type: 'test'
+  ...
+# Subtest: cost-center source-id rejects without canonical partial definitions
+ok 11 - cost-center source-id rejects without canonical partial definitions
+  ---
+  duration_ms: 306.768972
+  type: 'test'
+  ...
+# Subtest: cost-center legacy-pending rejects without canonical partial definitions
+ok 12 - cost-center legacy-pending rejects without canonical partial definitions
+  ---
+  duration_ms: 309.943409
+  type: 'test'
+  ...
+# Subtest: cost-center invalid-creator rejects without canonical partial definitions
+ok 13 - cost-center invalid-creator rejects without canonical partial definitions
+  ---
+  duration_ms: 299.433407
+  type: 'test'
+  ...
+# Subtest: cost-center missing-branch rejects without canonical partial definitions
+ok 14 - cost-center missing-branch rejects without canonical partial definitions
+  ---
+  duration_ms: 303.431636
+  type: 'test'
+  ...
+# Subtest: cost-center inactive-branch rejects without canonical partial definitions
+ok 15 - cost-center inactive-branch rejects without canonical partial definitions
+  ---
+  duration_ms: 293.96038
+  type: 'test'
+  ...
+# Subtest: cost-center wrong-branch-type rejects without canonical partial definitions
+ok 16 - cost-center wrong-branch-type rejects without canonical partial definitions
+  ---
+  duration_ms: 318.277333
+  type: 'test'
+  ...
+# Subtest: cost-center cross-company-branch rejects without canonical partial definitions
+ok 17 - cost-center cross-company-branch rejects without canonical partial definitions
+  ---
+  duration_ms: 296.630847
+  type: 'test'
+  ...
+# Subtest: cost-center v1-extra-field rejects without canonical partial definitions
+ok 18 - cost-center v1-extra-field rejects without canonical partial definitions
+  ---
+  duration_ms: 299.969162
+  type: 'test'
+  ...
+# Subtest: cost-center existing-target rejects without canonical partial definitions
+ok 19 - cost-center existing-target rejects without canonical partial definitions
+  ---
+  duration_ms: 287.115096
+  type: 'test'
+  ...
+# Subtest: cost-center audit failure rolls back centers, canonical warehouse/chart/company and receipt; staged exact retry succeeds
+ok 20 - cost-center audit failure rolls back centers, canonical warehouse/chart/company and receipt; staged exact retry succeeds
+  ---
+  duration_ms: 298.085495
+  type: 'test'
+  ...
+# Subtest: v1 receipt remains unchanged and a later v2 manifest cannot overwrite its immutable binding
+ok 21 - v1 receipt remains unchanged and a later v2 manifest cannot overwrite its immutable binding
+  ---
+  duration_ms: 334.722472
+  type: 'test'
+  ...
+# Subtest: iterative center validation supports a deep neutral hierarchy without recursive stack overflow
+ok 22 - iterative center validation supports a deep neutral hierarchy without recursive stack overflow
+  ---
+  duration_ms: 18.13101
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7723.832352

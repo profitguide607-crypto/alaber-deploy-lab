@@ -1,0 +1,43 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: staged definition review verifies digest and source before separate commit without local/outbox writes
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: status-scope cannot become definition approval
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: duplicate-indices cannot become definition approval
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: chunk-hash cannot become definition approval
+00:01 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: preview-target cannot become definition approval
+00:01 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: preview-count cannot become definition approval
+00:01 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: preview-expired cannot become definition approval
+00:01 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: preview-grant cannot become definition approval
+00:01 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: review-target cannot become definition approval
+00:02 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: review-hash cannot become definition approval
+00:02 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: review-bytes cannot become definition approval
+00:02 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: after-mismatch cannot become definition approval
+00:02 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: unknown-field cannot become definition approval
+00:02 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: duplicate-field cannot become definition approval
+00:02 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: foreign-id cannot become definition approval
+00:03 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: delete-action cannot become definition approval
+00:03 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: currency-withdrawal cannot become definition approval
+00:03 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt manifest_hash is not accepted
+00:03 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt review_hash is not accepted
+00:03 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt command_hash is not accepted
+00:03 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt operation_id is not accepted
+00:04 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt changed_record_count is not accepted
+00:04 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt definitions_reconciled is not accepted
+00:04 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt grants_permissions is not accepted
+00:04 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt authority_activated is not accepted
+00:04 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: cancel invalidates definition approval
+00:05 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: source-change invalidates definition approval
+00:05 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: credential-change invalidates definition approval
+00:05 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: new-parent invalidates definition approval
+00:05 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: discard invalidates definition approval
+00:05 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: no-change definition cannot be force committed
+00:05 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: lost stage ack resumes identical chunk only after a fresh owner review
+00:06 +32: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart
+00:07 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart: definition commit requires independent explicit acceptance after verified review
+00:10 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart: cancel staged definition review does not apply canonical changes
+00:11 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart: changed source disables previously accepted definition review
+00:12 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart: no-op definition review cannot be force approved
+00:12 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart: 390px ar paged definition review is localized and has no overflow or storage identifiers
+00:13 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart: 390px en paged definition review is localized and has no overflow or storage identifiers
+00:14 +38: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_live_readonly_test.dart
+00:15 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_live_readonly_test.dart: actual Dart preview and consent restore a legitimately revoked original staff binding through real sealed AppModule HTTP; replay stays historical
+00:19 +39: All tests passed!

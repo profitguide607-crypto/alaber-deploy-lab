@@ -1,0 +1,23 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":24099,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/online_registration_readonly_test.dart"},"type":"suite","time":1}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/online_registration_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1865}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":8,"line":null,"column":null,"url":null},"type":"group","time":1867}
+{"test":{"id":3,"name":"existing API registration creates independent remote principal and temporary session without cached password","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":66,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/online_registration_readonly_test.dart"},"type":"testStart","time":1868}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2054}
+{"test":{"id":4,"name":"remember choice caches only the verified principal alias","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":91,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/online_registration_readonly_test.dart"},"type":"testStart","time":2055}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2325}
+{"test":{"id":5,"name":"no consent means no network request and no state replacement","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":105,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/online_registration_readonly_test.dart"},"type":"testStart","time":2325}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2341}
+{"test":{"id":6,"name":"another authenticated account must sign out before new registration","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":114,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/online_registration_readonly_test.dart"},"type":"testStart","time":2342}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2354}
+{"test":{"id":7,"name":"staff rights unexpectedly returned for a newly registered customer are rejected","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":122,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/online_registration_readonly_test.dart"},"type":"testStart","time":2354}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2375}
+{"test":{"id":8,"name":"malformed profile cannot leave accepted tokens behind","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":146,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/online_registration_readonly_test.dart"},"type":"testStart","time":2376}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2393}
+{"test":{"id":9,"name":"delayed registration cannot replace a different account session","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":163,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/online_registration_readonly_test.dart"},"type":"testStart","time":2393}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2407}
+{"test":{"id":10,"name":"workspace restore quarantine prevents registration traffic","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":190,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/online_registration_readonly_test.dart"},"type":"testStart","time":2408}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2418}
+{"success":true,"type":"done","time":2438}

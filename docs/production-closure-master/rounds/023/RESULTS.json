@@ -1,0 +1,52 @@
+{
+  "round": 23,
+  "baseline": "5df78ed3953b251a927f7cf8cf81cbcea3e0385d",
+  "source_hashes_verified": 736,
+  "previous_evidence_hashes_verified": 40,
+  "new_read_repository_tests": 3,
+  "directed_tests": 29,
+  "gate_tests": 11,
+  "debug_faq_mutation": {
+    "exit": 1,
+    "test_failures": 3,
+    "same_failure_stage": "saveDraft ref.invalidate in Flutter debug",
+    "runtime_fix_applied": false,
+    "profile_regression_proven": false
+  },
+  "test_company_scope": "SQLite in-memory fixtures for two companies, no UI licensing or restore",
+  "blocked": [
+    "authorized connected transport",
+    "supported physical notification delivery",
+    "B44 authorized origin or valid test license",
+    "compiled active-session administration revocation",
+    "explicit paraphrase refusal",
+    "connected assistant acceptance"
+  ],
+  "total": 61,
+  "software_complete": 12,
+  "remaining_software": 49,
+  "production_accepted": 1,
+  "tasks_closed_this_round": 0,
+  "production_ready": false,
+  "product_source_changed": false,
+  "server_source_changed": false,
+  "migrations_changed": false,
+  "migration_083_executed": false,
+  "new_build": false,
+  "full_suite_rerun": false,
+  "android_built": false,
+  "pushed": false,
+  "published": false,
+  "workflow_triggered": false,
+  "exits": {
+    "repository": 0,
+    "source": 0,
+    "gates": 0,
+    "analyze": 0,
+    "prior-evidence": 0,
+    "debug-mutation": 1,
+    "audit": 0,
+    "preview": 1
+  },
+  "preview_blockers": 46
+}

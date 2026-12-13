@@ -1,0 +1,76 @@
+{
+  "phase": "R16-live-development",
+  "inherits": "../quality-round16-commercial/tasks.json",
+  "baseline_commit": "42f7cbfe67b4d4dde846d1389fa2e02c5dd0877c",
+  "historical_acceptance_not_rewritten": true,
+  "tasks": [
+    {
+      "id": "R16-L01",
+      "status": "source_implemented_static_verified_NOT_ui_accepted",
+      "task": "سياسة ضريبة محلية مؤرخة في المسار القائم: مسودة، اعتماد، نطاق الشركة، صلاحيات وسجل تدقيق، دون حسابات أو نسب أو ضرائب مشتريات جديدة.",
+      "acceptance": "لم تحفظ قاعدة أو تعتمد نسبة من الواجهة في هذه الدفعة.",
+      "evidence": "verification.json"
+    },
+    {
+      "id": "R16-L02",
+      "status": "source_implemented_static_verified_NOT_ui_accepted",
+      "task": "عرض نهائي محلي ببصمة مراجعة، حساب صحيح بأعداد صحيحة مع الخصم قبل الضريبة، أسعار شاملة/غير شاملة وخدمة توصيل مرة واحدة.",
+      "acceptance": "لم ينفذ طلب أو فاتورة تجريبية من سكربت أو واجهة.",
+      "evidence": "verification.json"
+    },
+    {
+      "id": "R16-L03",
+      "status": "source_implemented_static_verified_NOT_ui_accepted",
+      "task": "خصم موثق داخل شاشة الطلب الحالية، مخول بصلاحيتي الطلبات والكتابة المالية، يقفل بعد الاعتماد وإثبات الدفع المعلق ويرفض تغيير النطاق واللقطة القديمة.",
+      "acceptance": "واجهة جديدة غير مبنية وغير مختبرة بالنقر؛ لا قبول بصري.",
+      "evidence": "verification.json"
+    },
+    {
+      "id": "R16-L04",
+      "status": "source_implemented_static_verified_NOT_ui_accepted",
+      "task": "ربط لقطة الضريبة بالاعتراف والفاتورة والمرتجع الجزئي والقيود، توزيع تراكمي للتقريب وقفل طلب مرتجع ثان حتى إنهاء الأول.",
+      "acceptance": "لم تقبل دورة مرتجعات ضريبية أو مطابقة دفتر؛ تقرير الضريبة التفصيلي والطباعة المحلية يحتاجان الاستكمال.",
+      "evidence": "verification.json"
+    },
+    {
+      "id": "R16-L05",
+      "status": "source_implemented_static_verified_NOT_ui_accepted",
+      "task": "رفض تعارض معرّف القيد ومحتواه والتحقق وقت التشغيل من الإشارات والحد الصحيح وعملة الحساب دون الاعتماد على assert.",
+      "acceptance": "فحص مصدر فقط؛ اختبارات إعادة المحاولة والقيود من التطبيق باقية.",
+      "evidence": "verification.json"
+    },
+    {
+      "id": "R16-L06",
+      "status": "open_software_and_acceptance",
+      "task": "تقارير الضريبة ومطابقة دفاتر المحلي والخادم والطباعة والخصم والمرتجعات ذات الصلة؛ المحقق وغير المحقق من فروق العملات وفروق تكلفة المخزون؛ التحقق من المتوسط المرجح.",
+      "reason": "لا يجوز إغلاقها بوجود الحسابات أو بتمرير التحليل الساكن."
+    },
+    {
+      "id": "R16-L07",
+      "status": "open_software_and_acceptance",
+      "task": "إتمام المزامنة والتعارضات وإعادة المحاولة واختبار فقدان/تكرار البيانات من أجهزة معزولة دون مسح حجر الاستعادة.",
+      "reason": "لا تجربة مزامنة طرف لطرف في هذه الدفعة."
+    },
+    {
+      "id": "R16-L08",
+      "status": "open_business_ui_acceptance",
+      "task": "قبول دورة واجهة واحدة شاملة بعد اكتمال الخطة، ثم النسخة التجريبية SQLite واختبار مساري الاستعادة وتسليم كلمة المرور منفصلة.",
+      "reason": "باقي التطوير لم يكتمل؛ لا إعادة توصيف القبول المحايد القديم كقبول للتغييرات الجديدة."
+    },
+    {
+      "id": "R16-L09",
+      "status": "blocked_external_environment_and_data",
+      "task": "المزود الحقيقي للتحويل والاسترداد والمصالحة التاريخية والمنصات والأحمال والأمان والتراخيص الشاملة.",
+      "reason": "المزود وبيانات الأعمال التاريخية وأجهزة القبول وبيئة الحمل لم تقدم؛ ما يمكن فحصه ساكناً لا يعد قبولاً لها."
+    },
+    {
+      "id": "R16-L10",
+      "status": "blocked_by_whole_plan_gate",
+      "task": "تنظيف وتجهيز ZIP نهائي من commit مدفوع، تقارير نهائية وبناء مكتمل ونشر Surge V24، ثم مراجعة النقر والنسخ والاستعادة.",
+      "reason": "طلب المالك يمنع التسليم والبناء والنشر النهائي قبل استكمال التطوير؛ لا رابط معاينة أو نسخة نهائية لهذه الدفعة."
+    }
+  ],
+  "latest_development_checkpoint": "../quality-round16-operation-version/continuity.json",
+  "latest_development_tasks": "../quality-round16-operation-version/tasks.json",
+  "latest_checkpoint_is_final_closure": false
+}

@@ -1,0 +1,52 @@
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import {createHash,randomBytes} from 'node:crypto';
+import {writeFileSync,readFileSync} from 'node:fs';
+const root='/home/user/proj/extracted/Alaber-A26.20.206-main';
+const {MIGRATIONS}=await import(root+'/server/dist/database.service.js');
+const {importNativeIdentity}=await import(root+'/server/dist/auth/native-identity-import.js');
+const {importNativeDefinitions}=await import(root+'/server/dist/auth/native-definition-import.js');
+const {bindNativeAccountKeys}=await import(root+'/server/dist/accounting/native-account-keys.js');
+const {approvedAccountKey,accountKeyContracts}=await import(root+'/server/dist/accounting/native-account-key-review.js');
+const {identityCommand,definitionManifest,transfer,workspace}=await import(root+'/server/test/fixtures/native-definition-http.mjs');
+const db=new DatabaseSync(':memory:');
+const evidence={scope:'ITEM_1_ONLY_DIAGNOSTIC_NOT_INDEPENDENT_REVIEW',production_ready:false,candidate_is_inactive:true,migration_083_executed:false,business_transactions_generated:false,independent_reviews_completed:0};
+try{
+ db.exec("PRAGMA foreign_keys=ON;CREATE TABLE schema_migrations(id TEXT PRIMARY KEY,checksum TEXT NOT NULL)");
+ const baseline=MIGRATIONS.filter(m=>m.id<'083_native_definition_reconciliation');assert.equal(baseline.length,82);
+ for(const m of baseline){db.exec(m.sql);db.prepare('INSERT INTO schema_migrations(id,checksum) VALUES(?,?)').run(m.id,createHash('sha256').update(m.sql).digest('hex'));}
+ const identity=identityCommand();importNativeIdentity(db,identity,workspace);
+ const manifest=definitionManifest(),t=transfer(manifest);for(const c of t.chunks)importNativeDefinitions(db,c,workspace);importNativeDefinitions(db,t.commit,workspace);
+ const asset=manifest.accounts[0],inventory=manifest.accounts[1];assert.equal(asset.systemKey,null);
+ const beforeAudit=db.prepare('SELECT count(*) n FROM audit_log').get().n;
+ // Isolated definition metadata only: emulate a pre-existing/manual key.
+ db.prepare("UPDATE accounts SET system_key='assets' WHERE id=?").run(asset.id);
+ assert.equal(db.prepare('SELECT count(*) n FROM audit_log').get().n,beforeAudit);
+ assert.equal(approvedAccountKey(db,workspace,asset.companyId,asset.id),null);
+ const binding=(a,key,sourceKey=a.systemKey)=>({companyId:a.companyId,accountId:a.id,key,expected:{code:a.code,nameAr:a.nameAr,nameEn:a.nameEn,type:a.type,normalBalance:a.normalBalance,posting:a.posting,active:a.active,parentId:a.parentId,currencyMode:a.currencyMode,currencies:[...a.currencies].sort(),sourceKey}});
+ const c={protocol:'native-account-keys-review1-v1',workspaceId:workspace,ownerId:'definition-owner',identity,identityRequestHash:identity.requestHash,bindings:[binding(asset,'assets','assets'),binding(inventory,'inventory_transit')],challenge:randomBytes(32).toString('hex')};
+ const secret=randomBytes(32).toString('hex'),run=c=>bindNativeAccountKeys(db,c,workspace,secret);
+ const review1=run(c),c2={...c,protocol:'native-account-keys-review2-v1',review1},review2=run(c2);
+ const c3={...c2,protocol:'native-account-keys-approval1-v1',review2,approved:true},approval1=run(c3);
+ const result=run({...c3,protocol:'native-account-keys-approval2-v1',approval1});
+ assert.equal(result.keys_bound,true);assert.equal(result.changed_count,1);
+ assert.equal(result.bindings.some(b=>b.accountId===asset.id&&b.key==='assets'),true);
+ assert.equal(approvedAccountKey(db,workspace,asset.companyId,asset.id),'assets');
+ evidence.provenance_finding={id:'AK-SELF-01',severity:'HIGH_BEFORE_INTEGRATION',reproduced:true,expected_for_unproven_original_null_key:'reject mixed plan or require separately approved provenance evidence',observed:'Client expected.sourceKey equal to requested key bypassed approvedAccountKey check for manually keyed account; a mixed plan committed a different null-key account and recorded both accounts; approvedAccountKey now returns the formerly unproven manual key.',original_manifest_system_key:asset.systemKey,manual_key_was_audited:false,before_approved_key:null,after_approved_key:'assets',canonical_changes:result.changed_count,receipt_binding_count:result.bindings.length,receipt_includes_preexisting_unproven_key:true,review2_target_hash_verified:true,not_observed_in_live_runtime:true};
+ evidence.executed_migration_count=db.prepare('SELECT count(*) n FROM schema_migrations').get().n;
+ evidence.unapproved_083_table_absent=!db.prepare("SELECT 1 FROM sqlite_master WHERE name='native_definition_reconciliations'").get();
+ evidence.business_tables=Object.fromEntries(['orders','sales_invoices','journal_entries','payment_receipts','inventory_movements'].map(t=>[t,db.prepare(`SELECT count(*) n FROM ${t}`).get().n]));
+ assert.ok(Object.values(evidence.business_tables).every(n=>n===0));
+ assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[]);
+ evidence.foreign_key_check_clean=true;
+ const failures=readFileSync(root+'/server/src/accounting/failed-delivery.service.ts','utf8');
+ const fields=readFileSync(root+'/server/src/auth/native-definition-reconcile-state.ts','utf8');
+ const source=readFileSync(root+'/server/src/accounting/native-account-key-review.ts','utf8');
+ const lineOf=(s,text)=>s.slice(0,s.indexOf(text)).split('\n').length;
+ assert.equal(accountKeyContracts.inventory[2],0);assert.ok(failures.includes("l.system_key==='inventory'&&l.credit_minor===cost"));
+ evidence.inventory_contract_finding={id:'AK-SELF-02',type:'STATIC_CROSS_FILE_CONFLICT_NOT_BUSINESS_TEST',candidate_inventory_posting:accountKeyContracts.inventory[2],warehouse_inventory_is_posting:true,failed_delivery_requires_credit_line_key_inventory:true,source_refs:[{file:'server/src/accounting/native-account-key-review.ts',line:lineOf(source,"inventory:['asset','debit',0]")},{file:'server/src/accounting/failed-delivery.service.ts',line:lineOf(failures,"l.system_key==='inventory'&&l.credit_minor===cost")}],interpretation:'The candidate inventory key is a non-posting group, while an existing failed-delivery guard expects inventory on a posted credit line. This is not evidence that a live failed-delivery scenario ran. Do not remap a warehouse posting account to the non-posting inventory key to force this guard.'};
+ assert.ok(fields.includes('row[key]!==value'));
+ evidence.definition_overlay_finding={id:'AK-SELF-03',type:'STATIC_INTEGRATION_BLOCKER',reference:'server/src/auth/native-definition-reconcile-state.ts',line:lineOf(fields,'row[key]!==value'),observation:'Existing definition reconciliation compares all old mapped fields, including system_key, against canonical rows. The candidate binds a formerly null system_key without updating the immutable source definition snapshot; integration compatibility is not implemented. No change to v2 or migration 083 made.'};
+}catch(error){console.error(error);process.exitCode=1;throw error;}finally{db.close();}
+writeFileSync('/home/user/account-key-review-round/evidence/provenance-diagnostic.json',JSON.stringify(evidence,null,2)+'\n');
+console.log(JSON.stringify(evidence,null,2));

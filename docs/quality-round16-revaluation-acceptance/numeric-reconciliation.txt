@@ -1,0 +1,175 @@
+{
+  "passed_for_observed_scope": true,
+  "execution": "actual UI only; reconciliation reads exported artifacts and does not post or mutate data",
+  "scope": "nine actual experimental cash/capital journals; four newly appended documents; same fiscal year only",
+  "journal_count": 9,
+  "observed_line_count": 22,
+  "old_five_documents_preserved_in_UI": true,
+  "new_documents": [
+    {
+      "mode": "reversal",
+      "reference": "R16-USD-REVERSE-FULL-01",
+      "journal_id": "cash:local-admin-company:cash-reverse-1793717718647000",
+      "UI_reviewed_lines": [
+        {
+          "code": "1110",
+          "debit_minor": 100,
+          "credit_minor": 0
+        },
+        {
+          "code": "1160",
+          "debit_minor": 0,
+          "credit_minor": 100
+        }
+      ],
+      "saved_visible_in_UI": true,
+      "evidence": "ui/reversal-result.json"
+    },
+    {
+      "mode": "revalue",
+      "reference": "R16-USD-REVALUE-12-01",
+      "journal_id": "cash:local-admin-company:cash-1793717745013000",
+      "UI_reviewed_lines": [
+        {
+          "code": "1110",
+          "debit_minor": 20,
+          "credit_minor": 0
+        },
+        {
+          "code": "5220",
+          "debit_minor": 0,
+          "credit_minor": 20
+        }
+      ],
+      "saved_visible_in_UI": true,
+      "evidence": "ui/revalue-result.json"
+    },
+    {
+      "mode": "partial",
+      "reference": "R16-USD-RENT-REVALUED-01",
+      "journal_id": "cash:local-admin-company:cash-1793717825590000",
+      "UI_reviewed_lines": [
+        {
+          "code": "1110",
+          "debit_minor": 0,
+          "credit_minor": 60
+        },
+        {
+          "code": "5320",
+          "debit_minor": 60,
+          "credit_minor": 0
+        },
+        {
+          "code": "5220",
+          "debit_minor": 10,
+          "credit_minor": 0
+        },
+        {
+          "code": "5210",
+          "debit_minor": 0,
+          "credit_minor": 10
+        }
+      ],
+      "saved_visible_in_UI": true,
+      "evidence": "ui/partial-result.json"
+    },
+    {
+      "mode": "full",
+      "reference": "R16-USD-SELL-REVALUED-01",
+      "journal_id": "cash:local-admin-company:cash-1793717854529000",
+      "UI_reviewed_lines": [
+        {
+          "code": "1110",
+          "debit_minor": 0,
+          "credit_minor": 60
+        },
+        {
+          "code": "1160",
+          "debit_minor": 60,
+          "credit_minor": 0
+        },
+        {
+          "code": "5220",
+          "debit_minor": 10,
+          "credit_minor": 0
+        },
+        {
+          "code": "5210",
+          "debit_minor": 0,
+          "credit_minor": 10
+        }
+      ],
+      "saved_visible_in_UI": true,
+      "evidence": "ui/full-result.json"
+    }
+  ],
+  "accounts": {
+    "1110": {
+      "debit_minor": 370,
+      "credit_minor": 270,
+      "debit_minus_credit": 100,
+      "exported_balance_minor": 100
+    },
+    "1160": {
+      "debit_minor": 1160,
+      "credit_minor": 350,
+      "debit_minus_credit": 810,
+      "exported_balance_minor": 810
+    },
+    "5220": {
+      "debit_minor": 20,
+      "credit_minor": 20,
+      "debit_minus_credit": 0,
+      "exported_balance_minor": 0
+    },
+    "5210": {
+      "debit_minor": 0,
+      "credit_minor": 20,
+      "debit_minus_credit": -20,
+      "exported_balance_minor": -20
+    },
+    "5320": {
+      "debit_minor": 110,
+      "credit_minor": 0,
+      "debit_minus_credit": 110,
+      "exported_balance_minor": 110
+    },
+    "3100": {
+      "debit_minor": 0,
+      "credit_minor": 1000,
+      "debit_minus_credit": -1000,
+      "exported_balance_minor": 1000
+    }
+  },
+  "trial_balance_totals": {
+    "debitMinor": "1660",
+    "creditMinor": "1660",
+    "balanced": "true"
+  },
+  "income_statement_totals": {
+    "revenueMinor": "0",
+    "expenseMinor": "90",
+    "netIncomeMinor": "-90"
+  },
+  "balance_sheet_totals": {
+    "assetsMinor": "910",
+    "liabilitiesMinor": "0",
+    "equityMinor": "910",
+    "liabilitiesAndEquityMinor": "910",
+    "balanced": "true"
+  },
+  "remaining_USD_quantity_minor": 0,
+  "remaining_USD_carrying_YER_minor": 0,
+  "unrealized_FX_account_5220_net_YER": 0,
+  "realized_FX_account_5210_credit_YER": 20,
+  "revaluation_gain_YER": 20,
+  "partial_reclassification_YER": 10,
+  "remaining_reclassification_YER": 10,
+  "synthetic_balancing_entries_used": false,
+  "supplier_statement_matched": false,
+  "inventory_statement_matched": false,
+  "foreign_to_foreign_conversion_tested": false,
+  "closed_period_year_transition_tested": false,
+  "full_currency_report_accepted": false,
+  "full_S06_S07_acceptance": false
+}

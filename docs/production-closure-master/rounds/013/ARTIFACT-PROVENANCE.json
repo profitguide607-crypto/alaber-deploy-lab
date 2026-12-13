@@ -1,0 +1,20 @@
+{
+  "baseline_commit": "7c94e659bbd145b661598baa7594e341100c5bd4",
+  "runtime_source": "baseline plus the two recorded Dart source changes; browser source_commit field denotes baseline, not an unmodified build",
+  "app_patch_sha256": "6c971638ea44ca5abe100aa0e53a8fd2eab92edd84c8f3fe7583c6c697351e32",
+  "main_js_sha256": "607e38302c0b0fcc0eed716a06e83cca50653e87c64e6fb5d11ec81224dcc6ef",
+  "profile": true,
+  "optimization_level": 0,
+  "defines": {
+    "PREVIEW": false,
+    "LOCAL_OFFLINE_REVIEW": true,
+    "WEB_ACCESSIBILITY_SEMANTICS": true,
+    "CLOSURE_EVIDENCE_ROUND": "013"
+  },
+  "cdn_resources": false,
+  "acceptance_harness": "scripts/acceptance/local-chat-web.cjs",
+  "browser_exit": 0,
+  "no_injected_business_or_database_fixtures": true,
+  "not_a_production_release_or_performance_acceptance": true,
+  "source_manifest": "SOURCE-SHA256.json"
+}

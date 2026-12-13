@@ -1,0 +1,77 @@
+{
+  "phase": "R11-G",
+  "date": "2026-11-02",
+  "base_commit": "9d8f3e5b6465ebde335a9d59fc4a5dbf995bb967",
+  "mode": "static_source_only",
+  "checks": [
+    {
+      "name": "dart-format",
+      "exit_code": 0,
+      "passed": true,
+      "log": "dart-format.log"
+    },
+    {
+      "name": "flutter-analyze",
+      "exit_code": 0,
+      "passed": true,
+      "log": "flutter-analyze.log"
+    },
+    {
+      "name": "typescript",
+      "exit_code": 0,
+      "passed": true,
+      "log": "typescript.log"
+    },
+    {
+      "name": "clean-source",
+      "exit_code": 0,
+      "passed": true,
+      "log": "clean-source.log"
+    },
+    {
+      "name": "inherited-source-contracts",
+      "exit_code": 0,
+      "passed": true,
+      "log": "inherited-source-contracts.log"
+    },
+    {
+      "name": "company-commerce-contracts",
+      "exit_code": 0,
+      "passed": true,
+      "log": "company-commerce-contracts.log"
+    },
+    {
+      "name": "company-commerce-syntax",
+      "exit_code": 0,
+      "passed": true,
+      "log": "company-commerce-syntax.log"
+    },
+    {
+      "name": "line-limits",
+      "exit_code": 0,
+      "passed": true,
+      "log": "line-limits.log"
+    },
+    {
+      "name": "diff-check",
+      "exit_code": 0,
+      "passed": true,
+      "log": "diff-check.log"
+    }
+  ],
+  "static_checks_passed": true,
+  "inherited_source_contracts": 40,
+  "new_source_contracts": 26,
+  "source_contracts_total": 66,
+  "line_limit_warnings": 16,
+  "opened_database": false,
+  "behavioral_tests_executed": false,
+  "ui_acceptance_executed": false,
+  "executed_business_transactions": false,
+  "sqlite_data_backup_created": false,
+  "demo_data_created": false,
+  "builds_executed": false,
+  "deployed": false,
+  "all_deferred_paths_guarded": false,
+  "replay_protocol_approved": false
+}

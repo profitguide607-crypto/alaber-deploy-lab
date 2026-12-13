@@ -1,0 +1,74 @@
+{
+  "version": "3.1.0+54",
+  "source_commit": "75a70a536acc28f37c25b348a69992a6c396f70a",
+  "web_url": "https://alaber-v25.surge.sh/",
+  "web_compiled_hash_verified": true,
+  "android_owner_signature_verified": true,
+  "browser_acceptance": {
+    "success": true,
+    "version": "3.1.0+54",
+    "checks": [
+      "live_new_build_personal_assistant_question_and_archived_local_answer",
+      "archive_survives_navigation_without_resending",
+      "mobile_390_real_keyboard_input_and_explicit_send",
+      "company_scoped_personal_archive_isolated"
+    ],
+    "errors": [],
+    "real_browser_ui": true,
+    "direct_database_access": false,
+    "financial_transactions_created": false,
+    "public_backend_accepted": false
+  },
+  "backend_deployed": false,
+  "production_ready": false,
+  "files": {
+    "DEPLOYMENT.json": {
+      "bytes": 323,
+      "sha256": "f6ec1ff1c6b60d54c528b787f97b288b7919d869077e8e2accfd07ed78d303df"
+    },
+    "OWNER-CHECKLIST-AR.txt": {
+      "bytes": 2274,
+      "sha256": "a8783cd014011d0bbc35c58830f4af9e865c14acf3ed1ae4a6b686e7063ab0d1"
+    },
+    "PIN.json": {
+      "bytes": 137,
+      "sha256": "875e2b7ac2657a3474053d2a1579721fdb436ab3a9403ace048df30ace947cf5"
+    },
+    "ANDROID-B54-STATUS.json": {
+      "bytes": 795,
+      "sha256": "e0a3fd01900bc90b1e691b9eba9519e092b4192f9b3834afd5697d6c8980f2aa"
+    },
+    "AlABER-Android-3.1.0-b54-arm64.apk": {
+      "bytes": 39803052,
+      "sha256": "3aedd25ac20ac711b6113478b417e200c0f7b78217ff5c94927060796fee20dc"
+    },
+    "AlABER-Local-Server-b54.zip": {
+      "bytes": 1028886,
+      "sha256": "c1aa8ca2d0e74fb3fbb91972d9d9a3db5c32d7438b67864d26b6bef6ead47e0c"
+    },
+    "REPORT-AR.txt": {
+      "bytes": 1547,
+      "sha256": "2bbfe7bfd78c759ad30e1816ea55a1c911fc2761d1ec966fa66d07ba257e326f"
+    },
+    "UI-ACCEPTANCE.json": {
+      "bytes": 455,
+      "sha256": "128565a8658c28aa0ac02c48c21539aa059145140030b87d79249ee7ffe973c1"
+    },
+    "Verification-Evidence.zip": {
+      "bytes": 14035,
+      "sha256": "d173cb87e6d52c47a179d917fd4723639adb1c9db0b11d7779d492cca3e8552a"
+    },
+    "AlABER-Web-3.1.0-b54.zip": {
+      "bytes": 17677516,
+      "sha256": "0b7cd57bc77c67293935eb52e3d024cf1f4fefff7d231e093bf285df84e48d14"
+    },
+    "CI-RUN.json": {
+      "bytes": 186,
+      "sha256": "b2ad2309c9e879f612148ed0661be929495dfbe202e814d848eee49cee7b739f"
+    },
+    "AlABER-Android-3.1.0-b54-armv7.apk": {
+      "bytes": 38690116,
+      "sha256": "afa4abf4da6218937fb07d5918ec83e292273f7276541f29202ca328387cf05b"
+    }
+  }
+}

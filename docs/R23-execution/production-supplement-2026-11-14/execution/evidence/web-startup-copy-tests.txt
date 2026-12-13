@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: review package preserves compiled bytes and identifies v24 not production
+ok 1 - review package preserves compiled bytes and identifies v24 not production
+  ---
+  duration_ms: 4.966915
+  type: 'test'
+  ...
+# Subtest: compiled loader uses same-origin CanvasKit without active service worker
+ok 2 - compiled loader uses same-origin CanvasKit without active service worker
+  ---
+  duration_ms: 1.537475
+  type: 'test'
+  ...
+# Subtest: customer UI has no build overlay or version title; SPA fallback matches
+ok 3 - customer UI has no build overlay or version title; SPA fallback matches
+  ---
+  duration_ms: 4.53214
+  type: 'test'
+  ...
+# Subtest: incomplete source commit rejected before packaging
+ok 4 - incomplete source commit rejected before packaging
+  ---
+  duration_ms: 0.7481
+  type: 'test'
+  ...
+# Subtest: uncompiled loader template rejected without changing output
+ok 5 - uncompiled loader template rejected without changing output
+  ---
+  duration_ms: 1.528515
+  type: 'test'
+  ...
+# Subtest: retirement code preserves private storage
+ok 6 - retirement code preserves private storage
+  ---
+  duration_ms: 1.191394
+  type: 'test'
+  ...
+# Subtest: compiled product version can match 3.1 without changing the site identity or production gates
+ok 7 - compiled product version can match 3.1 without changing the site identity or production gates
+  ---
+  duration_ms: 1.054875
+  type: 'test'
+  ...
+# Subtest: invalid compiled version is rejected without changing output
+ok 8 - invalid compiled version is rejected without changing output
+  ---
+  duration_ms: 0.525921
+  type: 'test'
+  ...
+# Subtest: review preload shares the exact compiled loader URL without changing Dart
+ok 9 - review preload shares the exact compiled loader URL without changing Dart
+  ---
+  duration_ms: 2.07793
+  type: 'test'
+  ...
+# Subtest: v26 review is separate from v25 and never asserts production acceptance
+ok 10 - v26 review is separate from v25 and never asserts production acceptance
+  ---
+  duration_ms: 1.257923
+  type: 'test'
+  ...
+# Subtest: startup errors show public recovery text, never internal error details
+ok 11 - startup errors show public recovery text, never internal error details
+  ---
+  duration_ms: 2.072371
+  type: 'test'
+  ...
+# Subtest: slow startup message remains understandable and is not a readiness claim
+ok 12 - slow startup message remains understandable and is not a readiness claim
+  ---
+  duration_ms: 1.554187
+  type: 'test'
+  ...
+# Subtest: first rendered frame still hands control to the existing Flutter interface
+ok 13 - first rendered frame still hands control to the existing Flutter interface
+  ---
+  duration_ms: 0.655785
+  type: 'test'
+  ...
+# Subtest: bootstrap failure is public text without an unsupported data-safety promise
+ok 14 - bootstrap failure is public text without an unsupported data-safety promise
+  ---
+  duration_ms: 1.106714
+  type: 'test'
+  ...
+# Subtest: copy cleanup adds no application-data deletion or lock bypass
+ok 15 - copy cleanup adds no application-data deletion or lock bypass
+  ---
+  duration_ms: 0.284415
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 143.745251

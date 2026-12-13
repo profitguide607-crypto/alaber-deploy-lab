@@ -1,0 +1,28 @@
+{
+  "source_commit": "5fab3f0442ebbeebae4540d6d462ee40ec62e047",
+  "version": "3.1.0+66",
+  "no_publication": true,
+  "do_not_repeat_verified_work": true,
+  "next_required": "قبول بصمة Android على جهاز فعلي ثم استكمال ربط الحساب المحلي بالخادم القائم والمزامنة الفعلية. لا تحول حالة الإغلاق الشامل إلى true دون الدليل.",
+  "remaining": [
+    {
+      "id": "NATIVE-DEVICE-ACCEPTANCE",
+      "type": "hardware_acceptance",
+      "state": "OPEN",
+      "detail": "تثبيت/ترقية الحزمة على هاتف فعلي واختبار نافذة Android وبصمة المالك والعميل والإلغاء والإقفال وتغيير إعدادات البصمة. لا يوجد هاتف موصول بهذه الجولة."
+    },
+    {
+      "id": "LIVE-IDENTITY-SYNC",
+      "type": "software_and_deployment_acceptance",
+      "state": "OPEN",
+      "detail": "ربط حساب/مفتاح الجهاز وتحدياته وإلغائه واسترداده بسلطة الخادم القائم والقبول الفعلي للمزامنة. الحساب المحلي لا يصبح حساب خادم بمجرد تفعيل الاتصال؛ النموذج الشبكي في الاختبارات ليس مضيفا منشورا."
+    },
+    {
+      "id": "APPROVED-HOST",
+      "type": "environment",
+      "state": "OPEN",
+      "detail": "عنوان الخادم المعتمد وHTTPS وربط سلطة البيانات والشاهد/CAS وإعداد الإنتاج غير مثبتة فعليا. APK مبني LOCAL_OFFLINE_REVIEW=true لا نسخة إنتاج متصلة."
+    }
+  ],
+  "apk_sha256": "3f4d03a24dc798df748b1a713a3587f624351832e40ef20d9f6aed44d76f12e1"
+}

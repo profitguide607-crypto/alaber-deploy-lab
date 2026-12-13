@@ -1,0 +1,62 @@
+{
+  "round": "R104",
+  "head_at_start": "c6a0a4275edbb265ea7ef0d6f9d1575acdaf2e4d",
+  "policy": "No skip used to hide failure. 'skipped' is never counted as passed.",
+  "counters_semantics": [
+    "passed",
+    "failed",
+    "skipped_missing_environment",
+    "not_executed",
+    "timed_out"
+  ],
+  "tests": {
+    "test/core/data_witness_durable_readonly_test.dart": {
+      "type": "a_local_unit",
+      "result": "passed",
+      "detail": "+30 All tests passed, EXIT 0",
+      "requires": "nothing external"
+    },
+    "test/core/native_account_key_live_readonly_test.dart": {
+      "type": "b_integration_live",
+      "result": "timed_out",
+      "detail": "EXIT 124, TimeoutException 30s, 'Bad state: metadata host stopped'",
+      "requires": "Process.start(app/test/fixtures/native-account-key-host.mjs) live metadata host",
+      "gate": "@Tags(['integration-live']) -> excluded from unit suite by --exclude-tags; MUST run in integration gate"
+    },
+    "test/core/native_company_policy_live_readonly_test.dart": {
+      "type": "b_integration_live",
+      "result": "timed_out",
+      "detail": "EXIT 124, TimeoutException 30s, 'Bad state: metadata host stopped'",
+      "requires": "same live metadata host",
+      "gate": "@Tags(['integration-live'])"
+    },
+    "test/core/native_company_settings_live_readonly_test.dart": {
+      "type": "b_integration_live",
+      "result": "timed_out",
+      "detail": "EXIT 124, TimeoutException 30s, 'Bad state: metadata host stopped'",
+      "requires": "same live metadata host",
+      "gate": "@Tags(['integration-live'])"
+    },
+    "test/core/native_definition_journal_live_readonly_test.dart": {
+      "type": "b_integration_live",
+      "result": "timed_out",
+      "detail": "EXIT 124, TimeoutException 30s, 'Bad state: metadata host stopped'",
+      "requires": "same live metadata host",
+      "gate": "@Tags(['integration-live'])"
+    },
+    "test/core/r18_batched_vfs_browser_test.dart": {
+      "type": "c_environment_only",
+      "result": "not_executed_on_vm",
+      "detail": "@TestOn('browser') -> EXIT 79 'No tests were found' on VM; --platform chrome fails at Flutter ErrorHandlingProcessManager.start because no Chrome/chromedriver is installed in this box",
+      "requires": "Chrome + chromedriver to execute the browser harness; NOT skipped, NOT passed"
+    }
+  },
+  "summary": {
+    "passed": 1,
+    "failed": 0,
+    "skipped_missing_environment": 0,
+    "not_executed": 1,
+    "timed_out": 4
+  },
+  "untagged_findings": "catalog_engine_test.dart fails 6 tests with 'catalogue_local_company_required' (pre-existing; no company/warehouse row seeded) — separate from the guard work."
+}

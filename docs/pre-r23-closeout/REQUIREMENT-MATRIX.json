@@ -1,0 +1,298 @@
+[
+  {
+    "id": "A01",
+    "requirement": "هوية روبوتة خدمة العملاء وروبوت عام وتغير الأيقونة",
+    "baseline_classification": "غير موجود",
+    "current_status": "SOURCE_WIDGET_VERIFIED",
+    "evidence": "assistant_avatar.dart + local_assistant_entry.dart؛ اختبار هوية الشخصية والحركة المخففة",
+    "carry_forward": "R23-01"
+  },
+  {
+    "id": "A02",
+    "requirement": "صقل نافذة المحادثة والحواف والحركة ولوحة المفاتيح",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "SOURCE_WIDGET_VERIFIED",
+    "evidence": "local_assistant_chat.dart؛ اختبارات واجهة 320/390/900، دون قبول جهاز فعلي",
+    "carry_forward": "R23-01"
+  },
+  {
+    "id": "A03",
+    "requirement": "ترحيب فوري باسم المستخدم المعروف",
+    "baseline_classification": "غير موجود",
+    "current_status": "SOURCE_WIDGET_VERIFIED",
+    "evidence": "greetingName يقرأ display_name من الحساب الحي ولا يؤرشف رسالة مصطنعة",
+    "carry_forward": "R23-01"
+  },
+  {
+    "id": "A04",
+    "requirement": "اقتراحات بحسب الشاشة دون إرسال تلقائي",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "SOURCE_WIDGET_VERIFIED",
+    "evidence": "assistant_context.dart؛ سياقات الموافقات والتعيين والتحصيل والعملاء",
+    "carry_forward": "R23-01"
+  },
+  {
+    "id": "A05",
+    "requirement": "المساعد داخل الموافقات واختيار المحصل والموصل والتجهيز",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "SOURCE_WIDGET_VERIFIED",
+    "evidence": "OrderAssistantGuidance يعيد استخدام الطلب والصلاحيات؛ لا ينشئ عملية",
+    "carry_forward": "R23-02"
+  },
+  {
+    "id": "A06",
+    "requirement": "شرح حساب الدفع والتحصيل وطرق النقد والتحويل والآجل",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "SOURCE_WIDGET_VERIFIED",
+    "evidence": "assistant_order_guidance.dart + assistant_workflow_knowledge.dart",
+    "carry_forward": "R23-02"
+  },
+  {
+    "id": "A07",
+    "requirement": "انتظار تأكيد استلام العميل ثم توجيه التحصيل",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "SOURCE_WIDGET_VERIFIED",
+    "evidence": "توجيه بحسب status؛ لا تعني الموافقة أو الاستلام دفعة",
+    "carry_forward": "R23-02"
+  },
+  {
+    "id": "A08",
+    "requirement": "رابط التحصيل ونص الرفض المطلوب",
+    "baseline_classification": "غير موجود",
+    "current_status": "SOURCE_WIDGET_VERIFIED",
+    "evidence": "الرسالة مطابقة واختبار النقر غير المخول؛ PermissionPolicy تعاد عند النقر",
+    "carry_forward": "R23-02"
+  },
+  {
+    "id": "O01",
+    "requirement": "دورة الطلب والتعيين والتحصيل القائمة",
+    "baseline_classification": "موجود ويعمل",
+    "current_status": "PRESERVED_PREVIOUS_IMPLEMENTATION",
+    "evidence": "local_order_workflow/order_desk_routing/order_desk_collection؛ لم تعد كتابة المحرك ولم ينفذ بيع جديد",
+    "carry_forward": "R23-02"
+  },
+  {
+    "id": "O02",
+    "requirement": "فصل شاشة العميل عن الإدارة بعد الاستلام",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "SOURCE_WIDGET_VERIFIED",
+    "evidence": "OrderDetailScreen يستبعد customer من إجراءات الإدارة؛ tracking ينتهي بالاستلام",
+    "carry_forward": "R23-01"
+  },
+  {
+    "id": "O03",
+    "requirement": "طلب إرجاع مستقل بسيط بعد الاستلام",
+    "baseline_classification": "غير موجود",
+    "current_status": "LOCAL_SOURCE_WIDGET_VERIFIED_E2E_OPEN",
+    "evidence": "customer_return_request.dart؛ إشعار مراجعة محلي يظهر للإدارة دون مرتجع مالي أو مخزني",
+    "carry_forward": "R23-03"
+  },
+  {
+    "id": "O04",
+    "requirement": "عرض طلب الإرجاع ومراجعته من الإدارة",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "INTAKE_VISIBLE_PROCESSING_ACCEPTANCE_OPEN",
+    "evidence": "قراءة الطلب من تفاصيل الطلب الإدارية؛ المعالجة المالية الحالية محفوظة ولم يثبت ربط إغلاق التذكرة بمستند مرتجع",
+    "carry_forward": "R23-03"
+  },
+  {
+    "id": "O05",
+    "requirement": "تطبيق مهلة إرجاع 24 ساعة",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "POLICY_UNRESOLVED_NOT_CHANGED",
+    "evidence": "القيمة الحالية cod_delay_hours=24 تخص عهدة التحصيل؛ لم يثبت أنها نافذة عامة لطلب الإرجاع",
+    "carry_forward": "R23-04"
+  },
+  {
+    "id": "O06",
+    "requirement": "عقد إرجاع العميل عبر الخادم والمزامنة",
+    "baseline_classification": "غير موجود",
+    "current_status": "NOT_IMPLEMENTED",
+    "evidence": "الإجراء الجديد محلي فقط؛ لا fallback سحابي ولا مزامنة مفترضة",
+    "carry_forward": "R23-03"
+  },
+  {
+    "id": "C01",
+    "requirement": "اقتراح عضوية بعد الموافقة",
+    "baseline_classification": "غير موجود",
+    "current_status": "LOCAL_SOURCE_VERIFIED_E2E_OPEN",
+    "evidence": "CustomerMembershipOffer يتطلب customer_id وطلباً معتمداً ومستخدم إدارة مخولاً",
+    "carry_forward": "R23-05"
+  },
+  {
+    "id": "C02",
+    "requirement": "اقتراح عضوية بعد التحصيل في شاشة التحصيل نفسها",
+    "baseline_classification": "غير موجود",
+    "current_status": "NOT_IMPLEMENTED",
+    "evidence": "العرض الحالي في تفاصيل الطلب المعتمد، لا hook جديد داخل اعتماد سند التحصيل",
+    "carry_forward": "R23-05"
+  },
+  {
+    "id": "C03",
+    "requirement": "اختيار نوع موجود نقدي أو آجل دون تكرار الأنواع",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "LOCAL_SOURCE_VERIFIED_E2E_OPEN",
+    "evidence": "إعادة استخدام CustomerKind؛ الآجل يحتاج موافقة ائتمان قائمة ولا ينشأ من العضوية",
+    "carry_forward": "R23-05"
+  },
+  {
+    "id": "C04",
+    "requirement": "تفعيل الهوية وكلمة المرور وتحويل الزائر لحساب",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "PARTIAL_EXISTING_ACCOUNT_ONLY",
+    "evidence": "لا تنشأ هوية أو كلمة مرور؛ العضوية تشترط حساب عميل موثق موجوداً؛ تحويل الهوية الآمن وقبول الشراء الكامل باقيان",
+    "carry_forward": "R23-05"
+  },
+  {
+    "id": "C05",
+    "requirement": "إبلاغ العميل داخل حسابه والإشعارات المعزولة",
+    "baseline_classification": "غير موجود",
+    "current_status": "LOCAL_SOURCE_VERIFIED_DELIVERY_ACCEPTANCE_OPEN",
+    "evidence": "AccountMembershipCard وسجل notification بالمستلم والشركة؛ لم يثبت قبول التبليغ بحسابين فعليين",
+    "carry_forward": "R23-05"
+  },
+  {
+    "id": "C06",
+    "requirement": "رابط تغيير كلمة المرور من حسابي ومنع الافتراضية",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "SOURCE_VERIFIED_EXISTING_AUTH_REUSED",
+    "evidence": "الانتقال إلى ChangePasswordScreen القائمة؛ لم ينشأ 123456 أو reset token أو تجاوز تحقق",
+    "carry_forward": "R23-01"
+  },
+  {
+    "id": "C07",
+    "requirement": "دليل العملاء والبحث والأرشفة والاستعادة",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "LOCAL_PARTIAL",
+    "evidence": "بحث وفلتر مؤرشف وملف وعضوية؛ الأرشفة الحالية للعضوية المرتبطة المؤهلة، لا أرشفة عامة لكل سجل زائر",
+    "carry_forward": "R23-06"
+  },
+  {
+    "id": "C08",
+    "requirement": "تفاصيل العميل وسجل الطلبات والتعاملات",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "LOCAL_SOURCE_VERIFIED_E2E_OPEN",
+    "evidence": "CustomerProfileSheet يقرأ المصدر ويشترط orders:read:any للسجل؛ الأرصدة من التقارير القائمة",
+    "carry_forward": "R23-06"
+  },
+  {
+    "id": "C09",
+    "requirement": "تفعيل الحساب وإيقافه وحظره",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "EXISTING_ADMIN_REUSED_PARTIAL",
+    "evidence": "روابط إدارة المستخدمين القائمة؛ وقف مزايا العضوية لا يوقف الدخول. حظر مستقل وموحد متعدد الأوضاع غير منفذ",
+    "carry_forward": "R23-06"
+  },
+  {
+    "id": "C10",
+    "requirement": "التواصل والخصومات والمزايا والاشتراك",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "PARTIAL_EXISTING_LINKS_ONLY",
+    "evidence": "التواصل من الدردشة المحروسة. لا خصم/حد ائتمان/ميزة مالية جديدة تلقائية من العضوية",
+    "carry_forward": "R23-06"
+  },
+  {
+    "id": "C11",
+    "requirement": "كشوف الحساب والمديونية والمسدد والمتبقي والآجل",
+    "baseline_classification": "موجود ويعمل",
+    "current_status": "PRESERVED_EXISTING_REPORTS",
+    "evidence": "إعادة استخدام customer_statement/customer_collections/reports دون نسخ محرك مالي أو جمع العملات",
+    "carry_forward": "R23-06"
+  },
+  {
+    "id": "C12",
+    "requirement": "مساعد استعلام تقارير العملاء ضمن الصلاحيات",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "GUIDANCE_ONLY",
+    "evidence": "أضيف توجيه للتقارير؛ لا محرك جديد لاستعلام أرصدة أي عميل من النص الحر",
+    "carry_forward": "R23-06"
+  },
+  {
+    "id": "P01",
+    "requirement": "تحكم مستقل في المساعد والدردشة محلياً",
+    "baseline_classification": "غير موجود",
+    "current_status": "SOURCE_WIDGET_VERIFIED",
+    "evidence": "screen:assistant/screen:chat وقائمتا الصلاحيات والترجمة والتحقق الحي",
+    "carry_forward": "R23-01"
+  },
+  {
+    "id": "P02",
+    "requirement": "فرض الصلاحيات على الخادم لا مجرد إخفاء",
+    "baseline_classification": "غير موجود",
+    "current_status": "SERVER_TEST_VERIFIED",
+    "evidence": "ترحيلان إضافيان 073/074 وأدوار assistant_user/chat_user محدودة؛ منع اتصال مباشر دون screen:chat",
+    "carry_forward": "R23-07"
+  },
+  {
+    "id": "P03",
+    "requirement": "الزوار والمشتركون والمسجلون",
+    "baseline_classification": "موجود ويحتاج تحسيناً",
+    "current_status": "PARTIAL_FAIL_CLOSED",
+    "evidence": "سياسة الزوار تقبل اختيار الصلاحيتين؛ محرك المساعد المحلي الكامل ما زال لا يفتح للزائر المجهول. الدردشة تحتاج مسار هوية الزائر المحلي القائم",
+    "carry_forward": "R23-07"
+  },
+  {
+    "id": "R01",
+    "requirement": "سورس وتطبيق واحد بأوضاع Server/Client/Standalone/Sync",
+    "baseline_classification": "غير موجود",
+    "current_status": "DEFERRED_BY_OWNER",
+    "evidence": "مؤجل صراحة إلى R23؛ لم ينشأ fork أو تطبيق ثانٍ",
+    "carry_forward": "R23-08"
+  },
+  {
+    "id": "R02",
+    "requirement": "دمج الخادم المحلي ومعرفه وربط الأطراف",
+    "baseline_classification": "غير موجود",
+    "current_status": "DEFERRED_BY_OWNER",
+    "evidence": "خادم Node المحلي السابق محفوظ؛ الدمج داخل التطبيق والمزامنة غير معتمدين",
+    "carry_forward": "R23-09"
+  },
+  {
+    "id": "R03",
+    "requirement": "نسخة عميل تمنع حسابات الإدارة حتى عبر الدخول المباشر",
+    "baseline_classification": "غير موجود",
+    "current_status": "DEFERRED_BY_OWNER",
+    "evidence": "حراسة الصلاحيات القائمة محفوظة؛ توزيع client mode ومنع اعتماد إدارة على مستوى التحقق غير منفذ",
+    "carry_forward": "R23-10"
+  },
+  {
+    "id": "R04",
+    "requirement": "خادم LAN وواجهة عامة عبر HTTPS واتصال مجاني",
+    "baseline_classification": "غير قابل للتنفيذ حالياً",
+    "current_status": "EXTERNAL_ACCEPTANCE_REQUIRED",
+    "evidence": "لا شبكة المالك أو نطاق TLS وتفويض وصول عام متاحان؛ localhost ليس إنتاجاً عاماً",
+    "carry_forward": "R23-12"
+  },
+  {
+    "id": "R05",
+    "requirement": "شراء وتجهيز وتحصيل وربط عميل ومزامنة بين جهازين",
+    "baseline_classification": "غير قابل للتنفيذ حالياً",
+    "current_status": "NOT_EXECUTED",
+    "evidence": "لا معاملات من سكربت/API ولا اعتماد ميداني بلا أجهزة؛ يلزم مرشح معتمد وواجهة وبيانات مالك",
+    "carry_forward": "R23-13"
+  },
+  {
+    "id": "R06",
+    "requirement": "V25 محفوظ وV26 وعميل خفيف Surge/Netlify",
+    "baseline_classification": "غير قابل للتنفيذ حالياً",
+    "current_status": "NOT_STARTED_OWNER_DEFERRED",
+    "evidence": "لا إنشاء حساب بريد أو منصة جديدة ولا تحديث V25؛ آخر منشور b54 وليس هذا المصدر",
+    "carry_forward": "R23-14"
+  },
+  {
+    "id": "R07",
+    "requirement": "تعدد مستخدمين وسرعة وصلاحيات وأجهزة ونسخ وطباعة",
+    "baseline_classification": "غير قابل للتنفيذ حالياً",
+    "current_status": "NOT_EXECUTED",
+    "evidence": "الأداء البرمجي المحلي ممكن لاحقاً؛ قبول LAN/الأجهزة/الطابعة/الاستعادة يحتاج بيئة مالك",
+    "carry_forward": "R23-15"
+  },
+  {
+    "id": "R08",
+    "requirement": "تقرير جاهزية إنتاجية نهائي",
+    "baseline_classification": "غير موجود",
+    "current_status": "NOT_READY",
+    "evidence": "production_ready=false؛ يسجل تقرير R23 نتائج تنفيذ لا افتراضات",
+    "carry_forward": "R23-16"
+  }
+]

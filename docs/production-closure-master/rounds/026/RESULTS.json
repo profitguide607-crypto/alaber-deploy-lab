@@ -1,0 +1,49 @@
+{
+  "round": 26,
+  "baseline": "4e7d37baf64166881b28d095b5ac9c9d5025da1a",
+  "source_hashes_verified": 736,
+  "main_js_sha256": "0691ef3ebb91ec30cf6346024aec6382df462f3142d672e55d8881f6dcb823ac",
+  "accepted_this_round": {
+    "PCM-AUTH-03": {
+      "proof": [
+        "auth/acceptance.json",
+        "flutter.log",
+        "device-contract.log"
+      ],
+      "scope": "تصنيف رسائل المصادقة والرجوع إلى كلمة المرور دون جلسة وهمية: 9 فحوص ويب عربي/إنجليزي؛ تصنيف حالات القناة الأصلية واختبار عدم نجاح التفعيل عند غيابها آلياً. لا قبول تشغيل البصمة على هاتف أو تشخيص عطل الهاتف."
+    },
+    "LEGACY-R23-04": {
+      "proof": [
+        "return-policy-contract.json",
+        "server-policy.log",
+        "flutter.log"
+      ],
+      "scope": "سياسة نافذة تقديم طلب الإرجاع من الاستلام المعتمد، 24 ساعة محددة عند الاستلام، يشمل الحد النهائي؛ التاريخي للمراجعة اليدوية دون أثر رجعي، والتالف مرفوض. لا قبول الدورة المالية ويظل R23-03 مستقلاً."
+    }
+  },
+  "total": 61,
+  "software_complete": 16,
+  "production_accepted": 11,
+  "remaining_software": 45,
+  "remaining_production": 50,
+  "auth_web_checks": 9,
+  "flutter_policy_and_messages_tests": 29,
+  "device_contract_tests": 56,
+  "server_policy_tests": 1,
+  "source_guard_files": 1013,
+  "runtime_tracked_line_overages": 0,
+  "gate_tests": 11,
+  "runtime_source_changed": false,
+  "new_web_build": false,
+  "android_built": false,
+  "published": false,
+  "pushed": false,
+  "workflow_triggered": false,
+  "migration_083_executed": false,
+  "publication_deferred_until_all_61_complete": true,
+  "production_ready": false,
+  "audit_exit": 0,
+  "preview_blockers": 42,
+  "preview_exit": 1,
+  "production_exit": 1
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "959aca9d449112c192e1c7f1f636affdb4d32649",
+  "existing_task": "SMART-ID-P1",
+  "new_duplicate_tasks": 0,
+  "referral": "ONLY_OWNER_DEFERRED_TASK_NOT_IMPLEMENTED",
+  "implementation_steps": [
+    "Append migration 078, keep all earlier 77 checksums unchanged",
+    "Native-only private launch nonce (not public health launchProof), pinned host/workspace and no Origin; no public/LAN/cloud import path",
+    "Atomically insert existing local user IDs, aliases, compatible verifier and contact metadata into canonical users/account_contacts; preserve source scope snapshots with zero new grants",
+    "Existing package panel: explicit local owner password confirmation and second consent; no automatic transfer or silent retry",
+    "Original local data, keys, credentials, history, outbox and review fences untouched; identity receipt does not clear authority quarantine",
+    "Real HTTP neutral identity tests, rollback and lost-ack replay, Dart ownership/lifecycle and Widget tests; no generated financial/business fixtures",
+    "Source-only evidence checkpoint; full business/role/domain import and production acceptance remain open"
+  ],
+  "production_ready": false,
+  "business_authority_accepted": false,
+  "packages_built": false,
+  "web_updated": false
+}

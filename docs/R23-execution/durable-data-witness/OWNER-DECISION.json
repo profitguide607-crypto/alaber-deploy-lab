@@ -1,0 +1,15 @@
+{
+  "signature_date_as_provided": "2026-11-17",
+  "execution_approved": true,
+  "activation_approved": false,
+  "boundary": "Same EXISTING owner server and explicit pluggable same-host CAS. Full host+anchor rollback is separate and UNRESOLVED; P0 MITIGATED_NOT_CLOSED. This latest instruction supersedes outside-server hardware prerequisite as a blocker to source work on points 2-6.",
+  "prohibited": [
+    "new server/API/provider/infrastructure",
+    "media encryption",
+    "083 or ANY migration",
+    "modifying 031/032/070-074",
+    "deploy/build/lift quarantine/readiness percentage",
+    "business/history/outbox changes"
+  ],
+  "after_source": "Two actual independent reviews + owner written exact-source signature + unresolved live infrastructure/platform gates before activation."
+}

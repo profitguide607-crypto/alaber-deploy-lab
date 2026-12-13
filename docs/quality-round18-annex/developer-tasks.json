@@ -1,0 +1,182 @@
+[
+  {
+    "id": "D01",
+    "area": "G3/الشحن",
+    "owner": "المطور",
+    "work": "تمكين إعادة تفعيل الفئة المحلية المؤرشفة مع الإبقاء على المعرف والسعر المصدر من الإدارة وإبطال قائمة السلة",
+    "status": "source_implemented_component_checked",
+    "evidence": "source + binding-tests.txt",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D02",
+    "area": "G3/الدفع",
+    "owner": "المطور",
+    "work": "إبطال قائمة الدفع بعد إنشاء/تفعيل الوجهات والطرق وتعديل العملات، وقراءة اسم وأيقونة وروابط الوجهة الحالية بدلاً من لقطة إنشائها",
+    "status": "source_implemented_component_checked",
+    "evidence": "source + display-tests.txt + binding-tests.txt",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D03",
+    "area": "الملفات",
+    "owner": "المطور",
+    "work": "اختيار PNG/JPEG/WebP ومعاينة وتغيير في شاشة إنشاء البنك والمحفظة المحليين؛ تحقق توقيع وحجم 4MiB وإبقاء الرابط",
+    "status": "source_implemented_component_checked",
+    "evidence": "display-tests.txt",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D04",
+    "area": "الإرشادات",
+    "owner": "المطور",
+    "work": "إبقاء placeholder مرئياً عند التركيز ثم اختفائه بالكتابة؛ إزالة مساعدة العملة الروتينية مع الاحتفاظ بتحذيرات التحصيل",
+    "status": "source_implemented_component_checked",
+    "evidence": "display-tests.txt",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D05",
+    "area": "تنظيم التنفيذ",
+    "owner": "المطور",
+    "work": "تصنيف كل البوابات المفتوحة وإسناد المتطلبات الخارجية وحفظ الأدلة دون تغيير القبول",
+    "status": "documented",
+    "evidence": "gate-workstreams.json + external-requirements.json",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D06",
+    "area": "G3/القبول",
+    "owner": "المطور",
+    "work": "اختبار حقيقي عبر واجهة إدارة الشحن ثم السلة لإضافة/تعديل/أرشفة/تفعيل الفئة، وتجربة إعدادات دفع معزولة وفق حماية قاعدة البيانات الحالية",
+    "status": "pending_developer_work",
+    "evidence": "الفحوص الحالية لا تستدعي مستودع الإدارة أو تحفظ إعدادات في قاعدة أعمال.",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D07",
+    "area": "G3/الإعدادات",
+    "owner": "المطور",
+    "work": "إعدادات حقول العميل لكل وسيلة، حساب الشركة الكامل وحقول حساب العميل والمرجع والمرفق/QR؛ عدم إخفاء مرجع إلزامي أو كشف بيانات خاصة",
+    "status": "pending_developer_work",
+    "evidence": "",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D08",
+    "area": "G3/تحرير الوجهات",
+    "owner": "المطور",
+    "work": "استكمال تحرير أسماء وبيانات البنوك والمحافظ المنشورة مع بقاء الهوية والربط المحاسبي؛ اختبار انتقالها من شاشة الإدارة لا مجرد تحديث استجابة مكوّن",
+    "status": "pending_developer_work",
+    "evidence": "",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D09",
+    "area": "الملفات/أيقونة التطبيق",
+    "owner": "المطور",
+    "work": "توسيع اختيار الملفات للشعار وباقي حقول الروابط، وتحديد إعداد أيقونة التطبيق الفعلية دون الخلط بينها وبين أيقونة البنك؛ عقد رفع سحابي scoped يمر بالخدمة المحروسة الموجودة",
+    "status": "pending_developer_work",
+    "evidence": "لا يوجد ادعاء بأن أيقونة التطبيق أو كل الحقول قد أُنجزت.",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D10",
+    "area": "G4",
+    "owner": "المطور",
+    "work": "تشخيص مسار إعادة المحاولة للعملاء؛ استكمال كشف العميل وأعمار الذمم وتقارير البيع باستخدام البيانات المتاحة ثم قبول واجهة وخدمة لكل بوابة",
+    "status": "pending_developer_work",
+    "evidence": "",
+    "external_dependencies": [
+      "E04"
+    ],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D11",
+    "area": "G1",
+    "owner": "المطور",
+    "work": "استكمال عقد الإقفال والافتتاح واللقطات والانتقال والعكس وضمان ثبات التاريخ ومنع الترحيل للفترة المغلقة؛ إبقاء شرط السنة المنتهية",
+    "status": "pending_developer_work",
+    "evidence": "",
+    "external_dependencies": [
+      "E07"
+    ],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D12",
+    "area": "G2",
+    "owner": "المطور",
+    "work": "بحث مقيد في السجلات المتاحة عن حالة فرق تاريخي غير معالج، دون إعادة الحالات المقبولة أو كتابة تصحيح بلا حالة",
+    "status": "pending_developer_work",
+    "evidence": "",
+    "external_dependencies": [
+      "E07"
+    ],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D13",
+    "area": "G5",
+    "owner": "المطور",
+    "work": "مراجعة البرمجيات الممكنة للتعارض وإعادة المحاولة والجلسات دون رفع الحجر؛ قبول الخادم والأجهزة مستقل",
+    "status": "pending_developer_work",
+    "evidence": "",
+    "external_dependencies": [
+      "E04",
+      "E06"
+    ],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D14",
+    "area": "G6",
+    "owner": "المطور",
+    "work": "استكمال فحص إعدادات الإصدار والتوقيع وCI الممكن دون تشغيل بناء معروف التعذر أو توقيع بديل؛ القبول الإنتاجي مستقل",
+    "status": "pending_developer_work",
+    "evidence": "",
+    "external_dependencies": [
+      "E05"
+    ],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D15",
+    "area": "G3/دورة الأعمال",
+    "owner": "المطور",
+    "work": "طلب وحجز وتعديل وإلغاء وتسليم وتحصيل ومرتجع واسترداد؛ مصالحة المخزون والعملاء والقيود ومنع التكرار في التطبيق الكامل",
+    "status": "pending_developer_work",
+    "evidence": "",
+    "external_dependencies": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  }
+]

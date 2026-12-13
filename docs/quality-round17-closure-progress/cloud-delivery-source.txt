@@ -1,0 +1,234 @@
+{
+  "mode": "static_source_contracts_only",
+  "opened_database": false,
+  "migrations_executed": false,
+  "business_transactions_executed": false,
+  "behavioral_acceptance": false,
+  "checks": [
+    {
+      "name": "Only new migration registered after 063; no catalog data generated",
+      "passed": true
+    },
+    {
+      "name": "Server shipping model extends existing methods, not another mutable price catalog",
+      "passed": true
+    },
+    {
+      "name": "Delivery snapshot binds company order item service revenue account currency and reviewed quote",
+      "passed": true
+    },
+    {
+      "name": "Approved delivery snapshots and source item cannot be changed/deleted",
+      "passed": true
+    },
+    {
+      "name": "Invoice tax evidence cannot change after issue",
+      "passed": true
+    },
+    {
+      "name": "Return SQL validator uses net caps and remaining quantity, historical rows untouched",
+      "passed": true
+    },
+    {
+      "name": "Category route uses authenticated actor and typed input with key",
+      "passed": true
+    },
+    {
+      "name": "Category options permit only existing active service variants and company revenue ledgers",
+      "passed": true
+    },
+    {
+      "name": "Management read/write and shopper read permissions remain separate",
+      "passed": true
+    },
+    {
+      "name": "Category write validates revision currency minor unit integer and ID",
+      "passed": true
+    },
+    {
+      "name": "Category replay precedes revision check and reuses exact hashed content",
+      "passed": true
+    },
+    {
+      "name": "Shopper category listing excludes internal mapping and unusable links",
+      "passed": true
+    },
+    {
+      "name": "Checkout preview and commit use one authoritative price planner",
+      "passed": true
+    },
+    {
+      "name": "Preview is read transaction only, no customer creation stock or ledger write",
+      "passed": true
+    },
+    {
+      "name": "Public quote hides internal offers tax accounts and revenue mapping",
+      "passed": true
+    },
+    {
+      "name": "Quote hash binds server cart prices category revision accounts tax date and totals",
+      "passed": true
+    },
+    {
+      "name": "Quote rejects category revision currency or duplicate shipping service in cart",
+      "passed": true
+    },
+    {
+      "name": "Shipping service cannot be bought as merchandise and appended twice",
+      "passed": true
+    },
+    {
+      "name": "Legacy confirmed order fingerprints and replay kept before new delivery gate",
+      "passed": true
+    },
+    {
+      "name": "New unresolved legacy checkout cannot omit shipping quote or generate new key",
+      "passed": true
+    },
+    {
+      "name": "Commit re-evaluates exact quote hash under immediate transaction",
+      "passed": true
+    },
+    {
+      "name": "Client reviewed cart is validated against actual stored cart without reconstruction",
+      "passed": true
+    },
+    {
+      "name": "Order delivery service and immutable snapshot are saved in order transaction before invoice",
+      "passed": true
+    },
+    {
+      "name": "Delivery fee added once to subtotal and pre-tax total, not again after invoice",
+      "passed": true
+    },
+    {
+      "name": "Order exposed and FX quote totals use issued invoice gross",
+      "passed": true
+    },
+    {
+      "name": "Checkout invoice uses same snapshotted tax date as reviewed plan",
+      "passed": true
+    },
+    {
+      "name": "Invoice allocation excludes shipping from merchandise discount",
+      "passed": true
+    },
+    {
+      "name": "Cumulative BigInt merchandise allocation conserves totals and zero-price lines",
+      "passed": true
+    },
+    {
+      "name": "Tax arithmetic is exact integer half-up and rejects unsafe/negative inputs",
+      "passed": true
+    },
+    {
+      "name": "Immediate revenue splits actual service net into configured shipping ledger",
+      "passed": true
+    },
+    {
+      "name": "Deferred receipt recognition reuses same frozen revenue split",
+      "passed": true
+    },
+    {
+      "name": "Revenue allocation reads immutable snapshot not current category price",
+      "passed": true
+    },
+    {
+      "name": "Merchandise commission basis excludes shipping service and its fee",
+      "passed": true
+    },
+    {
+      "name": "Returns use issued NET snapshot and tax details not source raw unit price",
+      "passed": true
+    },
+    {
+      "name": "Returns reject missing legacy snapshots tax mismatch quantity and gross excess",
+      "passed": true
+    },
+    {
+      "name": "Shipping return debits frozen revenue ledger, not merchandise sales returns",
+      "passed": true
+    },
+    {
+      "name": "Return is credit/receivable accounting, not a fabricated payment payout",
+      "passed": true
+    },
+    {
+      "name": "Shopper receipt projection hides internal shipping account mapping",
+      "passed": true
+    },
+    {
+      "name": "Delivery snapshot database gate binds live approved method at creation",
+      "passed": true
+    },
+    {
+      "name": "Print exposes frozen merchandise discount instead of an unexplained line-total gap",
+      "passed": true
+    },
+    {
+      "name": "Existing invoice and thermal print consume service line without adding another fee",
+      "passed": true
+    },
+    {
+      "name": "Local shipping path remains source of local-company prices, not cloud fallback",
+      "passed": true
+    },
+    {
+      "name": "Cloud shipping repository keeps actor DB company and permission fences",
+      "passed": true
+    },
+    {
+      "name": "Administrative intent is persisted atomically before HTTP, unknown result retained",
+      "passed": true
+    },
+    {
+      "name": "Administrative retries preserve key payload actor destination and expected revision",
+      "passed": true
+    },
+    {
+      "name": "Cloud management extends existing screen with real service/account selectors",
+      "passed": true
+    },
+    {
+      "name": "Cloud management preserves draft context after await and exposes pending same-key retry",
+      "passed": true
+    },
+    {
+      "name": "Quote service rechecks actor company warehouse revision category and money shape",
+      "passed": true
+    },
+    {
+      "name": "Quote HTTP endpoint cannot forward credentials via redirects",
+      "passed": true
+    },
+    {
+      "name": "Root deep-copies review and actually forwards it before first guarded await",
+      "passed": true
+    },
+    {
+      "name": "Checkout origin getter reads only normalized metadata without direct HTTP writes",
+      "passed": true
+    },
+    {
+      "name": "New client intents cannot enqueue without approved quote, old pending unchanged",
+      "passed": true
+    },
+    {
+      "name": "Checkout UI explicitly shows goods discount shipping net tax gross before send",
+      "passed": true
+    },
+    {
+      "name": "Checkout review expires on actor DB company warehouse category coupon address payment change",
+      "passed": true
+    },
+    {
+      "name": "Cart page uses approved category provider and labels preliminary total honestly",
+      "passed": true
+    },
+    {
+      "name": "Checkout send rejects changed destination and acknowledges exact gross and frozen fee revision/hash",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

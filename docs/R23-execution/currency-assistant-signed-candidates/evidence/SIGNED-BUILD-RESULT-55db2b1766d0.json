@@ -1,0 +1,70 @@
+{
+  "repository": "yemenfasterb/Yemenfast11.11.2026",
+  "workflow": "r23-review-candidates.yml",
+  "source_commit": "55db2b1766d015ab18fd52a0ebc6e9bde535b8f1",
+  "dispatch_accepted": true,
+  "remote_verified": true,
+  "signer_identity_changed": false,
+  "billing_settings_changed": false,
+  "paid_ai_service_used": false,
+  "production_ready": false,
+  "purpose": "original_signed_acceptance_candidates_not_production_approval",
+  "run_id": 43141147374,
+  "run_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/43141147374",
+  "status": "completed",
+  "conclusion": "failure",
+  "jobs": [
+    {
+      "id": 130928170189,
+      "name": "verify",
+      "status": "completed",
+      "conclusion": "success",
+      "active_steps": [],
+      "failed_steps": []
+    },
+    {
+      "id": 130928887648,
+      "name": "native_windows",
+      "status": "completed",
+      "conclusion": "failure",
+      "active_steps": [],
+      "failed_steps": [
+        "Build matched free Windows host and application"
+      ]
+    },
+    {
+      "id": 130928887653,
+      "name": "android",
+      "status": "completed",
+      "conclusion": "failure",
+      "active_steps": [],
+      "failed_steps": [
+        "Owner signing and candidate build"
+      ]
+    },
+    {
+      "id": 130928887680,
+      "name": "native_linux",
+      "status": "completed",
+      "conclusion": "success",
+      "active_steps": [],
+      "failed_steps": []
+    },
+    {
+      "id": 130928887704,
+      "name": "web",
+      "status": "completed",
+      "conclusion": "success",
+      "active_steps": [],
+      "failed_steps": []
+    },
+    {
+      "id": 130930356715,
+      "name": "publish_review",
+      "status": "completed",
+      "conclusion": "skipped",
+      "active_steps": [],
+      "failed_steps": []
+    }
+  ]
+}

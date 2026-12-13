@@ -1,0 +1,321 @@
+{
+  "baseline_commit": "b1873ed1d469bb78046af4f5ccdd54795c2712dc",
+  "source_commit": "6917822b0137a02b6f45e54903ae6f9b0767330d",
+  "checks": [
+    {
+      "name": "flutter-analyze",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "typescript",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "line-limits",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "diff-check",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "backup-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "company-commerce-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "address-outbox-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "cart-user-guards-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "commerce-replay-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "recovery-feature-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "cloud-delivery-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "aftercare-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "command-decisions-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "commercial-settings-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "local-sales-tax-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "sales-tax-report-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "sync-delivery-safety-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "operation-version-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "stock-valuation-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "purchase-posting-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "cost-basis-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "clean-product-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "supplier-monetary-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "foreign-cash-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "cash-preview-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "supplier-cash-link-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "direct-cash-purchase-source",
+      "passed": true,
+      "details": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "all-baseline-evidence-files-byte-preserved",
+      "passed": true,
+      "details": {
+        "files_checked": 900,
+        "changed": []
+      }
+    },
+    {
+      "name": "trial-balance-account-reconciliation",
+      "passed": true,
+      "details": {
+        "1160": {
+          "debitMinor": 1160,
+          "creditMinor": 522,
+          "amountMinor": 638
+        },
+        "1110": {
+          "debitMinor": 650,
+          "creditMinor": 474,
+          "amountMinor": 176
+        },
+        "5320": {
+          "debitMinor": 110,
+          "creditMinor": 0,
+          "amountMinor": 110
+        },
+        "5220": {
+          "debitMinor": 20,
+          "creditMinor": 20,
+          "amountMinor": 0
+        },
+        "5210": {
+          "debitMinor": 0,
+          "creditMinor": 48,
+          "amountMinor": -48
+        },
+        "2110": {
+          "debitMinor": 120,
+          "creditMinor": 120,
+          "amountMinor": 0
+        },
+        "1310": {
+          "debitMinor": 152,
+          "creditMinor": 26,
+          "amountMinor": 126
+        },
+        "5341": {
+          "debitMinor": 1,
+          "creditMinor": 3,
+          "amountMinor": -2
+        },
+        "3100": {
+          "debitMinor": 0,
+          "creditMinor": 1000,
+          "amountMinor": -1000
+        }
+      }
+    },
+    {
+      "name": "trial-balance-totals",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "actual-journal-count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "two-distinct-return-journals-present",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weighted-average-return-cost-variance",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "foreign-cash-readback",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cash-bank-base-vs-foreign-reconciliation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inventory-movements-reconciliation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "profit-loss-and-balance-sheet-reconciliation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "UI-capture-no-page-errors",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "supplier-duplicate-refund-rejected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "supplier-over-return-rejected",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "check_count": 40,
+  "source_contract_count": 809,
+  "all_executed_verification_checks_passed": true,
+  "new_UI_documents": 2,
+  "total_UI_journals": 18,
+  "financial_acceptance_complete": false,
+  "direct_refund_negative_test_failed_due_to_stale_UI_invoice_state": true,
+  "S06_closed": false,
+  "S07_closed": false,
+  "S08_closed": false,
+  "S09_closed": false,
+  "release_allowed": false
+}

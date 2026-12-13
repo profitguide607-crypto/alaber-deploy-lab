@@ -1,0 +1,171 @@
+TAP version 13
+# (node:1133) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: legacy assistant batch (assistant_message) is rejected before registration, idempotency, locks or domain writes
+ok 1 - legacy assistant batch (assistant_message) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 1.648094
+  type: 'test'
+  ...
+# Subtest: legacy assistant batch (assistant_message,metadata_probe) is rejected before registration, idempotency, locks or domain writes
+ok 2 - legacy assistant batch (assistant_message,metadata_probe) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 0.709778
+  type: 'test'
+  ...
+# Subtest: legacy assistant batch (metadata_probe,assistant_message) is rejected before registration, idempotency, locks or domain writes
+ok 3 - legacy assistant batch (metadata_probe,assistant_message) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 0.252875
+  type: 'test'
+  ...
+# Subtest: direct domain dispatch cannot bypass explicit-only chat policy
+ok 4 - direct domain dispatch cannot bypass explicit-only chat policy
+  ---
+  duration_ms: 0.742436
+  type: 'test'
+  ...
+# Subtest: company manager feed excludes old assistant content without deleting records or hiding connection config
+ok 5 - company manager feed excludes old assistant content without deleting records or hiding connection config
+  ---
+  duration_ms: 10.172381
+  type: 'test'
+  ...
+# node:internal/modules/run_main:123
+#     triggerUncaughtException(
+#     ^
+# /home/user/proj/extracted/Alaber-A26.20.206-main/server/src/data-witness/witness-anchor.ts:22
+# export class RequiredWitnessAnchor {
+#     constructor(private readonly provider: NonRollbackWitnessAnchor, readonly pinnedIdentity: string) {
+#                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#         if (!provider || !hex(pinnedIdentity) ||
+# SyntaxError [ERR_UNSUPPORTED_TYPESCRIPT_SYNTAX]: TypeScript parameter property is not supported in strip-only mode
+#     at parseTypeScript (node:internal/modules/typescript:63:40)
+#     at processTypeScriptCode (node:internal/modules/typescript:133:42)
+#     at stripTypeScriptModuleTypes (node:internal/modules/typescript:163:10)
+#     at Object.getFileProtocolModuleFormat [as file:] (node:internal/modules/esm/get_format:170:30)
+#     at defaultGetFormat (node:internal/modules/esm/get_format:245:36)
+#     at defaultLoadSync (node:internal/modules/esm/load:166:16)
+#     at ModuleLoader.load (node:internal/modules/esm/loader:831:12)
+#     at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:609:31)
+#     at \#createModuleJob (node:internal/modules/esm/loader:640:36)
+#     at \#getJobFromResolveResult (node:internal/modules/esm/loader:353:34) {
+#   code: 'ERR_UNSUPPORTED_TYPESCRIPT_SYNTAX'
+# }
+# Node.js v22.23.4
+# Subtest: test/data-witness-anchor-readonly.test.mjs
+not ok 2 - test/data-witness-anchor-readonly.test.mjs
+  ---
+  duration_ms: 160.723593
+  type: 'test'
+  location: '/home/user/proj/extracted/Alaber-A26.20.206-main/server/test/data-witness-anchor-readonly.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/user/proj/extracted/Alaber-A26.20.206-main/server/src/accounting/native-company-settings-reconcile' imported from /home/user/proj/extracted/Alaber-A26.20.206-main/server/src/http/native-identity-route.ts
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:865:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:989:11)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:747:20)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:320:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///home/user/proj/extracted/Alaber-A26.20.206-main/server/src/accounting/native-company-settings-reconcile'
+# }
+# Node.js v22.23.4
+# Subtest: test/data-witness-existing-transport-readonly.test.mjs
+not ok 3 - test/data-witness-existing-transport-readonly.test.mjs
+  ---
+  duration_ms: 173.53856
+  type: 'test'
+  location: '/home/user/proj/extracted/Alaber-A26.20.206-main/server/test/data-witness-existing-transport-readonly.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# node:internal/modules/run_main:123
+#     triggerUncaughtException(
+#     ^
+# /home/user/proj/extracted/Alaber-A26.20.206-main/server/src/data-witness/witness-same-host-anchor.ts:14
+# export class SameHostWitnessAnchor implements NonRollbackWitnessAnchor {
+#     constructor(readonly root: string, readonly identity: string, forbiddenRoots: string[]) {
+#                          ^^^^^^^^^^^^
+#         if (!hex(identity) || !isAbsolute(root) || realpathSync(root) !== root || forbiddenRoots.length < 2) fail();
+# SyntaxError [ERR_UNSUPPORTED_TYPESCRIPT_SYNTAX]: TypeScript parameter property is not supported in strip-only mode
+#     at parseTypeScript (node:internal/modules/typescript:63:40)
+#     at processTypeScriptCode (node:internal/modules/typescript:133:42)
+#     at stripTypeScriptModuleTypes (node:internal/modules/typescript:163:10)
+#     at Object.getFileProtocolModuleFormat [as file:] (node:internal/modules/esm/get_format:170:30)
+#     at defaultGetFormat (node:internal/modules/esm/get_format:245:36)
+#     at defaultLoadSync (node:internal/modules/esm/load:166:16)
+#     at ModuleLoader.load (node:internal/modules/esm/loader:831:12)
+#     at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:609:31)
+#     at \#createModuleJob (node:internal/modules/esm/loader:640:36)
+#     at \#getJobFromResolveResult (node:internal/modules/esm/loader:353:34) {
+#   code: 'ERR_UNSUPPORTED_TYPESCRIPT_SYNTAX'
+# }
+# Node.js v22.23.4
+# Subtest: test/data-witness-host-readonly.test.mjs
+not ok 4 - test/data-witness-host-readonly.test.mjs
+  ---
+  duration_ms: 145.494312
+  type: 'test'
+  location: '/home/user/proj/extracted/Alaber-A26.20.206-main/server/test/data-witness-host-readonly.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# node:internal/modules/run_main:123
+#     triggerUncaughtException(
+#     ^
+# /home/user/proj/extracted/Alaber-A26.20.206-main/server/src/data-witness/witness-crypto.ts:62
+#     readonly keyId: string;
+#     constructor(private readonly signing: KeyObject, private readonly audit: Buffer, private readonly encryption: Buffer, forbidden: Buffer[]) {
+#                                  ^^^^^^^^^^^^^^^^^^
+#         if (signing.asymmetricKeyType !== 'ed25519' || signing.type !== 'private' || forbidden.length < 2)
+# SyntaxError [ERR_UNSUPPORTED_TYPESCRIPT_SYNTAX]: TypeScript parameter property is not supported in strip-only mode
+#     at parseTypeScript (node:internal/modules/typescript:63:40)
+#     at processTypeScriptCode (node:internal/modules/typescript:133:42)
+#     at stripTypeScriptModuleTypes (node:internal/modules/typescript:163:10)
+#     at Object.getFileProtocolModuleFormat [as file:] (node:internal/modules/esm/get_format:170:30)
+#     at defaultGetFormat (node:internal/modules/esm/get_format:245:36)
+#     at defaultLoadSync (node:internal/modules/esm/load:166:16)
+#     at ModuleLoader.load (node:internal/modules/esm/loader:831:12)
+#     at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:609:31)
+#     at \#createModuleJob (node:internal/modules/esm/loader:640:36)
+#     at \#getJobFromResolveResult (node:internal/modules/esm/loader:353:34) {
+#   code: 'ERR_UNSUPPORTED_TYPESCRIPT_SYNTAX'
+# }
+# Node.js v22.23.4
+# Subtest: test/data-witness-readonly.test.mjs
+not ok 5 - test/data-witness-readonly.test.mjs
+  ---
+  duration_ms: 147.560697
+  type: 'test'
+  location: '/home/user/proj/extracted/Alaber-A26.20.206-main/server/test/data-witness-readonly.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 5
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1565.725331

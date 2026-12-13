@@ -1,0 +1,204 @@
+TAP version 13
+# (node:24087) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: <=082 schema is sufficient; two mechanical checks and first approval are read-only; only second message binds selected null keys atomically
+ok 1 - <=082 schema is sufficient; two mechanical checks and first approval are read-only; only second message binds selected null keys atomically
+  ---
+  duration_ms: 212.38092
+  type: 'test'
+  ...
+# Subtest: old second-approval receipt is rejected and cannot rewrite a later administrative change
+ok 2 - old second-approval receipt is rejected and cannot rewrite a later administrative change
+  ---
+  duration_ms: 215.10029
+  type: 'test'
+  ...
+# Subtest: account-key guard missing-review1 rejects without canonical effects
+ok 3 - account-key guard missing-review1 rejects without canonical effects
+  ---
+  duration_ms: 206.398302
+  type: 'test'
+  ...
+# Subtest: account-key guard missing-review2 rejects without canonical effects
+ok 4 - account-key guard missing-review2 rejects without canonical effects
+  ---
+  duration_ms: 201.70737
+  type: 'test'
+  ...
+# Subtest: account-key guard missing-approval1 rejects without canonical effects
+ok 5 - account-key guard missing-approval1 rejects without canonical effects
+  ---
+  duration_ms: 200.489338
+  type: 'test'
+  ...
+# Subtest: account-key guard not-approved rejects without canonical effects
+ok 6 - account-key guard not-approved rejects without canonical effects
+  ---
+  duration_ms: 203.862995
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-review1-proof rejects without canonical effects
+ok 7 - account-key guard wrong-review1-proof rejects without canonical effects
+  ---
+  duration_ms: 228.023676
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-review2-proof rejects without canonical effects
+ok 8 - account-key guard wrong-review2-proof rejects without canonical effects
+  ---
+  duration_ms: 216.98907
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-approval1-proof rejects without canonical effects
+ok 9 - account-key guard wrong-approval1-proof rejects without canonical effects
+  ---
+  duration_ms: 210.577652
+  type: 'test'
+  ...
+# Subtest: account-key guard changed-challenge rejects without canonical effects
+ok 10 - account-key guard changed-challenge rejects without canonical effects
+  ---
+  duration_ms: 274.70043
+  type: 'test'
+  ...
+# Subtest: account-key guard stale-target rejects without canonical effects
+ok 11 - account-key guard stale-target rejects without canonical effects
+  ---
+  duration_ms: 201.642307
+  type: 'test'
+  ...
+# Subtest: account-key guard stale-owner rejects without canonical effects
+ok 12 - account-key guard stale-owner rejects without canonical effects
+  ---
+  duration_ms: 206.908061
+  type: 'test'
+  ...
+# Subtest: account-key guard expired rejects without canonical effects
+ok 13 - account-key guard expired rejects without canonical effects
+  ---
+  duration_ms: 203.364614
+  type: 'test'
+  ...
+# Subtest: account-key guard unknown-field rejects without canonical effects
+ok 14 - account-key guard unknown-field rejects without canonical effects
+  ---
+  duration_ms: 204.031435
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-workspace rejects without canonical effects
+ok 15 - account-key guard wrong-workspace rejects without canonical effects
+  ---
+  duration_ms: 201.246615
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-owner rejects without canonical effects
+ok 16 - account-key guard wrong-owner rejects without canonical effects
+  ---
+  duration_ms: 199.301191
+  type: 'test'
+  ...
+# Subtest: account-key guard empty-selection rejects without canonical effects
+ok 17 - account-key guard empty-selection rejects without canonical effects
+  ---
+  duration_ms: 208.520575
+  type: 'test'
+  ...
+# Subtest: account-key guard duplicate-account rejects without canonical effects
+ok 18 - account-key guard duplicate-account rejects without canonical effects
+  ---
+  duration_ms: 201.545499
+  type: 'test'
+  ...
+# Subtest: account-key guard duplicate-key rejects without canonical effects
+ok 19 - account-key guard duplicate-key rejects without canonical effects
+  ---
+  duration_ms: 201.265421
+  type: 'test'
+  ...
+# Subtest: account-key guard unknown-key rejects without canonical effects
+ok 20 - account-key guard unknown-key rejects without canonical effects
+  ---
+  duration_ms: 204.258318
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-type rejects without canonical effects
+ok 21 - account-key guard wrong-type rejects without canonical effects
+  ---
+  duration_ms: 204.983524
+  type: 'test'
+  ...
+# Subtest: account-key guard foreign-id rejects without canonical effects
+ok 22 - account-key guard foreign-id rejects without canonical effects
+  ---
+  duration_ms: 209.185366
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-currency rejects without canonical effects
+ok 23 - account-key guard wrong-currency rejects without canonical effects
+  ---
+  duration_ms: 207.333657
+  type: 'test'
+  ...
+# Subtest: account-key guard changed-source-credential rejects without canonical effects
+ok 24 - account-key guard changed-source-credential rejects without canonical effects
+  ---
+  duration_ms: 204.193852
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-protocol-type rejects without canonical effects
+ok 25 - account-key guard wrong-protocol-type rejects without canonical effects
+  ---
+  duration_ms: 206.914353
+  type: 'test'
+  ...
+# Subtest: source duplicate-account check rejects a fresh two-key plan before any proof is issued
+ok 26 - source duplicate-account check rejects a fresh two-key plan before any proof is issued
+  ---
+  duration_ms: 195.7166
+  type: 'test'
+  ...
+# Subtest: audit failure is reached after both metadata writes and rolls accounts and receipt back together; stale approvals cannot be reused
+ok 27 - audit failure is reached after both metadata writes and rolls accounts and receipt back together; stale approvals cannot be reused
+  ---
+  duration_ms: 213.873697
+  type: 'test'
+  ...
+# Subtest: foreign existing canonical key is never overwritten and a foreign account holding requested key is never displaced
+ok 28 - foreign existing canonical key is never overwritten and a foreign account holding requested key is never displaced
+  ---
+  duration_ms: 205.677549
+  type: 'test'
+  ...
+# Subtest: 1502 neutral chart accounts and their separate currency definitions are preserved without expanding response limits
+ok 29 - 1502 neutral chart accounts and their separate currency definitions are preserved without expanding response limits
+  ---
+  duration_ms: 420.25318
+  type: 'test'
+  ...
+# Subtest: all contract types pass source checks; oversized 8 KiB review rejects without writes instead of widening transport
+ok 30 - all contract types pass source checks; oversized 8 KiB review rejects without writes instead of widening transport
+  ---
+  duration_ms: 203.420269
+  type: 'test'
+  ...
+# Subtest: oversized 1 MiB request cannot bypass current bound
+ok 31 - oversized 1 MiB request cannot bypass current bound
+  ---
+  duration_ms: 207.889242
+  type: 'test'
+  ...
+# Subtest: inactive candidate has no HTTP/application imports; migration 083 is neither needed nor instantiated by this suite
+ok 32 - inactive candidate has no HTTP/application imports; migration 083 is neither needed nor instantiated by this suite
+  ---
+  duration_ms: 0.595363
+  type: 'test'
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7319.867454

@@ -1,0 +1,30 @@
+{
+  "phase": "R11-G",
+  "date": "2026-11-02",
+  "base_commit": "9d8f3e5b6465ebde335a9d59fc4a5dbf995bb967",
+  "status": "source-only static-verified; NOT behaviorally accepted",
+  "next_steps": [
+    "Read R11-G diff, replay-contract-review.json and task R11G-09 first. Preserve all inherited tasks.",
+    "Close address direct-POST/outbox duplicate risk with one canonical sender/entity/idempotency contract; preserve existing IDs and request hashes and quarantine ambiguous acknowledgements.",
+    "Guard remaining cart CRUD and checkout methods; commerce_checkout_remote.dart was mechanically split, not fully wrapped. Then LocalUserAdminRepository and other inventory candidates.",
+    "Keep R11-D reconciliation gate and R11-F storage-provider review. No auto approval or clearing restore_review_required.",
+    "Continue R10 failed delivery/refund, dynamic accounts and multicurrency, then delivery/payment/catalog/search/notification/print/WhatsApp obligations.",
+    "Only after overall plan and explicit approval: clean ready v23 build, one synthetic UI experiment, verify saved SQLite+images, and use that restore for later experiments."
+  ],
+  "do_not": [
+    "No build/deploy/Surge change, DB opening, background business transactions, production migrations or shadow databases.",
+    "No claim of distributed exactly-once or all-repository coverage from these lexical checks.",
+    "No automatic deletion, demo tenant seeding, invoice reinterpretation, currency summation, client-paid flags, or altering original operation IDs/request hashes.",
+    "Keep restore_review_required, owner-only maintenance, existing upload safeguards, identity and design."
+  ],
+  "company_admin_guarded_in_source": true,
+  "selected_commerce_apis_guarded_in_source": true,
+  "all_deferred_repositories_wrapped": false,
+  "address_replay_risk_closed": false,
+  "reconnect_protocol_implemented": false,
+  "storage_authorization_verified": false,
+  "behavioral_tests_executed": false,
+  "sqlite_data_backup_created": false,
+  "builds_executed": false,
+  "deployment_changed": false
+}

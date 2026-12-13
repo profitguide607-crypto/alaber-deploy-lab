@@ -1,0 +1,10 @@
+http-security-config.test.mjs	exit=0	pass=3	fail=0
+live-http-security-readonly.test.mjs	exit=0	pass=1	fail=0
+egress-policy.test.mjs	exit=0	pass=9	fail=0
+guest-session-metadata-http-readonly.test.mjs	exit=0	pass=1	fail=0
+local-credential-http-readonly.test.mjs	exit=0	pass=1	fail=0
+native-permission-http-readonly.test.mjs	exit=0	pass=18	fail=0
+assistant-explicit-sync-privacy-readonly.test.mjs	exit=0	pass=5	fail=0
+data-witness-host.readonly.test.mjs	MISSING	-
+company-scoped-api.test.mjs	exit=0	pass=4	fail=0
+auth-api.test.mjs	exit=0	pass=2	fail=0

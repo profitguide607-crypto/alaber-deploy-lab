@@ -1,0 +1,24 @@
+{
+  "decision": "REJECTED_INCOMPLETE",
+  "S06_closed": false,
+  "S07_closed": false,
+  "S08_closed": false,
+  "S09_closed": false,
+  "release_allowed": false,
+  "external_blockers": [
+    {
+      "item": "Android/iOS/printers/scanners/multi-device acceptance",
+      "evidence": "returns-devices.txt lists Linux only",
+      "impact": "physical device tests not executed"
+    }
+  ],
+  "software_blockers": [
+    "prepayment and partial-payment return acceptance not executed",
+    "supplier revaluation return reclassification not implemented",
+    "stale return UI state between invoice routes",
+    "stock count posting and non-zero rounding acceptance incomplete",
+    "prior-year unrealized FX rollforward incomplete"
+  ],
+  "build_environment_observation": "O2 and O1 compiler processes exited -9; resource exhaustion is suspected, not proven",
+  "surge_auth_or_service_outage_claimed": false
+}

@@ -1,0 +1,13 @@
+- alertdialog:
+  - text: إضافة عنوان
+  - group:
+    - text: لم يثبت اكتمال الحفظ. بقيت المدخلات؛ راجع قائمة العناوين والمزامنة قبل محاولة جديدة.
+    - textbox "المستلم" [disabled]: QA Address 031
+    - textbox "رقم الهاتف (اختياري)" [disabled]: "+12025550123"
+    - button "اختيار الدولة، US ‪+1 ▾‬" [disabled]
+    - textbox "المدينة" [disabled]: Test City
+    - textbox "العنوان التفصيلي" [disabled]: 031 Synthetic Street
+    - textbox "رمز الدولة (حرفان)" [disabled]: US
+    - text: لا أحرف متبقية
+  - button "العودة للمراجعة"
+  - button "حفظ" [disabled]

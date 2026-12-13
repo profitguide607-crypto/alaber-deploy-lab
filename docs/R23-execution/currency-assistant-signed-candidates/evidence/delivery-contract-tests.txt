@@ -1,0 +1,14 @@
+test_ambiguous_drafts_are_not_silently_selected_or_duplicated (__main__.DeliveryChecks.test_ambiguous_drafts_are_not_silently_selected_or_duplicated) ... ok
+test_different_asset_cannot_be_overwritten (__main__.DeliveryChecks.test_different_asset_cannot_be_overwritten) ... ok
+test_draft_is_found_by_enumeration_without_creation (__main__.DeliveryChecks.test_draft_is_found_by_enumeration_without_creation) ... ok
+test_existing_release_must_match_source_and_be_prerelease (__main__.DeliveryChecks.test_existing_release_must_match_source_and_be_prerelease) ... ok
+test_fixed_release_id_is_used_for_all_parallel_jobs (__main__.DeliveryChecks.test_fixed_release_id_is_used_for_all_parallel_jobs) ... ok
+test_identical_asset_is_reused_without_upload (__main__.DeliveryChecks.test_identical_asset_is_reused_without_upload) ... ok
+test_incomplete_backup_is_not_published (__main__.DeliveryChecks.test_incomplete_backup_is_not_published) ... ok
+test_published_release_cannot_receive_new_assets (__main__.DeliveryChecks.test_published_release_cannot_receive_new_assets) ... ok
+test_uploaded_digest_must_match_actual_bytes (__main__.DeliveryChecks.test_uploaded_digest_must_match_actual_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.005s
+
+OK

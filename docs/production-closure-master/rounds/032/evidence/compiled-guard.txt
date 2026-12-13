@@ -1,0 +1,6 @@
+    CommerceRepositoryHelpers__localAddressScope(_this, local) {
+      var company = _this._commerce_repository$_ref.read$1$1($.$get$selectedCompanyProvider(), type$.nullable_String);
+      if (company == null || B.JSString_methods.get$isEmpty(company))
+        throw A.wrapException(A.StateError$("address_company_required"));
+      return A.localAddressBookScope(A.CommerceRepositoryHelpers__accountId(_this, local), company);
+    },

@@ -1,0 +1,36 @@
+{
+  "round": "R105",
+  "status": "awaiting_owner_only",
+  "items": [
+    {
+      "id": "WEB-ACCEPT-01",
+      "need": "review UI screenshots after login stage is fixed",
+      "blocking": "preview"
+    },
+    {
+      "id": "DEVICE-ANDROID",
+      "need": "real Android device run",
+      "blocking": "production"
+    },
+    {
+      "id": "DEVICE-IOS",
+      "need": "Apple environment",
+      "blocking": "production"
+    },
+    {
+      "id": "SIGN-RELEASE",
+      "need": "explicit approval to sign and publish",
+      "blocking": "production"
+    },
+    {
+      "id": "RENDER-SURGE-CREDENTIALS",
+      "need": "owner-held deploy credentials",
+      "blocking": "preview"
+    },
+    {
+      "id": "LIVE-HOST-FIXTURES",
+      "need": "decision: restore or retire the 4 missing .mjs hosts",
+      "blocking": "software"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "persona_and_restricted_manager_checks": [
+    "persona_مساعد المبيعات_does_not_auto_approve",
+    "persona_مساعدك الشخصي_does_not_auto_approve",
+    "persona_خدمة العملاء_does_not_auto_approve",
+    "manager_all_company_filter_retains_only_40_authorized_products",
+    "persona_never_grants_manager_approval_or_FAQ_management"
+  ],
+  "initial_harness_failure": "password field empty; later typed UI credentials restored owner. No reset or credential change.",
+  "mobile_and_owner_recovery": {
+    "success": true,
+    "owner_session_restored": true,
+    "typed_owner_credentials_verified_in_previous_recovery": true,
+    "original_failure": "empty password field in automation; owner typed login succeeded",
+    "mobile_viewport": "390x844",
+    "mobile_floating_entry_verified": true,
+    "floating_setting_restored_to_original": false,
+    "source": "guide:delivery-v1",
+    "errors": [],
+    "financial_transactions_created": false
+  },
+  "visual_inspection": "desktop 1440 and mobile 390 screenshots read and inspected; no chat render exception observed",
+  "remaining": "product card navigation confirmation not specifically accepted; own bound-customer successful statement not tested",
+  "production_ready": false
+}

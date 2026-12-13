@@ -1,0 +1,15 @@
+- group:
+  - text: Yemen fast
+  - button "English"
+  - text: تسجيل الدخول
+  - button "حسابي" [disabled]
+  - text: الشركة
+  - textbox "الهاتف أو البريد" [disabled]
+  - button "اختيار الدولة، YE ‪+967 ▾‬" [disabled]
+  - textbox "كلمة المرور" [disabled]
+  - button "إظهار كلمة المرور"
+  - text: "أي من الطريقتين تكفي: كلمة المرور أو البصمة"
+  - button "الدخول بالبصمة" [disabled]
+  - checkbox "تذكرني على هذا الجهاز" [checked] [disabled]
+  - text: جارٍ الدخول… جارٍ الدخول…
+  - button "دخول كعميل (زائر)" [disabled]

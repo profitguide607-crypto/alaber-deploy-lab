@@ -1,0 +1,31 @@
+{
+  "normalization_with_raw_logs_preserved": [
+    {
+      "readable": "evidence/typescript-noemit.txt",
+      "original_gzip": "evidence/typescript-noemit.txt.gz",
+      "original_sha256": "ce9ea94e5084192277c515260d38972beb0fd9e6f739f3a123be60a4882723d2"
+    },
+    {
+      "readable": "evidence/unified-flutter-analyze.txt",
+      "original_gzip": "evidence/unified-flutter-analyze.txt.gz",
+      "original_sha256": "299a08d5e6e9669288403af5901868cc592ca593c570243e960849657503daa2"
+    }
+  ],
+  "files": {
+    "NEXT-SESSION.json": "a0a7faa39146791da4feaf1e2559c53d7ca33dc47b2c889a15f1c3a1e0069478",
+    "POINT-BY-POINT-EVIDENCE.json": "2164c09eee43c42874ec2328a1a27a2e6dbcbdf151c9e10d307836657f7e70fd",
+    "PRESERVATION.json": "bee17b5bc687e31f047d9751d3f7a76c7d7d95ee53825084f7f2c7e640a6894f",
+    "REPORT-AR.txt": "7662bb8a72859dc2e573ea88c0dc26cb030fc6642c9b080731ffcd5bd6d91af3",
+    "STATUS.json": "adeed5cc33a04b137e7fcc15778966c1504218f1b0d001261209efeec679e376",
+    "evidence/clean-source.json": "58adf9637139bd922a259a8eade0139a5cef12db1f1658bfe84dba5fa2399c65",
+    "evidence/final-verification.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "evidence/line-limits.txt": "eea3ef41a17be407f6729d7d2bae23317aa8364b8f261fbe2eaf2351ffb5d957",
+    "evidence/source-format.txt": "7a897df1ca7e5ee7476abae6a67fb033191a9a17e8e202b15d8da325cd3adca9",
+    "evidence/typescript-noemit.txt": "96743eeb998e0b0a8118de85fe4fdb8c593591775a058e62fb3f5702c37b921c",
+    "evidence/typescript-noemit.txt.gz": "0ea19c5e16dd95d916750a4553b1eaa7a8b4a7b9c710c5bc66d9765f6fc1b0fc",
+    "evidence/unified-flutter-analyze.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "evidence/unified-flutter-analyze.txt": "c688c117add2d8cd5524d33e16d47c11b0e570ff16751311196e9792da2f3cfd",
+    "evidence/unified-flutter-analyze.txt.gz": "bb28bb043bd098e9977224930c3ffdb9f800d6c2f94db61dc69ae36aa53ac234",
+    "evidence/witness-final-tests.txt": "6790078a7d73d3744e6190a228df26d1c83d1371d6facdb1d66ca125c895539b"
+  }
+}

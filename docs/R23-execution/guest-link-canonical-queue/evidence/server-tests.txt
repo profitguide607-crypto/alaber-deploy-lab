@@ -1,0 +1,86 @@
+TAP version 13
+# (node:40074) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: review plan preserves IDs and sums only reviewed bounded cart quantities
+ok 1 - review plan preserves IDs and sums only reviewed bounded cart quantities
+  ---
+  duration_ms: 10.405569
+  type: 'test'
+  ...
+# Subtest: authenticated guest ownership link is scoped, consented, atomic, idempotent and does not grant privileges
+ok 2 - authenticated guest ownership link is scoped, consented, atomic, idempotent and does not grant privileges
+  ---
+  duration_ms: 733.305645
+  type: 'test'
+  ...
+# (node:40086) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: existing guest transport exposes bounded revocable metadata without creating accounts or permissions
+ok 3 - existing guest transport exposes bounded revocable metadata without creating accounts or permissions
+  ---
+  duration_ms: 508.366586
+  type: 'test'
+  ...
+# (node:40094) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Dart local verifier authenticates through real HTTP without granting administrative permission
+ok 4 - Dart local verifier authenticates through real HTTP without granting administrative permission
+  ---
+  duration_ms: 1268.04952
+  type: 'test'
+  ...
+# (node:40106) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: phone normalization never guesses country and rejects malformed identifiers
+ok 5 - phone normalization never guesses country and rejects malformed identifiers
+  ---
+  duration_ms: 1.637231
+  type: 'test'
+  ...
+# Subtest: real HTTP extends unchanged auth, profiles and sessions without contact-based identity merging
+ok 6 - real HTTP extends unchanged auth, profiles and sessions without contact-based identity merging
+  ---
+  duration_ms: 3389.759701
+  type: 'test'
+  ...
+# (node:40120) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: all guest-token adapters reject the consumed bearer, even with linking disabled later
+ok 7 - all guest-token adapters reject the consumed bearer, even with linking disabled later
+  ---
+  duration_ms: 196.00202
+  type: 'test'
+  ...
+# Subtest: linked account continues the original guest request principal without changing any historical identity
+ok 8 - linked account continues the original guest request principal without changing any historical identity
+  ---
+  duration_ms: 197.998328
+  type: 'test'
+  ...
+# Subtest: receipt rejects a guest proof consumed between initial check and transaction lock
+ok 9 - receipt rejects a guest proof consumed between initial check and transaction lock
+  ---
+  duration_ms: 199.551584
+  type: 'test'
+  ...
+# Subtest: return request rejects a guest proof consumed between initial check and transaction lock
+ok 10 - return request rejects a guest proof consumed between initial check and transaction lock
+  ---
+  duration_ms: 192.616809
+  type: 'test'
+  ...
+# Subtest: original account ownership remains unchanged and suspended principals never inherit linked access
+ok 11 - original account ownership remains unchanged and suspended principals never inherit linked access
+  ---
+  duration_ms: 194.285421
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9948.485319

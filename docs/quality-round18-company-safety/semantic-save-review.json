@@ -1,0 +1,113 @@
+{
+  "source_commit": "f51329e519c58037a286acf7a0e1a7d80cc34e8c",
+  "review_scope": "This round only; previous semantic reviews remain in address-network docs.",
+  "reviews": [
+    {
+      "id": "FR08.1",
+      "status": "implemented_component_verified_storage_and_full_app_pending",
+      "paths": [
+        "app/lib/features/company/category_editor_dialog.dart",
+        "app/lib/features/company/category_tree_policy.dart",
+        "app/lib/features/company/company_categories_repository.dart",
+        "app/lib/features/company/company_categories_screen.dart"
+      ],
+      "findings": "The old boot captured a DB and company; unscoped rows were included; edits closed before persistence; deletion detached product references and queued without proving local authority.",
+      "change": "Replace retained boot state with context-dependent snapshots. Reuse existing catalog route permission policy for both current and persisted actor, selected company and company identity. Require current local session metadata and explicit local-company authority for mutation. Cloud/company-origin records remain read-only or fail closed. Hide unscoped/alias-conflicting/duplicate IDs without rewriting or deleting them. Revalidate fingerprints, pending outbox, mirrored record consistency, same-company parent ancestry and cycles. Block deletion on known product aliases or any child reference, including ambiguous ownership. Use guarded synchronous transaction and row readback; busy modal awaits callback, preserves failures and prohibits fresh retry after uncertain outcome. Hide prior snapshot on actor/company/workspace change and disable previous-data loading shortcuts.",
+      "verification": "34 pure policy/access +8 dialog +7 provider-boundary cases. No live category or SQLite IO.",
+      "limits": [
+        "No storage transaction/rollback or durable flush executed.",
+        "No authorized full-app/native/cloud category acceptance.",
+        "Canonical unscoped storage-key expectation intentionally rejects ambiguous/scoped cache identities rather than guessing ownership.",
+        "Reference coverage is bounded to reviewed category/admin_category and product/admin_product fields, not proof of every extension schema."
+      ],
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/company/category_editor_dialog.dart": "f805ac5dccda16e40913aa8922dc783dbf39717e554aa1a627c078af96cfed7d",
+        "app/lib/features/company/category_tree_policy.dart": "796e1c0a4126094e220ac371ba9e8a093ef419062ee879111a48ba39addf0227",
+        "app/lib/features/company/company_categories_repository.dart": "1bfe6379a81c1ebaaf939db319e7ebbbb9877245d0731872f3548b46770e4fb6",
+        "app/lib/features/company/company_categories_screen.dart": "333d367bc56b38794031d844408eef5fbca465e7386cc14ee695aa22372e608d"
+      }
+    },
+    {
+      "id": "FR08.2",
+      "status": "implemented_9_callback_cases_actual_owner_transaction_not_run",
+      "paths": [
+        "app/lib/features/account/company_admin_screen.dart",
+        "app/lib/features/account/company_create_dialog.dart",
+        "app/lib/features/account/company_admin_repository.dart"
+      ],
+      "findings": "Creation modal previously returned a draft before repository.create and showed raw exceptions after losing inputs.",
+      "change": "Use one awaited stateful dialog. Validate explicit currency and acknowledgement fields; prevent duplicate press, pending pop/cancel and input edits. Capture actor/company/database before opening; use unchanged owner-protected repository, no owner/role logic changes. Failure/stale/invalid acknowledgement retains inputs and blocks a new create pending list review. Company selection/refresh follows acknowledged completion only.",
+      "verification": "9 callback/widget cases; repository owner transaction not invoked, no real company or role created.",
+      "limits": [
+        "No actual DB readback/rollback or full-app owner acceptance.",
+        "Same names are not globally deduplicated; duplicate-submit and uncertain-response retry are guarded. No new business uniqueness rule imposed."
+      ],
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/account/company_admin_screen.dart": "4d8811d7992ee0e6c05a10c9fbcf1c651802543d39eee546caa5dd594b5fdd61",
+        "app/lib/features/account/company_create_dialog.dart": "4839f4f2b7393d23cb19a2bd3f2b0acd657eb89222fbbe7abbb4a4fac44556ef",
+        "app/lib/features/account/company_admin_repository.dart": "388a6e9f3b53b9afd640a2a57ee90f12ff349b845c6f023a809813695d9e5e6b"
+      }
+    },
+    {
+      "id": "FR08.3",
+      "status": "reviewed_source_high_priority_internal_fix_pending",
+      "paths": [
+        "app/lib/features/reports/cost_center_admin_repository.dart",
+        "app/lib/features/reports/cost_center_admin_screen.dart",
+        "app/lib/features/reports/cost_center_admin_dialogs.dart",
+        "app/lib/core/database/offline_repository_support.dart",
+        "server/src/accounting/cost-centers.service.ts"
+      ],
+      "findings": "Client create/assignment/access operations have no runRepositoryWork wrapper in this repository. Network errors including response-less and5xx paths create new local pending operations. Caller receives void and shows generic saved text; create dialog is closed before repository call and _busy starts after parent read/dialog. Selected-company permission and actor/database/base continuity are not established at these caller boundaries. Server create/assign/grant/revoke enforce company permissions/unrestricted scope, unique company code, active parent/warehouse rules and audit transactions; do not bypass them with optimistic fallback.",
+      "next": [
+        "Separate read versus create/assignment/access contracts and preserve existing authoritative server checks.",
+        "Guard actor/company/workspace/API base before first await and recheck after awaits.",
+        "Design explicit acknowledged/pending/uncertain outcomes before save UI; never convert unconfirmed POST into another fresh local-ID submission.",
+        "Await the original create outcome in its dialog; keep warehouse assignment and grant/revoke separate from metadata creation.",
+        "Tests must use callbacks/pure contracts without SQL, company/access changes or network execution."
+      ],
+      "verification": "Bounded static source review only. No cost-center server method, pending queue or grant/revoke was run.",
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/reports/cost_center_admin_repository.dart": "c3c2abbb754caeab6c10e840208a24e490b2630409696a6f3fe05001c2a837c8",
+        "app/lib/features/reports/cost_center_admin_screen.dart": "b41049ee18c944ad81cb9e5603c6264e420c1ba8b68d0d62ffd57971d73e59b3",
+        "app/lib/features/reports/cost_center_admin_dialogs.dart": "97fdc0b02eca88bf3797665485fc460afb32460691e501ceeaf81b16f458d405",
+        "app/lib/core/database/offline_repository_support.dart": "ebaa4cf74b069d71d595aff2eaa10dee6264a5c472f8a4977939d045997ae16d",
+        "server/src/accounting/cost-centers.service.ts": "0808e253c88074c99a9eda309191405a6d8d63c836012052fd63b8907127f7ad"
+      }
+    },
+    {
+      "id": "FR08.4",
+      "status": "reviewed_source_fix_pending_preserve_draft_approval_separation",
+      "paths": [
+        "app/lib/features/account/tax_policy_screen.dart",
+        "app/lib/features/account/sales_tax_rule_dialog.dart",
+        "app/lib/features/account/commercial_settings_repository.dart",
+        "app/lib/features/accounting/local_sales_tax_policy.dart",
+        "server/src/accounting/tax-policy.controller.ts",
+        "server/src/accounting/tax-policy.service.ts",
+        "server/src/accounting/tax-policy.dto.ts"
+      ],
+      "findings": "Existing guarded commercial repository pins actor/company/database/network/base and has distinct addSalesRule versus approveSalesRule. UI dialog still closes before draft persistence; _add does not acquire busy before accounts/dialog and presentation _current checks generation/company rather than complete actor/DB context. Local addDraft writes rule+audit in a transaction but does not read back the rule or explicitly reject an outstanding write that LocalEntityStore.put may skip. Server DTO/service enforce draft creation and separate approval; no tax rate is assumed and original invoices must stay unchanged.",
+      "next": [
+        "Add full presentation-context and single-submit guards while retaining guarded repository and existing local/cloud authority.",
+        "Await verified draft acknowledgement/readback before closing; uncertain outcome prohibits automatic retry.",
+        "Review local rule/audit write readback and outstanding-operation behavior without weakening tax approval or audit.",
+        "Do not route settings activation or approval through a generic save controller or auto-approve on draft completion."
+      ],
+      "verification": "Bounded static review; no draft, approval, tax activation or financial transaction executed.",
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/account/tax_policy_screen.dart": "79d187ecc9d7429ca67dc8ea9ccfa7b74c9b7c9f6923317ef83a4295d18b37aa",
+        "app/lib/features/account/sales_tax_rule_dialog.dart": "8d8c1f1346bbe6ac71a2cb65f1ca317f642e3f17e81918ed8ed4047163f2c483",
+        "app/lib/features/account/commercial_settings_repository.dart": "a033179039c9277758d9e62af45f3715c10ef00242ec632d33d52d6517a0cdbe",
+        "app/lib/features/accounting/local_sales_tax_policy.dart": "2ef2d68e5ee48bb98fcdf8c0851c9e10093a52a5d97ccdfe1af35eeae29d3657",
+        "server/src/accounting/tax-policy.controller.ts": "c40026cf8fe4e90e72d4ca5a82780f0cd1ec4dd18c862166136466feb710dd05",
+        "server/src/accounting/tax-policy.service.ts": "d20075cff3892320ed387b94fa0b83b443a6007506c24b261f2e09abc61dd166",
+        "server/src/accounting/tax-policy.dto.ts": "10b8ff92893df2b07a644c8121da6489b435c4b34c99ed44355fb7c1cba5cfe0"
+      }
+    }
+  ]
+}

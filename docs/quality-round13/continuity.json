@@ -1,0 +1,30 @@
+{
+  "phase": "R13",
+  "date": "2026-11-02",
+  "base_commit": "e10d0ea5f1d50279b19a4ac720e2599232a69cc0",
+  "status": "source-only static-verified; migration prepared not applied; runtime acceptance and overall plan remain incomplete",
+  "next_steps": [
+    "Read AGENTS.md, R13 tasks/closure-dashboard/source-contract-review/release-gate and historical-task-followup, keeping every inherited status unchanged.",
+    "Review the full source diff, especially additive 064 SQL constraints, shared checkout pricing, invoice bases, receipt revenue split and cumulative net/tax return logic. Existing 001–063 migration source is unchanged; never edit applied checksums.",
+    "Next implementation priorities: failed-delivery reversal before receipt recognition, real refund/credit settlement idempotency and uncertainty evidence; resolve permanently failed shipping admin intents without deleting evidence or changing keys.",
+    "Continue remaining repository deferred-write guards and all historical functional tasks (accounts, currencies, payments, catalog, search, WhatsApp, reports, governance/security/licensing/accessibility/performance). Do not call this round overall closure.",
+    "Only after entire plan and owner-approved matching environment: migration/schema acceptance and UI-only tests on ready browser/mobile/local; approved SQLite+images export/restore, provenance and lock/reconnect evidence; then manual coordinated build/rollout/rollback."
+  ],
+  "do_not": [
+    "No database opening, migrations, API business execution, shadow DB, business fixtures/tests, builds or deployment during source rounds.",
+    "Do not clear restore_review_required, change uncertain keys/payload/hashes, drop old operations or claim an absent receipt proves non-execution.",
+    "Do not reprice old documents, auto-import device prices to server, synthesize delivery catalog products or map revenue accounts without administrator choice.",
+    "No external payment or Meta completion without owner/provider configuration and evidence."
+  ],
+  "new_migration_prepared": true,
+  "migrations_executed": false,
+  "historical_reconciliation_complete": false,
+  "restore_review_cleared": false,
+  "behaviorally_accepted": false,
+  "whole_plan_completed": false,
+  "production_ready": false,
+  "all_repository_guards_complete": false,
+  "builds_executed": false,
+  "deployment_changed": false,
+  "sqlite_data_backup_created": false
+}

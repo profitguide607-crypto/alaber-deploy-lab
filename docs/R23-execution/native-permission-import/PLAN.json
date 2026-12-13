@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "9319e92e859a30e51220e3c0842426b9cc05564c",
+  "existing_task": "SMART-ID-P1",
+  "new_duplicate_tasks": 0,
+  "audit_finding": {
+    "missing_server_permission_codes": [
+      "orders:create",
+      "screen:bank-accounts",
+      "screen:customers",
+      "screen:local-data"
+    ],
+    "local_catalog_count": 41,
+    "unknown_aliases_automatically_mapped": false
+  },
+  "steps": [
+    "Append migration 080 for four missing permission definitions ONLY and immutable import receipt; no automatic role grants in migration",
+    "Derive the exact grant plan from immutable source identity snapshots and imported company IDs, bind it to identity and definition receipts plus a versioned permission catalog",
+    "Never translate role names into authority: non-owners get their exact original company permission sets; only proven source workspace owners get the original registered catalog for imported companies",
+    "Create isolated deterministic roles per user/company, no built-in admin role reuse, no cross-company union, no implicit new server permissions, no overwrite of existing foreign grants",
+    "Re-use sealed endpoint, local owner password proof, original frozen snapshots and existing panel with separate explicit permission consent",
+    "Atomic scope/access/private-role/permission/audit/receipt transaction with rollback and historical same-key replay that never restores revoked grants",
+    "Metadata-only real HTTP, actual Dart-to-native runtime and Widget tests; suspended/pending users remain blocked and global native authority quarantine stays active"
+  ],
+  "production_ready": false,
+  "only_deferred_task": "R23-CHAT-REFERRAL-REWARDS",
+  "web_updated": false,
+  "release_built": false
+}

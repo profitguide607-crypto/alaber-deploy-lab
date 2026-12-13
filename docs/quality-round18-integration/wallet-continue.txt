@@ -1,0 +1,50 @@
+NUMBER_BEFORE_BLUR 5678
+wallet-before-confirmed-save
+- alertdialog:
+  - text: إضافة محفظة
+  - group:
+    - textbox "اسم المحفظة"
+    - button "بحث اسم المحفظة"
+    - textbox "الرمز"
+    - button "بحث الرمز"
+    - textbox "اسم الحساب"
+    - button "بحث اسم الحساب"
+    - textbox "الاسم بالإنجليزية"
+    - button "بحث الاسم بالإنجليزية"
+    - textbox "آخر أربعة أرقام"
+    - button "ربط حساب دليل الحسابات 1130 · محفظة رقم 1"
+    - text: عملات الحساب
+    - checkbox "USD"
+    - checkbox "YER"
+    - textbox "رابط فتح التطبيق"
+    - textbox "رابط متجر التطبيقات"
+    - textbox "الأيقونة"
+    - button "اختيار الأيقونة"
+  - button "إلغاء"
+  - button "حفظ"
+wallet-saved
+- button "الرئيسية علامة التبويب 1 من 5"
+- button "التصنيفات علامة التبويب 2 من 5"
+- button "طلباتي علامة التبويب 3 من 5"
+- button "السلة علامة التبويب 4 من 5"
+- button "حسابي علامة التبويب 5 من 5"
+- button "محلي / دون اتصال محلي / دون اتصال"
+- button "البحث الشامل"
+- heading "المحافظ والبنوك" [level=2]
+- button "إضافة حساب بنكي"
+- button "إضافة محفظة"
+- button "إضافة طريقة دفع"
+- group:
+  - button "الشركة · YER"
+  - 'button "بنك اختبار معزول R18 ····1234 وجهة اختبار معزولة / Isolated test destination حساب الأستاذ: R18BANK01 · نشط العملة: YER"':
+    - button "فتح التطبيق" [disabled]
+    - button "Currencies"
+    - button "تعطيل الحساب"
+  - group "المحافظ الإلكترونية":
+    - 'button "محفظة اختبار معزول R18 ····5678 محفظة اختبار معزولة / Isolated wallet YER · حساب الأستاذ: R18WALLET01 · نشط"':
+      - button "فتح التطبيق" [disabled]
+      - button "Currencies"
+      - button "تعطيل الحساب"
+  - text: طرق الدفع لا توجد طرق دفع بعد.
+- text: تم إنشاء الحساب البنكي وربطه بدفتر الأستاذ
+ERRORS []

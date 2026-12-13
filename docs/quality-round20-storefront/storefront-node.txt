@@ -1,0 +1,118 @@
+TAP version 13
+# Subtest: public settings roundtrip has presentation only
+ok 1 - public settings roundtrip has presentation only
+  ---
+  duration_ms: 2.938466
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects array
+ok 2 - pure server validator rejects array
+  ---
+  duration_ms: 0.523814
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects unknown
+ok 3 - pure server validator rejects unknown
+  ---
+  duration_ms: 0.156956
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects title
+ok 4 - pure server validator rejects title
+  ---
+  duration_ms: 0.10983
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects color
+ok 5 - pure server validator rejects color
+  ---
+  duration_ms: 0.113167
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects motion
+ok 6 - pure server validator rejects motion
+  ---
+  duration_ms: 0.115733
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects duplicate
+ok 7 - pure server validator rejects duplicate
+  ---
+  duration_ms: 0.172915
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects emptyTitle
+ok 8 - pure server validator rejects emptyTitle
+  ---
+  duration_ms: 0.148006
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects badID
+ok 9 - pure server validator rejects badID
+  ---
+  duration_ms: 0.259832
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects query
+ok 10 - pure server validator rejects query
+  ---
+  duration_ms: 0.449595
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects http
+ok 11 - pure server validator rejects http
+  ---
+  duration_ms: 0.178622
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects credentials
+ok 12 - pure server validator rejects credentials
+  ---
+  duration_ms: 0.094871
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects base64
+ok 13 - pure server validator rejects base64
+  ---
+  duration_ms: 0.08465
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects tooMany
+ok 14 - pure server validator rejects tooMany
+  ---
+  duration_ms: 0.05794
+  type: 'test'
+  ...
+# Subtest: controller is company-bound public projection and guarded write with revision CAS
+ok 15 - controller is company-bound public projection and guarded write with revision CAS
+  ---
+  duration_ms: 0.533726
+  type: 'test'
+  ...
+# Subtest: local presentation descriptor cannot generic-sync or replay
+ok 16 - local presentation descriptor cannot generic-sync or replay
+  ---
+  duration_ms: 0.170766
+  type: 'test'
+  ...
+# Subtest: new migration is additive and does not alter legacy tables or permissions
+ok 17 - new migration is additive and does not alter legacy tables or permissions
+  ---
+  duration_ms: 0.261951
+  type: 'test'
+  ...
+# Subtest: header never reads runtime or shows a sync lamp
+ok 18 - header never reads runtime or shows a sync lamp
+  ---
+  duration_ms: 0.159858
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 949.997597

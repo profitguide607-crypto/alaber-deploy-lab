@@ -1,0 +1,43 @@
+{
+  "url": "http://127.0.0.1:8765/",
+  "release": "v24-review-7f50fb9188da6ee4",
+  "source_commit": "ed8a4ddec58b2421effd31701fcdaa4403ad124e",
+  "main_js_sha256_verified": true,
+  "compiled_JS_bytes": 8113963,
+  "cases": [
+    {
+      "viewport": "desktop",
+      "http_status": 200,
+      "reload_status": 200,
+      "first_frame": true,
+      "reload_first_frame": true,
+      "service_workers": 0,
+      "page_errors": [],
+      "failed_http_assets": [],
+      "blocked_external_requests": [],
+      "business_API_requests": [],
+      "review_notice": "v24 · مراجعة محلية — غير معتمدة للإنتاج",
+      "screenshot": "local-v24-desktop.png",
+      "no_login_or_business_interactions": true
+    },
+    {
+      "viewport": "mobile",
+      "http_status": 200,
+      "reload_status": 200,
+      "first_frame": true,
+      "reload_first_frame": true,
+      "service_workers": 0,
+      "page_errors": [],
+      "failed_http_assets": [],
+      "blocked_external_requests": [],
+      "business_API_requests": [],
+      "review_notice": "v24 · مراجعة محلية — غير معتمدة للإنتاج",
+      "screenshot": "local-v24-mobile.png",
+      "no_login_or_business_interactions": true
+    }
+  ],
+  "smoke_tests_passed": true,
+  "business_acceptance": false,
+  "production_ready": false,
+  "release_allowed": false
+}

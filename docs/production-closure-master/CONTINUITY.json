@@ -1,0 +1,727 @@
+{
+  "schema": 1,
+  "round_completed": 97,
+  "baseline_commit": "a6548e1f069d1e9c1c1578cf74f70eb8d849722d",
+  "source_of_truth": "docs/production-closure-master/TASKS.json",
+  "plan": "docs/production-closure-master/PLAN-AR.md",
+  "next_task": "R95 = decision only: owner device session (4-6 gate points at once) or final candidate preparation. Software ceiling reached at 37/87.",
+  "next_actions": [
+    "الجولة 81 = الإجابة على Q8–Q11 ثم تخطيط إغلاق LEGACY-R23-03 بخضرة البوابات",
+    "سياسة عزل الشركات سارية: كل بند يمسّ بيانات متعددة الشركات يتطلب اختبار عزل صريحًا واحدًا على الأقل",
+    "لا ترحيل بعد 084 دون طلب كتابي مسبق وموافقة كتابية",
+    "TASKS.json لا يُمسّ قبل خضرة preview/production"
+  ],
+  "verified_this_round": {
+    "round": 37,
+    "baseline": "a6548e1f069d1e9c1c1578cf74f70eb8d849722d",
+    "newly_accepted": [
+      "LEGACY-P0-SYNC-RECOVERY"
+    ],
+    "atomic_metadata_passed": 20,
+    "real_sigkill_passed": 4,
+    "push_coordinator_passed": 4,
+    "total": 61,
+    "software_complete": 17,
+    "production_accepted": 12,
+    "preview_blockers": 41,
+    "production_ready": false,
+    "publication_authorized": false,
+    "runtime_source_changed": false,
+    "migration_083_executed": true,
+    "android_built": false,
+    "pushed": false,
+    "workflow_triggered": false,
+    "published": false,
+    "audit_exit": 0,
+    "preview_exit": 1,
+    "production_exit": 1
+  },
+  "production_ready": false,
+  "full_closure_declared": false,
+  "publication_authorized": false,
+  "final_builds_authorized": false,
+  "new_android_version": null,
+  "last_candidate": "b66 لا يحتوي إصلاحات الجولات 001–003.",
+  "build_gate": "node scripts/check-production-closure-master.mjs --mode preview; expected to reject while precursor software is open.",
+  "external_acceptance": "Phone biometrics, real approved host/multidevice sync, authorized business UI cycle and unavailable platform labs remain explicit pending acceptance, not passed.",
+  "preview_gate": "node scripts/check-production-closure-master.mjs --mode preview — يُتوقع الرفض ما دامت مهام برمجية مفتوحة.",
+  "next_round_plan": {
+    "round": 82,
+    "status": "AWAITING_OWNER_APPROVAL_OF_R81_PLAN",
+    "scope": "دورة استرداد بالنقر + عرض uncertain في Flutter + أدلة 82",
+    "tasks_json_changes_in_82": 0,
+    "halt_rule": "أي فشل اختبار إلزامي ⇒ R82-HALT.md والتوقف",
+    "forbidden": [
+      "لا ترحيل بعد 084 دون إذن كتابي",
+      "لا تعديل منطق البوابات",
+      "لا دمج",
+      "لا تغيير blocking_for_preview/readiness"
+    ]
+  },
+  "last_verified_web": {
+    "main_js_sha256": "0691ef3ebb91ec30cf6346024aec6382df462f3142d672e55d8881f6dcb823ac",
+    "source_manifest": "rounds/020/SOURCE-SHA256.json",
+    "build_mode": "profile -O0 private offline acceptance",
+    "production_release": false,
+    "reuse_only_if_all_source_hashes_match": true
+  },
+  "owner_authorization_016": {
+    "authorization": "Owner permits real production acceptance/testing and task-related publication, using isolated backup/test data outside product source. Grouped acceptance at 20/40/61 or completion as appropriate.",
+    "automatic_promotion": false,
+    "device_printer_human_checks": "Only genuinely unavailable hardware/human steps remain explicit pending. Software gaps remain open.",
+    "real_data_protection": true,
+    "license_or_backup_bypass_allowed": false
+  },
+  "required_test_inputs": [
+    "original supported device/workspace holding the backup secret, or valid multi-company test license if provisioning a fresh workspace"
+  ],
+  "current_checkpoint": {
+    "round": 81,
+    "branch": "fix/production-closure-round-074",
+    "baseline_commit": "c5251b976e3ac1fbdf474d6543ef2f3c9ada572b",
+    "implementation_commits": [
+      "0d1c0cd",
+      "9002111",
+      "87b310c",
+      "6370098"
+    ],
+    "report": "docs/production-closure-master/rounds/081/R81-REPORT.md",
+    "server_tests": "1009/1009 fail 0",
+    "return_refund_link": "12/12",
+    "isolation": {
+      "a": "ok 7",
+      "b": "ok 8",
+      "c": "ok 9",
+      "c_upstream": "ok 10"
+    },
+    "q5": "SR-001 (ok 11)",
+    "q7": "uncertain (ok 12)",
+    "migration_policy_tests": "4/4",
+    "r23_return_contract": "5/5 (ملف غير معدّل)",
+    "boot": "rows=84 last=084_return_refund_link integrity=ok fk=0",
+    "boot_second": "rows=84 dups=0 integrity=ok",
+    "gates": {
+      "audit": {
+        "exit": 0,
+        "errors": 0
+      },
+      "preview": {
+        "exit": 1,
+        "errors": 40
+      },
+      "production": {
+        "exit": 1,
+        "errors": 90,
+        "software_open": 40,
+        "acceptance_open": 48,
+        "authorization_flags": 2
+      }
+    },
+    "software_open": 40,
+    "production_accepted": 15,
+    "tasks": 64,
+    "items_closed_this_round": 0,
+    "next_round": "82 — awaiting owner approval",
+    "state_machine": "docs/production-closure-master/R23-03-REFUND-STATE-MACHINE.md",
+    "build": "0",
+    "lint": "0",
+    "r23_03_blockers": {
+      "preview": 1,
+      "production": 2,
+      "dependency_R23_02": 2
+    },
+    "tasks_json_touched": false
+  },
+  "boundary_conflict_rule": {
+    "rule": "حين يحمل أمر التنفيذ تناقضًا داخليًا، يُوقف التنفيذ ويُرفع التناقض قبل أي كود. لا يُفسَّر الأمر تفسيرًا يُرضي شقًّا على حساب شقّ آخر. التأخير المقبول أفضل من الانحراف المُبرَّر بعديًا.",
+    "established_round": 76,
+    "date": "2026-11-24",
+    "applies": "كل جولة قادمة",
+    "owner": "مالك النطاق"
+  },
+  "migration_policy": {
+    "unified_sequence": true,
+    "owner_deferred_removed": true,
+    "new_migration_requires_written_approval": true,
+    "block_unblock_mechanism_forbidden": true,
+    "last_migration": "084_return_refund_link",
+    "policy_since_round": 78,
+    "guard_test": "server/test/migration-policy.test.mjs",
+    "migrations_count": 84
+  },
+  "migration_lessons": [
+    "لا تعتمد على آلية حظر للترحيلات. اعتمد على موافقة مكتوبة قبل الإضافة. الحظر يخلق مشكلة الحظر/فكّ الحظر."
+  ],
+  "items_closed_this_round": 0,
+  "company_isolation_policy": {
+    "active_since_round": 80,
+    "rule": "كل بند يمسّ بيانات متعددة الشركات يتطلب اختبار عزل صريحًا واحدًا على الأقل في معايير القبول",
+    "level": "قاعدة البيانات (حاجز/migration) لا طبقة الخدمة",
+    "covered_here": [
+      "LEGACY-R23-03/084 refund_return_link_validate: علاقات (أ)(ب)(ج)"
+    ],
+    "evidence": "server/test/return-refund-link.test.mjs — ok 7,8,9,10"
+  },
+  "isolation_policy": {
+    "applies_from": "R81",
+    "source": "R81/Q11 (owner)",
+    "rules": [
+      "بند عزل إلزامي في كل جولة قادمة.",
+      "كل حاجز trigger جديد يختبر 3+ علاقات.",
+      "كل استعلام جديد يُوثَّق في رسالة الالتزام.",
+      "HALT على أي فشل في اختبار عزل."
+    ],
+    "halt_rule": "أي فشل في اختبار إلزامي (عزل شركات، حاجز، سياسة، إقلاع) يُطلق R<n>-HALT.md بغضّ النظر عن التشخيص المُشتبه.",
+    "note": "company_isolation_policy السابق يبقى ساريًا؛ هذا يضيف قواعد الجولة والتوثيق وHALT."
+  },
+  "fixture_policy": {
+    "effective_from_round": 84,
+    "rule": "لكل fixture معقّد (يُدخل في 5+ جداول) جرد قيود المخطط قبل التشغيل الأول. لا «تشغيل ثم إصلاح».",
+    "method": "الجرد يُقرأ من sqlite_master على قاعدة مُهاجَرة بالكامل (لا من مهاجرة الإنشاء فقط)، ويشمل ALTER التراكمي، إعادة بناء الجداول، الـtriggers، والفهارس الجزئية الفريدة.",
+    "trigger_halt": "أي فشل قيد بعد الجرد = HALT، لا إعادة تشغيل.",
+    "artifact": "docs/production-closure-master/rounds/084/FIXTURE-SCHEMA-AUDIT.md"
+  },
+  "lessons": [
+    "فشل متتالٍ في fixture ≠ فشل عزل. الجرد الشامل للمخطط قبل التشغيل الأول يمنع اضرب الخلد. القيد المتبادل بين جدولين (FK متأخر) لا يظهر في جرد جدول منفرد، فالجرد يجب أن يسجّل ترتيب الإدراج لا القيود فقط.",
+    "اختبارات خضراء لا تعني تغطية. كل دالة عامة تُستدعى في اختبار واحد على الأقل. SQL لا يُختبر بالقراءة.",
+    "جرد القيود لكل جدول لا يكفي — يجب جرد ترتيب الإدراج ودورات FK.",
+    "r86: software_complete=true does not mean accepted. Debts found in a completion report must not be deferred — close, remove or justify in the same or next round.",
+    "r86: a static audit claiming '0 gaps' must prove every caller, not classify 'by proxy'. Proxy needs proof, not classification.",
+    "r87: a failed push is not a failed round, but the round is not delivered without it — step 0 of the next round is pushing the pending commits before any new work.",
+    "r87: a refund cannot be reserved without real customer credit — seed one authoritative sales return through the real HTTP endpoint, never by lowering the assertion.",
+    "r87: fixture failures are schema/ordering facts (UNIQUE per company, NOT NULL user_id, FK to a missing session) — inventory them before writing the fixture, never weaken checks.",
+    "بيانات الاعتماد تُحذف بعد الدفع. لا تخزين دائم، حتى بصلاحية 600، حتى خارج المستودع.",
+    "software_complete قد يكون مستحقًا منذ جولات دون تعبئة. راجع البنود دوريًا؛ قد تنخفض البوابات بلا كود.",
+    "عدد البنود الحقيقي (42) لا يساوي ما تعرضه البوابة (39) لأن blocking_for_preview=false يستثني ثلاثة.",
+    "المراجعة الأمنية بنطاق مضبوط تنتهي؛ بنطاق مفتوح لا. حدّد المخرجات قبل البدء.",
+    "PII في السجل = تسريب. الحجب قبل التشفير.",
+    "اختبار حجب بلا حرس على حجم العيّنة يُنجح فارغًا. أضف تأكيد أن الفحص مسح X ملفًا.",
+    "لا يوجد في مخطط هذا المنتج رقم هوية أو بصمة أو إحداثيات: أخطر PII غائبة بالتصميم.",
+    "الحجب نظامي (serializer) لا موضعي.",
+    "نص الرسالة مقدّس: لا تُضف بادئة مستوى إلى رسالة يؤكدها اختبار بايت-ببايت.",
+    "node:sqlite بلا .transaction(): استخدم BEGIN IMMEDIATE/COMMIT/ROLLBACK.",
+    "حارس إقلاع جديد قد يرفض مسارًا قائمًا (المضيف المدمج). افحص كل من يشغّل NODE_ENV=production قبل تفعيله.",
+    "دالة تنظيف بلا حارس قائمة محمية = خطر محو أدلة. assertPlanIsSafe قبل كل حذف.",
+    "20/20 مفتاحًا لا يعني صفر عربي صلب. اختبار استخدام الترجمة ≠ اختبار وجودها.",
+    "مفاتيح ترجمة بلا ربط = كود ميت. اربطها أو احذفها.",
+    "رفع كلفة KDF لصيغة مستوردة من عميل آخر يكسر المستخدمين: افصل معاملات الكتابة عن معاملات التوافق قبل أي رفع.",
+    "جرد الصلاحيات بـdecorators فقط في مشروع يصرّح داخل الخدمة يُنتج فجوات زائفة 100%: اتبع سلسلة الاستدعاء.",
+    "التراجع في تغييرات المصادقة عملية كارثية (تفقد كل الحسابات). القرار: forward-only + هدف تراجع آمن قبل النشر.",
+    "1.2s Argon2id مقبول أمنيًا؛ يُقاس على جهاز الإنتاج لا CI.",
+    "R95: an assumed CI capability (Actions/Surge/Playwright/emulator) must be verified by an actual run before planning depends on it — 4 of 5 assumed channels were not working on HEAD",
+    "material_ui 1.9.0 -> 1.11.1 was required for Dart 3.14 web build; pubspec.lock change for build correctness is acceptable and documented, not a precedent for dependency bumps."
+  ],
+  "round_84": {
+    "branch": "fix/production-closure-round-074",
+    "baseline_commit": "b6333a5f577ddebc0abf53e175eb503b96f845a3",
+    "item": "LEGACY-R23-03",
+    "software_complete": false,
+    "production_accepted": false,
+    "items_closed_this_round": 0,
+    "schema_audit": "rounds/084/FIXTURE-SCHEMA-AUDIT.md (20 tables, 24 triggers, 26 constraints, 5 violations fixed)",
+    "fixture_runs": 1,
+    "fixture_result": "3 tests / 0 pass / 3 fail — FOREIGN KEY constraint failed (test line 53)",
+    "halt": "rounds/084/R84-HALT.md",
+    "http_isolation": "return-refund-isolation-http.test.mjs 1/1 pass; cross-company GET and POST review = 403",
+    "product_defect_fixed": "customer-refunds.service.ts summary() unbalanced COALESCE + trailing comma (origin bdfa6a3)",
+    "evidence_files": 0,
+    "tests": {
+      "total": 1013,
+      "pass": 1010,
+      "fail": 3,
+      "skipped": 0
+    },
+    "build": 0,
+    "lint": 0,
+    "gates": {
+      "audit": {
+        "exit": 0,
+        "errors": 0,
+        "software_open": 40
+      },
+      "preview": {
+        "exit": 1,
+        "errors": 40
+      },
+      "production": {
+        "exit": 1,
+        "errors": 90
+      }
+    },
+    "report": "rounds/084/R84-REPORT.md",
+    "resume": "R85: fix insert order only + one run, or owner decision to rely on the HTTP proof"
+  },
+  "test_substitution": {
+    "removed": "server/test/return-refund-isolation.test.mjs",
+    "removed_round": 85,
+    "owner_signed": true,
+    "reason": "Service-layer lifecycle fixture requires cyclic-FK 3-phase insert + invoice issue + journal posting. Cost exceeded 3 rounds of HALT; proof substituted.",
+    "replaced_by": [
+      "return-refund-link.test.mjs: 12/12 trigger-level isolation (R80)",
+      "return-refund-isolation-http.test.mjs: 1/1 HTTP surface (R84)",
+      "STATIC-ISOLATION-AUDIT.md: read-path audit (R85)"
+    ],
+    "debt": "Service-layer fixture deferred. Rebuild if a service read/write path bypasses HTTP and shows isolation risk."
+  },
+  "round_85": {
+    "branch": "fix/production-closure-round-074",
+    "baseline_commit": "98932b79a1d1bfdf79589b090fc79bcab886990e",
+    "item": "LEGACY-R23-03",
+    "software_complete": true,
+    "production_accepted": false,
+    "items_closed_this_round": 0,
+    "substitution": "rounds/085/R85-REPORT.md §2 (owner-signed, 3-layer replacement)",
+    "static_audit": "33 SQL calls reviewed / 22 explicit company_id / 11 creation-safe / 0 gaps",
+    "regression": "refund-summary.test.mjs 2/2 (summary executed; 403 for foreign company)",
+    "evidence_files": 7,
+    "projection_fields": {
+      "sales_return_number": "SR-COMPANY1-202611-000001",
+      "refund_state": "requested"
+    },
+    "tests": {
+      "total": 1012,
+      "pass": 1012,
+      "fail": 0,
+      "skipped": 0
+    },
+    "build": 0,
+    "lint": 0,
+    "gates": {
+      "audit": {
+        "exit": 0,
+        "errors": 0,
+        "software_open": 39
+      },
+      "preview": {
+        "exit": 1,
+        "errors": 39
+      },
+      "production": {
+        "exit": 1,
+        "errors": 89
+      }
+    },
+    "gates_delta": "40→39 and 90→89",
+    "untested_methods": [
+      "refunds.request",
+      "refunds.event",
+      "returns.submitGuest",
+      "returns.listGuest"
+    ],
+    "report": "rounds/085/R85-REPORT.md",
+    "resume": "R86: owner decision (device acceptance for production_accepted) or next software item"
+  },
+  "checkpoint": {
+    "round": 87,
+    "branch": "fix/production-closure-round-074",
+    "baseline_commit": "c6331f460d4c14921b3d2d7147a6fcfd6389c1ab",
+    "report": "docs/production-closure-master/rounds/087/R87-REPORT.md",
+    "software_complete": true,
+    "production_accepted": false,
+    "items_closed_this_round": 0,
+    "refund_request": "live — only caller aftercare.controller.ts:28; closed by refund-request-service.test.mjs 4/4",
+    "projection_callers": "2 (+checkout path), all trusted; STATIC-ISOLATION-AUDIT section 6",
+    "standalone": {
+      "return-refund-link": "12/12",
+      "return-refund-isolation-http": "1/1",
+      "refund-request-service": "4/4",
+      "refund-event-service": "3/3",
+      "guest-return-request": "4/4",
+      "refund-summary": "2/2"
+    },
+    "tests": "1023/1023 pass 0 fail 0 skipped",
+    "gates": "audit 0 errors/software_open 39; preview 39; production 89",
+    "tasks_json": "unchanged b8b515aa804374e9c92ac151610b3a0f796da3e4",
+    "delivery": "R86 pending commits pushed d25ce66..5346b78; ls-remote verified equal to local HEAD; main unchanged 8e13e801",
+    "refund_event": "closed — refund-event-service.test.mjs 3/3 (posted settles with journal, not_sent settles, cross-company 404 no write no audit)",
+    "guest_paths": "closed — guest-return-request.test.mjs 4/4 (live session 201, expired+unknown-token 404, own list only, cross-company 404)",
+    "debts_remaining": [
+      "projection caller-authorized isolation (proven by 2 trusted callers)",
+      "service-layer full lifecycle fixture (deferred by signed decision)",
+      "production_accepted (owner device)",
+      "LEGACY-R23-02 (blocked by dependency chain + owner device)"
+    ]
+  },
+  "round_88": {
+    "item": "LEGACY-SMART-ID-P3 + LEGACY-R23-10 audit + 42-open audit",
+    "items_closed_this_round": 0,
+    "software_complete_changed": [],
+    "open_items_real": 42,
+    "gate_visible_open": 39,
+    "audit": "docs/production-closure-master/rounds/088/TASKS-39-AUDIT.md",
+    "classification": {
+      "software-only": 3,
+      "mixed": 8,
+      "device": 17,
+      "owner-data": 10,
+      "external": 4,
+      "not_closable_software": 31
+    },
+    "best_three": [
+      "PCM-SEC-01",
+      "R23-PRODUCT-COPY",
+      "P0-AUTHORITY"
+    ],
+    "filling_decisions": {
+      "LEGACY-R23-10": "no — 2 conditions without evidence, 1 partial",
+      "LEGACY-SMART-ID-P3": "no — 4/11 criteria NOT_IMPLEMENTED + no hardware acceptance"
+    },
+    "gates": {
+      "audit": {
+        "exit": 0,
+        "software_open": 39,
+        "errors": 0
+      },
+      "preview": {
+        "exit": 1,
+        "software_open": 39
+      },
+      "production": {
+        "exit": 1,
+        "software_open": 39,
+        "errors": 89
+      }
+    },
+    "tests": {
+      "total": 1023,
+      "pass": 1023,
+      "fail": 0,
+      "skipped": 0
+    },
+    "build": 0,
+    "lint": 0,
+    "tasks_json_touched": false,
+    "merge": false,
+    "production_accepted_any": false
+  },
+  "round_89": {
+    "item": "PCM-SEC-01 (PII + logging + licenses, scoped)",
+    "items_closed_this_round": 0,
+    "pii": {
+      "tables": 167,
+      "pii_tables": 86,
+      "pii_columns": 175,
+      "encrypted_columns": 6,
+      "no_national_id_no_biometric_no_geo": true
+    },
+    "exposure": {
+      "files_touching_pii": 44,
+      "statements": 124,
+      "files_without_company_id": 7,
+      "controllers": 33,
+      "routes": 283,
+      "route_level_inventory_done": false,
+      "debt": "D-09"
+    },
+    "logging": {
+      "sites": 6,
+      "files": 5,
+      "leaked_raw_otp_fixed": 1,
+      "regression_test": "server/test/pii-log-hygiene.test.mjs 4/4"
+    },
+    "licenses": {
+      "node": 18,
+      "dart_hosted": 163,
+      "gpl_agpl": 0,
+      "mpl_desktop_only": 3,
+      "license_file": true,
+      "third_party_notices": true,
+      "standalone_notice_required": false
+    },
+    "filling_decision": "NO — 3 of 4 conditions unevidenced; PII_GAP_OPEN retained",
+    "gates": {
+      "audit": {
+        "exit": 0,
+        "software_open": 39,
+        "errors": 0
+      },
+      "preview": {
+        "exit": 1,
+        "software_open": 39
+      },
+      "production": {
+        "exit": 1,
+        "software_open": 39,
+        "errors": 89
+      }
+    },
+    "tests": {
+      "total": 1027,
+      "pass": 1027,
+      "fail": 0,
+      "skipped": 0
+    },
+    "build": 0,
+    "lint": 0,
+    "tasks_json_touched": false,
+    "merge": false,
+    "production_accepted_any": false
+  },
+  "round_90": {
+    "item": "PCM-SEC-01 — software closure of D-01/D-03/D-02",
+    "items_software_closed_this_round": 1,
+    "software_complete_changed": [
+      "PCM-SEC-01"
+    ],
+    "d01": {
+      "sink": "server/src/common/privacy-logger.ts",
+      "direct_log_sites_before": 8,
+      "direct_log_sites_after": 0,
+      "files_touched": 5,
+      "test": "server/test/pii-log-masking.test.mjs 6/6"
+    },
+    "d03": {
+      "policy": "docs/production-closure-master/RETENTION-POLICY.md",
+      "service": "server/src/common/retention.service.ts",
+      "plan_tables": 7,
+      "protected_tables": 12,
+      "test": "server/test/retention-policy.test.mjs 5/5",
+      "scheduled_in_code": false
+    },
+    "d02": {
+      "manifest": "docs/production-closure-master/SECURITY-ENV-MANIFEST.md",
+      "guard": "server/src/http/security-env-guard.ts",
+      "flags": 7,
+      "test": "server/test/security-env-guard.test.mjs 5/5",
+      "embedded_host_pepper_added": true,
+      "host_values_verified": false
+    },
+    "gates": {
+      "audit": {
+        "exit": 0,
+        "software_open": 38,
+        "errors": 0
+      },
+      "preview": {
+        "exit": 1,
+        "software_open": 38
+      },
+      "production": {
+        "exit": 1,
+        "software_open": 38,
+        "errors": 88
+      }
+    },
+    "tests": {
+      "total": 1043,
+      "pass": 1043,
+      "fail": 0,
+      "skipped": 0
+    },
+    "build": 0,
+    "lint": 0,
+    "tasks_json_changed_items": [
+      "PCM-SEC-01"
+    ],
+    "merge": false,
+    "production_accepted_any": false
+  },
+  "rules": {
+    "catalog_immunity": "الكتالوج محصَّن — لا تعديل. تلميحات الحقول داخل الحقل فقط. رسائل الأخطاء كما هي.",
+    "protection_by_concept": "التحصين بالمفهوم لا بالمجلد. شاشات المستودعات تحت features/catalog/inventory_* تُطوَّر.",
+    "lock_files": "pubspec.lock / package-lock.json: لا تغيير بلا إذن كتابي. يُوثَّق النسخة والسبب.",
+    "tasks_json_format": "TASKS.json: احتفظ بالتنسيق الأصلي — عدّل الحقل فقط (sed في المكان، لا json.dump)."
+  },
+  "lesson_r91": "التنظيف قبل النشر يرفع الجودة بلا كود — بشرط حدود صارمة على ما لا يُمسّ.",
+  "round_91": {
+    "item": "LEGACY-R23-PRODUCT-COPY",
+    "software_complete": true,
+    "production_accepted": false,
+    "dart_files_changed": 8,
+    "helper_text_removed": 4,
+    "hints_added": 4,
+    "catalog_diff": 0,
+    "npm_test": "1043/1043",
+    "gates": "audit 0 (37) · preview 37 · production 87",
+    "open": "English-mode UI not exercised; category-other copy deferred to R92"
+  },
+  "round_92": {
+    "item": "LEGACY-R23-PRODUCT-COPY",
+    "reverted_then_restored": true,
+    "software_complete": true,
+    "production_accepted": false,
+    "warehouse_hints": 6,
+    "other_files_cleaned": 8,
+    "dart_tests": "10/10",
+    "locks_unchanged": true,
+    "gates": "audit 0 (37) · preview 37 · production 87",
+    "items_closed": 0
+  },
+  "debts": {
+    "D-12": "widget test harness for DB/session screens",
+    "D-13": "AR/EN layout mirroring unverified (device-only)",
+    "D-14": "351/715 non-localization dart files keep inline Arabic"
+  },
+  "policies": {
+    "rollback_safety_policy": {
+      "effective_round": 93,
+      "text": "أي تغيير في صيغة تخزين الاعتماد يجب أن يثبت اتجاهين: (أ) النسخة الجديدة تقرأ القديم، (ب) النسخة القديمة بعد التراجع لا تقفل حسابات أُنشئت بالجديد — أو يُسجَّل قفل التراجع كفجوة صريحة.",
+      "applies_to": [
+        "password_hash",
+        "token_hash",
+        "session formats"
+      ]
+    },
+    "credential_cost_policy": {
+      "effective_round": 93,
+      "text": "كتابة الاعتماد: Argon2id v19 m>=65536 KiB, t>=3, p>=1. السجل المستورد من Dart يبقى على معاملاته الحرفية (19456/2/1) لأن تغييرها يُبطل الهويات المستوردة. أي تغيير كلفة يتطلب قرار مالك."
+    },
+    "continuity_note_d14": "D-14 (351/715 عربي صلب) blocking for production_accepted لـR23-PRODUCT-COPY — لا يُمنح قبل D-14→0 أو عتبة متفق عليها.",
+    "auth_rollback_floor": {
+      "value": "R93 (commit 30016aa)",
+      "decision_date": "R94",
+      "owner_signed": true,
+      "policy": "التراجع في الكود إلى ما قبل R93 ممنوع نهائيًا بعد نشر R93 في الإنتاج. قبل النشر: يجب تجهيز هدف تراجع آمن (commit يقرأ scrypt + argon2id-v1 + local-argon2id-v1) ويُنشر قبل R93.",
+      "forward_path_safe": "نعم — القديم (scrypt) يُقرأ بلا تعديل (اختبار صريح argon2-credential-floor 4/4).",
+      "deploy_checklist": "docs/production-closure-master/AUTH-DEPLOY-CHECKLIST.md"
+    },
+    "build_and_preview": {
+      "value": "no main merge ever; build from work branch, build/closure-YYYYMMDD only if needed; vNN per big jump, same number per small fix",
+      "decision_date": "R95",
+      "owner_signed": true,
+      "observed": "alaber-v26.surge.sh=200, v27=404, v28=404; local web build FAILED (dart2js) on HEAD"
+    },
+    "ceiling_replaced": {
+      "value": "R94 software ceiling 37/87 retired; items classified و(web+browser)/أ(CI android emulator)/ج(real device or owner env)",
+      "decision_date": "R95",
+      "owner_signed": true,
+      "counts": {
+        "و": 12,
+        "أ": 25,
+        "ج": 5,
+        "total_rows": 42,
+        "open_items": 40
+      },
+      "sequential_effort_units": 53.0,
+      "batched_rounds_estimate": "28 target / 35 ceiling"
+    },
+    "v28_deploy_sequence": {
+      "value": "Pages -> Render -> Surge -> local artifact",
+      "first_success_wins": true,
+      "decided": "R97",
+      "observed": "all public channels blocked by missing credentials; local artifact is the working channel"
+    },
+    "surge_legacy_account": {
+      "value": "aelonmusk72@gmail.com",
+      "role": "fallback only",
+      "note": "no password/token in environment; never request from owner",
+      "decided": "R97"
+    },
+    "artifact_fallback": {
+      "value": "closure-web-v28 from Actions",
+      "always_available": true
+    },
+    "web_public_uri": {
+      "value": "none",
+      "blocked_by": [
+        "GitHub Pages 422 (plan)",
+        "gh-pages push denied",
+        "SURGE_TOKEN absent"
+      ],
+      "workaround": "artifact closure-web-v28 + local zip",
+      "decided": "R97"
+    }
+  },
+  "round_93": {
+    "item": "LEGACY-P0-AUTHORITY",
+    "item_closed": 0,
+    "software_complete": false,
+    "production_accepted": false,
+    "argon2": {
+      "before": "scrypt N=16384/r=8/p=1",
+      "after": "Argon2id v19 m=65536,t=3,p=1,dkLen=32",
+      "prefix": "argon2id-v1",
+      "existing_rewrite": false
+    },
+    "authority": {
+      "write_sites": 51,
+      "guarded": 44,
+      "unverified": 4,
+      "migrations_writes": 34,
+      "raw_secret_columns": 0
+    },
+    "gates_before": {
+      "preview": 37,
+      "production": 87
+    },
+    "gates_after": {
+      "preview": 37,
+      "production": 87
+    },
+    "tests_before": 1043,
+    "tests_after": 1047,
+    "build": 0,
+    "lint": 0,
+    "gaps": [
+      "rollback asymmetry: previous verifier rejects argon2id-v1",
+      "4 authority write sites unverified",
+      "INTEGRATION_ACCEPTANCE needs owner device"
+    ]
+  },
+  "round_94": {
+    "item": "LEGACY-P0-AUTHORITY",
+    "items_closed_this_round": 0,
+    "d15": "auth_rollback_floor owner-signed; docs/production-closure-master/AUTH-DEPLOY-CHECKLIST.md created",
+    "d16": "4 write sites resolved as guarded-upstream with cited call chains; unverified 4 -> 0; zero code change",
+    "final_assessment": "requirements=INTEGRATION_ACCEPTANCE + legacy_snapshot.blockers states device/business acceptance open -> software_complete=false per literal criteria; production_accepted=false. Ceiling recorded.",
+    "software_complete": false,
+    "production_accepted": false,
+    "gates_after": {
+      "preview": 37,
+      "production": 87
+    },
+    "ceiling": "37/87 = software ceiling (36/86 unreachable without device)",
+    "next": "R95 is a decision round only: owner device session (A) or final candidate preparation (B). No new item."
+  },
+  "round_95": {
+    "item": "PLANNING (no item closed)",
+    "items_closed_this_round": 0,
+    "pipeline_confirmed": {
+      "actions": "13 workflows, 7 active / 6 disabled; zero runs on fix/production-closure-round-074",
+      "surge": "v26 live (200); v27, v28 404",
+      "playwright": "not a dependency; 4 scripts in scripts/acceptance unused by any workflow",
+      "emulator": "reactivecircus runner present in mobile-host-probe.yml:83, zero runs",
+      "sqlite4": "created scripts/seed-4-companies.sh (4 DBs + 4 independent copies, isolation proven)"
+    },
+    "build": {
+      "web": "FAILED dart2js exit 1 (twice)",
+      "apk": "not built (no local SDK)",
+      "v28": "not published"
+    },
+    "d20": {
+      "verdict": "false positive / scanner pattern literal",
+      "evidence": "matched_len=4, payload_len=0 in R87:22 and R93:127",
+      "action": "redacted to ghp_<REDACTED>; residual ghp_[A-Za-z0-9]{20,} = 0",
+      "owner_decision_needed": "rotate the live git push token and decide on history rewrite"
+    },
+    "gates_after": {
+      "audit_errors": 0,
+      "audit_software_open": 37,
+      "preview": 37,
+      "production": 87
+    },
+    "software_complete": false,
+    "production_accepted": false,
+    "next_task": "R96 = B0: fix dart2js web build, first successful closure-ci.yml run, publish v28 to Surge, then B1 (P0-NATIVE-ANDROID + R23-09)"
+  },
+  "rounds": {
+    "97": {
+      "items_closed": 0,
+      "pushed": true,
+      "remote_head": "a7c53182895ecaf6a5a806250c281336b687379d",
+      "apk": "closure-apk-debug 118045311 bytes id 15073012978 run 45722436223",
+      "web_artifact": "closure-web-v28 id 15072902610",
+      "web_public_url": null,
+      "fixes": [
+        "AGP 9.1.0->9.1.1",
+        "gradle jvmargs -Xmx3g workers.max=2"
+      ],
+      "gates_after": {
+        "audit_errors": 0,
+        "preview": 37,
+        "production": 87
+      },
+      "next": "R98 = B1"
+    }
+  }
+}

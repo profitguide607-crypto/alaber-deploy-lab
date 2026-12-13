@@ -1,0 +1,36 @@
+{
+  "repo": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026.git",
+  "source_commit": "1b127213934ade04f49ea53e0ad9d3a4aeb41be4",
+  "baseline_commit": "a46ee504af414669a0900408f70b789cec95876c",
+  "accepted": 15,
+  "total": 38,
+  "release_allowed": false,
+  "all_R18_completed": false,
+  "next": [
+    {
+      "id": "FR08.5C-durable-runtime",
+      "status": "open_no_live_acceptance",
+      "task": "قبول دوام سجل الحاجز وقراءة outbox عند إعادة فتح/انهيار/flush/rollback/lease والاستعادة من الواجهة المصرح بها بعد اكتمال الخطة؛ لا قاعدة موازية أو معاملات نصية."
+    },
+    {
+      "id": "FR08.5C-reconciliation-UI",
+      "status": "open_no_automatic_release",
+      "task": "تصميم/استكمال عرض مراجعة أصلي معزول ومصالحة approved لحجز المخزون، بلا حذف pending أو تبديل المفتاح أو منح صلاحية؛ مصدر فتح الحظر لم ينفذ."
+    },
+    {
+      "id": "FR08.5C-readback-runtime",
+      "status": "open_SQL_server_UI_and_version_compatibility",
+      "task": "قبول GET المصرح به وربط الشركة/الوجهة/المراجع/مرجع الكشف/السند/القيد على الخادم المطابق والواجهة الحقيقية، مع حالات فقد الرد والوجهة المتغيرة. لا تعتبر قاعدة الخادم دليل بنك مستقلًا."
+    },
+    {
+      "id": "FR08.5B-followups",
+      "status": "open",
+      "task": "تكافؤ النشر المحلي والاستيراد الجماعي وحالات فقد الرد والصور وتصادمSKU/المخبأ؛ أبق النشر المبسط محجوبًا."
+    },
+    {
+      "id": "G1-G6",
+      "status": "open_internal_and_external",
+      "task": "قبول تشغيل التخزين والخادم والمبيعات والمرتجع والمخزون والمصالحة والتقارير والتكامل وفق البيئة والتفويض والأدلة الأصلية. لا إعادةG5.2."
+    }
+  ]
+}

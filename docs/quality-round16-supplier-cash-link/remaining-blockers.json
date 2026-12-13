@@ -1,0 +1,37 @@
+{
+  "S06_closed": false,
+  "S07_closed": false,
+  "release_allowed": false,
+  "items": [
+    {
+      "id": "B1",
+      "status": "PARTIAL_ACCEPTED",
+      "detail": "سداد المورد من نقد بنفس عملة الفاتورة قُبل في فاتورة دون إعادة تقييم للذمة؛ الشراء النقدي الأجنبي المباشر لا يزال غير مكتمل."
+    },
+    {
+      "id": "B2",
+      "status": "SOFTWARE_OPEN",
+      "detail": "مردود بعد السداد الجزئي/الكامل وإعادة تقييم ذمة المورد وعكس مستند السداد المرتبط غير مكتملة."
+    },
+    {
+      "id": "B3",
+      "status": "SOFTWARE_OPEN",
+      "detail": "انتقال غير المحقق بين السنوات والأقفال لم ينفذ؛ cash_prior_year_unrealized_requires_rollforward ليس معالجة نهائية."
+    },
+    {
+      "id": "B4",
+      "status": "UI_ACCEPTANCE_OPEN",
+      "detail": "الجرد وفروق التكلفة والتقريب غير الصفرية لم تقبل؛ قبول استلام10 وحدات لا يغلق تسويات الكتالوج."
+    },
+    {
+      "id": "B5",
+      "status": "FAILED_CONFIGURATION_UI",
+      "detail": "رفض تحويل USD إلى EUR: حساب1110 يدعمYER/USD/SAR ولا يدعمEUR. لم يجر تجاوز الإعداد أو تعديل الرصيد."
+    },
+    {
+      "id": "B6",
+      "status": "EXTERNAL_ENVIRONMENT_DEFERRED",
+      "detail": "أجهزة المزامنة والخادم المعزول وبيانات مزود التحويل والاسترداد غير متاحة للاعتماد."
+    }
+  ]
+}

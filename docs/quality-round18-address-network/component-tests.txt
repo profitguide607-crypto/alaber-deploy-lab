@@ -1,0 +1,30 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_address_editor_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_address_editor_readonly_test.dart: single submit stays open and cancel/back are blocked while saving
+00:01 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_address_editor_readonly_test.dart: pending address cannot be described as server confirmed
+00:01 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_address_editor_readonly_test.dart: failure retains input and forbids a new create attempt
+00:01 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_address_editor_readonly_test.dart: changed context before save cannot invoke the repository callback
+00:01 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_address_editor_readonly_test.dart: changed context after submit cannot attribute success to new actor
+00:01 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_address_editor_readonly_test.dart: new address has no fabricated country and invalid form never submits
+00:01 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_address_editor_readonly_test.dart: unsaved edit requires explicit discard before closing
+00:02 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_address_editor_readonly_test.dart: narrow dialog fits and is dismissible without writing clean input
+00:02 +8: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart
+00:02 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart: state is not published before the persistence boundary completes
+00:03 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart: persistence failure leaves previously applied settings unchanged
+00:03 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart: concurrent update is rejected rather than overwriting in-flight state
+00:03 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart: unsafe explicit URL rejects without fallback or persistence
+00:03 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart: metadata normalization does not turn on network or synchronization
+00:03 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart: controller invalidation cannot publish an old completed write
+00:03 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart: retry after failure is explicit and uses the original current state
+00:03 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart: stale caller context is rejected before storage is invoked
+00:03 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart: revoked caller context during persistence cannot publish new settings
+00:03 +17: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_network_editor_readonly_test.dart
+00:03 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_network_editor_readonly_test.dart: draft edits do not apply settings or call persistence before explicit save
+00:05 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_network_editor_readonly_test.dart: pending save is single-submit and cannot claim success
+00:05 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_network_editor_readonly_test.dart: confirmed local save stays on screen green then white without re-saving
+00:05 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_network_editor_readonly_test.dart: failure keeps input and never exposes raw endpoint error or applied state
+00:06 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_network_editor_readonly_test.dart: late response after session change cannot publish success
+00:06 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_network_editor_readonly_test.dart: external settings change is not overwritten by stale draft
+00:06 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_network_editor_readonly_test.dart: load failure cannot present editable fabricated settings
+00:06 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_network_editor_readonly_test.dart: retry reloads settings without enabling network or persistence
+00:06 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_network_editor_readonly_test.dart: narrow settings layout preserves draft fields without overflow
+00:07 +26: All tests passed!

@@ -1,0 +1,31 @@
+{
+  "phase": "R14",
+  "state": "SOURCE_ONLY_NOT_RELEASED",
+  "release_allowed": false,
+  "source_static_gate": true,
+  "migrations_pending_acceptance": [
+    "064_delivery_checkout_contract",
+    "065_aftercare_settlement"
+  ],
+  "schema_acceptance": false,
+  "owner_approval": false,
+  "all_backlog_closed": false,
+  "recovery_sync_accepted": false,
+  "matching_client_server_required": true,
+  "opened_database": false,
+  "business_transactions_executed": false,
+  "business_tests_executed": false,
+  "ui_acceptance_executed": false,
+  "migrations_executed": false,
+  "builds_executed": false,
+  "deployed": false,
+  "sqlite_data_backup_created": false,
+  "restore_review_cleared": false,
+  "historical_reconciliation_complete": false,
+  "whole_plan_completed": false,
+  "production_ready": false,
+  "all_repository_guards_complete": false,
+  "external_provider_transfer_initiated": false,
+  "external_refund_provider_integration_complete": false,
+  "runtime_aftercare_accepted": false
+}

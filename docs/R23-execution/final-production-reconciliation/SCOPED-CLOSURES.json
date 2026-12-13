@@ -1,0 +1,21 @@
+[
+  {
+    "id": "P0-REMOTE-LOCAL-OWNER-BOUNDARY",
+    "status": "CLOSED_IN_AUTH_PROFILE_INGRESS_SOURCE_AND_REGRESSION_TESTS",
+    "implementation": "SessionUser.fromRemoteJson now rejects remote local-admin/local-only/guest claims, invalid or inactive principal and malformed/duplicate scopes; AuthRepository.currentUser uses only this decoder. Local backup decoding preserved.",
+    "tests": "29 new adversarial cases; auth boundary suite 45 passed; combined Flutter suite 360 passed",
+    "limits": "Not a claim all identity or data-authority P0 tasks are closed."
+  },
+  {
+    "id": "P0-MALFORMED-CREDENTIAL-PERSISTENCE",
+    "status": "CLOSED_IN_TOKEN_WRITE_INPUT_VALIDATION",
+    "implementation": "Reject empty, non-string, whitespace/control-character or oversized token values before session storage write. Existing issuer binding retained.",
+    "tests": "Malformed token vectors assert zero storage writes and no /auth/me projection."
+  },
+  {
+    "id": "UI-PREVIEW-BANNER",
+    "status": "REMOVED_FROM_B62_COMPILE_CONFIGURATION",
+    "implementation": "PREVIEW=false in exact-source build; product/root path remains unchanged and detailed gaps moved to report.",
+    "limits": "Removing UI banner is not production activation or an assertion all P0 issues are closed."
+  }
+]

@@ -1,0 +1,83 @@
+{
+  "source_commit": "3405ea7cc6b654b9b5bc1834e591dc7dde7dea51",
+  "compiled_app": true,
+  "physical_android": false,
+  "log": {
+    "login": {
+      "url": "https://login.acceptance.test/#/change-password"
+    },
+    "change_requested": true,
+    "change_fields": 2,
+    "after_change_url": "https://login.acceptance.test/#/catalog",
+    "account": {
+      "url": "https://login.acceptance.test/#/account",
+      "route": "/account",
+      "labels": [
+        "المظهر الداكن\nحفظ الاختيار على هذا الجهاز",
+        "الرئيسية",
+        "التصنيفات",
+        "طلباتي",
+        "السلة",
+        "حسابي"
+      ],
+      "count": 6
+    },
+    "route-categories": {
+      "url": "https://login.acceptance.test/#/categories",
+      "route": "/categories",
+      "labels": [
+        "الرئيسية",
+        "التصنيفات",
+        "طلباتي",
+        "السلة",
+        "حسابي"
+      ],
+      "count": 5
+    },
+    "route-orders": {
+      "url": "https://login.acceptance.test/#/orders",
+      "route": "/orders",
+      "labels": [
+        "الرئيسية",
+        "التصنيفات",
+        "طلباتي",
+        "السلة",
+        "حسابي"
+      ],
+      "count": 5
+    },
+    "route-cart": {
+      "url": "https://login.acceptance.test/#/cart",
+      "route": "/cart",
+      "labels": [
+        "الرئيسية",
+        "التصنيفات",
+        "طلباتي",
+        "السلة",
+        "حسابي"
+      ],
+      "count": 5
+    },
+    "route-catalog": {
+      "url": "https://login.acceptance.test/#/catalog",
+      "route": "/catalog",
+      "labels": [
+        "التصنيفات",
+        "الرئيسية",
+        "التصنيفات",
+        "طلباتي",
+        "السلة",
+        "حسابي"
+      ],
+      "count": 6
+    },
+    "dock_found": null
+  },
+  "errors": [],
+  "blocked": [
+    "https://fonts.gstatic.com/s/roboto/v32/KFOmCnqEu92Fr1Me4GZLCzYlKw.woff2",
+    "https://fonts.gstatic.com/s/notosanssymbols2/v24/I_uyMoGduATTei9eI8daxVHDyfisHr71-vrgfE71.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2"
+  ],
+  "missing": []
+}

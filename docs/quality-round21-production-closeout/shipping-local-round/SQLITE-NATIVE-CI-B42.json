@@ -1,0 +1,27 @@
+{
+  "sqlite3_version": "3.8.0",
+  "release_tag": "sqlite3-3.8.0",
+  "assets": [
+    {
+      "asset": "libsqlite3.arm.android.so",
+      "sha256": "d0d6eeaf4fa1e833c9344dafce3f8cb00c952f633175e1ec224bd6d05fceecf3",
+      "bytes": 1899528,
+      "source": "official_release_https",
+      "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.8.0/libsqlite3.arm.android.so",
+      "upstream_checksum_preserved": true,
+      "attempt": 1
+    },
+    {
+      "asset": "libsqlite3.arm64.android.so",
+      "sha256": "3e6fb0d96f0848a42a023311b4ced7cfb58007ff6aadc7307b2ad5a44e1dc7d1",
+      "bytes": 1849568,
+      "source": "official_release_https",
+      "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.8.0/libsqlite3.arm64.android.so",
+      "upstream_checksum_preserved": true,
+      "attempt": 1
+    }
+  ],
+  "integrity_check_bypassed": false,
+  "package_modified": false,
+  "database_opened": false
+}

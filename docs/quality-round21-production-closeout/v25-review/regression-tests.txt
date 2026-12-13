@@ -1,0 +1,58 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/v25_report_hub_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/v25_report_hub_readonly_test.dart: catalog source registry is unique and contains accounting and operational modules
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/v25_report_hub_readonly_test.dart: guest and anonymous actors cannot acquire report source rights
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/v25_report_hub_readonly_test.dart: same frozen rows are immutable for screen and both exporters
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/v25_report_hub_readonly_test.dart: blank report uses A4 embedded Arabic fonts and repeats headers over pages
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/v25_report_hub_readonly_test.dart: Excel keeps user strings as text instead of formulas
+00:01 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/v25_report_hub_readonly_test.dart: outsize cells fail closed rather than truncating a report
+00:01 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/v25_report_hub_readonly_test.dart: hub preserves original financial route and shared sources without report writes
+00:01 +7: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart
+00:01 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart: existing design adapter uses compact customer paper and A4 report paper
+00:01 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart: snapshot freezes caller lists before an asynchronous PDF render
+00:01 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart: blank adapter produces embedded-font A5 and A4 PDF without records
+00:02 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart: overlong snapshot input is rejected rather than truncated or partially printed
+00:02 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart: category failure mapping is actionable without leaking error strings
+00:02 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart: local document projection contains no posting, mutation or queue calls
+00:02 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart: remaining real document screens all use the shared preview boundary
+00:02 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_coverage_readonly_test.dart: supplier statement rejects stale company actor supplier and generation results
+00:02 +15: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart
+00:04 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: (setUpAll)
+00:04 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: every PDF output button is present once and actually hit-tests its handler
+00:06 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: footer actions lie below preview on a narrow phone without overflow
+00:06 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: busy state rejects repeated taps and disables every output
+00:06 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: cancelled save cannot show a success message
+00:06 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: unknown OS handoff is not promoted to completed output
+00:06 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: platform failure releases controls for a deliberate retry
+00:06 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: session change blocks output before crossing the OS boundary
+00:06 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: unsupported actions are absent rather than clickable dead controls
+00:06 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: mobile export uses supported handoff while bottom labels remain concise
+00:06 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: Linux hides unsupported file share while save remains usable
+00:06 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: save and file-share support is explicit across every platform
+00:06 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: reports dispatch A4 without changing compact document defaults
+00:07 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: physical top-right export and top-left print survive RTL and LTR
+00:07 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: image save and PDF export call different outputs exactly once
+00:07 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: mobile PDF export uses share adapter rather than unsupported save dialog
+00:07 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: compact actions fit a small phone and desktop with large text
+00:07 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: output uses the frozen preview bytes, not a mutated caller buffer
+00:07 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: (tearDownAll)
+00:07 +32: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_printer_boundary_test.dart
+00:13 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_printer_boundary_test.dart: print dispatch opens system selection without pinning a printer or paper
+00:13 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_printer_boundary_test.dart: printer paper choice never changes the frozen document bytes
+00:13 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_printer_boundary_test.dart: purchase print adapter is read-only and scoped, with no offline fake PDF
+00:14 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_printer_boundary_test.dart: purchase detail reuses the existing preview only for server-backed documents
+00:14 +36: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart
+00:14 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: only document title follows actual application navy
+00:14 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: report paper is explicitly A4, separate from compact customer documents
+00:14 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: mixed identifiers remain LTR and Arabic values remain RTL
+00:14 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: financial formatting changes presentation, never amount or currency
+00:14 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: nested financial details are retained without JSON/code dumps
+00:14 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: reference-style blank design proof renders with licensed fonts
+00:15 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: print source preserves unofficial receipt and complete pagination
+00:15 +43: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart
+00:16 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: snapshot is detached and retains scope, units and freshness
+00:16 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: currency mismatch and unsafe minor-unit amounts are rejected
+00:16 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: CSV neutralizes user formulas but preserves numeric negatives
+00:16 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: JSON preserves original data rather than spreadsheet escaping
+00:16 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: XLSX uses text cells for user formulas and integer cells for money
+00:16 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: PDF encodes with bundled Arabic fonts and a PDF signature
+00:16 +49: All tests passed!

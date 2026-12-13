@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-15",
+  "base_commit": "e7e45dcadc4b62390bf7dccf9753d4ec9f090e0f",
+  "existing_tasks": [
+    "SMART-ID-P1",
+    "P0-AUTHORITY"
+  ],
+  "new_duplicate_tasks": 0,
+  "scope": "Explicit selected changed-source PERMISSION SET reconciliation only; keep identities/credentials/owner flags and company definitions unchanged. No foreign role takeover or account creation.",
+  "steps": [
+    "Extend the existing signed preview/CAS engine and dialog with separately selected changed-source policy mode and before/after/add/remove permission deltas.",
+    "Independently validate current identity, original owner flags and canonical definitions excluding identity hash; derive desired grants from source snapshots and an unchanged catalog, not arbitrary grant instructions.",
+    "Create/reuse immutable versioned per-user/company native roles; preserve old role definitions and original receipts. Atomically swap only selected proven native bindings with audit and append-only policy receipt, protecting last active manager.",
+    "Recognize versioned roles in existing remove-only admin UI. Block legacy restoration after ANY changed-source policy so revoked historical privileges cannot resurface through old snapshots.",
+    "Preserve signed 90-second previews, target-write/ABA protection, explicit fresh consent and historical-only replay. No new schema/migration/screen/HTTP route; no financial suite or authority activation.",
+    "Real sealed HTTP, Dart/AppModule and existing-panel Widgets with full prior selected regressions; retain true changed-credential/identity/definition/foreign-role gaps as open."
+  ],
+  "production_ready": false,
+  "only_deferred_task": "R23-CHAT-REFERRAL-REWARDS"
+}

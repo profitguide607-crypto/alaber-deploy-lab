@@ -1,0 +1,10 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_network_editor_readonly_test.dart
+00:00 +0: draft edits do not apply settings or call persistence before explicit save
+00:01 +1: pending save is single-submit and cannot claim success
+00:01 +2: confirmed local save stays on screen green then white without re-saving
+00:02 +3: failure keeps input and never exposes raw endpoint error or applied state
+00:02 +4: late response after session change cannot publish success
+00:02 +5: external settings change is not overwritten by stale draft
+00:02 +6: load failure cannot present editable fabricated settings
+00:02 +7: narrow settings layout preserves draft fields without overflow
+00:03 +8: All tests passed!

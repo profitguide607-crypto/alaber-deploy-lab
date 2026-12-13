@@ -1,0 +1,25 @@
+{
+  "date_utc": "2026-11-04",
+  "source_commit": "e50757bde8f578ce90a4bcbc0773cd94ae66faa9",
+  "checkpoint_only": true,
+  "accepted": 15,
+  "total": 38,
+  "release_allowed": false,
+  "performed_this_resume": "Recovered workspace; verified existing UI evidence and diagnostics; recorded and packaged previously uncommitted integration evidence. No functional tests rerun and no new business operations.",
+  "next_internal_work": "G1: inspect and complete an idempotent close/open/rollforward/reversal contract before any real annual-close operation. Existing LocalFiscalReview is read-only, not a closing engine. Keep closed-period enforcement and preserve historical journals.",
+  "parallel_open_tracks": [
+    "G2 historical repayment correction acceptance without rerunning accepted cases",
+    "G3 full sales lifecycle including returns/refunds, not just configuration",
+    "G4 real customer statements, aging, sales and server balance",
+    "G5 approved server sync/conflicts/retries/session/device acceptance",
+    "G6 production builds/signing/publishing only after release gates"
+  ],
+  "prohibited_shortcuts": [
+    "inventing approved financial settings",
+    "clearing restore quarantine",
+    "creating transactions through API or scripts",
+    "claiming source tests as functional acceptance",
+    "temporary production signatures"
+  ],
+  "evidence_provenance": "UI and migration results are recovered prior-run evidence at source commit; not new operations performed during this resume."
+}

@@ -1,0 +1,298 @@
+{
+  "main_tasks": 29,
+  "historical_entries": 19,
+  "total_entries": 48,
+  "entries": [
+    {
+      "id": "R23-01",
+      "status": "B60_CURRENCY_LOCAL_ASSISTANT_UI_VERIFIED_CUSTOMER_AND_BUSINESS_ACCEPTANCE_OPEN",
+      "blocker": "قبول حقيقي لإضافة وتعديل أسماء العملات ورفض التكرار وللمساعد المحلي والخصوصية ورفض تجاوز الصلاحيات؛ قبول حساب العميل المحدود والصلاحيات في كل الأوضاع ودورة الأعمال ما زال مفتوحاً.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-02",
+      "status": "BLOCKED_BY_DEPENDENCY",
+      "blocker": "يتطلب بيانات تجربة مالك ومرشحاً معتمداً؛ يمنع توليد معاملات من سكربت أو API",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-04",
+      "status": "POLICY_CONTRACT_VERIFIED_BUSINESS_ACCEPTANCE_OPEN",
+      "blocker": "سياسة مستقلة مثبتة للاستلام الجديد واختبارات حدود ناجحة؛ لا قبول واجهة لدورة إرجاع مالية كاملة",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-03",
+      "status": "SOURCE_VERIFIED_ACCEPTANCE_OPEN",
+      "blocker": "قبول الوظيفة الكاملة ما زال مفتوحاً؛ لا تعني أدلة المصدر والاختبارات قبول دورة تجارية أو أجهزة",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-05",
+      "status": "SOURCE_VERIFIED_ACCEPTANCE_OPEN",
+      "blocker": "قبول الوظيفة الكاملة ما زال مفتوحاً؛ لا تعني أدلة المصدر والاختبارات قبول دورة تجارية أو أجهزة",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-06",
+      "status": "SOURCE_VERIFIED_ACCEPTANCE_OPEN",
+      "blocker": "قبول الوظيفة الكاملة ما زال مفتوحاً؛ لا تعني أدلة المصدر والاختبارات قبول دورة تجارية أو أجهزة",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-07",
+      "status": "BLOCKED_BY_DEPENDENCY",
+      "blocker": "عقد هوية الزائر المحلي لا يثبت ملكية SIM؛ المساعد المحلي الكامل للزائر مجهول الهوية غير منفذ",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-08",
+      "status": "SYNC_ATOMIC_METADATA_CRASH_VERIFIED_AUTHORITY_AND_DOMAIN_UI_OPEN",
+      "blocker": "تأثير المجال المتزامن والحدث والإقرار ضمن غلاف ذري على الاتصال الواحد؛ قبول مجالات الأعمال من الواجهة وسلطة الهوية/البيانات والتغذية الشاملة ما زال مفتوحاً.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-09",
+      "status": "ANDROID_X64_INSTRUMENTATION_VERIFIED_PHYSICAL_AND_AUTHORITY_OPEN",
+      "blocker": "الحساب الجديد نفذ الفحوص والبناء فعلياً. نتيجة اختبار Android بالمصدر المثبت محفوظة؛ لا قبول أجهزة فعلية أو ARM أو iOS أو سلطة بيانات بناءً على x86_64 وحده.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-10",
+      "status": "SCOPED_CONFLICT_AND_CART_METADATA_VERIFIED_DEVICE_UI_ACCEPTANCE_OPEN",
+      "blocker": "عزل الحساب/الجهاز/الشركة ورفض سحب الجهاز مثبت على metadata؛ قبول صلاحيات الواجهة وجهازين وسلطة الأعمال غير مثبت.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-11",
+      "status": "GUARDED_CHANGE_HINTS_AND_RECONNECT_TESTS_PASS_MULTIDEVICE_UI_OPEN",
+      "blocker": "47 اختبار خادم (منها 20 جديدة) و65 Flutter ناجحة +2 متخطية و12 تغليف. اختبارات SIGKILL على metadata معزولة؛ ليست دورة تجارية أو إثبات جهازين.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-12",
+      "status": "AWAITING_OWNER_ENVIRONMENT",
+      "blocker": "يتطلب شبكة المالك ونطاق/مسار وصول وTLS وتفويض؛ لا منصة معتمدة سلفاً",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-13",
+      "status": "AWAITING_OWNER_ENVIRONMENT",
+      "blocker": "لا جهازان أو شبكة مالك ولا مرشح موحد معتمد بعد",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-14",
+      "status": "B60_ORIGINAL_SIGNED_MATCHED_REVIEW_VERIFIED_PRODUCTION_OPEN",
+      "blocker": "مواد التوقيع الأصلية مهيأة ومتحققة في الوجهة؛ حالة كل حزمة في STATUS.json. لا يتجاوز البناء بوابات سلطة البيانات وLAN ودورة الأعمال ولا يثبت نشر المتاجر أو الموقع.",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "R23-15",
+      "status": "AWAITING_OWNER_ENVIRONMENT",
+      "blocker": "يتطلب أجهزة وشبكة وطابعة وبيانات نسخ معتمدة؛ القياسات لم تنفذ",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "R23-16",
+      "status": "NOT_APPROVED_P0_INTEGRATION_AND_OWNER_ACCEPTANCE_OPEN",
+      "blocker": "تبقى بوابات سلطة الهوية والبيانات وLAN والمزامنة الشاملة ودورة الأعمال والنسخ والاستعادة والنشر مفتوحة؛ لا اعتماد إنتاجي من اختبارات المصدر أو التوقيع فقط.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "SCOPE-01",
+      "status": "VERIFIED_SOURCE_ONLY",
+      "blocker": "",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "SCOPE-02",
+      "status": "VERIFIED_SOURCE_ONLY",
+      "blocker": "",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "SCOPE-03",
+      "status": "VERIFIED_SOURCE_ONLY",
+      "blocker": "",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "SCOPE-04",
+      "status": "VERIFIED_SOURCE_ONLY",
+      "blocker": "",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "P0-SYNC-RECOVERY",
+      "status": "ATOMIC_METADATA_AND_SIGKILL_VERIFIED_REAL_DOMAIN_UI_OPEN",
+      "blocker": "المجالات غير المتزامنة لا تدخل الغلاف وتحتاج endpoints الأصلية؛ قبول كل مجال والمزامنة الشاملة من الواجهة لم يثبت.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "P0-NATIVE-ANDROID",
+      "status": "X64_EMULATOR_INSTRUMENTATION_VERIFIED_PHYSICAL_ARM_OPEN",
+      "blocker": "نجاح x86_64 سابق موثق؛ بناء ARM الموقّع منفصل عن قبول التشغيل والخلفية على جهاز فعلي. حالة الحزم الحالية محفوظة في STATUS.json؛ لا بوابة فوترة معلنة تمنع حساب الوجهة.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "P0-NATIVE-IOS",
+      "status": "OPEN_SOURCE_GAP",
+      "blocker": "المصدر الأصلي لـ iOS غير مدمج؛ Android لا يثبت iOS.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "P0-AUTHORITY",
+      "status": "DUAL_OWNER_SCOPE_REVIEW_VERIFIED_FULL_IDENTITY_ROLE_BUSINESS_IMPORT_OPEN",
+      "blocker": "المطابقة الصريحة لا تنقل البيانات ولا تزيل الحجر ولا تمنح صلاحيات. بقي استيراد الحسابات والأدوار والأعمال والوسائط والطابور ذرياً بالمسارات الأصلية وقبول الواجهة.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "P0-LAN",
+      "status": "OPEN_INTEGRATION",
+      "blocker": "يتطلب تكامل LAN/TLS وقبولاً فعلياً؛ لا فتح HTTP غير موثوق لتجاوز الحماية.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "P0-FULL-DOMAIN",
+      "status": "OPEN_INTEGRATION",
+      "blocker": "إصلاح metadata لا يفعّل تلقائياً المجالات التي لا تصدر أحداثاً؛ recorded لا يعني حل تعارض الأعمال.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "P0-BUSINESS-UI",
+      "status": "AWAITING_APPROVED_UI",
+      "blocker": "يتطلب مرشحاً جاهزاً وهوية/بيانات مالك مخولة؛ لا توليد مالي برمجياً.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "P0-PRODUCTION",
+      "status": "NOT_APPROVED",
+      "blocker": "اكتملت حزم Android APK/AAB وWindows وWeb وLinux من المصدر المثبت وبنفس توقيع المالك، وحُفظت في المستودع الخاص. المتاجر مستبعدة من النطاق؛ تبقى سلطة الهوية والبيانات وLAN والمزامنة ودورة الأعمال والنسخ والاستعادة بوابات إنتاجية مفتوحة.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "CURRENCY-UI",
+      "status": "LOCAL_UI_AND_SERVER_METADATA_VERIFIED",
+      "blocker": "",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "ASSISTANT-LOCAL-UI",
+      "status": "LOCAL_UI_VERIFIED_PEER_DELIVERY_OPEN",
+      "blocker": "القبول الإنتاجي الأوسع خارج هذا النجاح الجزئي.",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "SECURITY-HTTP",
+      "status": "BOUNDED_HTTP_NEGATIVE_PROBES_VERIFIED_NOT_COMPREHENSIVE_PENTEST",
+      "blocker": "",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "SIGNER-CONTINUITY",
+      "status": "ORIGINAL_MATERIAL_VERIFIED_NO_ROTATION",
+      "blocker": "",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "REPOSITORY-CONTINUITY",
+      "status": "LEGACY_HISTORY_AND_REF_TARGETS_PRESERVED",
+      "blocker": "",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "SIGNED-CANDIDATES",
+      "status": "VERIFIED_NONPRODUCTION_REVIEW",
+      "blocker": "القبول الإنتاجي الأوسع خارج هذا النجاح الجزئي.",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "AUTH-CREDENTIAL-INTEROP",
+      "status": "DART_AND_SERVER_HTTP_VERIFIED_NATIVE_PROBE_PENDING",
+      "blocker": "لا يثبت استيراد الهوية أو بيانات الأعمال ولا قبول سلطة أو مزامنة فعلية.",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "SMART-ID-P0",
+      "status": "SCOPED_SOURCE_AUDIT_COMPLETE",
+      "blocker": "الفحص ساكن وعقود هوية محددة؛ لا يمثل قبول دورة الأعمال أو الأجهزة.",
+      "blocking_for_production": "False"
+    },
+    {
+      "id": "SMART-ID-P1",
+      "status": "PARTIAL_DUAL_OWNER_SCOPE_CORRESPONDENCE_VERIFIED_BUSINESS_AUTHORITY_OPEN",
+      "blocker": "تحقق مصدر وWidgets وHTTP من مطابقة صريحة بإثبات المالك المحلي وحساب الخادم. هذه مطابقة محفوظة فقط وليست استيراداً أو تفعيل سلطة. استيراد الأعمال والتاريخ والوسائط والطابور وربط السلة والطلبات والتفعيل وقبول الواجهة ما زالت فجوات كود وتكامل مفتوحة، لا بيئة فقط.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "SMART-ID-P2",
+      "status": "NOT_STARTED_PREDECESSOR_NOT_ACCEPTED",
+      "blocker": "لا تنفيذ لمفتاح جهاز محمي بالبصمة أو الوجه ولا تحديات توقيع جديدة؛ ليس الأمر مجرد نقص اختبار جهاز. اختبار الأجهزة الفعلية غير متاح في هذه الجولة أيضاً.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "SMART-ID-P3",
+      "status": "NOT_STARTED_PREDECESSOR_NOT_ACCEPTED",
+      "blocker": "إعادة استخدام refresh_sessions وpaired_device_credentials لا تكفي لإثبات إلغاء مفتاح بيومتري أو مزامنة ثقة الأجهزة. لا طابور هوية مكرر.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "SMART-ID-P4",
+      "status": "NOT_STARTED_PREDECESSOR_NOT_ACCEPTED",
+      "blocker": "لا سجل موافقات بيومترية منفذ؛ البصمة لا تعتمد دفعاً ولا تثبت التسليم الفعلي ولا تمنح صلاحية إدارية.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "SMART-ID-P5",
+      "status": "NOT_STARTED_PREDECESSOR_NOT_ACCEPTED",
+      "blocker": "لم تنفذ Passkeys أو مراسم تسجيل واستعادة الحساب بعد؛ يلزم عقد تحديات وRP ID/origin موثق ودعم المنصة وقبول واجهة حقيقي.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "UENTRY-LOGIN",
+      "status": "PARTIAL_COMPANY_PRIVACY_AND_HEADER_VERIFIED_FULL_AUTH_UI_OPEN",
+      "blocker": "P1 والتسجيل بالاسم والهاتف فقط والبصمة والاسترداد والتكامل والقبول الفعلي غير مكتملة. شخصيات المساعد والزر المرن نُفذت كمصدر وWidgets في دفعة مستقلة دون تجاوز اعتماديات الهوية. لا بناء إنتاجي أو نشر متاجر.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "UENTRY-REGISTRATION",
+      "status": "NOT_IMPLEMENTED_EXISTING_FIELDS_AUDITED",
+      "blocker": "P1 والتسجيل بالاسم والهاتف فقط والبصمة والاسترداد والتكامل والقبول الفعلي غير مكتملة. شخصيات المساعد والزر المرن نُفذت كمصدر وWidgets في دفعة مستقلة دون تجاوز اعتماديات الهوية. لا بناء إنتاجي أو نشر متاجر.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "UENTRY-ASSISTANT",
+      "status": "SOURCE_WIDGET_VERIFIED_FOUR_PERSONAS_SCOPED_DOCK_FULL_ACCEPTANCE_OPEN",
+      "blocker": "منع الإرسال المؤجل للدردشة مثبت بالمصدر واختبارات؛ الخادم غير منشور. تبقى الهوية المحلية والتسجيل، المساعد المحلي للزائر، الشخصيات الفنية المرجعية، الصوت والمشاركة؛ الإحالات مؤجلة بقرار المالك وليست مانع هذا الإصدار؛ وقبول الأجهزة غير مكتملة.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "UENTRY-WEB-ACCEPTANCE",
+      "status": "V26_B63_TEST_PREVIEW_VERIFIED_PRODUCTION_ACCEPTANCE_OPEN",
+      "blocker": "v26 منشورة للمعاينة فقط، والدخول فُحص على متصفح جديد بعرضين. الهوية والتسجيل والبصمة والأعمال والشبكة والأجهزة والتحليل الشامل ما زالت مفتوحة؛ الخادم لم ينشر.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-PRODUCT-COPY",
+      "status": "PARTIAL_ASSISTANT_VISIT_STARTUP_COPY_VERIFIED_CROSS_APP_AUDIT_OPEN",
+      "blocker": "اكتمل نطاق المساعد وربط الزيارة وأخطاء بدء الويب فقط؛ فحص كل الشاشات والنصوص المترجمة والبيانات الديناميكية لم يكتمل.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-SOURCE-HYGIENE",
+      "status": "PARTIAL_GENERATED_CACHE_CLEANED_SOURCE_LIMITS_PASS_FULL_AUDIT_OPEN",
+      "blocker": "حذف cache مولد مثبت وفحص حدود ناجح؛ التحليل الشامل تعثر بذاكرة البيئة، وتدقيق الكود الميت/التكرار الشامل لم يكتمل. لا حذف كود ديناميكي دون تحقق.",
+      "blocking_for_production": "True"
+    },
+    {
+      "id": "R23-CHAT-REFERRAL-REWARDS",
+      "status": "DEFERRED_BY_OWNER_NOT_IMPLEMENTED_EXCLUDED_FROM_CURRENT_RELEASE_SCOPE",
+      "blocker": "مؤجلة بتوجيه المالك الأحدث؛ لا رصيد ولا عداد ولا نسبة مفعلة أو واجهة إعدادات شكلية. ليست منفذة، ويلزم لاحقاً عقد استحقاق وتسويات وصلاحيات ونسبة مؤرخة وتحقق منع الاحتيال.",
+      "blocking_for_production": "False"
+    }
+  ],
+  "only_new_deferral": "R23-CHAT-REFERRAL-REWARDS",
+  "all_project_gaps_closed": false,
+  "readiness_percent": null
+}

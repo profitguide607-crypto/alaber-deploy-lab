@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-15",
+  "base_commit": "9724699577e7832b79f5afcb49c2e61936b10058",
+  "implementation_commit": "ec262423449112d256cdf19f3a87b0a73f9cb34f",
+  "status": "PARTIAL_ALL_IN_SCOPE_DART_PARTITIONS_CLEAN_FULL_CLI_AND_DEAD_CODE_AUDIT_OPEN",
+  "production_ready": false,
+  "all_project_gaps_closed": false,
+  "readiness_percent": null,
+  "verified": {
+    "all_in_scope_dart_files": 924,
+    "unchanged_existing_excluded_files": 57,
+    "partitions": 12,
+    "all_roots_received_diagnostic_events": true,
+    "all_partitions_completed_exit_0": true,
+    "diagnostics": 0,
+    "analysis_options_unchanged": true,
+    "snapshot_hashes_verified_at_committed_source": true,
+    "test_only_brace_fixes": 8,
+    "assistant_privacy_tests_passed": 26,
+    "prior_selected_flutter_suite_passed": 700,
+    "prior_selected_server_suite_passed": 161,
+    "new_runtime_changes": 0,
+    "migrations_unchanged": 81
+  },
+  "scope_boundary": "Complete partition-based Dart Analysis Server coverage of tracked/nonignored source files under unchanged existing analysis_options exclusions. NOT a single whole-root flutter analyze success, dead-code audit, device/UI acceptance, security penetration test or production approval. The 26 assistant tests are a rerun subset of 700, not 726 unique tests.",
+  "method": {
+    "reproduce_script": "scripts/analyze-dart-partitions.py",
+    "fixed_cost_roots_per_process": 80,
+    "fresh_process_per_partition": true,
+    "gate_fails_for": "Incomplete/missing root diagnostic events, analyzer failure, any diagnostics, changed inventory/options/content, or empty inventory.",
+    "source_preservation": "Eight test-only conditional block brace wraps plus formatting; assertions and non-brace tokens unchanged; no runtime code or config/dependency/migration changes.",
+    "before_fix": "All 924 files covered, eight brace lints, all in assistant_explicit_send_readonly_test.dart.",
+    "after_fix": "All 924 files covered, no diagnostics."
+  },
+  "remaining": [
+    "Highest functional priority: explicit changed identity/login/contact/credential and committed-definition reconciliation, including v1-to-v2 and foreign/manual-role conflict policy. Selected changed permission-set policy is already verified; do not repeat it.",
+    "Accounting system-key mapping, policies/profile/media/original history and atomic original-ID business/history/media/outbox reconciliation.",
+    "Secure enrollment/device ownership keys, biometric/passkey, revocation/recovery, chat share/forward/voice and full cross-app dead-code/duplicate audit.",
+    "Standard flutter analyze on a sufficiently provisioned runner remains unpassed. Reproducible diagnostic coverage is now COMPLETE for 924 in-scope tracked/nonignored Dart files; do not repeat failed memory-bound root scans or report CLI success from partition results.",
+    "Ready-app UI business cycle only after dependencies are complete; physical signed native, LAN/TLS/multidevice sync, real SQLite+images restore, license/server/domain/deployment/store/owner-environment gates. No generated business acceptance."
+  ],
+  "only_deferred_task": "R23-CHAT-REFERRAL-REWARDS",
+  "web_updated": false,
+  "release_built": false,
+  "backend_deployed": false,
+  "stores_published": false,
+  "signing_keys_changed": false
+}

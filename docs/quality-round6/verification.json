@@ -1,0 +1,83 @@
+{
+  "source_commit": "622aa82ce0fa23e94503f056f0e1d9356862c521",
+  "flutter_test_files": 105,
+  "flutter_passed": 551,
+  "flutter_all_passed": true,
+  "checks": {
+    "analyze": 0,
+    "limits": 0,
+    "diff": 0,
+    "server": 0,
+    "release_policy": 0,
+    "dependency_audit": 0
+  },
+  "server_passed": 234,
+  "release_and_artifact_policy_tests": 14,
+  "browser": {
+    "source_commit": "622aa82ce0fa23e94503f056f0e1d9356862c521",
+    "served_js_sha256": "e707a6cd1d7669c9b9c961eeea675f0ddbd9965f2bb3fa4d3f6dac07695e5bc0",
+    "isolated_browser_context": true,
+    "live_deployment": false,
+    "checks": [
+      {
+        "action": "login_forced_password_gate",
+        "passed": true,
+        "url": "http://127.0.0.1:9023/#/change-password"
+      },
+      {
+        "action": "change_password_in_temporary_context",
+        "passed": true,
+        "url": "http://127.0.0.1:9023/#/catalog"
+      },
+      {
+        "route": "/admin/receipt-vouchers",
+        "passed": true,
+        "url": "http://127.0.0.1:9023/#/admin/receipt-vouchers",
+        "title": "سندات القبض"
+      },
+      {
+        "route": "/admin/journals",
+        "passed": true,
+        "url": "http://127.0.0.1:9023/#/admin/journals",
+        "title": "القيود اليومية"
+      },
+      {
+        "route": "/admin/delivery-categories",
+        "passed": true,
+        "url": "http://127.0.0.1:9023/#/admin/delivery-categories",
+        "title": "فئات التوصيل"
+      },
+      {
+        "route": "/admin/order-management",
+        "passed": true,
+        "url": "http://127.0.0.1:9023/#/admin/order-management",
+        "title": "إدارة الطلبات"
+      },
+      {
+        "action": "cold_route_restore",
+        "passed": true,
+        "url": "http://127.0.0.1:9023/#/admin/order-management"
+      }
+    ],
+    "errors": [],
+    "all_passed": true
+  },
+  "build": {
+    "source_commit": "622aa82ce0fa23e94503f056f0e1d9356862c521",
+    "exit_code": 0,
+    "production_ready": false,
+    "production_deployed": false,
+    "android_built": false,
+    "version": "1.0.23+23",
+    "demo_seed": false,
+    "main_dart_js_sha256": "e707a6cd1d7669c9b9c961eeea675f0ddbd9965f2bb3fa4d3f6dac07695e5bc0",
+    "main_dart_js_bytes": 7133701,
+    "artifact_scan_exit": 0
+  },
+  "line_warnings": 16,
+  "unique_test_count_excludes_retries": true,
+  "post_asset_retry": "initial router compiler resource failure preserved; --no-track-widget-creation retry passed",
+  "production_environment_gate": "blocked: protected production release enablement not configured",
+  "legal_review_pending": true,
+  "production_ready": false
+}

@@ -1,0 +1,133 @@
+{
+  "mode": "static_source_contracts_only",
+  "opened_database": false,
+  "business_transactions_executed": false,
+  "behavioral_acceptance": false,
+  "checks": [
+    {
+      "name": "Cart repository and checkout never send HTTP writes",
+      "passed": true
+    },
+    {
+      "name": "One engine transport branch handles cart and new checkout before generic sync",
+      "passed": true
+    },
+    {
+      "name": "Existing cart and order endpoints reused, no parallel public routes",
+      "passed": true
+    },
+    {
+      "name": "Canonical command fingerprint and actor bind exact reviewed body",
+      "passed": true
+    },
+    {
+      "name": "Stable cart keys and original checkout key frozen in outbox",
+      "passed": true
+    },
+    {
+      "name": "New mutation requires a fresh server cart revision",
+      "passed": true
+    },
+    {
+      "name": "Snapshot GET reads rows and revision in one read transaction",
+      "passed": true
+    },
+    {
+      "name": "Browser can read revision without widening allowed origins",
+      "passed": true
+    },
+    {
+      "name": "Cart server validates key actor action context and bounded quantity before write",
+      "passed": true
+    },
+    {
+      "name": "Cart idempotency acknowledgement and mutation one existing database transaction",
+      "passed": true
+    },
+    {
+      "name": "Lost acknowledgement returns recorded response before checking current cart",
+      "passed": true
+    },
+    {
+      "name": "Cart CAS binds row context quantities and latest operation marker",
+      "passed": true
+    },
+    {
+      "name": "Generic old cart/checkout writes are stopped for review, not replayed",
+      "passed": true
+    },
+    {
+      "name": "Historical IDs hashes and payloads not rewritten by local queue review helper",
+      "passed": true
+    },
+    {
+      "name": "Any unresolved cart/checkout including conflict and dead letter blocks a new intent",
+      "passed": true
+    },
+    {
+      "name": "Local-only cart never queues a cloud command",
+      "passed": true
+    },
+    {
+      "name": "Targeted UI send uses same runtime and cannot pull or drain unrelated operations",
+      "passed": true
+    },
+    {
+      "name": "Disabled sync quarantine and maintenance stay effective for targeted sends",
+      "passed": true
+    },
+    {
+      "name": "Conditional claim prevents competing current workers from sending the same row",
+      "passed": true
+    },
+    {
+      "name": "Queue entries for another actor company or warehouse are deferred without sending",
+      "passed": true
+    },
+    {
+      "name": "Response owner context and row quantity validated before cart applied",
+      "passed": true
+    },
+    {
+      "name": "Network errors carry no request URL body or transport message into outbox",
+      "passed": true
+    },
+    {
+      "name": "Checkout retains exact full request and cart versions before any network send",
+      "passed": true
+    },
+    {
+      "name": "Same checkout key cannot silently change coupon currency address or items",
+      "passed": true
+    },
+    {
+      "name": "Server order idempotency lookup precedes CAS so confirmed replay does not re-create a consumed cart",
+      "passed": true
+    },
+    {
+      "name": "Reviewed checkout items must match existing server cart rather than reconstruct it",
+      "passed": true
+    },
+    {
+      "name": "Old approved order fingerprint basis retained when revision absent",
+      "passed": true
+    },
+    {
+      "name": "Checkout ack original placeholder and unchanged cart cleanup share engine transaction",
+      "passed": true
+    },
+    {
+      "name": "After checkout next intent requires fresh revision and cannot reuse consumed snapshot",
+      "passed": true
+    },
+    {
+      "name": "Pending checkout UI never reports confirmed success or a zero final total",
+      "passed": true
+    },
+    {
+      "name": "Receipt recognition policy address holds and original authenticated endpoints retained",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

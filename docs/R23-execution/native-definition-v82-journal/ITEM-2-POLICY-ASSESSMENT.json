@@ -1,0 +1,57 @@
+{
+  "scope": "ITEM_2_COMPANY_ACCOUNTING_POLICY_READ_ONLY_ASSESSMENT",
+  "implementation_started": false,
+  "accepted_for_production": false,
+  "inspected_sources": [
+    "app/lib/features/account/commercial_settings_repository.dart",
+    "app/lib/features/accounting/local_cost_policy.dart",
+    "app/lib/core/local_offline/neutral_company_defaults.dart",
+    "server/src/accounting/company-policy.controller.ts",
+    "server/src/migrations/067_commercial_policy.ts",
+    "server/src/auth/native-definition-manifest.ts"
+  ],
+  "shared_fiscal_contract": [
+    "company_id",
+    "fiscal_starts_on",
+    "fiscal_ends_on",
+    "accounting_basis=accrual",
+    "inventory_method=weighted_average",
+    "revision"
+  ],
+  "local_additional_mapping_fields": [
+    "inventory_variance_account_id",
+    "rounding_account_id",
+    "stock_adjustment_account_id",
+    "cost_mapping_revision",
+    "cost_mappings_approved_by",
+    "cost_mappings_reason",
+    "cost_mappings_approved_at",
+    "defaults_origin"
+  ],
+  "target_policy_table_columns": [
+    "company_id",
+    "fiscal_starts_on",
+    "fiscal_ends_on",
+    "accounting_basis",
+    "inventory_method",
+    "revision",
+    "updated_by",
+    "updated_at"
+  ],
+  "observed_gaps": [
+    "Current native manifest deliberately contains only companies/accounts/costCenters/warehouses; no policy reconciliation payload is defined.",
+    "Source has three dedicated cost-account mappings and their separate approval/revision evidence; inspected server policy table/DTO has no corresponding mapping fields.",
+    "Local fiscal anchor is locked when a company has journal history; server also guards posted journals/closed fiscal periods. Do not reset revisions, fabricate approval provenance or infer account mappings from codes/role names."
+  ],
+  "decisions": [
+    "Do not append unreviewed fields to unchanged v2.",
+    "Do not silently drop source mappings or treat default revision 0 as accepted configuration.",
+    "Preserve existing policies and history until a separately reviewed explicit owner reconciliation plan covers revisions, accounts and target conflicts.",
+    "No policy migration is proven necessary or authorized by this assessment."
+  ],
+  "next_evidence_needed": [
+    "Explicit source-to-target policy projection and allowed nonempty-target changes",
+    "Two technical checks and one current owner-confirmed delta, atomic audit/receipt and rollback",
+    "No-backdoor/no-grant/no-financial-transaction metadata tests and real sealed UI acceptance"
+  ]
+}

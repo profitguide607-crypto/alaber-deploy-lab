@@ -1,0 +1,38 @@
+{
+  "blockers": [
+    {
+      "id": "B1",
+      "kind": "software_and_UI_acceptance",
+      "item": "ربط صرف النقد الأجنبي بمستند شراء وسداد المورد دون حدث نقد أو تحرير دفترية مكرر. مسار الشراء النقدي الأجنبي لا يزال يرفض purchase_foreign_cash_position_required."
+    },
+    {
+      "id": "B2",
+      "kind": "software_and_UI_acceptance",
+      "item": "مردود المورد بعد السداد الجزئي/الكامل وإعادة التقييم ومطابقة الذمة/دفترية الأصل، غير مقبول بعد."
+    },
+    {
+      "id": "B3",
+      "kind": "software_and_policy",
+      "item": "ترحيل غير المحقق بين السنوات وإعادة تصنيفه بحسب الإقفال؛ cash_prior_year_unrealized_requires_rollforward لا يزال حاجزاً، وليس حلاً."
+    },
+    {
+      "id": "B5",
+      "kind": "UI_acceptance",
+      "item": "تسويات الكتالوج والجرد وفروق تكلفة المردود والتقريب: مصدر سابق محفوظ، لا توجد مصالحة أعمال مكتملة."
+    },
+    {
+      "id": "B6",
+      "kind": "external_environment",
+      "item": "مزامنة الأجهزة والانقطاع والتعارض ومزود التحويل والاسترداد تحتاج أجهزة/بيئة/حسابات اختبار معتمدة؛ تظل S08 مؤجلة."
+    }
+  ],
+  "S06_closed": false,
+  "S07_closed": false,
+  "S08_started": false,
+  "S09_started": false,
+  "release_allowed": false,
+  "resolved_limited_scope": {
+    "id": "B4",
+    "description": "أُنجزت إعادة تقييم النقد بفرق غير صفري مع إعادة تصنيف جزئي/كامل وعكس لنفس السنة؛ لا يشمل المورد أو السنة المغلقة."
+  }
+}

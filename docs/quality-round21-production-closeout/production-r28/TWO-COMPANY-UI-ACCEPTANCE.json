@@ -1,0 +1,12 @@
+{
+  "success": false,
+  "checks": [
+    "authorized_workspace_bound_signed_two_company_grant_imported_via_ui",
+    "second_company_created_from_real_ui_with_explicit_usd_not_new_warehouse",
+    "company1_catalog_journals_carriers_sources_do_not_leak_to_company2",
+    "new_company_main_warehouse_present_no_company1_nova2"
+  ],
+  "errors": [],
+  "failure": "AssertionError()",
+  "license_bypass": false
+}

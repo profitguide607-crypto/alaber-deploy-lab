@@ -1,0 +1,201 @@
+{
+  "static_only": true,
+  "financial_acceptance": false,
+  "financial_runtime_tests_executed": false,
+  "historical_business_upgrade_accepted": false,
+  "checks": [
+    {
+      "name": "Existing purchase engine upgraded with a named additive document contract",
+      "passed": true
+    },
+    {
+      "name": "No fictional BASE currency or additional base journal is generated",
+      "passed": true
+    },
+    {
+      "name": "One invoice journal is written and no stock.post duplicates it",
+      "passed": true
+    },
+    {
+      "name": "One return journal is written without an additional stock journal",
+      "passed": true
+    },
+    {
+      "name": "Stock rows are linked to the single accounting journal",
+      "passed": true
+    },
+    {
+      "name": "Net inventory and recoverable input tax are separate journal components",
+      "passed": true
+    },
+    {
+      "name": "Discount is deducted before computing input tax",
+      "passed": true
+    },
+    {
+      "name": "Money multiplication uses BigInt and a safe-integer limit",
+      "passed": true
+    },
+    {
+      "name": "Tax rounding is explicit half-up in minor units",
+      "passed": true
+    },
+    {
+      "name": "Valuation movements carry net converted cost rather than gross unit cost",
+      "passed": true
+    },
+    {
+      "name": "No average cost is overwritten on the product card",
+      "passed": true
+    },
+    {
+      "name": "Posting is a nested synchronous savepoint transaction",
+      "passed": true
+    },
+    {
+      "name": "Strict reconciliation runs both before and after the purchase document",
+      "passed": true
+    },
+    {
+      "name": "Return performs post-write reconciliation inside its savepoint",
+      "passed": true
+    },
+    {
+      "name": "Product company warehouse and prior currency evidence are checked",
+      "passed": true
+    },
+    {
+      "name": "Unproven card opening quantity is not silently capitalized",
+      "passed": true
+    },
+    {
+      "name": "Inactive or non-posting accounts cannot be used",
+      "passed": true
+    },
+    {
+      "name": "Custom supplier mappings are validated as liability accounts",
+      "passed": true
+    },
+    {
+      "name": "Explicit cash selection is passed from the existing UI to the engine",
+      "passed": true
+    },
+    {
+      "name": "Cash account type and cash bank wallet role are independently checked",
+      "passed": true
+    },
+    {
+      "name": "Supplier must belong to the company and have approved status",
+      "passed": true
+    },
+    {
+      "name": "Supplier ledger ids include distinct invoice and return document ids",
+      "passed": true
+    },
+    {
+      "name": "Cash purchase returns reverse the original payment account not a payable",
+      "passed": true
+    },
+    {
+      "name": "Cash documents do not create a supplier liability subledger",
+      "passed": true
+    },
+    {
+      "name": "Supplier balance refuses currency mixing",
+      "passed": true
+    },
+    {
+      "name": "Historical documents are held without rewriting legacy journal or stock records",
+      "passed": true
+    },
+    {
+      "name": "Return supplier warehouse currency functional currency and historical rate must match",
+      "passed": true
+    },
+    {
+      "name": "Return monetary amounts are allocated from original immutable lines",
+      "passed": true
+    },
+    {
+      "name": "Return price and tax inputs cannot reprice the original document",
+      "passed": true
+    },
+    {
+      "name": "Cumulative returned quantity is checked across previous return documents",
+      "passed": true
+    },
+    {
+      "name": "Duplicate products and invalid line quantities are rejected",
+      "passed": true
+    },
+    {
+      "name": "Replay requires the same request digest and preserved movement/journal evidence",
+      "passed": true
+    },
+    {
+      "name": "All financial writes check persisted evidence and outbox collisions",
+      "passed": true
+    },
+    {
+      "name": "Document exchange uses registered source and target minor-unit precision",
+      "passed": true
+    },
+    {
+      "name": "Rate numerator denominator and approved effective evidence are persisted",
+      "passed": true
+    },
+    {
+      "name": "Local rate approval is scoped to an active manager not a free manual field",
+      "passed": true
+    },
+    {
+      "name": "Functional currency cannot be changed over existing local business activity",
+      "passed": true
+    },
+    {
+      "name": "Local currency save never sends its approved rate to the backend",
+      "passed": true
+    },
+    {
+      "name": "Canonical company local flag drives currency destination",
+      "passed": true
+    },
+    {
+      "name": "Existing rate value type is reused instead of unsupported six-digit money parsing",
+      "passed": true
+    },
+    {
+      "name": "Existing purchase screen retains a stable idempotency key for retries",
+      "passed": true
+    },
+    {
+      "name": "Submission revalidates live user company database and deferred write scope",
+      "passed": true
+    },
+    {
+      "name": "Local supplier registration needs manager permission and explicit analytic account",
+      "passed": true
+    },
+    {
+      "name": "Local suppliers and purchase history are projected without remote requests",
+      "passed": true
+    },
+    {
+      "name": "Supplier statement separates document currencies and marks external reconciliation unaccepted",
+      "passed": true
+    },
+    {
+      "name": "Purchase action UI shows only one functional-currency journal",
+      "passed": true
+    },
+    {
+      "name": "Tax percentage field no longer labels 1500 as a user-entered percentage",
+      "passed": true
+    },
+    {
+      "name": "Choosing a product no longer fills purchase cost from its selling price",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,31 @@
+{
+  "round": "v27-r16",
+  "testedSource": "0c661a905dd201cd5581585ecebbe6716b010581",
+  "bundleSha": "f75d2a885994f208d8363e76576276b8b7dd9598501e523acb15c08a02b3a2d7",
+  "environment": "isolated Chromium, Arabic, 430x1050, local-only, restored four-company workspace, owner session",
+  "restoration": {
+    "ownerLogin": true,
+    "changedPassword": true,
+    "chooserAccepted": true,
+    "preview470": true,
+    "restoreCompleted": true,
+    "companiesAfterReload": true
+  },
+  "warehouse": {
+    "created": true,
+    "hiddenInCompany2": true,
+    "hiddenInCompany3": true,
+    "hiddenInCompany4": true,
+    "visibleAgain": true,
+    "persistedAfterReload": true
+  },
+  "pageErrors": [],
+  "classification": "VERIFIED_LOCAL_WAREHOUSE_CREATE_AND_COMPANY_SELECTOR_SCOPE",
+  "r15Explanation": "The warehouse was present as a Flutter accessibility menuitem; the text locator missed it. Save acknowledgment was observed separately.",
+  "limits": [
+    "No independent account or server authorization verification",
+    "No cross-device product sync or accounting-cycle acceptance",
+    "No production acceptance state change"
+  ],
+  "archiveUnchanged": true
+}

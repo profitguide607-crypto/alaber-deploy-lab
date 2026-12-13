@@ -1,0 +1,76 @@
+TAP version 13
+# Subtest: audit is not a production or publication grant
+ok 1 - audit is not a production or publication grant
+  ---
+  duration_ms: 4.119741
+  type: 'test'
+  ...
+# Subtest: open software blocks preview even when its device test is external
+ok 2 - open software blocks preview even when its device test is external
+  ---
+  duration_ms: 0.28508
+  type: 'test'
+  ...
+# Subtest: an unresolved external acceptance blocks production but not software-complete preview
+ok 3 - an unresolved external acceptance blocks production but not software-complete preview
+  ---
+  duration_ms: 0.161667
+  type: 'test'
+  ...
+# Subtest: a final readiness statement does not itself authorize final builds
+ok 4 - a final readiness statement does not itself authorize final builds
+  ---
+  duration_ms: 0.318027
+  type: 'test'
+  ...
+# Subtest: a false full closure claim is rejected even during audit
+ok 5 - a false full closure claim is rejected even during audit
+  ---
+  duration_ms: 0.15273
+  type: 'test'
+  ...
+# Subtest: legacy tasks cannot disappear or be replaced by duplicates
+ok 6 - legacy tasks cannot disappear or be replaced by duplicates
+  ---
+  duration_ms: 0.139471
+  type: 'test'
+  ...
+# Subtest: software completion requires evidence and cannot self-exempt from preview
+ok 7 - software completion requires evidence and cannot self-exempt from preview
+  ---
+  duration_ms: 0.131169
+  type: 'test'
+  ...
+# Subtest: candidate creation is not a circular prerequisite for creating that candidate
+ok 8 - candidate creation is not a circular prerequisite for creating that candidate
+  ---
+  duration_ms: 0.151886
+  type: 'test'
+  ...
+# Subtest: invalid dependencies and accepted-but-incomplete work fail closed
+ok 9 - invalid dependencies and accepted-but-incomplete work fail closed
+  ---
+  duration_ms: 0.353833
+  type: 'test'
+  ...
+# Subtest: circular task dependencies are rejected instead of stalling future rounds
+ok 10 - circular task dependencies are rejected instead of stalling future rounds
+  ---
+  duration_ms: 0.381493
+  type: 'test'
+  ...
+# Subtest: only completed acceptance and explicit approval can pass production mode
+ok 11 - only completed acceptance and explicit approval can pass production mode
+  ---
+  duration_ms: 0.262388
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 91.318129

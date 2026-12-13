@@ -1,0 +1,397 @@
+{
+  "no_android_or_web_build": true,
+  "test_files": 111,
+  "batches": [
+    {
+      "batch": 1,
+      "files": [
+        "test/app_theme_test.dart",
+        "test/bulk_permissions_test.dart",
+        "test/business_flows_test.dart",
+        "test/cart_bridge_test.dart",
+        "test/catalog_engine_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 25,
+      "log": "flutter-01.log"
+    },
+    {
+      "batch": 2,
+      "files": [
+        "test/catalog_money_test.dart",
+        "test/chart_report_test.dart",
+        "test/core/app_strings_test.dart",
+        "test/core/auth_interceptor_test.dart",
+        "test/core/local_auth_service_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 18,
+      "log": "flutter-02.log"
+    },
+    {
+      "batch": 3,
+      "files": [
+        "test/core/local_database_test.dart",
+        "test/core/local_entity_store_test.dart",
+        "test/core/local_first/local_first_engine_test.dart",
+        "test/core/local_first_contract_test.dart",
+        "test/core/local_offline_review_network_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 67,
+      "log": "flutter-03.log"
+    },
+    {
+      "batch": 4,
+      "files": [
+        "test/core/network_defaults_test.dart",
+        "test/core/offline_mutation_contract_test.dart",
+        "test/core/offline_session_test.dart",
+        "test/core/permission_policy_test.dart",
+        "test/core/responsive_shell_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 32,
+      "log": "flutter-04.log"
+    },
+    {
+      "batch": 5,
+      "files": [
+        "test/core/sync_engine_test.dart",
+        "test/core/sync_runtime_test.dart",
+        "test/customer_registry_test.dart",
+        "test/default_chart_test.dart",
+        "test/delivery_policy_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 32,
+      "log": "flutter-05.log"
+    },
+    {
+      "batch": 6,
+      "files": [
+        "test/features/account/company_profile_repository_test.dart",
+        "test/features/account/currency_settings_repository_test.dart",
+        "test/features/account/permissions_cloud_admin_test.dart",
+        "test/features/account/permissions_screen_test.dart",
+        "test/features/accounting/customer_collections_projection_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 21,
+      "log": "flutter-06.log"
+    },
+    {
+      "batch": 7,
+      "files": [
+        "test/features/accounting/customer_collections_repository_test.dart",
+        "test/features/amazon_catalog_test.dart",
+        "test/features/auth/auth_repository_test.dart",
+        "test/features/auth/sessions_screen_test.dart",
+        "test/features/auth/sign_in_screen_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 26,
+      "log": "flutter-07.log"
+    },
+    {
+      "batch": 8,
+      "files": [
+        "test/features/catalog/catalog_admin_forms_test.dart",
+        "test/features/catalog/catalog_admin_repository_test.dart",
+        "test/features/catalog_image_view_test.dart",
+        "test/features/catalog_import_export_test.dart",
+        "test/features/catalog_repository_offline_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 19,
+      "log": "flutter-08.log",
+      "initial_exit_code": 1,
+      "retries": [
+        {
+          "file": "test/features/catalog/catalog_admin_forms_test.dart",
+          "exit_code": 0,
+          "passed": 7
+        },
+        {
+          "file": "test/features/catalog/catalog_admin_repository_test.dart",
+          "exit_code": 0,
+          "passed": 2
+        },
+        {
+          "file": "test/features/catalog_image_view_test.dart",
+          "exit_code": 0,
+          "passed": 1
+        },
+        {
+          "file": "test/features/catalog_import_export_test.dart",
+          "exit_code": 0,
+          "passed": 5
+        },
+        {
+          "file": "test/features/catalog_repository_offline_test.dart",
+          "exit_code": 0,
+          "passed": 4
+        }
+      ]
+    },
+    {
+      "batch": 9,
+      "files": [
+        "test/features/catalog_repository_test.dart",
+        "test/features/commerce_repository_test.dart",
+        "test/features/company_admin_repository_test.dart",
+        "test/features/connect_models_test.dart",
+        "test/features/connect_repository_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 33,
+      "log": "flutter-09.log"
+    },
+    {
+      "batch": 10,
+      "files": [
+        "test/features/cost_center_admin_repository_test.dart",
+        "test/features/currency_unit_test.dart",
+        "test/features/customer_registration_test.dart",
+        "test/features/financial_report_results_test.dart",
+        "test/features/financial_reports_repository_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 23,
+      "log": "flutter-10.log"
+    },
+    {
+      "batch": 11,
+      "files": [
+        "test/features/inventory_admin_repository_test.dart",
+        "test/features/inventory_amount_parser_test.dart",
+        "test/features/inventory_movement_models_test.dart",
+        "test/features/local_user_admin_repository_test.dart",
+        "test/features/manual_sales_payment_selector_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 15,
+      "log": "flutter-11.log"
+    },
+    {
+      "batch": 12,
+      "files": [
+        "test/features/manual_sales_repository_test.dart",
+        "test/features/order_quote_test.dart",
+        "test/features/orders/customer_statement_repository_test.dart",
+        "test/features/orders/local_order_receipt_test.dart",
+        "test/features/payments/payment_proof_widgets_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 13,
+      "log": "flutter-12.log"
+    },
+    {
+      "batch": 13,
+      "files": [
+        "test/features/payments/payment_proofs_repository_test.dart",
+        "test/features/purchasing/purchasing_repository_test.dart",
+        "test/features/purchasing/purchasing_screen_status_test.dart",
+        "test/features/reports/financial_reports_offline_export_test.dart",
+        "test/features/shipping_workflow_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 22,
+      "log": "flutter-13.log"
+    },
+    {
+      "batch": 14,
+      "files": [
+        "test/features/whatsapp_autoreply_test.dart",
+        "test/identity_acceptance_test.dart",
+        "test/local_journal_test.dart",
+        "test/local_workspace_importer_test.dart",
+        "test/phase2_flow_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 39,
+      "log": "flutter-14.log"
+    },
+    {
+      "batch": 15,
+      "files": [
+        "test/quality_round2_test.dart",
+        "test/quality_round3_interactions_test.dart",
+        "test/receipt_visual_regression_test.dart",
+        "test/report_visual_layout_test.dart",
+        "test/round4_account_currency_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 20,
+      "log": "flutter-15.log"
+    },
+    {
+      "batch": 16,
+      "files": [
+        "test/round4_account_dialog_test.dart",
+        "test/round4_design_system_test.dart",
+        "test/round4_fx_quote_test.dart",
+        "test/round4_purchase_return_precision_test.dart",
+        "test/round5_closing_cycles_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 34,
+      "log": "flutter-16.log",
+      "initial_exit_code": 1,
+      "retries": [
+        {
+          "file": "test/round4_account_dialog_test.dart",
+          "exit_code": 1,
+          "passed": null
+        },
+        {
+          "file": "test/round4_design_system_test.dart",
+          "exit_code": 0,
+          "passed": 9
+        },
+        {
+          "file": "test/round4_fx_quote_test.dart",
+          "exit_code": 0,
+          "passed": 6
+        },
+        {
+          "file": "test/round4_purchase_return_precision_test.dart",
+          "exit_code": 0,
+          "passed": 3
+        },
+        {
+          "file": "test/round5_closing_cycles_test.dart",
+          "exit_code": 0,
+          "passed": 10
+        }
+      ],
+      "final_retry": {
+        "exit_code": 0,
+        "log": "final-retry-16.log",
+        "passed": 34
+      }
+    },
+    {
+      "batch": 17,
+      "files": [
+        "test/round5_routing_safety_test.dart",
+        "test/round5_visual_interactions_test.dart",
+        "test/round6_aftercare_panel_test.dart",
+        "test/round6_aftercare_test.dart",
+        "test/round6_sync_race_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 33,
+      "log": "flutter-17.log"
+    },
+    {
+      "batch": 18,
+      "files": [
+        "test/round7_receipt_register_test.dart",
+        "test/round7_responsive_forms_test.dart",
+        "test/round8_demo_seed_test.dart",
+        "test/round9_local_search_test.dart",
+        "test/round9_search_remote_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 27,
+      "log": "flutter-18.log"
+    },
+    {
+      "batch": 19,
+      "files": [
+        "test/round9_search_widgets_test.dart",
+        "test/save_and_permissions_test.dart",
+        "test/seed_and_hero_test.dart",
+        "test/store_assistant_test.dart",
+        "test/store_engine_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 28,
+      "log": "flutter-19.log"
+    },
+    {
+      "batch": 20,
+      "files": [
+        "test/store_scope_guard_test.dart",
+        "test/v21_checkout_payments_test.dart",
+        "test/v21_company_profile_restoration_test.dart",
+        "test/v21_inventory_projection_test.dart",
+        "test/v21_sales_accounting_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 29,
+      "log": "flutter-20.log"
+    },
+    {
+      "batch": 21,
+      "files": [
+        "test/v22_closure_test.dart",
+        "test/v22_purchasing_cycle_test.dart",
+        "test/v23_purchasing_posting_test.dart",
+        "test/whatsapp_cloud_test.dart",
+        "test/widget_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 17,
+      "log": "flutter-21.log"
+    },
+    {
+      "batch": 22,
+      "files": [
+        "test/goldens/render_screens_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 4,
+      "log": "flutter-22.log"
+    },
+    {
+      "batch": 23,
+      "files": [
+        "test/local_backup_roundtrip_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 1,
+      "log": "flutter-23.log"
+    },
+    {
+      "batch": 24,
+      "files": [
+        "test/local_data_backup_service_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 2,
+      "log": "flutter-24.log"
+    },
+    {
+      "batch": 25,
+      "files": [
+        "test/local_database_backup_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 2,
+      "log": "flutter-25.log"
+    },
+    {
+      "batch": 26,
+      "files": [
+        "test/local_database_maintenance_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 6,
+      "log": "flutter-26.log"
+    },
+    {
+      "batch": 27,
+      "files": [
+        "test/round6_router_lifetime_test.dart"
+      ],
+      "exit_code": 0,
+      "passed": 1,
+      "log": "flutter-27.log"
+    }
+  ],
+  "complete": true,
+  "all_passed": true,
+  "passed_tests": 589
+}

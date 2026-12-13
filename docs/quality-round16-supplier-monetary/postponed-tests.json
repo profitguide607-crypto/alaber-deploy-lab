@@ -1,0 +1,114 @@
+{
+  "all_runtime_cases_not_run": true,
+  "not_a_pass_report": true,
+  "cases": [
+    {
+      "id": "UI-M01",
+      "scenario": "شراء آجل أجنبي بعد الخصم وضريبة المدخلات ثم قراءة دفترية الذمة",
+      "status": "software_prerequisites_incomplete",
+      "reason_and_impact": "مطابقة المستند والقيد الواحد والمخزون والذمة وحساب التقريب مع التقارير.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M02",
+      "scenario": "سداد جزئي ثم نهائي بالعملة الوظيفية",
+      "status": "not_run_current_source_not_built_or_clicked",
+      "reason_and_impact": "إثبات تحرير نسبة من الدفترية واستهلاك الباقي مرة واحدة ومطابقة رصيد النقد والمورد.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M03",
+      "scenario": "إعادة تقييم ذمة أجنبية صعوداً وهبوطاً ثم سدادها",
+      "status": "not_run_current_source_not_built_or_clicked",
+      "reason_and_impact": "إثبات الفرق عن آخر دفترية لا كامل أصل التحويل، وعدم تكرار فرق سبق إثباته.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M04",
+      "scenario": "ضغط حفظ متكرر وإعادة محاولة بعد انقطاع",
+      "status": "not_run_current_source_not_built_or_clicked",
+      "reason_and_impact": "قيد واحد ودليل واحد ولا فقد أو تكرار؛ حفظ معرف العملية لا يغني عن تجربة فعلية.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M05",
+      "scenario": "رفض تغيير السعر/الشركة/الجلسة/الحساب بين المعاينة والحفظ",
+      "status": "not_run_current_source_not_built_or_clicked",
+      "reason_and_impact": "لا كتابة جزئية ولا ترحيل بغير صلاحيات purchasing:write وaccounting:write.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M06",
+      "scenario": "صرف نقد أجنبي وتحويل بين عملتين وسداد من مركز أجنبي",
+      "status": "blocked_missing_foreign_cash_software",
+      "reason_and_impact": "لا دفترية مثبتة لمراكز النقد الأجنبية بعد؛ أثره بقاء المشتريات النقدية الأجنبية والصرف محجوبين.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M07",
+      "scenario": "مردود مورد بتكلفة مختلفة وتقريب قبل الأحداث النقدية",
+      "status": "not_run_current_source_not_built_or_clicked",
+      "reason_and_impact": "ربط فرق التكلفة والتقريب بحسابيهما المخصصين، لا حساب FX ولا قيد موازنة.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M08",
+      "scenario": "مردود واسترداد بعد السداد أو إعادة التقييم",
+      "status": "blocked_missing_integrated_return_software",
+      "reason_and_impact": "الحارس يرفض العملية الجديدة؛ المسار المتكامل غير منجز ولا يقبل كحالة ناجحة.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M09",
+      "scenario": "جرد زيادة/نقص وتسوية الكتالوج وصرف المشتريات",
+      "status": "software_scope_and_financial_acceptance_open",
+      "reason_and_impact": "إثبات الحركات والقيمة المرجحة وحساب الجرد وتطابق المخزون والدفتر.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M10",
+      "scenario": "ترحيل تاريخي ومصالحة مستقلة",
+      "status": "not_run_no_approved_historical_dataset_used",
+      "reason_and_impact": "يبقى التاريخ محفوظاً وعدم المطابقة ظاهراً؛ لا تُنشأ بيانات تعويضية أو تسويات قسرية.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M11",
+      "scenario": "أجهزة فعلية ومزامنة وانقطاع وتعارض وإعادة محاولة",
+      "status": "not_run_S08_not_started",
+      "reason_and_impact": "لم يُنفذ اتصال جهازين مع خادم معزول لهذه الدفعة؛ لا قبول للمزامنة.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    },
+    {
+      "id": "UI-M12",
+      "scenario": "مزود تحويل واسترداد خارجي معتمد",
+      "status": "deferred_no_approved_provider_environment_used",
+      "reason_and_impact": "لم تستخدم بيانات اعتماد أو كشوف مزود معتمدة؛ لا قبول للتحويل أو الاسترداد الخارجي.",
+      "actual_documents": [],
+      "actual_journal_ids": [],
+      "screenshots": []
+    }
+  ]
+}

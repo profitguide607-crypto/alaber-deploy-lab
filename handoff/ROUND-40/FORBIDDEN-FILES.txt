@@ -1,0 +1,10 @@
+app/lib/app/app.dart                     (مقسّم: لا تُعِد جدول المسارات إليه)
+app/lib/app/app_routes_part.dart         (جدول المسارات — تعديل بحذر وإثبات analyze)
+docs/production-closure-master/TASKS.json  (يُعدّل فقط بمراجعة المطوّر الأول)
+scripts/check-production-closure-master.mjs (بوابة — لا تخفيف
+server/src/**/guard*.ts, *policy*.ts    (حرّاس الصلاحية والثبات — لا إضعاف)
+app/lib/core/database/repository_write_scope.dart
+app/lib/features/purchasing/purchase_invoice_screen.dart (تعديل ما بعد الترحيل)
+أي اختبار موجود (لا تعديل اختبار ليمر — أصلح الكود)
+أي *.alabersqlite أو نسخة بيانات داخل الكود
+أي *.env أو مفتاح أو توكن

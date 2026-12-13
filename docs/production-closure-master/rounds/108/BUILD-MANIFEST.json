@@ -1,0 +1,21 @@
+{
+  "branch": "fix/production-closure-round-074",
+  "final_source_sha": null,
+  "partial_web_sha": "e99db5d034457b3a4455867837c10966aec01b1d",
+  "flutter": "3.50.1",
+  "dart_local": "3.14.0",
+  "node_local": "22.23.4",
+  "android_sdk": null,
+  "web_command": "flutter build web --release --no-wasm-dry-run --no-web-resources-cdn --no-source-maps",
+  "artifacts": [
+    {
+      "name": "alaber-web-r108-e99db5d-ci.zip",
+      "github_artifact_id": 15146435527,
+      "bytes": 21078147,
+      "sha256": "e53df5168294d2efa09fc38604e887795f8979c68096393560b3ee56741e5723",
+      "source_sha": "e99db5d034457b3a4455867837c10966aec01b1d",
+      "final_candidate": false
+    }
+  ],
+  "paired_release_available": false
+}

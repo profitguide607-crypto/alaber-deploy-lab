@@ -1,0 +1,28 @@
+{
+  "adb_on_path": false,
+  "known_executable_candidates": [
+    {
+      "path": "/home/user/sdk/android/platform-tools/adb",
+      "present": false
+    },
+    {
+      "path": "/home/user/android-sdk/platform-tools/adb",
+      "present": false
+    },
+    {
+      "path": "/opt/android-sdk/platform-tools/adb",
+      "present": false
+    },
+    {
+      "path": "/home/user/Android/Sdk/platform-tools/adb",
+      "present": false
+    }
+  ],
+  "usb_bus_mounted": false,
+  "physical_android_verified": false,
+  "native_prompt_executed": false,
+  "live_sync_verified": false,
+  "scope": "Current sandbox only; not a claim that the owner has no device or that the real host lacks capabilities.",
+  "adb_devices_exit": null,
+  "blocker": "No available ADB executable found on PATH or checked SDK locations; no phone prompt, screen or sensor accepted."
+}

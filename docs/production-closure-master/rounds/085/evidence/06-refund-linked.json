@@ -1,0 +1,29 @@
+{
+  "round": 85,
+  "step": 6,
+  "method": "POST",
+  "path": "/v1/companies/company-1/orders/r85e-order-b/aftercare/refunds",
+  "actor": "company employee (role-admin JWT)",
+  "status": 201,
+  "body": {
+    "id": "b1780676-d1bd-476b-b6f7-8ea4cada0724",
+    "companyId": "company-1",
+    "orderId": "r85e-order-b",
+    "invoiceId": "r85e-invoice-b",
+    "amountMinor": 400,
+    "currency": "YER",
+    "status": "reserved",
+    "payoutInitiated": false
+  },
+  "audit_log": [
+    {
+      "id": "6bea4431-330b-403e-9ff8-eceec2400be5",
+      "actor_user_id": "fd435c00-c14f-4eba-b5ab-47b4922c1853",
+      "action": "refund.reserved",
+      "entity_type": "customer_refund",
+      "entity_id": "b1780676-d1bd-476b-b6f7-8ea4cada0724",
+      "metadata_json": "{\"invoiceId\":\"r85e-invoice-b\",\"amountMinor\":400,\"currency\":\"YER\",\"payoutInitiated\":false}",
+      "created_at": "2026-11-24T23:02:46.756Z"
+    }
+  ]
+}

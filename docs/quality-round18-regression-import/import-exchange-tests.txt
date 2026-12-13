@@ -1,0 +1,52 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: noncolliding identity is unchanged
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: product SKU collision fails before persistence
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: slug collision fails before persistence
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: create variant collision fails before persistence
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: explicitly foreign company is isolated
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: unscoped collision cannot be silently adopted
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: contradictory aliases require review
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: same product dual projections allowed only for identity-equivalent rows
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: divergent same-product cache cannot be overwritten
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: malformed variant cache fails closed
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: batch duplicate sku caught in whole-file preflight
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: batch duplicate slug caught in whole-file preflight
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: batch duplicate variant caught before first callback
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: empty batch cannot claim success
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: unsafe import image URL is preflight-only javascript:alert(1)
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: unsafe import image URL is preflight-only http://host.invalid/x
+00:00 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: unsafe import image URL is preflight-only https://u:p@host.invalid/x
+00:00 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: unsafe import image URL is preflight-only https://host.invalid/x?token=secret
+00:00 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: unsafe import image URL is preflight-only https://host.invalid/x#fragment
+00:00 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: invalid tail row prevents any inert create callback
+00:00 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: ordered exact callbacks retain a confirmed prefix
+00:00 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: unconfirmed pending stops batch and prohibits retry
+00:00 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: unconfirmed local_pending stops batch and prohibits retry
+00:00 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: unconfirmed requires_online_commit stops batch and prohibits retry
+00:00 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: lost image acknowledgement retains created product but no completed row
+00:00 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: late context cannot advance or publish next row
+00:00 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: duplicate header cannot overwrite a prior column
+00:00 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: unclosed CSV quotation is rejected
+00:00 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart: caller late edits do not change the frozen batch plan
+00:00 +29: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart
+00:00 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: CSV roundtrip preserves every variant and exact minor amounts
+00:00 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: XLSX roundtrip preserves every variant as literal cells
+00:01 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: multiple products remain separate without discarding variants
+00:01 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: conflicting nameAr cannot be silently merged for one SKU
+00:01 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: conflicting slug cannot be silently merged for one SKU
+00:01 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: conflicting categoryId cannot be silently merged for one SKU
+00:01 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: conflicting imageUrl cannot be silently merged for one SKU
+00:01 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: duplicate variant row is rejected rather than overwritten
+00:01 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: malformed or absent export variants null fails explicitly
+00:01 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: malformed or absent export variants [] fails explicitly
+00:01 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: malformed or absent export variants corrupt fails explicitly
+00:01 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: malformed or absent export variants [3] fails explicitly
+00:01 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: CSV quoted newlines commas and quotes remain exact
+00:01 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: duplicate server identity stops the remaining plan
+00:01 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: concurrent second start cannot send a second command
+00:01 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: network loss stops with no subsequent row or automatic resend
+00:01 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: cross-company company_id acknowledgement cannot advance the batch
+00:01 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: cross-company companyId acknowledgement cannot advance the batch
+00:01 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: cross-company _company acknowledgement cannot advance the batch
+00:01 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: image reply URL mismatch retains product but no completed row
+00:01 +49: All tests passed!

@@ -1,0 +1,97 @@
+{
+  "phase": "R16-delivery-progress",
+  "baseline_commit": "2d1c012f34a8c77dacaac347d9aa92f10b08849d",
+  "inherits": "../quality-round16-live/tasks.json",
+  "historical_statuses_not_rewritten": true,
+  "tasks": [
+    {
+      "id": "R16-D01",
+      "status": "source_implemented_static_verified_NOT_financially_accepted",
+      "task": "تقرير قراءة فقط لضريبة المبيعات داخل الشاشة والمستودع القائمين للمحلي والخادم: فترات وشركات وعملة وظيفية، تاريخ قيد الاعتراف، مرتجعات وعكس قيود ومقارنة مستقلة لكل مستند، وإظهار القيود غير المصنفة والفروق.",
+      "evidence": [
+        "sales-tax-report-source.txt",
+        "sales-tax-readonly-schema.txt"
+      ],
+      "limits": "مطابقة على مستوى الشركة كاملة دون تحويل عملات أو مرشحات عميل/مركز تكلفة؛ ليست إقراراً نظامياً. لم ينفذ التقرير على معاملات أعمال."
+    },
+    {
+      "id": "R16-D02",
+      "status": "source_implemented_static_verified_NOT_visual_accepted",
+      "task": "ربط إيصال الطلب المحلي النصي وPDF بلقطة ضريبته المجمدة وإظهار الخصم والشامل/غير الشامل وتفصيل السطر حسب اختيار العرض. منع نتيجة تقرير قديمة بعد تغيير المستخدم/الشركة/العملة/الفترة.",
+      "limits": "إيصال الطلب يبقى غير رسمي وليس فاتورة قانونية أو إثبات قبض. طباعة الفاتورة المحلية الرسمية واعتمادها لم تغلق."
+    },
+    {
+      "id": "R16-D03",
+      "status": "technical_regression_passed_NOT_device_sync_accepted",
+      "task": "التحقق الصارم من إقرار الحفظ، قراءة التعارض المغلف، رفض الصفحات أو المؤشرات غير الصالحة، ذرية الصفحة والمؤشر، حماية الإصدار المحلي الأحدث، حجز إرسال عام مشروط، احتساب المحاولات الفعلية.",
+      "evidence": [
+        "nonfinancial-sync-tests.txt",
+        "sync-delivery-safety-source.txt"
+      ],
+      "technical_cases_passed": 17,
+      "limits": "اختبارات تقنية بكيانات sync_protocol_probe فقط؛ لا اتصال خادمي فعلي أو أجهزة أو معاملات أو استعادة بيانات."
+    },
+    {
+      "id": "R16-D04",
+      "status": "source_implemented_static_verified_NOT_currency_cycle_accepted",
+      "task": "منع إزالة عملة بنك/محفظة لها نشاط تحصيل أجنبي تاريخي حتى لو كانت القيود بالعملة الوظيفية؛ فحص وحذف وتدقيق في معاملة ذرية.",
+      "limits": "ليس تنفيذاً للمحقق وغير المحقق من فروق العملات أو دفتراً كاملاً للكميات الأجنبية."
+    },
+    {
+      "id": "R16-D05",
+      "status": "open_software_blocker",
+      "task": "استكمال الربط الفعلي لفروق العملات المحققة وغير المحققة، أرصدة الكميات الأجنبية والقيمة الدفترية وربط حسابات الفروق القائمة وقبول أثرها على التقارير.",
+      "source_findings": [
+        "server/src/migrations/017_multi_currency.ts",
+        "server/src/accounting/currency.service.ts",
+        "server/src/accounting/accounting.service.ts"
+      ],
+      "reason": "التحويل والتسجيل بالعملة الوظيفية لا يثبتان وجود سجل قيمة دفترية أجنبية وإعادة تقييم وتسوية للمراكز. لا قيود فروق مخترعة."
+    },
+    {
+      "id": "R16-D06",
+      "status": "open_software_blocker",
+      "task": "استكمال المتوسط المرجح الفعلي المحلي وفروق تكلفة المخزون وحساب تسوية التقريب مع القيود والأرصدة.",
+      "source_findings": [
+        "app/lib/features/accounting/local_sales_accounting.dart: shipment unitCost reads product cost_price/cost_price_minor",
+        "app/lib/features/catalog/engine/catalog_stock.dart"
+      ],
+      "reason": "وجود سياسة weighted_average أو حساب فروق لا يغير تكلفة الإخراج من بطاقة الصنف إلى تقييم مرجح موثق. لا إصلاح رجعي لأرصدة قديمة بغير دليل."
+    },
+    {
+      "id": "R16-D07",
+      "status": "source_and_technical_verified_pending_real_device_acceptance",
+      "task": "تثبيت إصدار الأمر العام وقت إدراجه في outbox بدل استنتاجه من أحدث سجل كيان، ومراجعة التسلسل والتعارضات وإعادة المحاولة بعد انقطاع/استعادة على أجهزة.",
+      "source_findings": [
+        "app/lib/core/database/local_database.dart: pendingSyncOperations joins current entity_records.version",
+        "app/lib/core/database/local_database_maintenance.dart: enqueueSyncOperation has no persisted version column"
+      ],
+      "reason": "أُغلق عيب استنتاج الإصدار من أحدث كيان في المصدر والاختبار التقني؛ لا قبول للمزامنة الفعلية أو للأوامر التاريخية بلا دليل أو لإعادة الاتصال بعد الاستعادة.",
+      "previous_status": "open_software_and_device_acceptance",
+      "previous_reason": "يلزم ترحيل محلي متوافق مع مخطط النسخ/الاستعادة الصارم. لم يُخفف فحص مخطط النسخة ولم يُستبدل الإصدار التاريخي بالتخمين.",
+      "progress": "ثُبت إصدار الأمر عند الإدراج بدليل محلي محفوظ في جدول الكيانات القائم دون ترحيل مخطط. نجحت 16 حالة إصدار جديدة ضمن 33 اختباراً تقنياً؛ ما زال قبول أجهزة متعددة والانقطاع الفعلي مفتوحاً.",
+      "current_evidence": "../quality-round16-operation-version/verification.json"
+    },
+    {
+      "id": "R16-D08",
+      "status": "open_business_ui_acceptance",
+      "task": "دورة المبيعات والمخزون والتحصيل والتوصيل والفشل والمرتجع والاسترداد والقيود والفواتير الضريبية من واجهة التطبيق الجاهز بعد اكتمال البرنامج.",
+      "reason": "هذه الدفعة لم تولد معاملات أعمال من الواجهة أو السكربت؛ الاختبارات التقنية لا تنوب عن قبول الأعمال."
+    },
+    {
+      "id": "R16-D09",
+      "status": "blocked_external_provider_and_historical_data",
+      "task": "المصالحة التاريخية وقبول مزود التحويل والاسترداد وربط الأدلة بالسندات والدفتر.",
+      "reason": "لا مزود معتمد أو كشوف مستقلة أو قاعدة أعمال تاريخية. الغياب لا يبرر مزوداً صورياً أو نجاحاً غير حقيقي."
+    },
+    {
+      "id": "R16-D10",
+      "status": "blocked_by_unfinished_plan",
+      "task": "بناء نظيف ونشر Surge V24 واختبارات النقر والصلاحيات والاستجابة والمنصات والحمل والأمان والتراخيص، ثم نسخة SQLite تجريبية واستعادة من مساري الواجهة وحزمة تسليم نهائية.",
+      "reason": "بوابة المالك تمنع بناء/نشر الإصدار النهائي وتسليمه قبل انتهاء التطوير. لا ZIP نهائي أو نسخة جديدة أو كلمة مرور جديدة في هذه الدفعة."
+    }
+  ],
+  "latest_development_checkpoint": "../quality-round16-operation-version/continuity.json",
+  "latest_development_tasks": "../quality-round16-operation-version/tasks.json",
+  "latest_checkpoint_is_final_closure": false
+}

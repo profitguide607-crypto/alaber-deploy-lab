@@ -1,0 +1,66 @@
+{
+  "phase": "R11-B",
+  "date": "2026-11-02",
+  "base_commit": "691f6216fa389d908844147b4e0d05c9f34f194f",
+  "checks": {
+    "dart-format": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "dart-style-fix": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "dart-format-check": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "flutter-analyze": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "typescript-no-emit": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "clean-product-source": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "backup-source-contracts": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "line-limits": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "diff-check": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "backup-guard-syntax": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "production-guard-syntax": {
+      "exit_code": 0,
+      "mode": "static_only"
+    },
+    "restore-script-syntax": {
+      "exit_code": 0,
+      "mode": "static_only"
+    }
+  },
+  "static_checks_passed": true,
+  "behavioral_tests_executed": false,
+  "ui_acceptance_executed": false,
+  "database_opened_from_tools": false,
+  "business_transactions_executed": false,
+  "parallel_business_database_created": false,
+  "sqlite_data_backup_created": false,
+  "builds_executed": false,
+  "deployed": false,
+  "warning_note": "Existing 450-499 line warnings are non-blocking; no file may reach 500 lines.",
+  "acceptance_note": "Source checks do not demonstrate successful native/WASM SQLite backup/restore or durable storage. In-app temporary snapshot VFS is implemented but was not executed by tools."
+}

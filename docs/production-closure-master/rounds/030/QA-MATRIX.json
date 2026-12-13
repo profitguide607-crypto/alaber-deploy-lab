@@ -1,0 +1,184 @@
+{
+  "web": [
+    {
+      "path": "evidence/web-ar-390/acceptance.json",
+      "language": "ar",
+      "viewport": {
+        "width": 390,
+        "height": 1050
+      },
+      "platform": "Chromium / compiled web / LOCAL",
+      "method": "browser automation exercising visual UI, no human/device acceptance",
+      "cases": [
+        {
+          "id": "account-guest",
+          "role": "guest",
+          "steps": [
+            "Enter using guest UI",
+            "Open account",
+            "Review notifications and labels while scrolling"
+          ],
+          "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+          "actual": {
+            "localized_notifications": true,
+            "internal_permission_label": false,
+            "mixed_language_observed": false
+          },
+          "status": "pass",
+          "screenshot": "screenshots/ar-guest.png"
+        },
+        {
+          "id": "account-owner",
+          "role": "owner",
+          "steps": [
+            "Enter using owner UI",
+            "Open account",
+            "Review notifications and labels while scrolling"
+          ],
+          "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+          "actual": {
+            "localized_notifications": true,
+            "internal_permission_label": false,
+            "mixed_language_observed": false
+          },
+          "status": "pass",
+          "screenshot": "screenshots/ar-owner.png"
+        },
+        {
+          "id": "account-customer",
+          "role": "customer",
+          "steps": [
+            "Enter using customer UI",
+            "Open account",
+            "Review notifications and labels while scrolling"
+          ],
+          "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+          "actual": {
+            "localized_notifications": true,
+            "internal_permission_label": false,
+            "mixed_language_observed": false
+          },
+          "status": "pass",
+          "screenshot": "screenshots/ar-customer.png"
+        },
+        {
+          "id": "address-empty",
+          "role": "customer",
+          "steps": [
+            "Open add address",
+            "Submit empty form"
+          ],
+          "expected": "Validation feedback is visible and dialog stays open",
+          "actual": "Validation feedback captured; editor stayed open",
+          "status": "pass",
+          "screenshot": "screenshots/address-invalid.png"
+        },
+        {
+          "id": "address-cancel",
+          "role": "customer",
+          "steps": [
+            "Cancel invalid blank form"
+          ],
+          "expected": "Editor closes without saving",
+          "actual": "Editor closed; no successful save reported",
+          "status": "pass",
+          "screenshot": "screenshots/address-cancelled.png"
+        }
+      ]
+    },
+    {
+      "path": "evidence/web-en-900/acceptance.json",
+      "language": "en",
+      "viewport": {
+        "width": 900,
+        "height": 1050
+      },
+      "platform": "Chromium / compiled web / LOCAL",
+      "method": "browser automation exercising visual UI, no human/device acceptance",
+      "cases": [
+        {
+          "id": "account-guest",
+          "role": "guest",
+          "steps": [
+            "Enter using guest UI",
+            "Open account",
+            "Review notifications and labels while scrolling"
+          ],
+          "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+          "actual": {
+            "localized_notifications": true,
+            "internal_permission_label": false,
+            "mixed_language_observed": true
+          },
+          "status": "copy_gap",
+          "screenshot": "screenshots/en-guest.png"
+        },
+        {
+          "id": "account-owner",
+          "role": "owner",
+          "steps": [
+            "Enter using owner UI",
+            "Open account",
+            "Review notifications and labels while scrolling"
+          ],
+          "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+          "actual": {
+            "localized_notifications": true,
+            "internal_permission_label": false,
+            "mixed_language_observed": true
+          },
+          "status": "copy_gap",
+          "screenshot": "screenshots/en-owner.png"
+        },
+        {
+          "id": "account-customer",
+          "role": "customer",
+          "steps": [
+            "Enter using customer UI",
+            "Open account",
+            "Review notifications and labels while scrolling"
+          ],
+          "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+          "actual": {
+            "localized_notifications": true,
+            "internal_permission_label": false,
+            "mixed_language_observed": true
+          },
+          "status": "copy_gap",
+          "screenshot": "screenshots/en-customer.png"
+        },
+        {
+          "id": "address-empty",
+          "role": "customer",
+          "steps": [
+            "Open add address",
+            "Submit empty form"
+          ],
+          "expected": "Validation feedback is visible and dialog stays open",
+          "actual": "Validation feedback captured; editor stayed open",
+          "status": "pass",
+          "screenshot": "screenshots/address-invalid.png"
+        },
+        {
+          "id": "address-cancel",
+          "role": "customer",
+          "steps": [
+            "Cancel invalid blank form"
+          ],
+          "expected": "Editor closes without saving",
+          "actual": "Editor closed; no successful save reported",
+          "status": "pass",
+          "screenshot": "screenshots/address-cancelled.png"
+        }
+      ]
+    }
+  ],
+  "not_accepted_or_not_run": [
+    "human review and physical devices",
+    "successful address persistence in compiled UI",
+    "repository failure after submission from compiled UI",
+    "connected mode",
+    "all roles on both viewport widths"
+  ],
+  "bundle_sha256": "0691ef3ebb91ec30cf6346024aec6382df462f3142d672e55d8881f6dcb823ac"
+}

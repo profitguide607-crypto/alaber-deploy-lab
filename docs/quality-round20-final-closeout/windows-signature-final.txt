@@ -1,0 +1,44 @@
+PE checksum   : 0003046B
+
+
+Signature Index: 0  (Primary Signature)
+
+Message digest algorithm  : SHA256
+Current message digest    : 4B51CCB81749B454ED7DB3592FD1A4D11E6ABD102A1B9E9181C0B343FA387968 
+Calculated message digest : 4B51CCB81749B454ED7DB3592FD1A4D11E6ABD102A1B9E9181C0B343FA387968 
+
+Signer's certificate:
+	------------------
+	Signer #0:
+		Subject: /CN=Yemen fast erb/O=Yemen Fast/C=YE
+		Issuer : /CN=Yemen fast erb/O=Yemen Fast/C=YE
+		Serial : 26E0D1DC347BDCDD3D52D6C18949414C587FB2FB
+		Certificate expiration date:
+			notBefore : Nov  7 01:38:42 2026 GMT
+			notAfter : Nov  6 01:43:42 2029 GMT
+
+Message digest algorithm: SHA256
+
+Authenticated attributes:
+	Microsoft Individual Code Signing purpose
+	Message digest: 7FF537712F6DE4DD1CD208B1E5F17A1E990639D5291473FA2A044CA27226E8BB 
+
+CAfile: /home/user/round20-final-closeout/windows-owner-public.pem
+TSA's certificates file: /etc/ssl/certs/ca-certificates.crt
+
+Timestamp is not available
+
+Signing certificate chain verified using:
+	------------------
+	Signer #0:
+		Subject: /CN=Yemen fast erb/O=Yemen Fast/C=YE
+		Issuer : /CN=Yemen fast erb/O=Yemen Fast/C=YE
+		Serial : 26E0D1DC347BDCDD3D52D6C18949414C587FB2FB
+		Certificate expiration date:
+			notBefore : Nov  7 01:38:42 2026 GMT
+			notAfter : Nov  6 01:43:42 2029 GMT
+
+Signature verification: ok
+
+Number of verified signatures: 1
+Succeeded

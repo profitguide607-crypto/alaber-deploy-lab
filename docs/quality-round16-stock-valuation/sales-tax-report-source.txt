@@ -1,0 +1,100 @@
+{
+  "static_only": true,
+  "ui_accepted": false,
+  "financial_cycle_accepted": false,
+  "checks": [
+    {
+      "name": "Server authorizes every company and requires unrestricted company scope",
+      "passed": true
+    },
+    {
+      "name": "Tax report rejects filtered or translated tax amounts",
+      "passed": true
+    },
+    {
+      "name": "Date range is calendar validated and tenant IDs are unique and bounded",
+      "passed": true
+    },
+    {
+      "name": "Output uses posted journals and recognition dates rather than receipt totals",
+      "passed": true
+    },
+    {
+      "name": "Deferred recognition does not turn an invoice issue into output tax",
+      "passed": true
+    },
+    {
+      "name": "Original historical output accounts remain in report even if disabled",
+      "passed": true
+    },
+    {
+      "name": "Returns use saved net and gross amounts rather than current rates",
+      "passed": true
+    },
+    {
+      "name": "Cancelled invoice reversal is traced through journal_reversals",
+      "passed": true
+    },
+    {
+      "name": "Unexpected output-tax ledger entries stay visible and unaccepted",
+      "passed": true
+    },
+    {
+      "name": "Each document is reconciled independently so opposite errors cannot cancel",
+      "passed": true
+    },
+    {
+      "name": "Cross-platform report sums are bounded exact integers",
+      "passed": true
+    },
+    {
+      "name": "Report states no statutory filing or acceptance certification",
+      "passed": true
+    },
+    {
+      "name": "Report builder never creates or updates business data",
+      "passed": true
+    },
+    {
+      "name": "Tax repository response is fresh and not an offline-cache fallback",
+      "passed": true
+    },
+    {
+      "name": "Existing report repository fence remains in place",
+      "passed": true
+    },
+    {
+      "name": "Same screen offers tax kind and removes partial-company filters",
+      "passed": true
+    },
+    {
+      "name": "Async UI results are fenced by request generation actor database and filter key",
+      "passed": true
+    },
+    {
+      "name": "Counters are not formatted as money",
+      "passed": true
+    },
+    {
+      "name": "CSV provides document journal currency and per-row reconciliation evidence",
+      "passed": true
+    },
+    {
+      "name": "CSV formula-injection guard is retained",
+      "passed": true
+    },
+    {
+      "name": "Local receipt validates frozen snapshot and stays unofficial",
+      "passed": true
+    },
+    {
+      "name": "Receipt display honors saved none summary and line modes without recalculation",
+      "passed": true
+    },
+    {
+      "name": "Currency removal includes original tender currency not just functional journal currency",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

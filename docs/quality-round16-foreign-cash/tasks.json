@@ -1,0 +1,49 @@
+{
+  "baseline_commit": "6ee8c765fac4f4970382dc674caab49cc9f846d0",
+  "inherits": "../quality-round16-supplier-monetary/tasks.json",
+  "prior_task_logs_preserved": true,
+  "tasks": [
+    {
+      "id": "R16-S07-FC01",
+      "task": "تتبع كمية وقيمة دفترية للنقد الأجنبي من سند اقتناء حقيقي؛ لا افتتاح افتراضي.",
+      "status": "source_implemented_static_verified_NOT_financially_accepted"
+    },
+    {
+      "id": "R16-S07-FC02",
+      "task": "صرف جزئي/كامل ونقل العملة نفسها وتحويل عملتين وإعادة تقييم النقد.",
+      "status": "source_implemented_static_verified_NOT_financially_accepted"
+    },
+    {
+      "id": "R16-S07-FC03",
+      "task": "حجز دفترية النقد الأجنبي من الرصيد الوظيفي المتاح على الحساب نفسه ومن مسار سداد المورد.",
+      "status": "source_implemented_static_verified_NOT_financially_accepted"
+    },
+    {
+      "id": "R16-S07-FC04",
+      "task": "تتبع غير المحقق وإعادة تصنيف الجزء المصروف للسنة نفسها، وعكس آخر سند بإضافة قيد لا تعديل الأصل.",
+      "status": "source_partial_prior_year_rollforward_OPEN"
+    },
+    {
+      "id": "R16-S07-FC05",
+      "task": "حارس أقفال محاسبية في مساري الكتابة المحلية للقيود ورفض تعديل/حذف القيد.",
+      "status": "source_guard_only_NOT_complete_period_workflow"
+    },
+    {
+      "id": "R16-S07-FC06",
+      "task": "بناء محليO0 واختبار نقر فعلي واكتشاف وإصلاح عيب محلل السعر وإعادة البناء والاختبار.",
+      "status": "limited_UI_validation_observed_NOT_financial_acceptance"
+    },
+    {
+      "id": "R16-S07-FC07",
+      "task": "الربط بمستندات المشتريات والسداد الأجنبي ومردود ما بعد السداد/التقييم.",
+      "status": "OPEN_software_blocker"
+    },
+    {
+      "id": "R16-S07-FC08",
+      "task": "دورة قبول ناجحة ومستنداتها والأستاذ والمورد والمخزون والعملات ومصالحة مستقلة.",
+      "status": "NOT_EXECUTED"
+    }
+  ],
+  "S06_closed": false,
+  "S07_closed": false
+}

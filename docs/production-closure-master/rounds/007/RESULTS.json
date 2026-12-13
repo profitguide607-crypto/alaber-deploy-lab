@@ -1,0 +1,39 @@
+{
+  "round": 7,
+  "baseline_commit": "8e13e801f115c9f50a5693224000b30d6408c6a9",
+  "branch": "closure/round-007-browser-acceptance",
+  "product_code_changed": false,
+  "new_acceptance_harness": "scripts/acceptance/assistant-floating-web.cjs",
+  "compiled_web_acceptance_exit": 0,
+  "browser_checks": {
+    "password_changed": true,
+    "dock_visible": true,
+    "diagonal_drag_moves": true,
+    "position_persists_in_session": true,
+    "target_initially_overlapped": true,
+    "target_not_intersecting_dock": true,
+    "uncovered_button_click_navigates": true,
+    "temporary_session_not_restored": true,
+    "no_assistant_without_session": true,
+    "no_page_errors": true,
+    "no_missing_assets": true,
+    "ok": true
+  },
+  "counts": {
+    "success": 1490,
+    "failure": 2,
+    "error": 1,
+    "skipped": 10
+  },
+  "full_suite_exit": 1,
+  "failed_files": 3,
+  "full_task_closed": false,
+  "preview_gate_exit": 1,
+  "production_ready": false,
+  "android_build": false,
+  "public_deployment": false,
+  "remote_push": false,
+  "workflow_trigger": false,
+  "diagnostic_build_exit": 1,
+  "current_round_artifacts_only": true
+}

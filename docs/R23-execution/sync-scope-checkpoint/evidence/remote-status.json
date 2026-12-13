@@ -1,0 +1,66 @@
+{
+  "inspection_date": "2026-11-11",
+  "run": {
+    "id": 43072578570,
+    "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/43072578570",
+    "head_sha": "4448b7ba8cf93005c1e51efbd6798db6e57defe4",
+    "status": "completed",
+    "conclusion": "failure"
+  },
+  "annotations": [
+    {
+      "name": "runtime_probe",
+      "conclusion": "failure",
+      "annotations": [
+        {
+          "path": ".github",
+          "blob_href": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/blob/4448b7ba8cf93005c1e51efbd6798db6e57defe4/.github",
+          "start_line": 1,
+          "start_column": null,
+          "end_line": 1,
+          "end_column": null,
+          "annotation_level": "failure",
+          "title": "",
+          "message": "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings",
+          "raw_details": ""
+        },
+        {
+          "path": ".github",
+          "blob_href": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/blob/4448b7ba8cf93005c1e51efbd6798db6e57defe4/.github",
+          "start_line": 1,
+          "start_column": null,
+          "end_line": 1,
+          "end_column": null,
+          "annotation_level": "notice",
+          "title": "",
+          "message": "\"The ubuntu-latest label will migrate to Ubuntu 26 beginning October 19, 2026. For more information, see https://github.com/actions/runner-images/issues/14748\"",
+          "raw_details": ""
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "id": 441392653,
+      "tag": "alaber-review-b59-df49ff3a37c6",
+      "url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/tag/alaber-review-b59-df49ff3a37c6",
+      "draft": false
+    },
+    {
+      "id": 440889958,
+      "tag": "alaber-r23-b56",
+      "url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/tag/alaber-r23-b56",
+      "draft": false
+    },
+    {
+      "id": 440606129,
+      "tag": "alaber-chat-b54",
+      "url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/tag/alaber-chat-b54",
+      "draft": false
+    }
+  ],
+  "published_release_count": 3,
+  "new_ci_dispatch": false,
+  "billing_settings_changed": false,
+  "release_deleted": false
+}

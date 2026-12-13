@@ -1,0 +1,16 @@
+{
+  "current": "3 private media; guards accepted, binding blocked pending private storage choice/configuration",
+  "priority_order": [
+    "3 approved private byte storage, ownership, private read, hash/finalization receipt and cleanup policy",
+    "4 original history",
+    "5 business reconciliation and cost-purpose posting consumers",
+    "6 outbox reconciliation",
+    "7 device ownership/recovery/chat",
+    "8 real app UI/sync/SQLite+images backup/restore/licenses",
+    "9 separately authorized final deployment"
+  ],
+  "production_ready": false,
+  "no_083_or_new_migration_approval": true,
+  "publishing_stopped": true,
+  "android_build_started": false
+}

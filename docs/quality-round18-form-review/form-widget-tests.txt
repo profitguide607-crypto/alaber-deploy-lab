@@ -1,0 +1,26 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: an explicitly scoped rate remains available for its original base
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: changing functional currency cannot relabel a historical rate
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: legacy row without a base is excluded rather than guessed
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: contradictory base aliases fail closed
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: contradictory company aliases fail closed
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: all supported explicit base and company aliases agree
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: missing company or functional currency cannot establish scope
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: read validation cannot modify amount, identity, approval or history
+00:00 +8: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart
+00:03 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: existing values start clean and unchanged save is disabled
+00:04 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: editing one rate marks only that save red; reverting is clean
+00:04 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: switching company cannot retain a previous exchange rate
+00:04 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: invalid input cannot reach repository or report green success
+00:04 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: unsaved rate blocks functional-currency save before any repository call
+00:05 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: rate controls fit a narrow screen without overflow
+00:05 +14: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/shipping/r18_cloud_editor_readonly_test.dart
+00:06 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/shipping/r18_cloud_editor_readonly_test.dart: cloud editor remains open while awaiting the original acknowledgement
+00:07 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/shipping/r18_cloud_editor_readonly_test.dart: uncertain outcome preserves fields and blocks a new submit key
+00:07 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/shipping/r18_cloud_editor_readonly_test.dart: company switch before submit cannot write the previous company
+00:08 +17: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_user_editor_readonly_test.dart
+00:08 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_user_editor_readonly_test.dart: existing user editor closes only after the repository callback completes
+00:10 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_user_editor_readonly_test.dart: failure keeps form values without exposing raw credential-bearing errors
+00:10 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_user_editor_readonly_test.dart: validation prevents the callback for invalid input
+00:10 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_user_editor_readonly_test.dart: editing display name does not silently add a role or permission
+00:11 +21: All tests passed!

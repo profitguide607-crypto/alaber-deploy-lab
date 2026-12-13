@@ -1,0 +1,52 @@
+{
+  "scope": "Remaining item 2 only, read-only analysis; no profile/tax implementation or approval claimed",
+  "profile_sources": [
+    "app/lib/features/account/company_profile_repository.dart",
+    "server/src/accounting/accounting.service.ts",
+    "server/src/accounting/accounting.dto.ts",
+    "server/src/migrations/038_company_profile.ts"
+  ],
+  "profile_exact_fields": [
+    "name_ar/nameAr",
+    "name_en/nameEn",
+    "address_line/addressLine",
+    "city",
+    "country_code/countryCode",
+    "logo_url/logoUrl"
+  ],
+  "profile_observations": [
+    "Local reads merge company and company_profile; local-only updates write both, while cached remote updates can also carry camelCase/snake_case fields and sync markers. Snapshot both to reject changed/conflicting provenance; do not rename owner/company data to the app display brand.",
+    "Server writes profile fields on companies and existing audit records do not by themselves constitute a native source/target reconciliation receipt.",
+    "logo_url may reference local assets. Never replace it with a guessed public URL or transfer bytes outside the single guarded media path; preserve the following item-3 media gate."
+  ],
+  "tax_sources": [
+    "app/lib/features/accounting/local_sales_tax_policy.dart",
+    "app/lib/features/account/commercial_settings_repository.dart",
+    "server/src/accounting/tax-policy.service.ts",
+    "server/src/accounting/tax-policy.dto.ts"
+  ],
+  "local_tax_entities": [
+    "local_sales_tax_settings",
+    "local_sales_tax_version",
+    "local_sales_tax_rule"
+  ],
+  "server_tax_entities": [
+    "tax_settings",
+    "tax_settings_versions",
+    "tax_rules",
+    "tax_settings_audit"
+  ],
+  "tax_observations": [
+    "Local tax is versioned and has an explicitly disabled default, which is not evidence of an imported approved source.",
+    "Server ordinary settings/rule edits reject retrospective dates, create rule drafts and require a separate approval transition; historical reconciliation must not silently call those ordinary mutation APIs or invent today as the original effective date.",
+    "Approval actors, exact original rule IDs, versions, date intervals and account ownership must be included in explicit metadata review. No tax rules or financial rows were generated in this round."
+  ],
+  "business_consumer_sources": [
+    "server/src/accounting/inventory.service.ts",
+    "app/lib/features/accounting/local_cost_policy.dart"
+  ],
+  "business_boundary": "Policy transport/getter acceptance is not proof of financial posting semantics. Existing server inventory.adjust still resolves inventory_adjustments; do not infer equivalence with any of the three dedicated original purposes or rewrite posted history.",
+  "new_migration_necessity_proven": false,
+  "profile_or_tax_implementation_started": false,
+  "production_ready": false
+}

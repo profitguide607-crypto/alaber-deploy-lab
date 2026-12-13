@@ -1,0 +1,277 @@
+{
+  "version": "3.1.0+37",
+  "performance": [
+    {
+      "kind": "cold",
+      "first_frame_ms": 3323.6999999999534,
+      "transfer_bytes": 8220977,
+      "resources": [
+        {
+          "path": "/canvaskit/canvaskit.wasm",
+          "query": "",
+          "duration": 1529,
+          "transfer": 2944987,
+          "decoded": 7284602
+        },
+        {
+          "path": "/alaber_startup.js",
+          "query": "?v=v25-review-24cd346568f5eada",
+          "duration": 599,
+          "transfer": 1312,
+          "decoded": 1864
+        },
+        {
+          "path": "/main.dart.js",
+          "query": "?v=v25-review-24cd346568f5eada",
+          "duration": 1527,
+          "transfer": 2388663,
+          "decoded": 8460722
+        },
+        {
+          "path": "/favicon.png",
+          "query": "",
+          "duration": 736,
+          "transfer": 1713,
+          "decoded": 1413
+        },
+        {
+          "path": "/flutter_bootstrap.js",
+          "query": "?v=v25-review-24cd346568f5eada",
+          "duration": 731,
+          "transfer": 5532,
+          "decoded": 13101
+        },
+        {
+          "path": "/canvaskit/chromium/canvaskit.wasm",
+          "query": "",
+          "duration": 468,
+          "transfer": 2082284,
+          "decoded": 5428806
+        },
+        {
+          "path": "/canvaskit/chromium/canvaskit.js",
+          "query": "",
+          "duration": 173,
+          "transfer": 27775,
+          "decoded": 86226
+        },
+        {
+          "path": "/assets/FontManifest.json",
+          "query": "",
+          "duration": 154,
+          "transfer": 825,
+          "decoded": 525
+        },
+        {
+          "path": "/assets/fonts/MaterialIcons-Regular.otf",
+          "query": "",
+          "duration": 172,
+          "transfer": 16786,
+          "decoded": 29888
+        },
+        {
+          "path": "/assets/assets/fonts/Cairo-Variable.ttf",
+          "query": "",
+          "duration": 231,
+          "transfer": 287353,
+          "decoded": 599548
+        },
+        {
+          "path": "/assets/assets/fonts/NotoSansArabic-Regular.ttf",
+          "query": "",
+          "duration": 173,
+          "transfer": 108701,
+          "decoded": 244072
+        },
+        {
+          "path": "/assets/assets/fonts/NotoSans-Regular.ttf",
+          "query": "",
+          "duration": 230,
+          "transfer": 261554,
+          "decoded": 512672
+        },
+        {
+          "path": "/assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
+          "query": "",
+          "duration": 162,
+          "transfer": 1323,
+          "decoded": 1472
+        },
+        {
+          "path": "/assets/fonts/fallback/Roboto-Regular.ttf",
+          "query": "",
+          "duration": 198,
+          "transfer": 92169,
+          "decoded": 171676
+        }
+      ]
+    },
+    {
+      "kind": "warm",
+      "first_frame_ms": 1079.6999999999534,
+      "transfer_bytes": 4200,
+      "resources": [
+        {
+          "path": "/canvaskit/canvaskit.wasm",
+          "query": "",
+          "duration": 209,
+          "transfer": 300,
+          "decoded": 7284602
+        },
+        {
+          "path": "/alaber_startup.js",
+          "query": "?v=v25-review-24cd346568f5eada",
+          "duration": 154,
+          "transfer": 300,
+          "decoded": 0
+        },
+        {
+          "path": "/main.dart.js",
+          "query": "?v=v25-review-24cd346568f5eada",
+          "duration": 155,
+          "transfer": 300,
+          "decoded": 0
+        },
+        {
+          "path": "/favicon.png",
+          "query": "",
+          "duration": 156,
+          "transfer": 300,
+          "decoded": 1413
+        },
+        {
+          "path": "/flutter_bootstrap.js",
+          "query": "?v=v25-review-24cd346568f5eada",
+          "duration": 153,
+          "transfer": 300,
+          "decoded": 0
+        },
+        {
+          "path": "/canvaskit/chromium/canvaskit.wasm",
+          "query": "",
+          "duration": 243,
+          "transfer": 300,
+          "decoded": 5428806
+        },
+        {
+          "path": "/canvaskit/chromium/canvaskit.js",
+          "query": "",
+          "duration": 157,
+          "transfer": 300,
+          "decoded": 86226
+        },
+        {
+          "path": "/assets/FontManifest.json",
+          "query": "",
+          "duration": 161,
+          "transfer": 300,
+          "decoded": 525
+        },
+        {
+          "path": "/assets/fonts/MaterialIcons-Regular.otf",
+          "query": "",
+          "duration": 152,
+          "transfer": 300,
+          "decoded": 29888
+        },
+        {
+          "path": "/assets/assets/fonts/Cairo-Variable.ttf",
+          "query": "",
+          "duration": 171,
+          "transfer": 300,
+          "decoded": 599548
+        },
+        {
+          "path": "/assets/assets/fonts/NotoSansArabic-Regular.ttf",
+          "query": "",
+          "duration": 164,
+          "transfer": 300,
+          "decoded": 244072
+        },
+        {
+          "path": "/assets/assets/fonts/NotoSans-Regular.ttf",
+          "query": "",
+          "duration": 168,
+          "transfer": 300,
+          "decoded": 512672
+        },
+        {
+          "path": "/assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
+          "query": "",
+          "duration": 163,
+          "transfer": 300,
+          "decoded": 1472
+        },
+        {
+          "path": "/assets/fonts/fallback/Roboto-Regular.ttf",
+          "query": "",
+          "duration": 165,
+          "transfer": 300,
+          "decoded": 171676
+        }
+      ]
+    }
+  ],
+  "responsive": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "browser": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "scale": 1
+      }
+    },
+    {
+      "width": 900,
+      "height": 1000,
+      "browser": {
+        "width": 900,
+        "height": 1000,
+        "dpr": 1,
+        "scale": 1
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "browser": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "scale": 1
+      }
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "browser": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1,
+        "scale": 1
+      }
+    }
+  ],
+  "ctrl_wheel": {
+    "before": {
+      "width": 1440,
+      "dpr": 1,
+      "scale": 1
+    },
+    "after": {
+      "width": 1440,
+      "dpr": 1,
+      "scale": 1
+    },
+    "events": [],
+    "physical_mouse_acceptance": false
+  },
+  "touch": {
+    "simulated_scale": 1,
+    "physical_touch_device_acceptance": false
+  },
+  "errors": [],
+  "old_sites_modified": false
+}

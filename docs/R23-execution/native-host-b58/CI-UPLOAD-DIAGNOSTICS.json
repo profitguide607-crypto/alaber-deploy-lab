@@ -1,0 +1,19 @@
+[
+  {
+    "job_id": 130371552794,
+    "selected_diagnostics": [
+      "2026-11-11T06:49:18.0182895Z \u00e2\u009c\u0093 Built build/web",
+      "2026-11-11T06:49:18.0662850Z   \"source_commit\": \"b2ddacc802e94c2051f8e3193ba98ade9b3892e6\",",
+      "2026-11-11T06:49:18.4255348Z ##[error]Failed to CreateArtifact: Artifact storage quota has been hit. Unable to upload any new artifacts. Usage is recalculated every 6-12 hours."
+    ]
+  },
+  {
+    "job_id": 130371552889,
+    "selected_diagnostics": [
+      "2026-11-11T06:48:41.3108091Z \u001b[36;1mflutter build linux --release --build-name=3.1.0 --build-number=57 --dart-define=ALABER_NATIVE_HOST_MANIFEST_SHA256=\"$PIN\" --dart-define=LOCAL_OFFLINE_REVIEW=true\u001b[0m",
+      "2026-11-11T06:48:41.3109639Z \u001b[36;1mprintf '{\"source_commit\":\"%s\",\"purpose\":\"nonproduction_native_review\",\"embedded_data_authority\":false,\"production_ready\":false}\\n' \"$(git rev-parse HEAD)\" > candidate-native/SOURCE-REVIEW.json\u001b[0m",
+      "2026-11-11T06:50:09.1218934Z \u00e2\u009c\u0093 Built build/linux/x64/release/bundle/app",
+      "2026-11-11T06:50:15.8687366Z ##[error]Failed to CreateArtifact: Artifact storage quota has been hit. Unable to upload any new artifacts. Usage is recalculated every 6-12 hours."
+    ]
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "version": "3.1.0+44",
+  "compiled_source_commit": "9082d0221b3ba1b9264176dfef5b5ca469fdb192",
+  "web_url": "https://alaber-v25.surge.sh/",
+  "main_js_sha256": "00d3b5c3e28bc11de44f9eef17d2717ce081836ff508d63782d001a9c3ac34ab",
+  "remote_compiled_hash_verified": true,
+  "architecture_changed": false,
+  "no_runtime_demo_data_added": true,
+  "all_business_actions_via_real_ui": true,
+  "direct_database_access": false,
+  "financial_transactions_created": false,
+  "four_companies_created_and_read_tested": true,
+  "catalog_counts": [
+    53,
+    40,
+    0,
+    0
+  ],
+  "functional_currencies": [
+    "YER",
+    "YER",
+    "SAR",
+    "EUR"
+  ],
+  "external_nova_images_verified": 40,
+  "same_owner_credentials_all_companies": true,
+  "owner_selected_company_is_view_scope_not_credential_restriction": true,
+  "company2_operational_manager_created_and_tested": true,
+  "company_manager_is_workspace_owner": false,
+  "all_company_catalog_read_leak_reproduced_and_fixed_and_retested": true,
+  "backup_invoked_from_company2": true,
+  "backup_scope": "WHOLE_WORKSPACE_ALL_FOUR_COMPANIES_NOT_COMPANY_ONLY",
+  "backup_name": "V25-B44-Trial-Workspace.alabersqlite",
+  "backup_bytes": 23967331,
+  "backup_sha256": "304ef21d797904b25627bf54312d7377649af9c2648923510d7c6bae5069fe77",
+  "backup_restored_via_ui": true,
+  "restore_quarantine_preserved": true,
+  "postrestore_manager_login_isolation_and_40_images_verified": true,
+  "offline_company_selection_before_auth": "NOT_AVAILABLE; existing dropdown has no local directory while signed out; select after authentication",
+  "delegated_company_user_management": "OWNER_ONLY in current implementation, not a complete independent company-admin role",
+  "android_latest_delivered": "3.1.0+42; not updated to b44",
+  "production_ready": false,
+  "all_tasks_closed": false,
+  "assistant": "read-only domain/application foundation only, not complete UI/DI module",
+  "remaining_scope_limits": [
+    "company-only SQLite restore requires a separate design; not falsely enabled",
+    "before-auth local company selection not supported; after-auth filter works",
+    "physical Android/printers/native lock/zoom acceptance outstanding",
+    "comprehensive write-path isolation and internal failure injection remain outside this read/UI acceptance",
+    "no production backend/API deployment performed"
+  ],
+  "source_archive_or_intermediate_binary_upload": "deferred; review web only; backup and evidence handoff authorized"
+}

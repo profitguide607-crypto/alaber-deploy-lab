@@ -1,0 +1,31 @@
+{
+  "run": {
+    "run": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42890963419",
+    "status": "completed",
+    "conclusion": "failure",
+    "source_commit": "1b21442e548a3e58aa8ccc7468432f463203df21",
+    "jobs": [
+      {
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "android",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "web",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "failure": "NDK 28.2.13676358 official package extraction failed in SDK manager, Error reading Zip content from a SeekableByteChannel",
+  "web_review_published": true,
+  "android_build_not_delivered": true,
+  "correction": "Verify/preinstall the same pinned NDK before Gradle, with up to three controlled download attempts on disposable runner package caches. No downgrade or signature bypass.",
+  "next_candidate": "3.1.0+56",
+  "production_ready": false
+}

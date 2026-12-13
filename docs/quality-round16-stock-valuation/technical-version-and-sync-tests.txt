@@ -1,0 +1,36 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: wire acceptance requires exact operation identity and authoritative result
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: malformed operationId acknowledgement remains reviewable instead of applied
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: malformed entityId acknowledgement remains reviewable instead of applied
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: malformed entityType acknowledgement remains reviewable instead of applied
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: malformed version acknowledgement remains reviewable instead of applied
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: malformed result acknowledgement remains reviewable instead of applied
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: wrapped conflict retains actual remote payload and version
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: malformed pulled item is rejected, not silently filtered out
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: regressing pull cursor is rejected
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: page rollback preserves old cursor and removes partially applied technical entity
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: mismatched custom acknowledgement does not overwrite another entity
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: an acknowledgement never replaces a newer local generic entity
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: pending local operation keeps remote conflict evidence and cursor together
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: replayed equal technical pull page is not counted as a second write
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: only one generic sender claims a pending technical operation
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: an unresolved conflict prevents a generic send claim
+00:00 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart: the fifth failed send is held without a sixth automatic attempt
+00:00 +17: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart
+00:00 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: each queued operation keeps its own version after later local edits
+00:00 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: two queued technical commands are delivered in immutable version order
+00:00 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: retrying the first command does not replace the second local projection
+00:00 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: identical caller hash cannot disguise changed payload on retry
+00:00 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: equivalent map key order is an idempotent retry, not a new version
+00:00 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: public entity writes cannot replace reserved version evidence
+00:00 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: remote projection cannot supply operation version evidence
+00:00 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: legacy queue without evidence is held even if latest entity has a version
+00:00 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: tampered queued payload fails closed instead of borrowing latest version
+00:00 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: failed enqueue rolls back projection and evidence together
+00:00 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: JSON technical backup preserves evidence and leaves reconnect quarantined
+00:00 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: SQLite technical snapshot restores evidence without changing schema validation
+00:01 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: version classifier leaves canonical envelopes unchanged but pins generic events
+00:01 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: exhausted technical operation keeps its local projection until review
+00:01 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: a later version waits while an earlier send is backed off
+00:01 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_operation_version_test.dart: clock rollback cannot reverse durable insertion order
+00:01 +33: All tests passed!

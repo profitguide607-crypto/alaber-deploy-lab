@@ -1,0 +1,507 @@
+{
+  "source_commit": "68515ef59a60834fdf208e1d9e5070b0dec7527f",
+  "baseline_candidate_files": 68,
+  "candidate_count_unchanged_not_rescanned": true,
+  "inventory_semantically_complete": false,
+  "files": [
+    {
+      "path": "app/lib/features/account/company_admin_screen.dart",
+      "baseline_lines": 176,
+      "current_lines": 189,
+      "status": "implemented_9_callback_cases_actual_owner_transaction_not_run",
+      "basis": "This round bounded source review; see semantic-save-review.json for verification limits.",
+      "review_id": "FR08.2"
+    },
+    {
+      "path": "app/lib/features/account/company_policy_panel.dart",
+      "baseline_lines": 306,
+      "current_lines": 306,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/account/company_profile_screen.dart",
+      "baseline_lines": 324,
+      "current_lines": 324,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/account/currency_settings_screen.dart",
+      "baseline_lines": 286,
+      "current_lines": 286,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/account/foreign_cash_panel.dart",
+      "baseline_lines": 444,
+      "current_lines": 444,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/account/local_data_management_actions.dart",
+      "baseline_lines": 317,
+      "current_lines": 337,
+      "status": "implemented_8_presentation_cases_no_live_restore",
+      "basis": "Bounded current review and component evidence only; see semantic-save-review.json.",
+      "review_id": "FR14"
+    },
+    {
+      "path": "app/lib/features/account/local_data_management_screen.dart",
+      "baseline_lines": 218,
+      "current_lines": 219,
+      "status": "implemented_8_presentation_cases_no_live_restore",
+      "basis": "Bounded current review and component evidence only; see semantic-save-review.json.",
+      "review_id": "FR14"
+    },
+    {
+      "path": "app/lib/features/account/local_data_restore_review_actions.dart",
+      "baseline_lines": 43,
+      "current_lines": 43,
+      "status": "deferred_user_order_do_not_bypass_restore_review",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/account/local_fiscal_review_panel.dart",
+      "baseline_lines": 277,
+      "current_lines": 277,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/account/local_operation_review_actions.dart",
+      "baseline_lines": 204,
+      "current_lines": 204,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/account/local_user_editor.dart",
+      "baseline_lines": 248,
+      "current_lines": 248,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/account/local_user_management_screen.dart",
+      "baseline_lines": 403,
+      "current_lines": 403,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/account/permissions_cloud_mutations.dart",
+      "baseline_lines": 206,
+      "current_lines": 206,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/account/permissions_screen.dart",
+      "baseline_lines": 475,
+      "current_lines": 475,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/account/sales_tax_rule_dialog.dart",
+      "baseline_lines": 224,
+      "current_lines": 207,
+      "status": "implemented_component_verified_sqlite_server_pending",
+      "basis": "Bounded current review and component evidence only; see semantic-save-review.json.",
+      "review_id": "FR08.4"
+    },
+    {
+      "path": "app/lib/features/account/tax_policy_screen.dart",
+      "baseline_lines": 356,
+      "current_lines": 315,
+      "status": "implemented_component_verified_sqlite_server_pending",
+      "basis": "Bounded current review and component evidence only; see semantic-save-review.json.",
+      "review_id": "FR08.4"
+    },
+    {
+      "path": "app/lib/features/accounting/account_currency_dialog.dart",
+      "baseline_lines": 138,
+      "current_lines": 138,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/accounting/bank_accounts_dialogs.dart",
+      "baseline_lines": 285,
+      "current_lines": 285,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/accounting/chart_of_accounts_dialog.dart",
+      "baseline_lines": 171,
+      "current_lines": 171,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/accounting/chart_of_accounts_edit_dialog.dart",
+      "baseline_lines": 24,
+      "current_lines": 24,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/accounting/collection_receipt_dialog.dart",
+      "baseline_lines": 257,
+      "current_lines": 257,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/accounting/payment_account_dialog.dart",
+      "baseline_lines": 263,
+      "current_lines": 263,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/accounting/receipt_voucher_dialog.dart",
+      "baseline_lines": 308,
+      "current_lines": 308,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/auth/sessions_screen.dart",
+      "baseline_lines": 171,
+      "current_lines": 171,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/cart/cart_checkout_panel.dart",
+      "baseline_lines": 349,
+      "current_lines": 349,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/cart/cart_checkout_review.dart",
+      "baseline_lines": 297,
+      "current_lines": 297,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/cart/cart_local_tax_review.dart",
+      "baseline_lines": 82,
+      "current_lines": 82,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/catalog/amazon/catalog_editor_screen.dart",
+      "baseline_lines": 406,
+      "current_lines": 406,
+      "status": "open_internal_high_priority_next",
+      "basis": "See exact selected scope in semantic-save-review.json",
+      "review_id": "FR08.1"
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_admin_forms.dart",
+      "baseline_lines": 281,
+      "current_lines": 198,
+      "status": "partial_category_create_only_other_product_commands_open",
+      "basis": "Only category-create fragment reviewed and changed; product/pricing/media paths are not accepted.",
+      "review_id": "FR08.5A"
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_admin_screen.dart",
+      "baseline_lines": 357,
+      "current_lines": 445,
+      "status": "FR08_5B_explicit_commands_partial_component_only_other_surfaces_not_accepted",
+      "basis": "Scope and open local publication/import paths explicitly recorded; not a whole-file completion claim.",
+      "review_id": "FR08.5B"
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_admin_screen_price.dart",
+      "baseline_lines": 155,
+      "current_lines": 95,
+      "status": "FR08_5B_explicit_commands_partial_component_only_other_surfaces_not_accepted",
+      "basis": "Scope and open local publication/import paths explicitly recorded; not a whole-file completion claim.",
+      "review_id": "FR08.5B"
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_admin_screen_view.dart",
+      "baseline_lines": 254,
+      "current_lines": 284,
+      "status": "FR08_5B_explicit_commands_partial_component_only_other_surfaces_not_accepted",
+      "basis": "Scope and open local publication/import paths explicitly recorded; not a whole-file completion claim.",
+      "review_id": "FR08.5B"
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_hub_editor_actions.dart",
+      "baseline_lines": 184,
+      "current_lines": 184,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_hub_editor_dialog.dart",
+      "baseline_lines": 393,
+      "current_lines": 393,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_hub_screen.dart",
+      "baseline_lines": 495,
+      "current_lines": 495,
+      "status": "open_internal_high_priority_next",
+      "basis": "See exact selected scope in semantic-save-review.json",
+      "review_id": "FR08.1"
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_image_panel.dart",
+      "baseline_lines": 401,
+      "current_lines": 401,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/catalog/catalog_product_media.dart",
+      "baseline_lines": 67,
+      "current_lines": 67,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/catalog/inventory_admin_screen.dart",
+      "baseline_lines": 403,
+      "current_lines": 403,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/catalog/inventory_movement_dialog.dart",
+      "baseline_lines": 385,
+      "current_lines": 385,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/catalog/inventory_operations_panel.dart",
+      "baseline_lines": 204,
+      "current_lines": 234,
+      "status": "FR08_5C_bounded_financial_command_component_review_not_whole_file_acceptance",
+      "basis": "Separate inventory/payment acknowledgement; not metadata autosave or operational acceptance.",
+      "review_id": "FR08.5C"
+    },
+    {
+      "path": "app/lib/features/catalog/store_filter_sheet.dart",
+      "baseline_lines": 288,
+      "current_lines": 288,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/company/company_categories_screen.dart",
+      "baseline_lines": 205,
+      "current_lines": 272,
+      "status": "implemented_component_verified_storage_and_full_app_pending",
+      "basis": "This round bounded source review; see semantic-save-review.json for verification limits.",
+      "review_id": "FR08.1"
+    },
+    {
+      "path": "app/lib/features/connect/connect_chat_sheet.dart",
+      "baseline_lines": 327,
+      "current_lines": 327,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/customers/duplicate_contact_prompt.dart",
+      "baseline_lines": 12,
+      "current_lines": 12,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/orders/account_screen.dart",
+      "baseline_lines": 351,
+      "current_lines": 287,
+      "status": "implemented_component_verified_runtime_pending",
+      "basis": "See exact selected scope in semantic-save-review.json",
+      "review_id": "FR06"
+    },
+    {
+      "path": "app/lib/features/orders/customer_receipt_screen.dart",
+      "baseline_lines": 258,
+      "current_lines": 258,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/orders/local_order_receipt_actions.dart",
+      "baseline_lines": 156,
+      "current_lines": 156,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/orders/order_desk_collection.dart",
+      "baseline_lines": 275,
+      "current_lines": 275,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/orders/order_desk_routing.dart",
+      "baseline_lines": 355,
+      "current_lines": 355,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/orders/order_desk_tax.dart",
+      "baseline_lines": 165,
+      "current_lines": 165,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/orders/sales_aftercare_panel.dart",
+      "baseline_lines": 345,
+      "current_lines": 345,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/orders/sales_aftercare_settlement_ui.dart",
+      "baseline_lines": 463,
+      "current_lines": 463,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/orders/sales_return_inspection_ui.dart",
+      "baseline_lines": 172,
+      "current_lines": 172,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/payments/customer_payment_app_launch.dart",
+      "baseline_lines": 193,
+      "current_lines": 193,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/payments/payment_destination_profile_dialog.dart",
+      "baseline_lines": 179,
+      "current_lines": 179,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/payments/payment_proof_review_panel.dart",
+      "baseline_lines": 273,
+      "current_lines": 279,
+      "status": "FR08_5C_bounded_financial_command_component_review_not_whole_file_acceptance",
+      "basis": "Separate inventory/payment acknowledgement; not metadata autosave or operational acceptance.",
+      "review_id": "FR08.5C"
+    },
+    {
+      "path": "app/lib/features/payments/transfer_arrival_dialog.dart",
+      "baseline_lines": 85,
+      "current_lines": 85,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/purchasing/purchase_invoice_supplier.dart",
+      "baseline_lines": 117,
+      "current_lines": 117,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/purchasing/purchase_invoice_totals.dart",
+      "baseline_lines": 414,
+      "current_lines": 414,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/purchasing/purchase_monetary_panel.dart",
+      "baseline_lines": 337,
+      "current_lines": 337,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/purchasing/purchase_order_dialog.dart",
+      "baseline_lines": 90,
+      "current_lines": 90,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/purchasing/purchasing_operation_dialog.dart",
+      "baseline_lines": 66,
+      "current_lines": 66,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/purchasing/purchasing_screen.dart",
+      "baseline_lines": 464,
+      "current_lines": 464,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/reports/cost_center_admin_dialogs.dart",
+      "baseline_lines": 175,
+      "current_lines": 172,
+      "status": "implemented_component_verified_server_runtime_pending",
+      "basis": "Bounded current review and component evidence only; see semantic-save-review.json.",
+      "review_id": "FR08.3"
+    },
+    {
+      "path": "app/lib/features/search/search_details.dart",
+      "baseline_lines": 46,
+      "current_lines": 46,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/search/search_screen.dart",
+      "baseline_lines": 380,
+      "current_lines": 380,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/shipping/delivery_categories_screen.dart",
+      "baseline_lines": 332,
+      "current_lines": 332,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    },
+    {
+      "path": "app/lib/features/shipping/delivery_category_cloud_editor.dart",
+      "baseline_lines": 266,
+      "current_lines": 266,
+      "status": "not_semantically_reviewed_this_batch",
+      "basis": "Prior lexical candidate; not proof of a save operation or completed review."
+    }
+  ],
+  "new_extracted_sources": [
+    "app/lib/features/orders/account_address_editor.dart",
+    "app/lib/features/account/network_settings_editor_actions.dart",
+    "app/lib/features/catalog/catalog_category_acknowledgement.dart",
+    "app/lib/features/catalog/catalog_category_dialog.dart",
+    "app/lib/features/catalog/catalog_category_operations.dart"
+  ]
+}

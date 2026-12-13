@@ -1,0 +1,141 @@
+{
+  "phase": "R12",
+  "inherits": "../quality-round11j/tasks.json",
+  "complete_historical_copy": "inherited-task-register.json",
+  "historical_task_count": 189,
+  "tasks": [
+    {
+      "id": "R12-01",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "مراجعة جميع أنواع العمليات غير المعتمدة في القاعدة القائمة، مع عزل المالك والشركة وعدم نسبة القديم مجهول المالك إلى المستخدم الحالي."
+    },
+    {
+      "id": "R12-02",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "توثيق المراجعة في سجل مستقل دون إعادة كتابة مفاتيح العمليات أو بصماتها أو بياناتها؛ رفض الملاحظة إذا تغيرت الحالة أو النطاق."
+    },
+    {
+      "id": "R12-03",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "إعادة محاولة صريحة ومحدودة للأوامر القياسية ذات البصمة الصحيحة لنفس المالك وبعد فشل عابر/تفويض أو انتهاء lease؛ منع التعارض غير المحلول والدائم والقديم."
+    },
+    {
+      "id": "R12-04",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "قراءة إيصال خادم للمفتاح من نطاق المستخدم الموثق فقط؛ SELECT دون بيانات الطلب أو استجابة أعمال، ودون اعتماد تلقائي للدفع أو التعافي."
+    },
+    {
+      "id": "R12-05",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "حراسة دليل الحسابات على الجلسة والشركة وقاعدة البيانات والتفويض؛ الإلغاء والشهادة ليسا fallback محلياً."
+    },
+    {
+      "id": "R12-06",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "إضافة عملات للحساب التحليلي نفسه عبر واجهة الحسابات وخدمة account_currency_support الموجودة؛ حفظ الإضافة والتدقيق بمعاملة واحدة دون ترحيل قاعدة."
+    },
+    {
+      "id": "R12-07",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "حراسة النشر والإثبات والمراجعة الإدارية للدفع بسياق حي، وقراءة currencies/supported_currencies دون اعتبار مرجع التحويل تسوية."
+    },
+    {
+      "id": "R12-08",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "قراءة فئة التوصيل الفعالة وعملتها وسعرها من إدارة الشحن، وفحصها قبل إنشاء الطلب المحلي وإضافة السعر مرة واحدة مع snapshot؛ رفض تغير الفئة أو تجاوز الحد العددي."
+    },
+    {
+      "id": "R12-09",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "حراسة تعديل وأرشفة فئات الشحن بعد await وتبديل المستخدم والشركة والقاعدة، ورفض العملات غير المسجلة."
+    },
+    {
+      "id": "R12-10",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "تعليق إنشاء الطلب السحابي برسوم توصيل غير صفرية عند غياب عقد إدراج الرسوم في الفاتورة؛ منع إظهار إجمالي يدوي غير مسجل بالخادم."
+    },
+    {
+      "id": "R12-11",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "حقول العلامة والخصائص والأبعاد من نموذج الكتالوج نفسه، مع رفض المفاتيح المكررة والخاصية الفارغة؛ لا شاشة أو نموذج مكرر."
+    },
+    {
+      "id": "R12-12",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "تجميع أرقام مخزون الكتالوج بحسب الشركة والعملة، ورفض الجمع العددي المختلط؛ dashboard يحمل journalByCurrency بدلاً من انهيار المجاميع عند تعدد العملات."
+    },
+    {
+      "id": "R12-13",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "إبطال خدمة البحث والاقتراحات واختيارها عند تغير الجلسة أو الشركة أو المستودع أو قاعدة البيانات والتفويض."
+    },
+    {
+      "id": "R12-14",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "واتساب اليدوي يستخدم رقم الشركة المقدم فقط مع تحقق طوله، ويحترم منع الشبكة؛ إزالة وعود الدوام والإرجاع ومدة الشحن المخترعة وشرح حدود إعداد Meta."
+    },
+    {
+      "id": "R12-15",
+      "priority": "P1",
+      "status": "implemented_source_static_verified",
+      "title": "حراسة تقارير الشركات والتصدير على جميع الشركات المطلوبة والعملة وتبديل الجلسة؛ تقوية معادلات CSV ذات بادئة تحكم وتنسيق عنوان مستند الأعمال."
+    },
+    {
+      "id": "R12-16",
+      "priority": "P0",
+      "status": "pending_real_operations_reconciliation",
+      "title": "مصالحة العمليات التاريخية والمالية والتعارضات ذات نتائج غير مؤكدة بأدلة خادم/مستخدم حقيقية. لم تُفتح قاعدة أعمال ولم تُجرَ مصالحة بيانات فعلية."
+    },
+    {
+      "id": "R12-17",
+      "priority": "P0",
+      "status": "pending_ui_acceptance",
+      "title": "قبول فقد التأكيد وتعطل العميل وإعادة التشغيل وانتهاء lease والتعارض واستعادة SQLite والصور وقفل التبويبات/الأجهزة عبر التطبيق الجاهز فقط."
+    },
+    {
+      "id": "R12-18",
+      "priority": "P0",
+      "status": "pending_cloud_delivery_invoice_contract",
+      "title": "دمج رسوم فئات إدارة الشحن في الخادم والطلب والفاتورة والضريبة وإيراد الشحن والاسترداد دون تسعير موازٍ؛ المسار المدفوع محجوب صراحة حتى ذلك."
+    },
+    {
+      "id": "R12-19",
+      "priority": "P1",
+      "status": "pending_feature_acceptance_and_remaining_backlog",
+      "title": "قبول الحسابات والعملات والبنوك والمحافظ ووجهات الدفع والكتالوج والبحث وواتساب والتقارير؛ ودعم بقية المستودعات والاستلام وحالات الشحن وفشل التسليم والاسترداد وكل المهام الموروثة."
+    },
+    {
+      "id": "R12-20",
+      "priority": "P1",
+      "status": "pending_external_integration",
+      "title": "اعتمادات Meta وwebhook والتحقق وحساب التخزين وسياسات تنظيف الرفع وخدمات الدفع الخارجية واختبارات التكامل؛ لا معلومات ربط أو أرقام وهمية."
+    },
+    {
+      "id": "R12-21",
+      "priority": "P0",
+      "status": "blocked_until_evidence_and_approval",
+      "title": "اعتماد التعافي وإعادة الربط بعد مراجعة مصدر البيانات والوجهة والملكية ومطابقة كل العمليات. لا مسح restore_review_required من تقرير أو ملاحظة."
+    },
+    {
+      "id": "R12-22",
+      "priority": "P1",
+      "status": "deferred_until_overall_approval",
+      "title": "بناءات v23 نظيفة متطابقة للويب والتطبيق والمحلي، تجربة واجهة واحدة وSQLite حقيقي مع الصور، بوابات الأمان والتراخيص والخصوصية والإتاحة والأداء ثم نشر مرحلي مع rollback."
+    }
+  ],
+  "all_previous_tasks_retained": true
+}

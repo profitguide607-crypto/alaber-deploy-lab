@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "checks": [
+    "previously_saved_reviewer_persisted_in_user_picker_no_duplicate_creation",
+    "limited_local_reviewer_logged_in_without_owner_identity",
+    "eight_privileged_routes_denied_without_leaking_owner_data",
+    "chart_read_allowed_add_account_absent",
+    "accounting_read_remains_available",
+    "least_privilege_account_can_sign_out",
+    "owner_login_restored_via_real_sign_in"
+  ],
+  "blocked_routes": [
+    "/admin/users",
+    "/admin/catalog",
+    "/admin/banks",
+    "/admin/delivery-partners",
+    "/admin/collections",
+    "/admin/marketplace/local-sources",
+    "/admin/manual-sales",
+    "/admin/local-data"
+  ],
+  "role": "مراجع plus screen:account",
+  "admin_permissions_granted": false,
+  "db_or_api_state_injection": false,
+  "real_ui_only": true,
+  "errors": [],
+  "passwords_in_evidence": false
+}

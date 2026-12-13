@@ -1,0 +1,68 @@
+startup-with-batched-vfs-o1
+- img
+- group:
+  - text: AlABER
+  - button "English"
+  - text: AlABER بوابتك إلى تجارة أذكى عزل واضح لكل شركة يعمل بلا إنترنت ادخل إلى مساحة عملك بثقة، أو استكشف المتجر كزائر في لحظات. تسجيل الدخول
+  - textbox "اسم المستخدم"
+  - textbox "كلمة المرور"
+  - button "إظهار كلمة المرور"
+  - button "الشركة كل الشركات المسموح بها"
+  - checkbox "تذكرني على هذا الجهاز" [checked]
+  - button "تسجيل الدخول"
+  - button "دخول كعميل (زائر)"
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+independent-reviewer-orders
+- button "طلباتي علامة التبويب 1 من 2"
+- button "حسابي علامة التبويب 2 من 2"
+- button "محلي / دون اتصال محلي / دون اتصال"
+- button "البحث الشامل"
+- heading "إدارة الطلبات" [level=2]
+- button "تحديث"
+- group:
+  - checkbox "الكل" [checked]
+  - checkbox "تم التسليم"
+- group:
+  - 'checkbox "المحصل: الكل"'
+  - 'checkbox "الموصل: الكل"'
+  - 'checkbox "حساب النقدية: الكل"'
+- group:
+  - 'group "طلب رقم ORD-0001 تم التسليم العميل: اختبار دورة البيع المعزولة R18 إجمالي الطلب 225 ر.ي الدفع: عند الاستلام رسوم التوصيل: 25 ر.ي خصم البضائع: 0 ر.ي المدفوع: 225 · المتبقي: 0 أُنشئ: 2026-11-04 11:28 • الموافقة: 2026-11-04 11:29"':
+    - 'group "صنف قبول المشتريات والعملات R16 سعر الوحدة: 100 ر.ي الكمية: 2 إجمالي البند: 200 ر.ي"':
+      - img "صنف قبول المشتريات والعملات R16"
+    - button "الضمان والمرتجعات"
+    - button "توجيه التحصيل والتوصيل"
+    - button "تعليق الفاتورة"
+independent-reviewer-refund-panel
+- alertdialog:
+  - text: الضمان والمرتجعات
+  - group:
+    - text: "الفاتورة: ORD-0001 • 0 YER العهدة إعادة تصنيف مديونية وليست إثبات استلام نقد. لا يوجد صرف تلقائي أو مزامنة سحابية لهذه الدورة. مرتجع return-1793792184915000 • 225 YER تم الاستلام والترحيل"
+    - group "فشل التوصيل وتسوية رصيد العميل لا ينفذ التطبيق تحويلاً بنكياً أو محفظياً. الحجز لا يصرف مالاً. ترحيل الصرف اليدوي يتطلب دليلاً ومراجعاً مخولاً آخر؛ عند الشك يظل المبلغ محجوزاً.":
+      - button "تعذر تحميل رصيد النطاق المصرح — تحديث دون بيانات بديلة"
+  - button "إغلاق"
+{
+  "source_commit": "e36d467",
+  "existing_isolated_profile": true,
+  "expected_js_sha256": "9712a5204271d5c89caa5a8e45220d8d6f9b9f0a4b4a8a4dbb73953948332f79",
+  "loaded_js_verified": true,
+  "financial_actions": 0,
+  "gate_accepted": false,
+  "sign_in_ready_seconds": 16.2,
+  "latest_stage": [],
+  "credential_wait_seconds": 63.68,
+  "reviewer_authenticated": true,
+  "page_errors": [],
+  "original_indexeddb_unchanged": true
+}

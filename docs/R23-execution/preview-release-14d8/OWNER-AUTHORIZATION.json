@@ -1,0 +1,19 @@
+{
+  "provided_date": "2026-11-17",
+  "preview_and_backup_cleanup_authorized": true,
+  "closed_items_not_reopened": true,
+  "base_source_immutable": true,
+  "latest_PREVIEW_flag_instruction_authorizes_UI_only_derivative": true,
+  "public_publish_prohibited": true,
+  "destination_private_repository_verified": true,
+  "release_draft_prerelease": false,
+  "production_builds_not_authorized": true,
+  "secrets_scope": "Known owner-project credentials only, encrypted GitHub Secrets. No platform/assistant secrets collected; nothing secret committed or uploaded as release assets.",
+  "source_backup_tags": {
+    "backup-source-14d8e57e-20261117": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+    "backup-evidence-cce3a363-20261117": "cce3a363dba8ef68874d046532e44b8db8b38486"
+  },
+  "credential_backup_limit": "Access credential secret API write+metadata verified but plaintext restore not claimed. Local credential original retained. Test-key restore from Secrets was verified in CI against public cert; final APK pinned to it.",
+  "private_prerelease_only": true,
+  "repository_private_before_and_after_publish_verified": true
+}

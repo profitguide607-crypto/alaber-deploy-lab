@@ -1,0 +1,106 @@
+{
+  "source_commit": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+  "version": "3.1.0+59",
+  "production_ready": false,
+  "review_release_verified": true,
+  "kept_release_count": 3,
+  "runtime_source_unchanged_since_verified_b58": true,
+  "prior_runtime_tests_reused_not_rerun": {
+    "source_commit": "b2ddacc802e94c2051f8e3193ba98ade9b3892e6",
+    "flutter": 17,
+    "server_identity": 5,
+    "reason": "git diff app/lib server/src is empty"
+  },
+  "current_round_tests": {
+    "release_contracts": 9,
+    "workflow_and_web_contracts": 36,
+    "dependency_audit_vulnerabilities": 0
+  },
+  "closed_round_scopes": [
+    {
+      "id": "REL-01",
+      "description": "حصر الإصدارات والاحتفاظ بآخر ثلاثة منشورة بعد التحقق من البديل",
+      "status": "VERIFIED",
+      "evidence": "RELEASE-RETENTION-RESULT.json"
+    },
+    {
+      "id": "REL-02",
+      "description": "اختبار رفع Actions وتجاوز حاجز Artifacts بمسار Releases دون اشتراك مدفوع",
+      "status": "DELIVERY_UNBLOCKED_QUOTA_STILL_REPORTED",
+      "evidence": "VERIFY-STEPS-OBSERVED.json"
+    },
+    {
+      "id": "REL-03",
+      "description": "اشتقاق رقم الإصدار من السورس وتشغيل workflow من tag ثابت",
+      "status": "VERIFIED",
+      "evidence": "CI-STATUS.json"
+    },
+    {
+      "id": "REL-04",
+      "description": "تجميع Web وAndroid وLinux من نفس المصدر والتحقق من توقيع ونسخ APK",
+      "status": "VERIFIED",
+      "evidence": "VERIFIED-RELEASE.json"
+    },
+    {
+      "id": "REL-05",
+      "description": "منع نشر مسودة ناقصة وتثبيت release_id بين وظائف الرفع المتوازية",
+      "status": "VERIFIED",
+      "evidence": "CI-STATUS.json"
+    },
+    {
+      "id": "REL-06",
+      "description": "رفع V26 ومطابقة بصمة JavaScript البعيد والحفاظ على V25",
+      "status": "VERIFIED",
+      "evidence": "DEPLOYMENT.json"
+    },
+    {
+      "id": "REL-07",
+      "description": "قبول واجهة محايدة معزولة: تغيير كلمة المرور والإعدادات وحدود الهوية والتجاوب",
+      "status": "VERIFIED_LIMITED_UI_NOT_BUSINESS_CYCLE",
+      "evidence": "UI-ACCEPTANCE.json"
+    }
+  ],
+  "remaining_blockers": [
+    {
+      "id": "P0-MOBILE",
+      "scope": "SOFTWARE",
+      "gap": "مشغل Android/iOS المدمج غير منفذ؛ APK عميل ليس سيرفر Node على الهاتف",
+      "acceptance": "ABI متوافق وnode:sqlite واعتماديات وخدمة خلفية ثم قبول هاتف فعلي"
+    },
+    {
+      "id": "P0-AUTHORITY",
+      "scope": "SOFTWARE_AND_EXISTING_DATA_ACCEPTANCE",
+      "gap": "ربط هوية Argon2 المحلية ومخزن entity_records بسلطة الخادم العلائقية ونقل البيانات القائمة غير مكتمل",
+      "acceptance": "عقد اعتماد/هجرة موثق يحفظ المعرفات والأرصدة والصور دون تحويل صامت أو تجاوز الحجر الصحي"
+    },
+    {
+      "id": "P0-LAN",
+      "scope": "SOFTWARE_THEN_OWNER_NETWORK",
+      "gap": "اكتشاف واقتران LAN وشهادة TLS موثوقة وقبول خارج localhost غير مثبتين",
+      "acceptance": "هوية جهاز وشهادة ومصادقة وعزل على جهازين؛ لا قبول self-signed أو منح إدارة من Wi-Fi"
+    },
+    {
+      "id": "P0-SYNC",
+      "scope": "SOFTWARE_THEN_UI_ACCEPTANCE",
+      "gap": "التغذية الشاملة لكل المجالات والمزامنة والتعارضات متعددة الأجهزة غير مقبولة",
+      "acceptance": "دورة واجهة واحدة وتكرار/انقطاع اتصال واستئناف بلا فقد مع نسخ وأدلة؛ لا مولد معاملات من الطرفية"
+    },
+    {
+      "id": "P0-BUSINESS",
+      "scope": "AUTHORIZED_OWNER_UI_DATA",
+      "gap": "قبول دورة البيع/التحصيل/الإرجاع والعضوية والهوية البعيدة لم يُغلق",
+      "acceptance": "بيانات مالك معتمدة، من الواجهة الأصلية فقط، ثم SQLite+وسائط"
+    },
+    {
+      "id": "P0-PRODUCTION",
+      "scope": "INTEGRATION_AND_OWNER_APPROVAL",
+      "gap": "اعتماد الإنتاج العام والأجهزة والطباعة غير متحقق",
+      "acceptance": "إغلاق الموانع السابقة ثم قبول الأجهزة والشبكة والطباعة وموافقة المالك؛ لا تغيير production_ready قبل ذلك"
+    }
+  ],
+  "all_project_gaps_closed": false,
+  "no_business_transactions_created": true,
+  "no_existing_user_data_deleted": true,
+  "source_tags_and_history_preserved": true,
+  "actions_artifacts_deleted": false
+}

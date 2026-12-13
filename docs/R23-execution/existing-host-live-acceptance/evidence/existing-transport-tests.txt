@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: existing native transport rejects data-witness-read-v1 sealed without database access or listener
+ok 1 - existing native transport rejects data-witness-read-v1 sealed without database access or listener
+  ---
+  duration_ms: 191.96348
+  type: 'test'
+  ...
+# Subtest: existing native transport rejects data-witness-read-v1 plaintext without database access or listener
+ok 2 - existing native transport rejects data-witness-read-v1 plaintext without database access or listener
+  ---
+  duration_ms: 15.449224
+  type: 'test'
+  ...
+# Subtest: existing native transport rejects data-witness-commit-v1 sealed without database access or listener
+ok 3 - existing native transport rejects data-witness-commit-v1 sealed without database access or listener
+  ---
+  duration_ms: 5.884518
+  type: 'test'
+  ...
+# Subtest: existing native transport rejects data-witness-commit-v1 plaintext without database access or listener
+ok 4 - existing native transport rejects data-witness-commit-v1 plaintext without database access or listener
+  ---
+  duration_ms: 6.868775
+  type: 'test'
+  ...
+# Subtest: existing native transport rejects data-witness-status-v1 sealed without database access or listener
+ok 5 - existing native transport rejects data-witness-status-v1 sealed without database access or listener
+  ---
+  duration_ms: 4.802602
+  type: 'test'
+  ...
+# Subtest: existing native transport rejects data-witness-status-v1 plaintext without database access or listener
+ok 6 - existing native transport rejects data-witness-status-v1 plaintext without database access or listener
+  ---
+  duration_ms: 2.954422
+  type: 'test'
+  ...
+# Subtest: no existing runtime entrypoint binds the witness; configured cloud URL is not native-channel authority
+ok 7 - no existing runtime entrypoint binds the witness; configured cloud URL is not native-channel authority
+  ---
+  duration_ms: 2.745826
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2534.087881

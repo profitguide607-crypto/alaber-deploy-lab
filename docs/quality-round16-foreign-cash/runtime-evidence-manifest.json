@@ -1,0 +1,16 @@
+{
+  "local_current_source_UI_opened": true,
+  "real_UI_click_validation_executed": true,
+  "ui_evidence": [
+    "ui-review.json",
+    "ui/07-negative.json",
+    "ui/07-no-unproven-funds.png"
+  ],
+  "successful_financial_documents": [],
+  "actual_posted_journal_ids": [],
+  "actual_stock_movements": [],
+  "supplier_statements": [],
+  "currency_balance_reports": [],
+  "general_ledger_reconciliation": [],
+  "reason": "اختبار المعاينة السلبي لا ينشئ سنداً أو قيداً؛ لم تُنفذ دورة قبول مالية. لا مستندات مصطنعة أو اختبارات API بديلة."
+}

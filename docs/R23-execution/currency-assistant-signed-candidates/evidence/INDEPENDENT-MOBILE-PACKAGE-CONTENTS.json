@@ -1,0 +1,169 @@
+[
+  {
+    "apk": "AlABER-Android-3.1.0-b60-arm64.apk",
+    "embedded_manifest_matches_pinned_build": true,
+    "runtime_matches_pinned_library": true,
+    "existing_server_dist_present": true,
+    "private_vault_or_user_database_files_detected": false,
+    "native_libraries": [
+      {
+        "path": "lib/arm64-v8a/libalaber_mobile_host.so",
+        "bits": 64,
+        "load_segment_alignments": [
+          16384,
+          16384,
+          16384
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      },
+      {
+        "path": "lib/arm64-v8a/libapp.so",
+        "bits": 64,
+        "load_segment_alignments": [
+          65536,
+          65536,
+          65536
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      },
+      {
+        "path": "lib/arm64-v8a/libc++_shared.so",
+        "bits": 64,
+        "load_segment_alignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      },
+      {
+        "path": "lib/arm64-v8a/libdartjni.so",
+        "bits": 64,
+        "load_segment_alignments": [
+          16384,
+          16384,
+          16384
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      },
+      {
+        "path": "lib/arm64-v8a/libflutter.so",
+        "bits": 64,
+        "load_segment_alignments": [
+          65536,
+          65536,
+          65536
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      },
+      {
+        "path": "lib/arm64-v8a/libnode.so",
+        "bits": 64,
+        "load_segment_alignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      },
+      {
+        "path": "lib/arm64-v8a/libsqlite3.so",
+        "bits": 64,
+        "load_segment_alignments": [
+          16384,
+          16384,
+          16384
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      }
+    ],
+    "runtime_execution_verified": false,
+    "authority_ready": false,
+    "production_ready": false
+  },
+  {
+    "apk": "AlABER-Android-3.1.0-b60-armv7.apk",
+    "embedded_manifest_matches_pinned_build": true,
+    "runtime_matches_pinned_library": true,
+    "existing_server_dist_present": true,
+    "private_vault_or_user_database_files_detected": false,
+    "native_libraries": [
+      {
+        "path": "lib/armeabi-v7a/libalaber_mobile_host.so",
+        "bits": 32,
+        "load_segment_alignments": [
+          16384,
+          16384
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      },
+      {
+        "path": "lib/armeabi-v7a/libapp.so",
+        "bits": 32,
+        "load_segment_alignments": [
+          16384,
+          16384,
+          16384
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      },
+      {
+        "path": "lib/armeabi-v7a/libc++_shared.so",
+        "bits": 32,
+        "load_segment_alignments": [
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "at_least_16kb_elf_load_alignment": false
+      },
+      {
+        "path": "lib/armeabi-v7a/libdartjni.so",
+        "bits": 32,
+        "load_segment_alignments": [
+          16384,
+          16384,
+          16384
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      },
+      {
+        "path": "lib/armeabi-v7a/libflutter.so",
+        "bits": 32,
+        "load_segment_alignments": [
+          65536,
+          65536,
+          65536
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      },
+      {
+        "path": "lib/armeabi-v7a/libnode.so",
+        "bits": 32,
+        "load_segment_alignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      },
+      {
+        "path": "lib/armeabi-v7a/libsqlite3.so",
+        "bits": 32,
+        "load_segment_alignments": [
+          16384,
+          16384,
+          16384
+        ],
+        "at_least_16kb_elf_load_alignment": true
+      }
+    ],
+    "runtime_execution_verified": false,
+    "authority_ready": false,
+    "production_ready": false
+  }
+]

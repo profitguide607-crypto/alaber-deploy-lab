@@ -1,0 +1,577 @@
+{
+  "source_commit": "5dc7ab66730d1c669357a0c4fda717bae8fca735",
+  "files": {
+    "R18-SALES-PROGRESS.html": {
+      "bytes": 9438,
+      "sha256": "77a23bf3b0e8f9e1774374f2e76d513d2138635be436e85c99ae0199797deb69"
+    },
+    "actual-sales-ui.json": {
+      "bytes": 1677,
+      "sha256": "60f0addc170e51145e5cdfdc1a9c29752a9719d9dd1ca0ea669ea057746a67e2"
+    },
+    "analyze-initial.txt": {
+      "bytes": 714,
+      "sha256": "b86b481efdfd52faf2b496ea768719a217b88dfcc3b71344b283ac7b065f78d8"
+    },
+    "analyze-media.txt": {
+      "bytes": 96,
+      "sha256": "1140446f9744550bfb5f0764093421759df58fec6271d5efc0da82fba588868b"
+    },
+    "analyze-reporting-fixed.txt": {
+      "bytes": 96,
+      "sha256": "19f92f1517c8879e42feb066be570a6ed65a62abafee5f2e8c16de2430aaf27f"
+    },
+    "analyze-reporting.txt": {
+      "bytes": 291,
+      "sha256": "e15602816040bcc6d498ec6a0baa3253828488e9931fdcf8f397400cea69693b"
+    },
+    "analyze.txt": {
+      "bytes": 96,
+      "sha256": "f85fff84ff0f993dfb0c21783960781d7ce1fa73f9d729e0869a99a64a8e8536"
+    },
+    "continuation.json": {
+      "bytes": 644,
+      "sha256": "b6e3d8d45877a6695fa7c16aaae337f3ded76cdf9823f6ed8ca50682e899e4ab"
+    },
+    "create-run-after-menu-fix.txt": {
+      "bytes": 4131,
+      "sha256": "7a2bcc03df235e59aa7f99b2b2ffe5772118f305df97be15ff0fa52801f4163a"
+    },
+    "create-run.txt": {
+      "bytes": 979,
+      "sha256": "76e46435c23588863be2cb927c7b8df883418191913c94634b985a8681e71213"
+    },
+    "credit-readonly-tests.txt": {
+      "bytes": 469,
+      "sha256": "c07497042188ab46be917c8fe4868f86d93b3bdffcc0b6f0a60c31f5b9ecca41"
+    },
+    "deliver-run-keyboard.txt": {
+      "bytes": 5024,
+      "sha256": "5075db6caa1f74bc8e1acb73984681810d454785ae3d885dec7bb652296b4a5f"
+    },
+    "deliver-run.txt": {
+      "bytes": 3006,
+      "sha256": "978b39899c8fe4e068e5b03897ceb81494907b071e3dbebe394bbe610e586d0e"
+    },
+    "delivery-probe.txt": {
+      "bytes": 921,
+      "sha256": "cde7932ce15d616537490bb0596e2dfb3a3126c4ad38a75712d42e907a776253"
+    },
+    "developer-tasks.json": {
+      "bytes": 12058,
+      "sha256": "f561060fbaee8100290eaf06ed7d0a8fdad2b42957c47383fbb5e35789db3094"
+    },
+    "external-requirements.json": {
+      "bytes": 5223,
+      "sha256": "13fe349cfbb6130a449b1fc4e14694d62c76458f10aba2f8aa8691e2e450659a"
+    },
+    "gate-register.json": {
+      "bytes": 27563,
+      "sha256": "e169757ab35dccc5878a0ed0b770732be301327e14222376e71e183ddd3479ce"
+    },
+    "image-content-tests.txt": {
+      "bytes": 358,
+      "sha256": "cc2e83e95255b2dae79c933b5f08ec3f0f7feb80d5b18b720eaf274055bf683e"
+    },
+    "implementation-commits.json": {
+      "bytes": 645,
+      "sha256": "554d1423efef8b3e5a2f3c8053e94371e366aee2d9f0a7444cb1b5a76947e0c0"
+    },
+    "line-limits-final.txt": {
+      "bytes": 2314,
+      "sha256": "cb0746e380a0c21a86aaa4d3a0fad77278515d2c5ddcaf101bd678c1be63295f"
+    },
+    "line-limits.txt": {
+      "bytes": 2314,
+      "sha256": "cb0746e380a0c21a86aaa4d3a0fad77278515d2c5ddcaf101bd678c1be63295f"
+    },
+    "lint-fix.txt": {
+      "bytes": 360,
+      "sha256": "285828976af0693bcf893a1c68a9fe3dcd34ce09e7981b288685379621024466"
+    },
+    "order-url.txt": {
+      "bytes": 31,
+      "sha256": "dbce5e707aa00f005efdb6623eed73dbe0c590cdfc30bca6e45c96c1dc54e8af"
+    },
+    "original-workspace-unchanged.json": {
+      "bytes": 290,
+      "sha256": "3d0902f38f6cf5bc3c7d2172f08013c9c9903090323bf5cdfb7f77df392b56fc"
+    },
+    "probe.txt": {
+      "bytes": 2382,
+      "sha256": "f3cc1401e5ad0df7e6a506fa53bbe6f05e49a46fe8321a62cb974116d2d4e2b9"
+    },
+    "progress-run.txt": {
+      "bytes": 12856,
+      "sha256": "2cd4e96c19dfeabd024c0ac7ec281b07f6432e09e1dcc92b868b42ceeaf0e123"
+    },
+    "receipt-probe.txt": {
+      "bytes": 3722,
+      "sha256": "dd8c625469a420c1af02d480d213bc0178ff7695fe8e14c1bd0378debf736a7e"
+    },
+    "record-result.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "refund-prepare-menu-fixed.txt": {
+      "bytes": 9697,
+      "sha256": "e749a7ef394d89e83c09dbc9b6e105584901d3d00dfdbd9cf53f631c3713c9aa"
+    },
+    "refund-prepare-run.txt": {
+      "bytes": 7904,
+      "sha256": "78184413d19b6c17aad61173c5a1d7b6d7c4299518e4413ce6c7e54a0eeb26f6"
+    },
+    "remaining-work.json": {
+      "bytes": 1800,
+      "sha256": "925c5a186cad76dd46eb0ff13c077d94984d9d895bbc012fc8fcb0dd646753b3"
+    },
+    "reservation-readonly-tests.txt": {
+      "bytes": 823,
+      "sha256": "b973b360a8741fb6d0311b2bc1be026aac8c91e48755a3838aeb6e2b1182181e"
+    },
+    "return-run.txt": {
+      "bytes": 11511,
+      "sha256": "baa4533d9fcf332fd373acf10dba96f2eecb52058857fa0df1d5286fad254068"
+    },
+    "reviewer-create-run.txt": {
+      "bytes": 9743,
+      "sha256": "4290ff06a1bc00517339757c902598310dd8ef22b090018672d7e29c1cecbc2d"
+    },
+    "reviewer-login-probe.txt": {
+      "bytes": 1790,
+      "sha256": "6fe13311ab4e475d4b154dc96ae5c1e93a1f35e45f2f501bb5dc9410f430f748"
+    },
+    "reviewer-login-run.txt": {
+      "bytes": 1118,
+      "sha256": "a55e61cd4b4ae03e74199db3c7bc3b5e6ee36cbb0e730a344466c57088d7ea9a"
+    },
+    "reviewer-resume-run.txt": {
+      "bytes": 1185,
+      "sha256": "af805c128bd10747d5c4d8d0d68feecdc2af467a79810db1fc50881cc2b4ed61"
+    },
+    "settle-run.txt": {
+      "bytes": 2963,
+      "sha256": "52b6b788576ccacdd300bfe94272978486c3bf64732029d877b2ef65efc60251"
+    },
+    "ui/sales-after-owner-signout.png": {
+      "bytes": 112892,
+      "sha256": "9f689996c61dd041bbb7821a79ddc554d7b6dc4b68e4a0a84baef9b67d78ea5b"
+    },
+    "ui/sales-after-owner-signout.txt": {
+      "bytes": 1125,
+      "sha256": "02522fad2910dc1596e3f706d8c542ad54b3ec371ff22e0ad791876e88d41b55"
+    },
+    "ui/sales-approved.png": {
+      "bytes": 99183,
+      "sha256": "28a488c2ac38d7c894c94cd5194f1aaace0256c436cb90fee953c37e91d4a2f0"
+    },
+    "ui/sales-approved.txt": {
+      "bytes": 1528,
+      "sha256": "7de2b101a61d68558d2c482a8d75aceb68b49a4034d4ac61bb0d97ab304e9c02"
+    },
+    "ui/sales-before-partial-collection.png": {
+      "bytes": 96797,
+      "sha256": "f9431cffe65311567a934e1477c790e8a4bc0c63dd2351e6415d14d377fbfab3"
+    },
+    "ui/sales-before-partial-collection.txt": {
+      "bytes": 1506,
+      "sha256": "7c45dec6a600b56ae45b6f34c9d47fc5fdc2713f74331aa973e71fe6ba415754"
+    },
+    "ui/sales-before-quantity-edit.png": {
+      "bytes": 97764,
+      "sha256": "3e42c685cd07164156fdda01a6b95e9ba1bb29d6cb0a7b824fcbc569deb37e74"
+    },
+    "ui/sales-before-quantity-edit.txt": {
+      "bytes": 1610,
+      "sha256": "20d292b33262fbb1b7ce995154e0a70461c17b4fe2be19d80a604316f51fc81c"
+    },
+    "ui/sales-before-return.png": {
+      "bytes": 149837,
+      "sha256": "cc9eb6cafd9032d2ae81fafce41ec1b3fbb7678109211f2ed4fd7b859ba99b56"
+    },
+    "ui/sales-before-return.txt": {
+      "bytes": 2351,
+      "sha256": "5608d9a538f4a1f6d3d9b8abcbe9a55e51915a97d2a0a03cea07d97e7d1b2f35"
+    },
+    "ui/sales-cash-receipt-paid-no-undertaking.png": {
+      "bytes": 44647,
+      "sha256": "246f6ded07c6ee31ee47f3311ab0f5fb0d12473a8e8bb68f3251b946ef8f768e"
+    },
+    "ui/sales-cash-receipt-paid-no-undertaking.txt": {
+      "bytes": 799,
+      "sha256": "ddda0c26a06d2ddf5533b7a68dc95714fbae537b848c57fbbf5750475126f239"
+    },
+    "ui/sales-collection-dialog.png": {
+      "bytes": 101417,
+      "sha256": "1a4d0d2d783b24318c9ad4fcf0c30fef0be3de4990060850db79cbc19ee63a74"
+    },
+    "ui/sales-collection-dialog.txt": {
+      "bytes": 282,
+      "sha256": "d8d83a11a7dec59bf25a9f0eb5cbcd4d744a0b59df4d6f5de30cacf635577fe8"
+    },
+    "ui/sales-create-outcome.png": {
+      "bytes": 43731,
+      "sha256": "c41ddbaa59d4bdf2e811f614e527bd9ace7f09920bd686f6d21c376e86daf724"
+    },
+    "ui/sales-create-outcome.txt": {
+      "bytes": 236,
+      "sha256": "1d64f9f9c7057ea1e3f17f4a6b556b718266204ed8d48bba52383b719cf7469b"
+    },
+    "ui/sales-created-management.png": {
+      "bytes": 97764,
+      "sha256": "3e42c685cd07164156fdda01a6b95e9ba1bb29d6cb0a7b824fcbc569deb37e74"
+    },
+    "ui/sales-created-management.txt": {
+      "bytes": 1610,
+      "sha256": "20d292b33262fbb1b7ce995154e0a70461c17b4fe2be19d80a604316f51fc81c"
+    },
+    "ui/sales-customer-order-detail.png": {
+      "bytes": 134862,
+      "sha256": "831ff4626db2d8ab5b1387fcd89dbd3cd1cf8dfabd9ec77706afe17935be9cb8"
+    },
+    "ui/sales-customer-order-detail.txt": {
+      "bytes": 2124,
+      "sha256": "5ece3f822a488e468f7a91cd50e43a1ca5d44c6d7b24357d4d60b9861643b2f7"
+    },
+    "ui/sales-customer-statement-after-return.png": {
+      "bytes": 82602,
+      "sha256": "e01920fdb9433d086a093232af41eb66826a3ac79d918e905164c6848dd52949"
+    },
+    "ui/sales-customer-statement-after-return.txt": {
+      "bytes": 1169,
+      "sha256": "7bbe08f5ebc264d84594e6a0af5ae9bf169fda6d3d78125770d0f5b92f8b2dff"
+    },
+    "ui/sales-delivered-management.png": {
+      "bytes": 91334,
+      "sha256": "35c25fedd5a6abd6670ccc24d58e0563e91bd8589eb995ac464908457c302aab"
+    },
+    "ui/sales-delivered-management.txt": {
+      "bytes": 1446,
+      "sha256": "c514f6d3adf41440ee2f288ed65d20f7c62cf932cc46bea4b3363492b3f4b221"
+    },
+    "ui/sales-final-review.png": {
+      "bytes": 114870,
+      "sha256": "3215923ef1ce130966f3324e35740af91f9a5c80ce36196aecf6df0154a154d3"
+    },
+    "ui/sales-final-review.txt": {
+      "bytes": 495,
+      "sha256": "a4f32e3ed68e8ba18906bb2943d0bbdf311949b0360e6a0ff595d69c7a4ce2b1"
+    },
+    "ui/sales-financial-report-options.png": {
+      "bytes": 60537,
+      "sha256": "0564fb9fee37319704393e60231c23a3c06dc983f178e37fa79599fd63378233"
+    },
+    "ui/sales-financial-report-options.txt": {
+      "bytes": 1051,
+      "sha256": "2417cc70a8bbfb1b05b4e5a188112879bd284eb49d4c331023b1502bc56eade8"
+    },
+    "ui/sales-initial-cart.png": {
+      "bytes": 91593,
+      "sha256": "e40451409ee315b5a5ea87b4ab9534ff9a6d12ecf0ca2d629939adff581d01c5"
+    },
+    "ui/sales-initial-cart.txt": {
+      "bytes": 1486,
+      "sha256": "03bb6ae60aa3db497a3512d8ecf0b836d9e5edf1b3f9a41f1dbc5781e2009500"
+    },
+    "ui/sales-initial-management.png": {
+      "bytes": 42831,
+      "sha256": "f81d5bfc34d7881b148fce4b2323e77cdd9181b3da3cf38ac285528ff7725e75"
+    },
+    "ui/sales-initial-management.txt": {
+      "bytes": 797,
+      "sha256": "794da9eae1b8de625c59fb2a62259fd015736bfd2c81f5dac964ea036c31cc7c"
+    },
+    "ui/sales-isolated-session-controls.png": {
+      "bytes": 93343,
+      "sha256": "91aae3a172bbd7205193a485228c9a98190df9686e8b7e7cf361747a078b3445"
+    },
+    "ui/sales-isolated-session-controls.txt": {
+      "bytes": 1420,
+      "sha256": "d8263e3e7ea7468a48908326ab5de4e7e58bfc9f7eaf67bf4099ffcca8034bde"
+    },
+    "ui/sales-live-customers.png": {
+      "bytes": 46473,
+      "sha256": "8a645e79e5cf9ff3b9cb3116b459ef3a1ec641ea492c68e36b35f70d5fb9371e"
+    },
+    "ui/sales-live-customers.txt": {
+      "bytes": 801,
+      "sha256": "d7ace987d0a0c94a6980eac631b55eb1f5308ba950cfa1b1e1a246735271ddea"
+    },
+    "ui/sales-orders-before-settlement.png": {
+      "bytes": 30810,
+      "sha256": "223a332ffc6087201c9e65285a95155fb4e7884d7af866433f72280b535ed9dd"
+    },
+    "ui/sales-orders-before-settlement.txt": {
+      "bytes": 500,
+      "sha256": "8425239f3bbb2ee67d11231c821b8a108b86d84a4a1808dd8c7335659201feab"
+    },
+    "ui/sales-overpayment-rejected.png": {
+      "bytes": 104858,
+      "sha256": "0b8fc48d3f1970d016675933b7d57c887311eadb6a5689065bbc6dfced555d3f"
+    },
+    "ui/sales-overpayment-rejected.txt": {
+      "bytes": 378,
+      "sha256": "4abc3ab530c4fbdad51432c02a42e6839732693922caf275d7c3624019bfbf6e"
+    },
+    "ui/sales-paid-before-delivery.png": {
+      "bytes": 94793,
+      "sha256": "ed3c0856ae2e772dc12fa6285b383b06c7ea88df2ef911231722e9851f3ea249"
+    },
+    "ui/sales-paid-before-delivery.txt": {
+      "bytes": 1477,
+      "sha256": "b8fe4762ba8b24fdcbf5609c1348a3dffde968ea238a6ff01a7380dba2b2cffa"
+    },
+    "ui/sales-paid-confirmed-no-repeat.png": {
+      "bytes": 92343,
+      "sha256": "6fea104436e34ae38747fab62e52e81e82ed0824000c82eb638a3ffb16eb7987"
+    },
+    "ui/sales-paid-confirmed-no-repeat.txt": {
+      "bytes": 1442,
+      "sha256": "662d49eabcac0c255316fd718d6d92f9dfececb5125947cbb6fc025622ed2312"
+    },
+    "ui/sales-partial-collection.png": {
+      "bytes": 97608,
+      "sha256": "7d0bedef4e58a0901ccdd28e6b59ae0f426313601d9ad75b4cf9cf76fddfcb6c"
+    },
+    "ui/sales-partial-collection.txt": {
+      "bytes": 1505,
+      "sha256": "39f50d3dcea9be8280fe82fdcae4ec15ef322feb42e12d2930ef825744ae2949"
+    },
+    "ui/sales-preparing.png": {
+      "bytes": 99630,
+      "sha256": "9462d9980ffa5d43fcfa36c194aaa21535cf34f336bef8454f243f13f4fbead3"
+    },
+    "ui/sales-preparing.txt": {
+      "bytes": 1545,
+      "sha256": "18dd489d87c8f6993cd1303c8db609efeaf9ee8e65ee99ce0648d631113acf8e"
+    },
+    "ui/sales-quantity-two.png": {
+      "bytes": 100558,
+      "sha256": "498e92d3316cc06631719e6b981d2817b46d5a5c07b094199efd11f250d9080f"
+    },
+    "ui/sales-quantity-two.txt": {
+      "bytes": 1680,
+      "sha256": "0d94b2a43e480810982e9ccd4df681f205aedc863b6cea55cb36b92dd3c5540e"
+    },
+    "ui/sales-ready-before-submit.png": {
+      "bytes": 102747,
+      "sha256": "da404f73d9d4866bb055745a27c5b9e2b50d1425d3e9407abb69b576910d234e"
+    },
+    "ui/sales-ready-before-submit.txt": {
+      "bytes": 1629,
+      "sha256": "c07df9540b4cedb127914eab542b1a57e5285f8c72e5002c43292cfa26cab289"
+    },
+    "ui/sales-receipt-outcome.png": {
+      "bytes": 45843,
+      "sha256": "992dcab7e5994b9572f4ef6941630adbeda08c75629bfe482a3d3eeacc1231c1"
+    },
+    "ui/sales-receipt-outcome.txt": {
+      "bytes": 744,
+      "sha256": "b5c5a10d0b3ba2907ec3dbcda1159df216517d73ef4c48867cb9924374b234d7"
+    },
+    "ui/sales-refund-reservation-form.png": {
+      "bytes": 166439,
+      "sha256": "5652cd9e3579100f399bd9fce346185b81822ef7052c75e1c708fd600407aa01"
+    },
+    "ui/sales-refund-reservation-form.txt": {
+      "bytes": 617,
+      "sha256": "1a94f7be93ca503ae211c64489e52091dc820e560cfd9f729f38724d6a933af5"
+    },
+    "ui/sales-refund-reserved.png": {
+      "bytes": 178744,
+      "sha256": "0ba8973c5ccde7ebb0cfd2175a87847c2ed8d8e4cf37585cbc1096c1a788922e"
+    },
+    "ui/sales-refund-reserved.txt": {
+      "bytes": 2795,
+      "sha256": "1902b67608e8c43406365cc32bf1f00118efff3d82741597f723977789c952a7"
+    },
+    "ui/sales-refundable-credit-current.png": {
+      "bytes": 165267,
+      "sha256": "b32803df9b63c72d91138b39579beb34a9b1e7e2e2cb6f41889da09a43ecf27b"
+    },
+    "ui/sales-refundable-credit-current.txt": {
+      "bytes": 2545,
+      "sha256": "29bd539feff19cf92f0d82bc702e4d7e58cb8d4f594443936033c83a4d2d4987"
+    },
+    "ui/sales-remaining-collection-dialog.png": {
+      "bytes": 101400,
+      "sha256": "f7af45de0246c4b14e391c977de01e5988b625164d57d7f6f437bfd6adca9c8e"
+    },
+    "ui/sales-remaining-collection-dialog.txt": {
+      "bytes": 282,
+      "sha256": "d8d83a11a7dec59bf25a9f0eb5cbcd4d744a0b59df4d6f5de30cacf635577fe8"
+    },
+    "ui/sales-reserved-catalog.png": {
+      "bytes": 118967,
+      "sha256": "45f2f670a9ab2601eab7a4fdf5be9a23ea6ce297bcf4e1536c13a9b5e1c7aecf"
+    },
+    "ui/sales-reserved-catalog.txt": {
+      "bytes": 1438,
+      "sha256": "5546008bd41c31be056f9ed61d69c9d2d704a447a77685799744cd36853c6265"
+    },
+    "ui/sales-return-awaiting-warehouse.png": {
+      "bytes": 174439,
+      "sha256": "6810579547d92577f3cb18210b329d595e5069776a73daa3abde8d0ef72a8452"
+    },
+    "ui/sales-return-awaiting-warehouse.txt": {
+      "bytes": 2633,
+      "sha256": "a257fb412a85945d3c6945577dd133997877367f734d4c5f9667407447c4b42b"
+    },
+    "ui/sales-return-posted.png": {
+      "bytes": 169022,
+      "sha256": "4792162c1095261d5fce0521df9051f849a032867a7c70b0a8e56cf2ac05723e"
+    },
+    "ui/sales-return-posted.txt": {
+      "bytes": 2539,
+      "sha256": "13ba3a250a5e0616fc0a1e8a1242ba14ac114bbae785613d01b5ae626356cda4"
+    },
+    "ui/sales-return-receive-review.png": {
+      "bytes": 167341,
+      "sha256": "a94081afcb71f9c8e70d4f7907ea1e53f64159f9b16970a242be747adb97fd38"
+    },
+    "ui/sales-return-receive-review.txt": {
+      "bytes": 295,
+      "sha256": "737c469633c27746d4530a14f6963f21b57539a0ea994d14b537d55a003f1cdb"
+    },
+    "ui/sales-reviewer-admin-path.png": {
+      "bytes": 192987,
+      "sha256": "4af0114bb4ab1297751021dd88bbbe4cf1286ee0a793bb4366f6ee1aa6c5d4ab"
+    },
+    "ui/sales-reviewer-admin-path.txt": {
+      "bytes": 1940,
+      "sha256": "f5ac87cffcac0d2173306c4c1f9b7d455313c76e7e14253317ca326119594599"
+    },
+    "ui/sales-reviewer-created.png": {
+      "bytes": 191886,
+      "sha256": "e0752d9d586b941243f08e6ca88595e19d1f878c577426ddb68459e9ed46e957"
+    },
+    "ui/sales-reviewer-created.txt": {
+      "bytes": 1951,
+      "sha256": "34ca76a0904c15d7ef472b12194c395d4664288881faae6b831a9d4176c4ce88"
+    },
+    "ui/sales-reviewer-empty-form.png": {
+      "bytes": 328510,
+      "sha256": "fff457e79399f96951d48b67e8ff09450919f1370433201da5a96b9c2275768f"
+    },
+    "ui/sales-reviewer-empty-form.txt": {
+      "bytes": 6190,
+      "sha256": "2a5951dcb2e91600791497e3e73af54dc1bfbef8dbdc4a603a3a521fbb808de3"
+    },
+    "ui/sales-reviewer-existing-selector.png": {
+      "bytes": 195637,
+      "sha256": "1f061c29a0fd17243db6c8cd94c185bed227de6bb5a2912005f0518613684add"
+    },
+    "ui/sales-reviewer-existing-selector.txt": {
+      "bytes": 548,
+      "sha256": "c0957392bb95368bfb06d2da5b66eb3371060a34ea94d71312e09bd0fd5acc98"
+    },
+    "ui/sales-reviewer-login-empty.png": {
+      "bytes": 457436,
+      "sha256": "88fb483a28796c40c8e203c74ffd3790de40a3a502cd02298fb89cd15101dd7d"
+    },
+    "ui/sales-reviewer-login-empty.txt": {
+      "bytes": 706,
+      "sha256": "87f5ffc9283e0f3ba0e56f67008815311d6d58f17b303d4be05822b40bff852f"
+    },
+    "ui/sales-reviewer-login-redacted-diagnostic.txt": {
+      "bytes": 646,
+      "sha256": "ee6442894b416a5c1e53b06b94a517915736c911dc8cda99a0049875dcc77976"
+    },
+    "ui/sales-ship-outcome.png": {
+      "bytes": 98077,
+      "sha256": "470e8d3e625dd10b27c6c2759ebc5085da2f98c96805a051248b2cd725f8dbf6"
+    },
+    "ui/sales-ship-outcome.txt": {
+      "bytes": 1515,
+      "sha256": "994ebe4b307409919ffd28bc36f46a58e98889165446986e04ed10f854674d1e"
+    },
+    "ui/sales-statement-credit-fixed.png": {
+      "bytes": 128761,
+      "sha256": "63e136b0ea46d02fdba2c4fd4603c4bcad63342d897a5eb60810946e86b2b4e1"
+    },
+    "ui/sales-statement-credit-fixed.txt": {
+      "bytes": 1618,
+      "sha256": "ede04e6cfc9b3f70132fa43649f3b98c658e02416f258b576ecd22541d4f211f"
+    },
+    "ui/sales-tracking-before-receipt.png": {
+      "bytes": 50328,
+      "sha256": "a4815f832ee7635e409005806d75ce94b6ea5e40863f51f4d3af44cdd20dad38"
+    },
+    "ui/sales-tracking-before-receipt.txt": {
+      "bytes": 820,
+      "sha256": "25b330882c99faf389ce1ff7cd5c4cd6130b1ab2cfd84e1526705af16c0bd236"
+    },
+    "ui/sales-trial-balance-after-return.png": {
+      "bytes": 138266,
+      "sha256": "869e999f0aba3ef10caf24f39c92037cd89957d7a350c39d4f977a51728dd836"
+    },
+    "ui/sales-trial-balance-after-return.txt": {
+      "bytes": 2277,
+      "sha256": "46019bd72eba36d4151eb27c874f1d5b16f09be675023afffb6b1500b854a93f"
+    },
+    "ui-build-reporting.txt": {
+      "bytes": 771,
+      "sha256": "111d8b7eec5ad8a9adf171800b6193961ed9763d3a2d06433f01ad1c11e794af"
+    },
+    "ui-build.txt": {
+      "bytes": 761,
+      "sha256": "eebba572fe370154f7232243413baee685a3a0e1ec8b7daf4cc5f12fc157adfe"
+    },
+    "ui_sales_create.py": {
+      "bytes": 1272,
+      "sha256": "2248f1dcb2ad3dd34fbc56db334e45ffcbdbdeb68939ca1d6f99d91200868fea"
+    },
+    "ui_sales_deliver.py": {
+      "bytes": 1327,
+      "sha256": "83657fdf70fe3b819a442cdd435ada04aa8015a979dca71f4492e45f76a32c6a"
+    },
+    "ui_sales_delivery_probe.py": {
+      "bytes": 495,
+      "sha256": "1289a96eb7e7d415926b1955267f063d5cf027249f565ba2ca48c663dca3be61"
+    },
+    "ui_sales_probe.py": {
+      "bytes": 773,
+      "sha256": "b476181aa321c33a0513031737777aaf9d956b879c6cf354102b495d7b2f3f41"
+    },
+    "ui_sales_progress.py": {
+      "bytes": 1404,
+      "sha256": "612d9fbaf7e54a61a952453824c4f11380687de7a09b05024099518283875be3"
+    },
+    "ui_sales_receipt_probe.py": {
+      "bytes": 678,
+      "sha256": "d383d965073aeda20ee0da394873143695e09c9aeaacbcde3f61cef86e90d324"
+    },
+    "ui_sales_refund_prepare.py": {
+      "bytes": 1433,
+      "sha256": "c9cb205eb64e5b5c8cd7df212bbef9e0ec7be0441f12836a667caf37843f17bb"
+    },
+    "ui_sales_return.py": {
+      "bytes": 1740,
+      "sha256": "ebb2b4a39019157ab3ae59ddae71b18945517d6a2643b6e831961aedb36e39b5"
+    },
+    "ui_sales_reviewer_create.py": {
+      "bytes": 1220,
+      "sha256": "3363f0c011fead83ab5b8a6f1747a3b84b17f4bc74f1d11fa1a61013bb43e441"
+    },
+    "ui_sales_reviewer_login.py": {
+      "bytes": 1036,
+      "sha256": "44ea75c60089d05cf0752b79859b4ec6352e006097424d9d08653fc697914c1c"
+    },
+    "ui_sales_reviewer_login_probe.py": {
+      "bytes": 678,
+      "sha256": "ac7a310701f9953f5b04d4f16a7aa1056f01f59b4358638a029617c415d97d1d"
+    },
+    "ui_sales_reviewer_resume.py": {
+      "bytes": 1308,
+      "sha256": "4b75fdb1a1f559efe8ec7214dd13e77e3ff105108445892489e6b6e34adf7869"
+    },
+    "ui_sales_settle.py": {
+      "bytes": 1149,
+      "sha256": "99734de58c93d10877e5b595701997adf068af7321199ed4e7569e7c63f52851"
+    },
+    "verification.json": {
+      "bytes": 1269,
+      "sha256": "977767fcc4588e47aa0a5ba7b01a56a201a0e40f85ec8c5f52827651c291262a"
+    }
+  }
+}

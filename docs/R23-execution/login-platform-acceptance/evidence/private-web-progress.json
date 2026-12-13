@@ -1,0 +1,68 @@
+{
+  "run_id": 44168882473,
+  "status": "completed",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "name": "web",
+      "status": "completed",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Pin exact source",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run subosito/flutter-action@v2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run flutter pub get && flutter analyze --no-pub",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run node scripts/check-clean-product-source.mjs && python3 scripts/check-line-limits.py",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Compile private offline browser acceptance build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Store private draft evidence, never publish",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run subosito/flutter-action@v2",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "log": "analyze.txt",
+    "original_raw_gzip": "analyze.txt.raw.gz",
+    "original_sha256": "fcf1c0e2b16360b7e9116b9a1b78b70cdad9a793f00df40e27af50a47aeee1ff",
+    "normalization": "Terminal whitespace only; original byte stream retained."
+  },
+  {
+    "log": "flutter-web-build.txt",
+    "original_raw_gzip": "flutter-web-build.txt.raw.gz",
+    "original_sha256": "7dafb18125b9bda33298cca6de416d460db7c0a90e743d97273681011eb6738b",
+    "normalization": "Terminal whitespace only; original byte stream retained."
+  },
+  {
+    "log": "flutter-757-first-proof-directory-failure.txt",
+    "original_raw_gzip": "flutter-757-first-proof-directory-failure.txt.raw.gz",
+    "original_sha256": "13812b215a7d14deced55040d0737af0e553d45b172a6e7b00a00672aab6e95f",
+    "normalization": "Terminal whitespace only; original byte stream retained."
+  },
+  {
+    "log": "flutter-757-final.txt",
+    "original_raw_gzip": "flutter-757-final.txt.raw.gz",
+    "original_sha256": "a4fe2a1c4b655309e265f73a7cb20609e2eb7f1538297e89e342ee0f473f826f",
+    "normalization": "Terminal whitespace only; original byte stream retained."
+  },
+  {
+    "log": "surge-deployment.txt",
+    "normalization": "Remove extra trailing blank lines for git diff --check; full original retained in raw.gz and untouched execution evidence."
+  }
+]

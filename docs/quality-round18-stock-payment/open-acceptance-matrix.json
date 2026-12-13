@@ -1,0 +1,28 @@
+{
+  "source_commit": "68515ef59a60834fdf208e1d9e5070b0dec7527f",
+  "all_programming_completed": false,
+  "release_allowed": false,
+  "internal_open": [
+    "FR08.5C source/components only: durable keys/outbox across reopen, independent receipt destination/reference readback, actual SQLite/server/full UI remain open. FR08.5B local publication/import/SKU remain open.",
+    "FR08.5B four explicit command contracts source/components improved; local publication equivalence intentionally blocked, import retry, actual DB/server/full UI and FR08.5C inventory/payment still open.",
+    "FR08.5A category code/components improved; FR08.5B product-price separation, lost-ack reconciliation, inventory/payment and remaining surfaces still open.",
+    "FR08.5 remaining save semantics across68 prior lexical candidates; not every candidate is a save.",
+    "Actual DB/rollback/durable flush/context changes on final source.",
+    "Cost-center legacy pending reconciliation and real server response contracts.",
+    "Sales/return/damage/bank-wallet-credit/full reconciliation and report completeness per retained logs.",
+    "Sync upload finalization/orphan cleanup/conflict/retry/session integration.",
+    "Native plugin/lock/print/save/media behaviour and deployment scaffolding acceptance."
+  ],
+  "external_open": [
+    "Existing approved reviewer permissions and usable owner authentication, without modifying role/password records as workaround.",
+    "Original independently verifiable payout evidence and approved stock disposition/account policy.",
+    "Reconciled ended-year/FX/historical settlement documents.",
+    "Approved API/storage HTTPS environment, host/device and real signing/publication authorization.",
+    "Exact SomarGX font distribution/license if still requested."
+  ],
+  "refund_reference": {
+    "previously_documented_reservation_YER": 225,
+    "reread_this_round": false,
+    "visible_return_is_payout_proof": false
+  }
+}

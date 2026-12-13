@@ -1,0 +1,41 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":26237,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1947}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":17,"line":null,"column":null,"url":null},"type":"group","time":1949}
+{"test":{"id":3,"name":"wire acceptance requires exact operation identity and authoritative result","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":96,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":1950}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1986}
+{"test":{"id":4,"name":"malformed operationId acknowledgement remains reviewable instead of applied","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":111,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":1987}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1991}
+{"test":{"id":5,"name":"malformed entityId acknowledgement remains reviewable instead of applied","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":111,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":1992}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1996}
+{"test":{"id":6,"name":"malformed entityType acknowledgement remains reviewable instead of applied","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":111,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":1997}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2005}
+{"test":{"id":7,"name":"malformed version acknowledgement remains reviewable instead of applied","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":111,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2005}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2008}
+{"test":{"id":8,"name":"malformed result acknowledgement remains reviewable instead of applied","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":111,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2009}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2013}
+{"test":{"id":9,"name":"wrapped conflict retains actual remote payload and version","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":130,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2013}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2017}
+{"test":{"id":10,"name":"malformed pulled item is rejected, not silently filtered out","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":156,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2017}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2026}
+{"test":{"id":11,"name":"regressing pull cursor is rejected","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":170,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2026}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2030}
+{"test":{"id":12,"name":"page rollback preserves old cursor and removes partially applied technical entity","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":178,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2030}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2075}
+{"test":{"id":13,"name":"mismatched custom acknowledgement does not overwrite another entity","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":193,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2076}
+{"testID":13,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2104}
+{"test":{"id":14,"name":"an acknowledgement never replaces a newer local generic entity","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":215,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2104}
+{"testID":14,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2125}
+{"test":{"id":15,"name":"pending local operation keeps remote conflict evidence and cursor together","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":241,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2126}
+{"testID":15,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2136}
+{"test":{"id":16,"name":"replayed equal technical pull page is not counted as a second write","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":259,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2136}
+{"testID":16,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2147}
+{"test":{"id":17,"name":"only one generic sender claims a pending technical operation","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":273,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2147}
+{"testID":17,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2159}
+{"test":{"id":18,"name":"an unresolved conflict prevents a generic send claim","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":281,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2160}
+{"testID":18,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2168}
+{"test":{"id":19,"name":"the fifth failed send is held without a sixth automatic attempt","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":297,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_delivery_safety_test.dart"},"type":"testStart","time":2169}
+{"testID":19,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2182}
+{"success":true,"type":"done","time":2200}

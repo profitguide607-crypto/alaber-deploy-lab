@@ -1,0 +1,41 @@
+{
+  "contract": "company-media scoped session plus existing guarded PUT transport",
+  "api_route": "POST /companies/:companyId/media/:purpose/upload-session",
+  "purposes": [
+    "logo",
+    "bank",
+    "wallet"
+  ],
+  "destination_scope": "logo destination is the company; bank/wallet destination must already belong to that company",
+  "permission": "companies:manage",
+  "runtime_config_names": [
+    "COMPANY_MEDIA_SESSION_PROVIDER_URL",
+    "COMPANY_MEDIA_SESSION_PROVIDER_TOKEN",
+    "COMPANY_MEDIA_UPLOAD_ORIGIN",
+    "COMPANY_MEDIA_PUBLIC_ORIGIN"
+  ],
+  "secrets_in_artifacts": false,
+  "provider_request": "storageKey, MIME, byteSize, expiry request; token server-side only",
+  "response_validation": "PUT, exact scoped storageKey, maxBytes 4194304, HTTPS configured origins, expiry within 10 minutes, bounded JSON 8192 bytes, no public URL query/userinfo/fragment",
+  "transport": "existing maintenanceNetworkGate and runRepositoryWork; no authenticated API headers on PUT, redirects disabled, cancellation drained by maintenance",
+  "unconfigured_behavior": "safe conflict, no guessed URL and no published local data fallback",
+  "locally_verified": [
+    "source and type checks",
+    "exact scope parser rejection",
+    "mock callback success/failure",
+    "no database or financial writes"
+  ],
+  "not_verified": [
+    "live signer",
+    "storage signature enforcement",
+    "real PUT/CORS",
+    "object content scan",
+    "object lifecycle/cleanup",
+    "save through full application"
+  ],
+  "unimplemented_software": [
+    "D16 object lifecycle and cleanup integration",
+    "customer sender account fields and proof/QR controls",
+    "remaining file inputs and desktop launcher icons"
+  ]
+}

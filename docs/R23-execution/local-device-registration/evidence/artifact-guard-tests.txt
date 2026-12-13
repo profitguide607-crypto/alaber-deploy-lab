@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: protected local admin remains local, Argon2id-backed, and forced to change password
+ok 1 - protected local admin remains local, Argon2id-backed, and forced to change password
+  ---
+  duration_ms: 2.587839
+  type: 'test'
+  ...
+# Subtest: scanner accepts safe server, Web, and APK artifacts
+ok 2 - scanner accepts safe server, Web, and APK artifacts
+  ---
+  duration_ms: 40.521977
+  type: 'test'
+  ...
+# Subtest: scanner rejects bundled offline catalog payloads in Web artifacts
+ok 3 - scanner rejects bundled offline catalog payloads in Web artifacts
+  ---
+  duration_ms: 1.785623
+  type: 'test'
+  ...
+# Subtest: scanner rejects test fixtures and local admin credentials in server artifacts
+ok 4 - scanner rejects test fixtures and local admin credentials in server artifacts
+  ---
+  duration_ms: 1.376288
+  type: 'test'
+  ...
+# Subtest: scanner checks entries inside APK archives, not only the archive filename
+ok 5 - scanner checks entries inside APK archives, not only the archive filename
+  ---
+  duration_ms: 34.555525
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 91.070817

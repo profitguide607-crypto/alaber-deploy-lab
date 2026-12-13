@@ -1,0 +1,51 @@
+{
+  "credential_available": true,
+  "repo": {
+    "status": 200,
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "push": true,
+      "triage": true,
+      "pull": true
+    },
+    "private": true
+  },
+  "actions": {
+    "status": 200,
+    "runs": [
+      {
+        "id": 42318022775,
+        "name": "Source Closure Gate",
+        "status": "completed",
+        "conclusion": "success",
+        "head_sha": "2a3e3a83b57beb12a529ad938561538a3d8c5f5a",
+        "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42318022775"
+      },
+      {
+        "id": 42318022720,
+        "name": "Static Quality",
+        "status": "completed",
+        "conclusion": "success",
+        "head_sha": "2a3e3a83b57beb12a529ad938561538a3d8c5f5a",
+        "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42318022720"
+      },
+      {
+        "id": 42317204449,
+        "name": "Static Quality",
+        "status": "completed",
+        "conclusion": "success",
+        "head_sha": "94231416804352c244a109e89c654e5db23f8786",
+        "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42317204449"
+      }
+    ]
+  },
+  "secrets": {
+    "status": 200,
+    "names": []
+  },
+  "variables": {
+    "status": 200,
+    "release_approval": null
+  }
+}

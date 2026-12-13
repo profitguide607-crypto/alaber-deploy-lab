@@ -1,0 +1,71 @@
+{
+  "currency": "YER",
+  "debit_total": 2213,
+  "credit_total": 2213,
+  "balanced": true,
+  "journal_count": 18,
+  "new_return_documents": 2,
+  "accounts": {
+    "1160": {
+      "debitMinor": 1160,
+      "creditMinor": 522,
+      "amountMinor": 638
+    },
+    "1110": {
+      "debitMinor": 650,
+      "creditMinor": 474,
+      "amountMinor": 176
+    },
+    "5320": {
+      "debitMinor": 110,
+      "creditMinor": 0,
+      "amountMinor": 110
+    },
+    "5220": {
+      "debitMinor": 20,
+      "creditMinor": 20,
+      "amountMinor": 0
+    },
+    "5210": {
+      "debitMinor": 0,
+      "creditMinor": 48,
+      "amountMinor": -48
+    },
+    "2110": {
+      "debitMinor": 120,
+      "creditMinor": 120,
+      "amountMinor": 0
+    },
+    "1310": {
+      "debitMinor": 152,
+      "creditMinor": 26,
+      "amountMinor": 126
+    },
+    "5341": {
+      "debitMinor": 1,
+      "creditMinor": 3,
+      "amountMinor": -2
+    },
+    "3100": {
+      "debitMinor": 0,
+      "creditMinor": 1000,
+      "amountMinor": -1000
+    }
+  },
+  "stock_quantity_calculated_from_UI_movements": 10,
+  "stock_value": 126,
+  "USD_quantity": 1,
+  "USD_carrying": 12,
+  "EUR_quantity": 4,
+  "EUR_carrying": 64,
+  "functional_bank_cash": 100,
+  "supplier_control": 0,
+  "variance_debit": 1,
+  "variance_credit": 3,
+  "period_net_income": -60,
+  "assets": 940,
+  "equity_including_result": 940,
+  "synthetic_entries_created": false,
+  "full_supplier_statement_matched": false,
+  "full_S06_S07_acceptance": false
+}

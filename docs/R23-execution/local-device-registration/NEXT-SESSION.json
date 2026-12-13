@@ -1,0 +1,118 @@
+{
+  "source_commit": "5c8033dfb9f8437a36fbc89694ff524ed9e92bff",
+  "current_head_before_evidence": "e766eb77010a1139bf9d7d95ad677468046d26d5",
+  "build": {
+    "source_commit": "5c8033dfb9f8437a36fbc89694ff524ed9e92bff",
+    "run_id": 44130557470,
+    "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/44130557470",
+    "production_ready": false,
+    "no_publication": true,
+    "signing": "existing_owner_R20_not_test_key"
+  },
+  "artifact": {
+    "source_commit": "5c8033dfb9f8437a36fbc89694ff524ed9e92bff",
+    "file": "Yemen-fast-R23-b63-owner-signed-arm64.apk",
+    "bytes": 42256439,
+    "sha256": "3693c21d59bc16110fc3d3a91a6553301edc62f3448b0a2ed87c3e3bd0bda59f",
+    "independent_apksigner_passed": true,
+    "owner_certificate_sha256": "fc713edbc2caf9df472bc987f8adca969e29b9e01d69b9a51e25e2182c36db32",
+    "owner_key_not_debug_test_key": true,
+    "package": "com.alaber.app",
+    "version": "3.1.0+63",
+    "ABI": "arm64-v8a",
+    "release_mode": true,
+    "PREVIEW": false,
+    "LOCAL_OFFLINE_REVIEW": true,
+    "production_ready": false,
+    "actual_device_installation_tested": false,
+    "draft_release_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/untagged-ea62148393d2eb35f355",
+    "draft_release_id": 448944626,
+    "public_deployment": false,
+    "production_activation": false
+  },
+  "closed_this_round": [
+    {
+      "id": "LOCAL-REGISTRATION",
+      "scope": "software_and_unit_widget_acceptance",
+      "result": "Persistent local-first account from name/phone only, real /register route and sign-in entry, explicit duplicate-contact consent, no OTP simulation, no automatic company/admin/financial role",
+      "remaining": "Server enrollment and merchant/agent document approvals are not claimed complete."
+    },
+    {
+      "id": "ANDROID-DEVICE-KEY",
+      "scope": "source_native_compile_and_model_acceptance_not_physical_device",
+      "result": "AndroidKeyStore non-exportable P-256 private key, hardware-backed and per-use strong biometric requirements, expiring domain-bound nonce challenges, P-256 public verification in Dart; no biometric images stored",
+      "remaining": "Real Android hardware acceptance; iOS/Windows/Web/Passkeys and server-issued challenges still open."
+    },
+    {
+      "id": "LOCAL-DEVICE-REVOCATION",
+      "scope": "software_and_protocol_tests",
+      "result": "Signed local revocation, independent secure-store binding, monotonic revision and deny-use before best-effort key deletion; no account or business deletion",
+      "remaining": "Server-wide revocation and multi-device propagation remain open."
+    },
+    {
+      "id": "LOCAL-RECOVERY",
+      "scope": "software_and_crash_window_tests",
+      "result": "256-bit recovery code stored as account-bound digest only, new biometric key and one-use code rotation, pending journal resumes/aborts after trust-store/SQLite interruptions, lost-ack recovery via fresh biometric code renewal",
+      "remaining": "Not cloud/erased-device recovery, not proof of resistance to rolling back the entire OS and secure store."
+    },
+    {
+      "id": "SESSION-BYPASS",
+      "scope": "software_and_real_notifier_tests",
+      "result": "No startup auto-login for device account; password login and password replacement cannot bypass device key, even after credential-mode tampering; session/company/restore fences preserved",
+      "remaining": "Physical restart/power loss/device acceptance untested."
+    }
+  ],
+  "next_in_order": [
+    {
+      "order": 1,
+      "id": "SERVER-ENROLLMENT-AUTHORITY",
+      "kind": "software_integration_and_existing_host_access",
+      "work": "Bind local accounts and public keys to the existing authenticated host challenge/authorization contract; wire data-witness CAS to actual transport; prove live issuer/scope and actual conditional commit. No new host/API/provider, no fabricated live acceptance.",
+      "why_not_closed": "Current app-local Android key challenge is not a server-issued enrollment or financial authority; existing transport acceptance/access remains unresolved."
+    },
+    {
+      "order": 2,
+      "id": "MULTI-DEVICE-REVOCATION-RECOVERY",
+      "kind": "software_and_host_contract",
+      "work": "Server key revocation propagation, recovery on another device, session/key epoch binding and device trust synchronization.",
+      "why_not_closed": "This round provides same-device recovery only; a recovery code alone must not authorize a different device without a verified issuer contract."
+    },
+    {
+      "order": 3,
+      "id": "ROLE-AND-DOCUMENT-REGISTRATION",
+      "kind": "software_and_approved_private_document_path",
+      "work": "Merchant/agent applications, private supporting-document references and owner approval using existing role authorities; keep customer/credit classification separate from authorization.",
+      "why_not_closed": "Local account creation intentionally grants zero company/financial roles; no document upload/store contract is invented."
+    },
+    {
+      "order": 4,
+      "id": "SMART-ID-P4-P5",
+      "kind": "software_and_RP_origin_configuration",
+      "work": "Signed transaction/receipt consent contracts and actual Passkeys registration/authentication/recovery with approved RP ID/origin.",
+      "why_not_closed": "Native signer intentionally rejects financial consent actions; WebAuthn/iOS adapters and server ceremonies are not implemented by a local biometric boolean."
+    },
+    {
+      "order": 5,
+      "id": "CHAT-ASSISTANT-AUTHORITY",
+      "kind": "software_and_owner_UI_acceptance",
+      "work": "Accept the existing scoped chat/assistant against the verified account authority and explicit approved encrypted store/retention contract; retain no auto-send, no granting financial authority from assistant text.",
+      "why_not_closed": "Regression tests passed; no new account is silently granted chat/company rights and old chat storage is not reused."
+    },
+    {
+      "order": 6,
+      "id": "PRODUCTION-CONFIGURATION",
+      "kind": "owner_infrastructure",
+      "work": "Configure the protected production target, approved endpoint/native host authority and existing signing/issuer slots via secure channel.",
+      "why_not_closed": "No approved production target or live host access is fabricated. Existing owner signing proves artifact identity only."
+    },
+    {
+      "order": 7,
+      "id": "HARDWARE-AND-BUSINESS-ACCEPTANCE",
+      "kind": "owner_devices_and_UI_data",
+      "work": "Strong biometric Keystore on a real Android device, key invalidation, actual reboot/power-loss, device-to-device flow and authorized business UI cycle.",
+      "why_not_closed": "No real hardware or owner business dataset is available; mock hardware=true is explicitly test-only."
+    }
+  ],
+  "instructions": "Continue authorized software work without repeat permission requests. Do not present local registration/key proofs as server enrollment, SIM ownership, merchant/agent authority or cross-device recovery. Preserve closed subscopes and report actual closure vs carryover after every round. No publish.",
+  "production_ready": false
+}

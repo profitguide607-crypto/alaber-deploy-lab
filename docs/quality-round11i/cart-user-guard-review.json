@@ -1,0 +1,39 @@
+{
+  "mode": "source_review_only",
+  "cart_scope": [
+    "cart",
+    "addToCart",
+    "remove",
+    "setQuantity",
+    "checkout",
+    "localCheckout",
+    "quiet cart refresh"
+  ],
+  "local_user_scope": [
+    "listForCompany",
+    "create",
+    "update",
+    "setActive",
+    "guest policy and audit",
+    "new immutable credential staging and committed-pointer local login"
+  ],
+  "preserved": [
+    "Existing approved document snapshots, currencies and recognitionPolicy on_receipt_v1",
+    "Original outbox operation IDs, request hashes and checkout idempotency keys",
+    "R11-H address canonical sender and legacy review",
+    "Identity, design, existing screens and routes",
+    "All prior task records in inherited-task-register.json",
+    "restore_review_required and no-build/no-database policy"
+  ],
+  "limits": [
+    "Source contracts are lexical checks, not proof of runtime authorization, SQL atomicity, storage persistence or successful business behavior.",
+    "Cart/checkout direct HTTP plus outbox pathways were guarded, not replaced by a new canonical distributed protocol. Cross-device ordering, late acknowledgements and replay after app restart remain a separate release gate. A completed remote effect cannot be undone by a local context fence.",
+    "The one-checkout claim is volatile and scoped to a live database object; it prevents simultaneous local entry calls only. It does not detect all later duplicate user intents or survive process restart.",
+    "Cloud permissions remain server-authoritative. Fresh cached local principals and visitor policy are rechecked on guarded work; this is not real-time remote permission revocation or a complete router/UI invalidation audit.",
+    "Password staging uses secure storage then a SQLite pointer publish, not a distributed transaction across these stores. A context loss or failed final DB write may leave an unreferenced encrypted credential. It is not selected for login, and no automatic secret cleanup was added.",
+    "Credential pointer is metadata on the private session_user record; the password/hash remains in secure credential storage. Web secure storage still does not protect a compromised origin/XSS. All credential paths outside the modified local login/self-password/admin flow require their own review.",
+    "Historical login records without a credential pointer retain explicit identifier fallback; ambiguous duplicate contacts now fail rather than arbitrarily selecting a cached user. Existing encrypted backups must never be described as carrying secure credentials.",
+    "A test fixture was updated for the new semantics but not executed. Other historical business tests are pending alignment/acceptance under the user-approved UI-only testing policy.",
+    "No DB was opened, no demo data created, no build/deploy or real SQLite backup performed. No claim of zero vulnerabilities, full synchronization, whole-system guard coverage or production readiness."
+  ]
+}

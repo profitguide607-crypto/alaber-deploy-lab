@@ -1,0 +1,12 @@
+00:00 +0: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_routing_safety_test.dart
+00:00 +0: scoped order routing survives an outstanding operation without duplicate rows
+00:00 +1: hold blocks workflow receipt cancellation and shipment; release enables balanced receipt
+00:00 +2: guest and unprivileged session cannot change routing or hold
+00:00 +3: online routing remains blocked until a server contract exists
+00:00 +4: all new admin routes are registered and fail closed for no permissions
+00:00 +5: voucher key reuse with a different amount cannot silently return old success
+00:00 +6: existing codes under noncanonical ids prevent duplicate agent creation
+00:00 +7: category overwrite cannot cross tenant boundaries and USD fee uses minor units
+00:00 +8: voucher requires a supported currency and uses the edited account name
+00:00 +9: All tests passed!
+round5_routing_safety_test 2 EXIT=0

@@ -1,0 +1,13 @@
+- alertdialog:
+  - text: Add address
+  - group:
+    - text: Save completion is unverified. Input is retained; review addresses and sync before another attempt.
+    - textbox "Recipient" [disabled]: QA Address 031
+    - textbox "Phone (optional)" [disabled]: "+12025550123"
+    - button "Select country, US +1 ▾" [disabled]
+    - textbox "City" [disabled]: Test City
+    - textbox "Address line" [disabled]: 031 Synthetic Street
+    - textbox "Country code (2 letters)" [disabled]: US
+    - text: No characters remaining
+  - button "Return to review"
+  - button "Save" [disabled]

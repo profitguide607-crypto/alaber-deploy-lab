@@ -1,0 +1,40 @@
+{
+  "task_count": 142,
+  "new_tasks": 19,
+  "current_round_closed": false,
+  "assistant_round_started": false,
+  "assistant_code_added": false,
+  "shipping_posting_changed": false,
+  "built_or_deployed": false,
+  "production_ready": false,
+  "source_baseline": "e28f35031f18513bbc92879c1247aa3b82702379",
+  "estimates_are_provisional": true,
+  "assistant_baseline_engineering_days": [
+    13,
+    21
+  ],
+  "assistant_baseline_engineering_hours": [
+    104,
+    168
+  ],
+  "optional_local_llm_extra_days": [
+    5,
+    10
+  ],
+  "warnings": [
+    "new source not in b38 candidates",
+    "physical Android and printer acceptance still external",
+    "local marketplace CRUD and carrier commissions are not implemented"
+  ],
+  "flutter_analysis": "No issues found",
+  "readonly_tests_passed": 17,
+  "marketplace_presentation_tests": 6,
+  "address_regressions": 11,
+  "line_limits_pass": true,
+  "clean_product_source_pass": true,
+  "source_files_inspected": 743,
+  "source_database_opened": false,
+  "source_business_transactions_executed": false,
+  "task_csv_line_endings": "LF",
+  "format_validation_issue": "Initial CSV CRLF flagged by git diff --check; corrected to LF before checkpoint"
+}

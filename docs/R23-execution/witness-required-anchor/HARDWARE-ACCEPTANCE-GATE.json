@@ -1,0 +1,30 @@
+{
+  "closed": false,
+  "software_protocol_model_verified": true,
+  "actual_backend_implemented": false,
+  "actual_hardware_or_equivalent_attested": false,
+  "deployed_host_checked": false,
+  "known_blocker": "A separately verified backend whose checkpoint and identity cannot be rolled back with server disks/VM snapshots is absent. Also no read-only access/verified identity for deployed host was available. A self-declared interface, local hardware absence or passing model tests does not close this gate.",
+  "required_evidence": [
+    "Fresh authenticated reading of pinned identity plus generation plus exact checkpoint, never a cached software file.",
+    "Atomic conditional advancement binding BOTH generation and exact state hash. A counter with a rollbackable external hash file is insufficient against competing same-generation candidates.",
+    "State and identity persist outside every in-scope server snapshot. vTPM tied to a VM snapshot and resettable software TPM do not qualify.",
+    "Define behavior under hardware reset/replacement/re-enrollment; reject old identity/epoch without silent bootstrap.",
+    "If server executable/config/signing-key rollback is in threat scope, measured/pinned verifier and receipt-signing authorization must also enforce current anchor. Rolling back to an older binary that ignores anchor cannot be claimed prevented by this source alone.",
+    "Trusted backend and target filesystem durability must be proven on actual owner server before any activation or unconditional closure."
+  ],
+  "sources_reviewed": [
+    {
+      "url": "https://tpm2-tools.readthedocs.io/en/latest/man/tpm2_nvextend.1/",
+      "supports": "NV extend primitive, not universal snapshot resistance or complete atomic application protocol."
+    },
+    {
+      "url": "https://tpm2-tools.readthedocs.io/en/latest/man/tpm2_nvcertify.1/",
+      "supports": "Attestation of NV contents with optional qualification data; not proof that target host has a suitable pinned hardware deployment."
+    },
+    {
+      "url": "https://tpm2-tools.readthedocs.io/en/latest/man/common/nv-attrs/",
+      "supports": "NV counter and extend types; selecting index attributes is not by itself an accepted application anti-rollback design."
+    }
+  ]
+}

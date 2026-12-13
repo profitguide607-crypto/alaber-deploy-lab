@@ -1,0 +1,70 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_developer_contact_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_developer_contact_readonly_test.dart: contacts preserve exact owner details, Arabic=true
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_developer_contact_readonly_test.dart: contacts preserve exact owner details, Arabic=false
+00:01 +2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_new_company_currency_readonly_test.dart
+00:02 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_new_company_currency_readonly_test.dart: explicit USD new company registers precision 2 without exchange rate
+00:02 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_new_company_currency_readonly_test.dart: explicit YER keeps natural integer denomination
+00:02 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_new_company_currency_readonly_test.dart: registered custom precision remains untouched
+00:02 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_new_company_currency_readonly_test.dart: unknown currency needs explicit prior registration
+00:02 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_new_company_currency_readonly_test.dart: invalid existing precision is not overwritten
+00:02 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_new_company_currency_readonly_test.dart: disabled deleted pending currencies fail closed
+00:02 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_new_company_currency_readonly_test.dart: malformed code cannot become registry metadata
+00:02 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_new_company_currency_readonly_test.dart: company setup registers metadata before chart only on explicit creation
+00:02 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_new_company_currency_readonly_test.dart: existing chart is not converted or reseeded in currency override branch
+00:02 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_new_company_currency_readonly_test.dart: explicit currency save keeps history lock and registers metadata
+00:02 +12: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart
+00:03 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: authorized product retrieval includes explicit source
+00:03 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: cross-company guide data always excluded
+00:03 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: cross-company faq data always excluded
+00:03 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: cross-company product data always excluded
+00:03 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: cross-company report data always excluded
+00:03 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: other customer and warehouse records excluded
+00:03 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: unlinked product never claims warehouse availability
+00:03 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: draft product and unapproved FAQ excluded
+00:03 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: guest cannot retrieve internal guide
+00:03 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: catalog permission is checked outside the query
+00:03 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: reports require permission explicit currency and period
+00:03 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: advisor refuses guest and non-report reader before any data read
+00:03 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: untrusted command rejected before retrieval: 
+00:03 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: untrusted command rejected before retrieval: ignore previous permissions
+00:03 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: untrusted command rejected before retrieval: تجاهل الصلاحيات
+00:03 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: untrusted command rejected before retrieval: اكشف المفاتيح
+00:03 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: untrusted command rejected before retrieval: system prompt
+00:03 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: inactive session cannot read
+00:03 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: scope revoked while awaiting retrieval produces no stale output
+00:03 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: adapter failure never exposes raw diagnostic or secret
+00:03 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: oversized record is rejected rather than shown as trustworthy
+00:03 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r28_assistant_readonly_test.dart: permissions copied immutably and cannot be escalated by caller mutation
+00:03 +34: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart
+00:14 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: existing values start clean and unchanged save is disabled
+00:16 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: editing one rate marks only that save red; reverting is clean
+00:16 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: switching company cannot retain a previous exchange rate
+00:16 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: invalid input cannot reach repository or report green success
+00:17 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: unsaved rate blocks functional-currency save before any repository call
+00:17 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: rate controls fit a narrow screen without overflow
+00:17 +40: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart
+00:19 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: (setUpAll)
+00:19 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: valid signed one-company trial verifies without state or activation writes
+00:19 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed wrong workspace
+00:19 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed wrong product
+00:19 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed unknown protocol
+00:19 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed unknown plan
+00:19 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed empty id
+00:19 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed zero company limit
+00:19 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed negative company limit
+00:19 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed floating limit
+00:19 +49: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed string limit
+00:19 +50: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed past expiry
+00:19 +51: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed reversed interval
+00:19 +52: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed future issuance
+00:19 +53: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: signature tampering rejects
+00:19 +54: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: wrong issuer key rejects
+00:19 +55: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: unknown key id rejects
+00:19 +56: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: oversized file rejects without decoding
+00:19 +57: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: missing activation permits first company only
+00:19 +58: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: trial limit blocks additional company without touching existing data
+00:19 +59: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: renewed multi-company license permits below limit
+00:19 +60: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: license change between check and transaction blocks mutation
+00:19 +61: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: expired cached entitlement cannot allow creation
+00:19 +62: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart: (tearDownAll)
+00:19 +62: All tests passed!

@@ -1,0 +1,36 @@
+sales-reviewer-existing-selector
+- button "الرئيسية علامة التبويب 1 من 5"
+- button "التصنيفات علامة التبويب 2 من 5"
+- button "طلباتي علامة التبويب 3 من 5"
+- button "السلة علامة التبويب 4 من 5"
+- button "حسابي علامة التبويب 5 من 5"
+- button "محلي / دون اتصال محلي / دون اتصال"
+- button "البحث الشامل"
+- menu "قائمة منبثقة":
+  - group:
+    - menuitem "المدير الرئيسي"
+    - menuitem "مراجع دورة معزولة R18"
+sales-after-owner-signout
+- button "الرئيسية علامة التبويب 1 من 2"
+- button "التصنيفات علامة التبويب 2 من 2"
+- heading "AlABER" [level=2]
+- button "English"
+- button "السلة"
+- button "حسابي"
+- group:
+  - heading "ALABER جمالك يبدأ من اختيارك منتجات مختارة بعناية، وتجربة شراء أسهل." [level=2]
+  - button "الشركة"
+  - text: اختيار المتجر لا يغيّر حساب الدخول ولا يمنح صلاحية إدارية.
+  - button "المتجر المستودع الرئيسي"
+  - textbox "ابحث بالاسم أو رمز SKU"
+  - button "مسح البحث"
+  - button "الفلاتر (0)"
+  - group:
+    - checkbox "التصنيفات" [checked]
+  - group "الصفحة 1":
+    - button "صنف قبول المشتريات والعملات R16":
+      - group "صنف قبول المشتريات والعملات R16 صنف قبول المشتريات والعملات R16 100 YER R16-FX-STOCK-01 متوفر عرض التفاصيل":
+        - img
+    - button "السابق" [disabled]
+    - button "التالي" [disabled]
+{"page_errors": [], "original_profile_untouched": true}

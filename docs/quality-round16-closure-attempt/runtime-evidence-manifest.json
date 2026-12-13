@@ -1,0 +1,333 @@
+{
+  "baseline_commit": "26a6d0585b05b28ac258894e605a896bfbef750a",
+  "successful_UI_documents": 2,
+  "successful_UI_documents_total": 16,
+  "execution_method": "actual UI clicks, legitimate existing account currency approval, actual report CSV downloads; no business API substitutes or database injections",
+  "new_documents": [
+    {
+      "reference": "R16-FX-CONVERT-02",
+      "USD_minor_out": 600,
+      "EUR_minor_in": 500,
+      "carrying_YER_out": 72,
+      "carrying_YER_in": 80,
+      "realized_gain_YER": 8
+    },
+    {
+      "invoice_id": "PI-1793723974371000",
+      "reference": "R16-DIRECT-EUR-CASH-01",
+      "EUR_minor_out": 200,
+      "stock_units_in": 2,
+      "stock_value_YER_in": 32,
+      "journal_count": 1,
+      "new_supplier_debt": 0
+    }
+  ],
+  "reconciliation": "ui/reconciliation.json",
+  "failure_evidence": [
+    {
+      "path": "ui/closure-paid-supplier-return.json",
+      "error": "purchase_return_after_monetary_operation_requires_review",
+      "status": "FAILED_ACCEPTANCE_SOFTWARE_BLOCKER",
+      "approval_clicked": false
+    },
+    {
+      "path": "ui/closure-direct-cash-return.json",
+      "error": "purchase_foreign_cash_return_requires_linked_refund",
+      "status": "FAILED_ACCEPTANCE_SOFTWARE_BLOCKER",
+      "approval_clicked": false
+    },
+    {
+      "path": "ui/closure-catalog-before-count.json",
+      "status": "COUNT_AUTOMATION_INCOMPLETE_NOT_PASSED",
+      "reason": "لم يُعثر على حقل سبب تسوية الجرد بعد تحرير الكمية؛ لم ينقر الحفظ، ولا مستند جرد جديد. هذا لا يثبت عطلًا محاسبيًا أو نجاح الجرد."
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze-direct.txt",
+      "sha256": "1ecfcb0308cbb0b2983dd9d0b9d81e9e02b549ff2bb3b01f594f21e346510809",
+      "bytes": 48
+    },
+    {
+      "path": "build-direct.txt",
+      "sha256": "e51602bcb7884ef924ad149164d9202f4f8a7d5ce0afa9d15b3da98871b63c34",
+      "bytes": 756
+    },
+    {
+      "path": "devices.txt",
+      "sha256": "beaf2f8b6373a5e6d69b121fe9f212969eb6e4ed575ae66c16e45ef62ec3526b",
+      "bytes": 440
+    },
+    {
+      "path": "ui/balance-sheet.csv",
+      "sha256": "6708cae38dfb3774b40866c2caa786d4112b5c9641c57e75879035830d58564b",
+      "bytes": 955
+    },
+    {
+      "path": "ui/balance-sheet.png",
+      "sha256": "17721255f06764cade743c137d1306beb3710f6def15cd353507380f6fdf1736",
+      "bytes": 132445
+    },
+    {
+      "path": "ui/closure-bank-EUR-added.json",
+      "sha256": "20ee925203f539db78ef34b28db8cc1fa8a7c990d7ad430b86decbe65bcdce3b",
+      "bytes": 512
+    },
+    {
+      "path": "ui/closure-bank-EUR-added.png",
+      "sha256": "ac3b7991493bc861b8642bafb1a70310a2fdebf84a5b4d9272f360e089547f09",
+      "bytes": 213178
+    },
+    {
+      "path": "ui/closure-bank-EUR-selected.json",
+      "sha256": "47cc643b7adbde411abadf7dd3b148c29b23d46812b1b16a5652a759b258148d",
+      "bytes": 444
+    },
+    {
+      "path": "ui/closure-bank-EUR-selected.png",
+      "sha256": "7d45885e8277d0a81b5e8d8d6e994c4466246eca6d31f7d2fdb18cd9edd73dc5",
+      "bytes": 209687
+    },
+    {
+      "path": "ui/closure-bank-currencies-before.json",
+      "sha256": "a314543a160776854ffad4c2d81533c9d61d194ce423aa7f253deee1b9fe990d",
+      "bytes": 435
+    },
+    {
+      "path": "ui/closure-bank-currencies-before.png",
+      "sha256": "85c41e378810cdd084033b54fcde28d740e420d1dd0a1722f923258718a2f255",
+      "bytes": 209290
+    },
+    {
+      "path": "ui/closure-bank-menu.json",
+      "sha256": "16a4af76953d2b010e66b83f62ebd8a34f7e60562e924b737c69baeb103cc8e1",
+      "bytes": 786
+    },
+    {
+      "path": "ui/closure-bank-menu.png",
+      "sha256": "6367d9dc7945dad27fe07d388b37fe05d6806817ce1463a9ffe62977e3c34d50",
+      "bytes": 216404
+    },
+    {
+      "path": "ui/closure-catalog-before-count.json",
+      "sha256": "86f258d072fa2c9042dc982b564674822e41e96e66026308522063852503ff53",
+      "bytes": 1498
+    },
+    {
+      "path": "ui/closure-catalog-before-count.png",
+      "sha256": "cf7cedecce4c5dd89cb6a787079774dbaea24d522557e007faaaa71cbc7aed38",
+      "bytes": 62387
+    },
+    {
+      "path": "ui/closure-chart-probe.json",
+      "sha256": "8b77b2368aca3240482b3325174c8f821df5b468b72cabb96d0b6e3ce84633a9",
+      "bytes": 2421
+    },
+    {
+      "path": "ui/closure-chart-probe.png",
+      "sha256": "e7cb6f52b5c2bee944e78ec154434f199941d53841170c1ac688be478ec5d2a8",
+      "bytes": 213338
+    },
+    {
+      "path": "ui/closure-direct-cash-posted.json",
+      "sha256": "1d0876d78b45e27f65dc1d62b55d971362bbb88a9e68069e08272b01c73ff8c0",
+      "bytes": 262
+    },
+    {
+      "path": "ui/closure-direct-cash-posted.png",
+      "sha256": "182891e563f3a66d6539190b02a36802e4a9b57742641e2bf25380e2c59bc6bb",
+      "bytes": 138770
+    },
+    {
+      "path": "ui/closure-direct-cash-preview.json",
+      "sha256": "675cafd932ed669456f87012b4620a834a0a53d075bc52010e3e9bd6325407c8",
+      "bytes": 2762
+    },
+    {
+      "path": "ui/closure-direct-cash-preview.png",
+      "sha256": "b42a75f2ba94694aa86635fbb66fb311ad2ebbf705507e7109ffdbb8aa908c49",
+      "bytes": 132367
+    },
+    {
+      "path": "ui/closure-direct-cash-return.json",
+      "sha256": "1a42e71a4cb47610fd1a1b4fa733c2488f5c97451e0121d095b5ef76db789300",
+      "bytes": 2459
+    },
+    {
+      "path": "ui/closure-direct-cash-return.png",
+      "sha256": "f88cec370e88e1e442a9acc0f9f01b031deca99129177a9723b25167891d6c2e",
+      "bytes": 93827
+    },
+    {
+      "path": "ui/closure-paid-supplier-return.json",
+      "sha256": "3af8e09eaf4704c4de0e96f71f6eb51f0f8b66bffd1fdebb05bee4c824d73e3e",
+      "bytes": 2464
+    },
+    {
+      "path": "ui/closure-paid-supplier-return.png",
+      "sha256": "da353b7d70de018211210a1ae49cb2168f568befee53ec30ae084e7bb654d01f",
+      "bytes": 94284
+    },
+    {
+      "path": "ui/currency-position.png",
+      "sha256": "bc3d07848816ba9fac080ae7fd0dc5b4069aa1fc87b0adea79323de3f64ff47d",
+      "bytes": 350164
+    },
+    {
+      "path": "ui/foreign-convert-posted.json",
+      "sha256": "6f52b720a8c36f8896f9c2be9e2e465d6bd12a20f84868aa01799a3f871d06fc",
+      "bytes": 4193
+    },
+    {
+      "path": "ui/foreign-convert-posted.png",
+      "sha256": "e387f7a215d37be3fb582e39d2a1f623e2c40da99e1b7e4e4c2b69f7bca4b3ee",
+      "bytes": 231952
+    },
+    {
+      "path": "ui/foreign-convert-preview.json",
+      "sha256": "92f1a79d1be021b944ade9fe0946bdece45c650348f156aebc6deb5383531f46",
+      "bytes": 4026
+    },
+    {
+      "path": "ui/foreign-convert-preview.png",
+      "sha256": "b51e787f022b8f3272775381f3495e51ac53d8eb38db0e137a3a4c173cb4f9cd",
+      "bytes": 209327
+    },
+    {
+      "path": "ui/inventory-movement.png",
+      "sha256": "04e3deb47cc5dea0b609f4351842362fdf7ec3d2007bd135bf0099bd26269928",
+      "bytes": 79662
+    },
+    {
+      "path": "ui/journal-1.png",
+      "sha256": "c4dbf09d54f47c317618eb3c4a229c330c65eb5678bf353999e4a6c0677f601b",
+      "bytes": 171097
+    },
+    {
+      "path": "ui/journal-10.png",
+      "sha256": "00581de39ca4a0386821fdfae383907d498cb2708a1ba88aa02222d0ec7e25e9",
+      "bytes": 273277
+    },
+    {
+      "path": "ui/journal-11.png",
+      "sha256": "65bb1b5fea536af45928350af6785577956889ff0a1aa42e9a9859183caa2003",
+      "bytes": 280103
+    },
+    {
+      "path": "ui/journal-12.png",
+      "sha256": "8b6baccd889f6395d45ba3d5cf942e8d43909435db2d4e20fbb2924257786466",
+      "bytes": 288193
+    },
+    {
+      "path": "ui/journal-13.png",
+      "sha256": "62cab93ebaddc90e2109c20484ad5eb7ff7172721fb558676ed560ecb0ac0e04",
+      "bytes": 295990
+    },
+    {
+      "path": "ui/journal-14.png",
+      "sha256": "f3291245293b9127ea9ff5ca73e6efc5b09f928b059992f8def1cfe225f2702e",
+      "bytes": 303697
+    },
+    {
+      "path": "ui/journal-15.png",
+      "sha256": "883a854f31556b975d06f40ca52970cdf52da6c6c593c40c7c85b87af26ab336",
+      "bytes": 311182
+    },
+    {
+      "path": "ui/journal-16.png",
+      "sha256": "2fe07e620b87a40c3d74b411ae4043748e7431757c8335ff6b61602bc65eaaa0",
+      "bytes": 318374
+    },
+    {
+      "path": "ui/journal-2.png",
+      "sha256": "545c67bfb491e678f60c1215b0d4fa4eea04557df18b93ada504841dd48973a0",
+      "bytes": 183038
+    },
+    {
+      "path": "ui/journal-3.png",
+      "sha256": "06b87596dd2bde94b26a2f965153425a56a3dc3587c440695966f363b50b5523",
+      "bytes": 190811
+    },
+    {
+      "path": "ui/journal-4.png",
+      "sha256": "01d9dc3b65a56beacd612a54c0da4c756914263278d8df835764919f3f890495",
+      "bytes": 202461
+    },
+    {
+      "path": "ui/journal-5.png",
+      "sha256": "fc77a3b7912f0eb01431000aec0829061b26a8aba47306644a5ba323f81dc5aa",
+      "bytes": 212991
+    },
+    {
+      "path": "ui/journal-6.png",
+      "sha256": "93dfc5b0ab6e8907187208dc8b0a7df7cd12df3b8e4d3fb4425937e0c19ea07f",
+      "bytes": 223157
+    },
+    {
+      "path": "ui/journal-7.png",
+      "sha256": "a733a58f819847b5b0e66350ad2639f6679fdae91369f4bbf75f3f8535e9c345",
+      "bytes": 231250
+    },
+    {
+      "path": "ui/journal-8.png",
+      "sha256": "971b1655b3f9268b781311650adf512f395da9ba690f5c11c46c317380a39464",
+      "bytes": 247225
+    },
+    {
+      "path": "ui/journal-9.png",
+      "sha256": "3fc0ac2bfc5332f78537abbfa0f72640ee986edbb69cedb03317356753729a2f",
+      "bytes": 265285
+    },
+    {
+      "path": "ui/journals-expanded.png",
+      "sha256": "2fe07e620b87a40c3d74b411ae4043748e7431757c8335ff6b61602bc65eaaa0",
+      "bytes": 318374
+    },
+    {
+      "path": "ui/ledger-reports.json",
+      "sha256": "bb72d4c1864d561f888b6b122ddcc3df7ab3c7d38f79d77964b7bab4090d3fea",
+      "bytes": 15751
+    },
+    {
+      "path": "ui/profit-and-loss.csv",
+      "sha256": "8bc20a3f592e50748c05d135dea28cf879ebf4378a5faf035e3e534a7417647c",
+      "bytes": 540
+    },
+    {
+      "path": "ui/profit-and-loss.png",
+      "sha256": "cd039b2254725f6d0f80dd668f53b33c8357044b350b5ea40762b9e39aa16b84",
+      "bytes": 122248
+    },
+    {
+      "path": "ui/reconciliation.json",
+      "sha256": "47f0f45070392af6926d81eec01c6d67992bbda584095a3c6b48e72e1b976263",
+      "bytes": 2490
+    },
+    {
+      "path": "ui/supplier-statement-readback.json",
+      "sha256": "f6f77d47c8c55c2ac8e869169b212f039e37736b1a0e3a7d1ae2eaf230446955",
+      "bytes": 1913
+    },
+    {
+      "path": "ui/supplier-statement-readback.png",
+      "sha256": "bd753fd0865281550e17a643ea9fc02911ead4f439df5b27430cf0e43f34c2fb",
+      "bytes": 115918
+    },
+    {
+      "path": "ui/supplier-statement.png",
+      "sha256": "7779d36c9b9a19687355efda521babd3f74d0e94d82dbfaa2256bd28915eb642",
+      "bytes": 97527
+    },
+    {
+      "path": "ui/trial-balance.csv",
+      "sha256": "fc56782c4a3e5e26980b13afbd7c975798a12edeb1384307351e2700a8787276",
+      "bytes": 1309
+    },
+    {
+      "path": "ui/trial-balance.png",
+      "sha256": "2787c21d3a0350c7323b78003beab762d61b070f73e7839e61a22dd0385552bd",
+      "bytes": 153394
+    }
+  ],
+  "full_S06_S07_acceptance": false
+}

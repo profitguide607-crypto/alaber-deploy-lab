@@ -1,0 +1,44 @@
+{
+  "round": 9,
+  "baseline": "36f41693317c3fece92b64c11d9ff61476fdb256",
+  "full_flutter_before_offline_tooling": {
+    "files": 127,
+    "chrome_files": 1,
+    "counts": {
+      "success": 1524,
+      "failure": 0,
+      "error": 0,
+      "skipped": 6
+    },
+    "exit": 0
+  },
+  "targeted_after_offline_tooling": {
+    "node_tests": 51,
+    "node_exit": 0,
+    "flutter_tests": 31,
+    "flutter_exit": 0,
+    "analyze_exit": 0
+  },
+  "server_reconciliation": {
+    "tests": 121,
+    "exit": 0,
+    "root_cause": "SQLITE missing table for migration 083 in permission reconciliation; now uses the validated canonical definition journal."
+  },
+  "migration_083": {
+    "priority": "P0",
+    "state": "OFFLINE_UPGRADE_VERIFIED_ON_DISPOSABLE_COPIES",
+    "checksum_unchanged": true,
+    "real_database_upgraded": false,
+    "canonical_store_unchanged": true,
+    "startup_applies_automatically": false
+  },
+  "physical_android_verified": false,
+  "live_sync_verified": false,
+  "android_built": false,
+  "published": false,
+  "pushed": false,
+  "workflow_triggered": false,
+  "production_ready": false,
+  "audit_exit": 0,
+  "preview_exit": 1
+}

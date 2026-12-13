@@ -1,0 +1,111 @@
+{
+  "phase": "R11-J",
+  "date": "2026-11-02",
+  "base_commit": "34f82f1de96b6fe0ad205017ea88fa89c8f0a736",
+  "mode": "static_source_only",
+  "checks": [
+    {
+      "name": "dart-format",
+      "exit_code": 0,
+      "passed": true,
+      "log": "dart-format.log"
+    },
+    {
+      "name": "flutter-analyze",
+      "exit_code": 0,
+      "passed": true,
+      "log": "flutter-analyze.log"
+    },
+    {
+      "name": "typescript",
+      "exit_code": 0,
+      "passed": true,
+      "log": "typescript.log"
+    },
+    {
+      "name": "clean-source",
+      "exit_code": 0,
+      "passed": true,
+      "log": "clean-source.log"
+    },
+    {
+      "name": "backup-contracts",
+      "exit_code": 0,
+      "passed": true,
+      "log": "backup-contracts.log"
+    },
+    {
+      "name": "company-commerce-contracts",
+      "exit_code": 0,
+      "passed": true,
+      "log": "company-commerce-contracts.log"
+    },
+    {
+      "name": "address-outbox-contracts",
+      "exit_code": 0,
+      "passed": true,
+      "log": "address-outbox-contracts.log"
+    },
+    {
+      "name": "cart-user-guards-contracts",
+      "exit_code": 0,
+      "passed": true,
+      "log": "cart-user-guards-contracts.log"
+    },
+    {
+      "name": "commerce-replay-contracts",
+      "exit_code": 0,
+      "passed": true,
+      "log": "commerce-replay-contracts.log"
+    },
+    {
+      "name": "new-contract-syntax",
+      "exit_code": 0,
+      "passed": true,
+      "log": "new-contract-syntax.log"
+    },
+    {
+      "name": "line-limits",
+      "exit_code": 0,
+      "passed": true,
+      "log": "line-limits.log"
+    },
+    {
+      "name": "diff-check",
+      "exit_code": 0,
+      "passed": true,
+      "log": "diff-check.log"
+    },
+    {
+      "name": "scope-invariants",
+      "exit_code": 0,
+      "passed": true,
+      "log": "scope-invariants.log"
+    }
+  ],
+  "static_checks_passed": true,
+  "source_contracts_total": 156,
+  "source_contracts_by_suite": {
+    "backup": 40,
+    "company-commerce": 26,
+    "address-outbox": 28,
+    "cart-user-guards": 31,
+    "commerce-replay": 31
+  },
+  "line_limit_warnings": 16,
+  "canonical_cart_checkout_sender_implemented_in_source": true,
+  "cart_CAS_and_atomic_idempotency_implemented_in_source": true,
+  "opened_database": false,
+  "business_transactions_executed": false,
+  "behavioral_tests_executed": false,
+  "ui_acceptance_executed": false,
+  "builds_executed": false,
+  "deployed": false,
+  "sqlite_data_backup_created": false,
+  "demo_data_created": false,
+  "historical_reconciliation_complete": false,
+  "restore_review_cleared": false,
+  "all_project_repositories_guarded": false,
+  "production_ready": false,
+  "whole_plan_completed": false
+}

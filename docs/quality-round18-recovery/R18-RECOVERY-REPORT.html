@@ -1,0 +1,138 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>R18 — استعادة فتح مساحة الاختبار</title><style>body{font:17px Arial;line-height:1.9;max-width:1080px;margin:36px auto;padding:24px;color:#163b56}h1,h2{color:#16466b}.warn{background:#fff3d3;padding:16px;border-right:5px solid #d99f23}code{direction:ltr;unicode-bidi:embed}pre{white-space:pre-wrap;font-size:14px;direction:ltr;text-align:left}</style></head><body><h1>R18 — استعادة مساحة الاختبار ودخول المراجع</h1><p class="warn">القبول ثابت: 15/38 = 39.5%، دون بوابة جديدة. لم يُغلق R18 أو G3، ولم تكتمل جميع الأعمال البرمجية الممكنة. هذا تقرير تقدم وإصلاح، وليس تقرير الإغلاق النهائي.</p><p>بداية الاستكمال الفعلية: <code>defa4c049fc497e7ad53fb34258ee04e46286fac</code><br>أحدث مصدر برمجي: <code>ad0205dc3213b980da425bdf3dc5fec971288fbe</code><br>الفرع main متطابق مع البعيد عند التحقق. لم يُرجع المستودع إلى 607cfd7 أو 3d3510a؛ التغييرات الأحدث محفوظة.</p><h2>التشخيص الذي غيّر النتيجة</h2><p>تبيّن أن القفل الحصري كان مكتسباً وأن ملف SQLite WASM يُحمّل بنجاح. التأخير في القراءة الأولية المتتابعة لـ 1894 كتلة من IndexedDB، بحجم ملف 7,757,824 بايت، كان يستمر حتى انتهاء مهلة 90 ثانية. قياس قراءة فقط تحت القفل الطبيعي جلب الكتل نفسها تجميعياً خلال نحو 337 ملّي ثانية. هذا قياس لقراءة التخزين وليس لبدء التطبيق.</p><h2>الإصلاح المنفذ</h2><p>أُضيف محوّل مشتق من sqlite3 3.8.0 بترخيص MIT، يستبدل قراءة الكتل الأولية واحدةً تلو الأخرى بصفحات من 256 كتلة. تُصدر طلبات المفاتيح والقيم داخل المعاملة نفسها وبالنطاق نفسه. بقي اسم قاعدة البيانات ومسار SQLite والمخطط وحجم الكتلة 4096 ومسار الكتابة والحفظ والإغلاق والقفل دون تغيير. لم يُنشأ ملف أعمال أو مخزن بديل ولم تُرفع المهلة. أُضيف فحص المفاتيح والأطوال وإغلاق اتصال القراءة الفاشلة دون جدولة كتابة.</p><h2>نتيجة التطبيق الكامل</h2><p>فتحت مساحة الاختبار المعزولة القائمة وظهرت شاشة الدخول في قياسات 14.07 و15.28 و16.2 ثانية. نجح دخول المراجع المستقل القائم في بناء اختبار O1 مع إدخال لوحة مفاتيح حقيقي، وظهر الطلب ORD-0001 والمرتجع السابق. استغرق انتظار التحقق من الاعتماد 63.68 ثانية. لم تُخفّض قوة Argon2id أو تُستبدل بيانات الاعتماد. لأن تحسين المترجم وطريقة الإدخال تغيرا معاً، فلا يُنسب نجاح الدخول إلى أحدهما منفرداً.</p><h2>المراجع دخل، لكن تفويض الاسترداد لم يكتمل</h2><p>رفض مستودع التسوية عرض الرصيد لأن الدور الحالي يفتقد إدارة الطلبات وقراءة المحاسبة للشركة. أُضيف قالب صريح باسم «مراجع الاسترداد» بأقل الصلاحيات المطلوبة، ورسالة واجهة تشرح غياب التفويض بدلاً من إعادة محاولة التحميل بلا جدوى. لا يضيف هذا القالب صلاحيات إلى أي مستخدم قائم، ولا يمنح إدارة الشركة أو المستخدمين أو تعديل المحاسبة أو المخزون.</p><h2>حد محاولة إعداد الدور</h2><p>جرت محاولة واحدة لدخول المالك بالاعتماد التأسيسي الموجود عبر الواجهة، دون إعادة تعيين كلمة المرور أو تجاوز التحقق. لم يصل الدخول إلى اكتمال متحقق، وانتهت مهلة أداة التشخيص قبل استكمالها. لا يوجد مؤشر محاولة حفظ صلاحيات، ولم يُعدّل دور المراجع. يلزم دخول مالك صالح عبر المسار الطبيعي لمنح الحقوق صراحة؛ لا يجوز حل ذلك بكتابة سجل المستخدم أو مسح الحظر.</p><h2>الحدود المالية الدقيقة</h2><p>لم تُنفذ في هذه الدفعة أي عملية طلب أو تحصيل أو مرتجع أو صرف جديدة. آخر رصيد استرداد محجوز متحقق سابقاً هو 225 ر.ي؛ لم يُعد قراءته المراجع غير المخول هنا. لم يُنشأ حجز بديل ولم يُسجل صرف. استعادة فتح التطبيق ودخول المراجع لا تغلق G3 ولا تثبت المصالحة الشاملة أو دورة البنك والمحفظة والآجل.</p><h2>اختبارات التوافق والحوكمة</h2><p>نجحت ثلاثة اختبارات متصفح على بايتات تخزين غير تجارية: تجاوز حد الصفحة 256، الكتابة بالمحوّل المعدّل وإعادة القراءة بالمحوّل الأصلي، ودعم Blob والكتلة الجزئية ورفض المحتوى المبتور مع إغلاق الاتصال. نجح اختباران لقالب الدور وعدم ترقية الأدوار السابقة. التحليل النهائي نظيف وجميع ملفات المصدر دون 500 سطر. ثُبّت إصدار sqlite3 لأن المحوّل يستند إلى واجهاته الداخلية المحددة، وحُفظت رخصة MIT وبصمات الملفات وسكربت تحقق. أي ترقية تستلزم مراجعة توافق صريحة.</p><h2>ما بقي غير مقبول</h2><p>آخر مصدر تحقق منه التطبيق هو e36d467. تحسين تنظيف القراءة الفاشلة وقالب الدور ورسالة الصلاحيات في ad0205d مثبت باختبارات مكوّن ومصدر، وليس باختبار جميع هذه الحالات في التطبيق الكامل. بُنيت نسختا ويب O0 وO1 للاختبار فقط، دون بناء إنتاجي أو توقيع أو نشر. أعمار الذمم والتقارير والمزامنة والتخزين السحابي والإقفال والأجهزة تبقى وفق سجلها السابق، ولم تُعلن مقبولة بسبب هذا الإصلاح.</p><h2>حماية البيانات والأدلة</h2><p>طابقت بصمات IndexedDB الأصلية خط الأساس المحفوظ. استُخدم ملف المتصفح المعزول نفسه مع حجب الشبكة الخارجية ودون steal أو تغيير حجر الاستعادة. لم تُعد اختبارات G5.2 أو الحالات المالية المقبولة. أدلة ربط الوجهات والتوصيل والترحيل المعزول 067/068 والقفل السابق محفوظة بلا تعديل أو ترحيل حي. حُفظت محاولات التعثر كما هي. أُزيلت فقط ملفات app.dill المؤقتة المحددة وغير المستخدمة وملفات plugin registrant التي ولّدها pub get في هذه الدفعة؛ لم تُحذف بيانات أو تسليمات سابقة.</p><h2>الأعمال المتبقية والاعتمادات الخارجية</h2><pre>{
+  &quot;G3&quot;: {
+    &quot;status&quot;: &quot;open_internal_and_external&quot;,
+    &quot;implemented_this_batch&quot;: [
+      &quot;Non-secret stage visibility and duplicate-submit guards&quot;,
+      &quot;90-second web opening deadline, terminal failure per page, late-resource cleanup and explicit safe UI message&quot;,
+      &quot;Final existing-profile runtime showed expected timeout with no unhandled JS errors or alternate database; no authentication attempt made&quot;,
+      &quot;Pinned licensed sqlite3 3.8.0-compatible IndexedDB adapter reads initial 4096byte blocks in pages of256, preserving original schema/database path/write algorithm, exclusive lock and90second fail-closed deadline&quot;,
+      &quot;Existing isolated app opened normally in14.07/15.28/16.2 seconds on sampled attempts; no database replacement or reset&quot;,
+      &quot;Independent existing reviewer authenticated through real UI in optimized nonproduction build; initial credential wait63.68seconds, no hash-strength reduction&quot;,
+      &quot;New minimal refund-reviewer template and explicit missing-permission message implemented; existing approval/audit roles unchanged; no automatic user migration/grant&quot;,
+      &quot;Failed initial VFS read closes its handle without scheduling writes; legacy Blob/partial-block/malformed-read byte tests passed&quot;
+    ],
+    &quot;internal&quot;: [
+      &quot;225 YER reserved refund unchanged; full sales/bank/wallet/credit/cancellation/return-cost acceptance remains open&quot;,
+      &quot;Damaged/held goods disposition path still needs approved warehouse/account/cost policy; classification is not completion&quot;,
+      &quot;Finish owner-authorized reviewer permission setup then independently evidenced refund and full ledger/stock reconciliation; current actor lacks orders:write/accounting:read. No permission save or payout was attempted.&quot;
+    ],
+    &quot;external&quot;: [
+      &quot;Approved inspection/disposition policy, warehouse/account mapping and independent financial reviewer/receipt evidence&quot;,
+      &quot;Usable current owner authentication for actual isolated user-management grant; only existing bootstrap credential was available, and owner authentication was not verified. No password reset or role-record write is permitted as a workaround.&quot;
+    ],
+    &quot;owner&quot;: &quot;developer; accounting/inventory administrator for policies and independent evidence&quot;
+  },
+  &quot;G1&quot;: {
+    &quot;status&quot;: &quot;open&quot;,
+    &quot;internal&quot;: [
+      &quot;No actual annual close/open acceptance this batch; FX/year sequence/closed-period runtime acceptance still open&quot;
+    ],
+    &quot;external&quot;: [
+      &quot;Ended reconciled fiscal period and verified retained earnings/foreign-currency balances&quot;
+    ],
+    &quot;owner&quot;: &quot;developer and authorized accountant&quot;
+  },
+  &quot;G2&quot;: {
+    &quot;status&quot;: &quot;external_evidence_missing_in_reviewed_scope&quot;,
+    &quot;internal&quot;: [
+      &quot;Bounded four-file existing evidence review recorded; no new financial correction or historical case acceptance&quot;
+    ],
+    &quot;external&quot;: [
+      &quot;Valid original historical settlement/revaluation documents; upstream records were not exhaustively searched, absence is not established&quot;
+    ],
+    &quot;owner&quot;: &quot;financial evidence custodian&quot;
+  },
+  &quot;G4&quot;: {
+    &quot;status&quot;: &quot;open_component_progress&quot;,
+    &quot;implemented_this_batch&quot;: [
+      &quot;Local single-functional-currency posting-date customer balance aging integrated with existing reports, as-of date, optional customer filter and existing snapshot export&quot;,
+      &quot;0-30/31-60/61-90/91+ buckets reconcile to complete control-account history; customer credit shown separately&quot;,
+      &quot;Reporting FIFO is explicit, not actual allocation; malformed history, foreign currencies, missing customers and unsafe amounts fail closed&quot;
+    ],
+    &quot;internal&quot;: [
+      &quot;Full-app aging data/filter/export acceptance not executed because existing-profile opening remains blocked&quot;,
+      &quot;Contractual overdue aging is not implemented without authoritative due dates/allocations; posting-date age is not contractual lateness&quot;,
+      &quot;Sales-specific reports and server-balance UI/final period/currency reconciliation remain incomplete&quot;,
+      &quot;Existing financial report CSV/JSON/XLSX/PDF encoders remain implemented; all report surfaces and native file dialogs are not accepted&quot;
+    ],
+    &quot;owner&quot;: &quot;developer and accounting reviewer&quot;,
+    &quot;external&quot;: [
+      &quot;Authoritative due dates and actual settlement allocations for contractual overdue reporting&quot;,
+      &quot;Comparable approved business data and usable server for final reconciliation&quot;
+    ]
+  },
+  &quot;G5&quot;: {
+    &quot;status&quot;: &quot;open&quot;,
+    &quot;internal&quot;: [
+      &quot;Push/pull/conflict/retry/session/cross-year integration, object finalization and orphan cleanup not completed in this batch&quot;,
+      &quot;G5.2 remains accepted and was not rerun&quot;
+    ],
+    &quot;external&quot;: [
+      &quot;Approved HTTPS API/storage and independently usable integration environment&quot;
+    ],
+    &quot;owner&quot;: &quot;developer and infrastructure/storage administrator&quot;,
+    &quot;implemented_this_batch&quot;: [
+      &quot;Failure handling for preference restores keeps unavailable selections null and does not convert network readiness failure to success&quot;,
+      &quot;Resource deadline does not steal workspace lock, rename/delete database, reset data or enable network fallback&quot;,
+      &quot;Existing profile VFS performance root cause measured and fixed without lock/quarantine bypass; no push/pull/server integration accepted&quot;,
+      &quot;Dependency pinned to3.8.0 because licensed adapter imports exact upstream internals; hash verification script added, requiring reviewed compatibility on upgrade&quot;
+    ]
+  },
+  &quot;G6&quot;: {
+    &quot;status&quot;: &quot;open_source_scaffolding_only&quot;,
+    &quot;implemented_this_batch&quot;: [
+      &quot;Official Flutter desktop hosts for Windows/Linux/macOS added without replacing the existing Dart application&quot;,
+      &quot;Retained com.alaber.app identifier and existing icon; narrow macOS sandbox entitlements declared; no keys generated&quot;
+    ],
+    &quot;internal&quot;: [
+      &quot;Plugin/device runtime, SQLite lock, print, file-save and media behavior not accepted on native hosts&quot;,
+      &quot;No desktop production binary, signer, installer, notarization or cloud deployment was produced&quot;
+    ],
+    &quot;external&quot;: {
+      &quot;windows&quot;: &quot;Windows host/Visual Studio SDK, signing certificate and device runtime required&quot;,
+      &quot;macos&quot;: &quot;macOS/Xcode host, Apple team/keychain/signing/notarization and runtime required&quot;,
+      &quot;linux&quot;: &quot;Current host missing GTK3, libsecret and clang; secure-storage, printer, file-picker, SQLite lock/runtime not accepted&quot;
+    },
+    &quot;owner&quot;: &quot;platform maintainer and signing/build administrators&quot;
+  },
+  &quot;security&quot;: {
+    &quot;status&quot;: &quot;owner_action_pending&quot;,
+    &quot;external&quot;: [
+      &quot;Previously reported credential embedded in local Git remote configuration still requires owner rotation; credential not included in source archive&quot;
+    ],
+    &quot;owner&quot;: &quot;repository owner&quot;
+  },
+  &quot;branding&quot;: {
+    &quot;status&quot;: &quot;open_not_modified&quot;,
+    &quot;internal&quot;: [
+      &quot;Product-specific sign-in background remains; assets preserved. General multi-company identity review still required.&quot;
+    ],
+    &quot;owner&quot;: &quot;product/UI maintainer&quot;
+  },
+  &quot;resource&quot;: {
+    &quot;status&quot;: &quot;constrained&quot;,
+    &quot;notes&quot;: [
+      &quot;Six explicitly identified inactive app.dill compiler cache files removed; original source, previous deliveries, evidence, test profiles and database files preserved. All preview builds use separate output directories.&quot;
+    ],
+    &quot;owner&quot;: &quot;environment administrator&quot;
+  },
+  &quot;acceptance&quot;: {
+    &quot;accepted&quot;: 15,
+    &quot;total&quot;: 38,
+    &quot;percentage&quot;: 39.5,
+    &quot;new_gates&quot;: 0,
+    &quot;release_allowed&quot;: false,
+    &quot;all_remaining_tasks_finished&quot;: false
+  },
+  &quot;current_continuation&quot;: {
+    &quot;source_commit&quot;: &quot;ad0205dc3213b980da425bdf3dc5fec971288fbe&quot;,
+    &quot;verified_app_source&quot;: &quot;e36d467&quot;,
+    &quot;last_actor_session&quot;: &quot;Reviewer session was verified; later signed out for one normal owner attempt. Owner authentication did not reach verified completion; current session must be inspected before any new business action.&quot;,
+    &quot;last_verified_refund_reservation_YER&quot;: 225,
+    &quot;reservation_reread_this_batch&quot;: false,
+    &quot;reservation_not_replaced_or_released&quot;: true,
+    &quot;new_financial_actions&quot;: 0,
+    &quot;app_opening_root_cause_resolved_in_existing_test_profile&quot;: true,
+    &quot;owner_permission_save_marker_present&quot;: false
+  }
+}</pre><p>لا تحتوي حزمة التسليم ملف المتصفح أو قاعدة الاختبار أو ملفات الاعتماد المؤقتة. بصمات SHA-256 للتحقق من سلامة الملفات وليست توقيع تطبيق إنتاجياً.</p></body></html>

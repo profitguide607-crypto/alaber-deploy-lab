@@ -1,0 +1,131 @@
+{
+  "source_commit": "7908f118814b683ad50fb4b6974e917bf8caa690",
+  "review_id": "FR08.5B",
+  "implemented_component_only": true,
+  "accepted": false,
+  "all_FR08_5B_complete": false,
+  "inventory_semantically_complete": false,
+  "implemented": [
+    "أوامر إنشاء المنتج وتعديله وتغيير السعر والنشر أصبحت ذات عقود مستقلة. إنشاء المنتج قد يتضمن أسعارًا أولية ضمن المعاملة؛ التعديل لا يقبل المتغيرات والأسعار، والسعر والنشر ليسا حفظ مسودة بيانات عامًا.",
+    "تثبيت الجلسة والشركة والقاعدة والشبكة وعميل الاتصال وعنوانه قبل أول انتظار، ورفض إعادة تحميل القاعدة/الجلسة حتى لو بقيت بياناتها القديمة ظاهرة. الإبقاء على runRepositoryWork وحراسة الكتابة والأقفال الأصلية.",
+    "نسخ عميق ثابت لمدخلات المنتج والمتغيرات، والتحقق من حدود عقد الخادم، وصحة المبالغ الصحيحة الآمنة والتواريخ دون تطبيع تواريخ غير صالحة.",
+    "مطابقة إقرار الإنشاء مع هوية المنتج وحالة المسودة وعملة الشركة والمتغيرات الفريدة وأسعارها وحضور السعر الاختياري. مطابقة تعديل المنتج بهوية المنتج وقائمة الحقول الدقيقة، لا اختراع قراءة مستقلة لقيمها.",
+    "مطابقة السعر مع المتغير والمبلغ والعملة وتاريخ السريان، والنشر مع هوية المنتج والحالة الفعالة وعدد المتغيرات. منع الرد المعلق أو البديل المحلي أو النطاق المتناقض، ومنع إعادة التوجيه في هذه الأوامر.",
+    "أزيلت بدائل local_pending التلقائية عند فقد رد الأوامر الأربعة، دون حذف أو إعادة إرسال أي صف معلق قديم. إعادة فحص المعلق وعملة الشركة قبل المخبأ والتحقق من قراءة المخبأ بعد الكتابة.",
+    "ربط المخزن المحلي الصريح بصلاحيات المستخدم المحفوظ والجلسة المحلية والشركة، وإبقاء تعديلات الإسقاطات داخل معاملة القاعدة الأصلية وقراءة النتائج. لا تنفيذ كتابة فعلية في هذه الجولة.",
+    "حُجب النشر المحلي المبسط عمدًا لأنه لا يثبت شروط النشر الخادمي للأسعار والتجميع عبر الشركات؛ يلزم مسار مكافئ معتمد منفصل، وليس ترقية حالته إلى active لمجرد رجوع pending.",
+    "واجهة المنتج تستخدم حراسة محاولة للأوامر فقط؛ تمنع التكرار أثناء التنفيذ وتحتفظ بالمدخلات وتوقف إعادة الإرسال داخل الشاشة عند عدم اليقين. حراسة مغادرة التطبيق تمنع تأكيد ترك الأمر الجاري، وحوار السعر ينتظر الإقرار قبل الإغلاق.",
+    "تُعطّل عناصر الإدخال والاختيار أثناء التنفيذ أو بعد تغير السياق أو عند وجوب مراجعة النتيجة. النشر لا يتجاهل تعديلات منتج غير محفوظة. اختبارات حوار السعر RTL عند320/360/480 وتكبير1.5x نجحت."
+  ],
+  "limits": [
+    "اختبارات المكونات لا تفتح SQLite أو خادمًا ولا تثبت المعاملة أو التراجع أو الحفظ الدائم أو الأقفال أو الواجهة الكاملة. دقة عقود الرد مستندة إلى فحص مصدر الخادم الحالي، لا بيئة خادمية منفذة.",
+    "إقرار إنشاء المنتج لا يعيد الاسم/الوصف أو تفاصيل المتغير كاملة؛ إقرار التعديل يعيد أسماء الحقول لا قيمها. إسقاط المخبأ يمزج المدخلات المرسلة بإقرار المعاملة، ولا يمثل قراءة خادمية مستقلة.",
+    "لا مفتاح منع تكرار دائم جديد للمنتج أو السعر أو النشر؛ الحراسة داخل الشاشة فقط. بعد فقد الرد لا تعد الإرسال من شاشة/جلسة جديدة قبل مراجعة السجل الأصلي بواسطة صلاحية معتمدة.",
+    "التكافؤ المحلي لشروط النشر، والتحقق الشامل من تعديل SKU محليًا وارتباطات الكتالوج المشتركة، وقبول القراءة/المخبأ المتزامن تبقى مهام داخلية مفتوحة. حُجب النشر المحلي حتى المراجعة؛ لم يُخف هذا التقييد كتقدم وظيفي مكتمل.",
+    "الاستيراد الجماعي للكتالوج مسار منفصل يستدعي أوامر المنتج ويمكن أن يتقدم عبر صفوف وصور؛ لم يكتسب تلقائيًا حراسة شاشة المنتج أو قبولًا شاملًا، ويلزم تتبع نجاح الصفوف وفقد الرد قبل إعادة ملف كامل.",
+    "المخزون والدفع تمت قراءتهما في نطاق محدد فقط دون تعديل أو تشغيل؛ لا ادعاء اكتمال تدقيقهما أو قبولهما أو اكتمالFR08.5B/FR08.5/R18."
+  ],
+  "bounded_adjacent_findings": [
+    {
+      "id": "FR08.5C-stock",
+      "paths": [
+        "app/lib/features/catalog/inventory_admin_repository.dart",
+        "app/lib/features/catalog/inventory_operations_panel.dart",
+        "app/lib/features/catalog/inventory_movement_dialog.dart"
+      ],
+      "source_facts": [
+        "مستودع المخزون يرسل Idempotency-Key للاستلام والتسوية. عند خطأ اتصال أو5xx يرجع local_pending مع requires_online_commit ومفتاح العملية، لا دليل ترحيل.",
+        "المسار المحلي يحفظ unposted_local وposted:false ويعرض أنه لم يتغير الرصيد الرسمي؛ ليس إنشاء حركة مخزون مرحلة.",
+        "لوحة العمليات تعيد استخدام المفتاح للحمولة نفسها أثناء بقاء الطلب، لكنها تمسح _pendingPayload/_pendingKey عند أي نتيجة راجعة بما فيها local_pending. يلزم مراجعة حفظ المفتاح بعد عدم اليقين وربط السياق قبل/بعد انتظار النوافذ، دون تجربة حركة فعلية."
+      ],
+      "next": "راجع مفاتيح الأمر والحمولة نفسها والسياق والنتيجة المرحلة بدقة، ثم أضف اختبارات مكونات لا تستدعي مستودعًا ماليًا أو مخزنيًا حقيقيًا. لا تعمم حوار metadata ولا تنشئ معاملات."
+    },
+    {
+      "id": "FR08.5C-payment",
+      "paths": [
+        "app/lib/features/payments/payment_proofs_repository.dart",
+        "app/lib/features/payments/payment_proof_review_panel.dart",
+        "app/lib/features/payments/transfer_arrival_dialog.dart",
+        "server/src/payments/payments.service.ts",
+        "server/src/payments/payment-receipt.service.ts"
+      ],
+      "source_facts": [
+        "الواجهة تطلب تحققًا يدويًا من كشف الشركة ومرجعًا قبل الاعتماد؛ الصورة ليست دليل وصول.",
+        "PaymentProofsRepository.review يرجعFuture<void> ويتجاهل جسم الرد البعيد. الواجهة تعلن تسجيل سند مرتبط بعد نجاح الطلب دون فحص استجابة السند هنا. يلزم عقد إقرار مستقل لا استبدال بإقرار المنتج.",
+        "مصدر الخادم يراجع payments:write ويفصل مقدم الإثبات عن مراجعته، ويفحص تكرار مرجع الكشف. خدمة السند تطابق مفتاح منع التكرار مع الفاتورة والمبلغ والعملة والبنك/المحفظة، وتربط القيد داخل معاملة. هذه قراءة مصدر فقط ولا تثبت صرفًا أو تحصيلًا فعليًا."
+      ],
+      "next": "راجع عقد السند وهوية الإثبات وحالة الاعتماد وسياق الشركة/القاعدة/العميل، واحفظ ضمانات الخادم؛ لا تعطل التحقق المستقل أو تنفذAPI ماليًا."
+    },
+    {
+      "id": "FR08.5B-import-local-followup",
+      "paths": [
+        "app/lib/features/catalog/catalog_import_export.dart",
+        "app/lib/features/catalog/catalog_admin_pricing.dart",
+        "app/lib/features/catalog/catalog_product_commands.dart"
+      ],
+      "next": "قبول الاستيراد متعدد الصفوف وفقد الرد، شروط النشر المحلي المكافئة، ومنع تصادم تعديل SKU المحلي والتحقق من النطاقات القديمة، قبل ادعاء إكمالFR08.5B."
+    }
+  ],
+  "source_paths": {
+    "app/lib/features/catalog/catalog_admin_operations.dart": {
+      "sha256": "2cde4c3488fb27cd9235b439866de24976ab18ae92210a05e5811ef593d172aa",
+      "lines": 276
+    },
+    "app/lib/features/catalog/catalog_admin_pricing.dart": {
+      "sha256": "665ec4fa1ed75202e9ffea632a8093ddea9817a313c1248504584adde197a2a3",
+      "lines": 94
+    },
+    "app/lib/features/catalog/catalog_admin_repository.dart": {
+      "sha256": "8a16b7ddfd5723a477fc6eeb2c46d48a7fc77ea43f093e9faa6e0a2fb0de8a04",
+      "lines": 132
+    },
+    "app/lib/features/catalog/catalog_admin_screen.dart": {
+      "sha256": "bd06878cbb2d096bcfe23e8778258b3f6e07bc719ec25b037922d42614a0b08a",
+      "lines": 445
+    },
+    "app/lib/features/catalog/catalog_admin_screen_price.dart": {
+      "sha256": "1a4bf2d413e9782b2f4f5232062cba1f05f23103bf0b27ff3c42e23ce86b23ed",
+      "lines": 95
+    },
+    "app/lib/features/catalog/catalog_admin_screen_view.dart": {
+      "sha256": "c93c6f9c03ed32c4a85143a7c66767093a0d97915c6d2f99f95703dc5046917a",
+      "lines": 284
+    },
+    "app/lib/features/catalog/catalog_command_attempt.dart": {
+      "sha256": "6eecbb145f5c0a9ae5a463f976cd7130032ada1d53a68b400012555d667e56a9",
+      "lines": 41
+    },
+    "app/lib/features/catalog/catalog_price_dialog.dart": {
+      "sha256": "27d74e99bec25049ca69e32d9698403df64b8db22e2cce84b8388a3596a1f02a",
+      "lines": 113
+    },
+    "app/lib/features/catalog/catalog_product_acknowledgement.dart": {
+      "sha256": "253241c3987d128056c74819443f0e6d0474d932d94e2087fdb327d6fbbf69c1",
+      "lines": 161
+    },
+    "app/lib/features/catalog/catalog_product_commands.dart": {
+      "sha256": "a4d4e05f516ec0a3cebdc52ee5d75debf558a208817f4bf5aa3ca7dd70953571",
+      "lines": 314
+    },
+    "app/lib/features/catalog/catalog_product_request.dart": {
+      "sha256": "522ab439d6974462a0ced201993c3fde6e3757677fa23d55b64b0c2daa98942c",
+      "lines": 156
+    },
+    "app/test/features/catalog/r18_price_dialog_readonly_test.dart": {
+      "sha256": "8fd244e3348d830cd9b0ccceeed4c6e939aa8dbae47ddb74640449023c4e5166",
+      "lines": 154
+    },
+    "app/test/features/catalog/r18_product_context_readonly_test.dart": {
+      "sha256": "112a5e2469d3815789a52ddddc548956bba65bc0be26fcd8c0a86a64918c09be",
+      "lines": 128
+    },
+    "app/test/features/catalog/r18_product_contract_readonly_test.dart": {
+      "sha256": "6aa84fed439352c9a380695bd208b8d33a5591eca1e1e763022c98252fcac8cb",
+      "lines": 489
+    },
+    "app/test/features/catalog/r18_product_edges_readonly_test.dart": {
+      "sha256": "e4f13f5c756aabf5b44ae90fbb7af664ee51f4ffdf0b309a3fe585e17a2d23ed",
+      "lines": 159
+    }
+  }
+}

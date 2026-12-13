@@ -1,0 +1,67 @@
+{
+  "backup_verified_before_every_deletion": true,
+  "changes": [
+    {
+      "deleted_asset_id": 757395239,
+      "name": "preview-run-44007072215-web-Yemen-fast-Preview-Not-Production-Web.zip",
+      "original_digest": "sha256:1d48658bccc05d4e3c04002778ba7e122fd21489c00f6090823761863a7f9f39",
+      "verified_archive": {
+        "name": "ARCHIVE-prior-preview-web-builds.zip",
+        "id": 757513080,
+        "bytes": 37598006,
+        "sha256": "03acf0af637f35bd4fcb32475bf896d972cdb21645a55a83dea5f09470e54f65",
+        "download_restore_verified": true
+      }
+    },
+    {
+      "deleted_asset_id": 757406238,
+      "name": "preview-run-44007495646-web-Yemen-fast-Preview-Not-Production-Web.zip",
+      "original_digest": "sha256:5e0fca9f8284ffd877d2fb5d583e25beb536ad27093718d1e684788c481c64be",
+      "verified_archive": {
+        "name": "ARCHIVE-prior-preview-web-builds.zip",
+        "id": 757513080,
+        "bytes": 37598006,
+        "sha256": "03acf0af637f35bd4fcb32475bf896d972cdb21645a55a83dea5f09470e54f65",
+        "download_restore_verified": true
+      }
+    },
+    {
+      "deleted_local_path": "/home/user/preview-14d8-source/app/build",
+      "bytes": 102933726,
+      "verified_archive": {
+        "name": "ARCHIVE-preview-widget-test-caches.zip",
+        "id": 757513396,
+        "bytes": 45308806,
+        "sha256": "544e2d3c1f323ca2dd2b128df334d4708bb24bf422d1808be57b32d91cdd771b",
+        "download_restore_verified": true
+      },
+      "reason": "No compiled outputs kept in workspace after verified release storage."
+    },
+    {
+      "deleted_local_path": "/home/user/preview-14d8-source/app/.dart_tool",
+      "bytes": 25868544,
+      "verified_archive": {
+        "name": "ARCHIVE-preview-widget-test-caches.zip",
+        "id": 757513396,
+        "bytes": 45308806,
+        "sha256": "544e2d3c1f323ca2dd2b128df334d4708bb24bf422d1808be57b32d91cdd771b",
+        "download_restore_verified": true
+      },
+      "reason": "No compiled outputs kept in workspace after verified release storage."
+    },
+    {
+      "deleted_local_backup_copy": "source-14d8e57e-backup.tar.gz",
+      "retained_remote_asset_id": 757372517,
+      "sha256": "0b6ac156217f8caa2c84c4e1a3083fed707db83dc7ac8bcb543edb57efb5b19e"
+    },
+    {
+      "deleted_local_backup_copy": "pre-cleanup-builds-and-configs.zip",
+      "retained_remote_asset_id": 757373187,
+      "sha256": "8ba355aeb42eeec9a0c0963925e8d47227c7532e23291c79b0be46f85ee90cf5"
+    }
+  ],
+  "active_completed_preview_web_versions_retained": 2,
+  "previous_source_and_recovery_archives_not_deleted": true,
+  "owner_databases_or_secrets_deleted": false,
+  "source_worktrees_preserved": true
+}

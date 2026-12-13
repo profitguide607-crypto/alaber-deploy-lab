@@ -1,0 +1,68 @@
+{
+  "scope": "tracked source and untracked round source/documentation only; no DB, no exploit traffic",
+  "base_sha": "debf5d5e6a8c20f84f3e27e221852ecfd6dafab4",
+  "scanned_files": 3971,
+  "secret_pattern_findings": [],
+  "private_key_scan_passed": true,
+  "protected_paths_checked": 69,
+  "modified_protected_paths": [],
+  "applied_migration_files_changed": false,
+  "headers_observed": {
+    "strict-transport-security": false,
+    "content-security-policy": false,
+    "x-content-type-options": false,
+    "referrer-policy": false,
+    "permissions-policy": false,
+    "x-frame-options": false
+  },
+  "server_runtime_audit": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 100,
+      "dev": 33,
+      "optional": 27,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 132
+    }
+  },
+  "server_full_audit": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 100,
+      "dev": 33,
+      "optional": 27,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 132
+    }
+  },
+  "full_penetration_test_performed": false,
+  "android_device_verified": false,
+  "windows_device_verified": false,
+  "remote_backend_verified": false,
+  "new_release_built": false,
+  "new_release_deployed": false,
+  "production_allowed": false,
+  "limitations": [
+    "Regex scanning is not proof of absence of all secrets.",
+    "npm audit reports known registry advisories, not custom authorization correctness.",
+    "Native device, deployed backend, cross-company attack scenarios and migration/restore acceptance remain pending.",
+    "Missing public response security headers need deployment/server approval.",
+    "The existing initial admin bootstrap password must never survive first-login enforcement into a distributed provisioned workspace."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "status": "design_only_not_implemented",
+  "network_quarantine_must_remain": true,
+  "observed_sources": [
+    "server/src/sync/sync.controller.ts",
+    "server/src/sync/sync.service.ts",
+    "server/src/sync/sync.dto.ts"
+  ],
+  "observed_contracts": {
+    "controller": "sync",
+    "routes": [
+      "POST push",
+      "GET pull",
+      "POST resolve"
+    ],
+    "identity": "registeredDevice(userId,deviceId) before push; company scope checked by registered device",
+    "idempotency_key": [
+      "user_id",
+      "device_id",
+      "operation_id"
+    ],
+    "payload_binding": "request_hash",
+    "result_table": "sync_push_idempotency",
+    "event_table": "sync_events",
+    "ordering_caveat": "push awaits domains.apply before starting the transaction that records sync_events and sync_push_idempotency; domain services own transactions. This is a review boundary, not proof of duplicate financial posting."
+  },
+  "proposed_states": [
+    "quarantined",
+    "owner_reviewed_local_manifest",
+    "server_identity_verified",
+    "scopes_and_currencies_mapped",
+    "operation_results_reconciled",
+    "approval_bound_to_exact_revision",
+    "reconnect_after_reviewed_atomic_flow"
+  ],
+  "required_proofs": [
+    "User explicitly chooses a trusted server/environment; never infer production from a URL string or empty outbox.",
+    "Verified server identity/tenant/environment and a registered device, plus owner permissions for every company scope.",
+    "Exact local schema/revision and backup digest, company mapping, document currencies and account links; never sum currencies.",
+    "Per-operation operationId/requestHash and authoritative outcome: accepted, conflict, absent, or uncertain. Absent must be a proven server outcome, not a timeout.",
+    "Acknowledge existing accepted domain results without replaying financial actions; review domain-specific idempotency across the apply/record boundary.",
+    "Resolve conflicts without changing historical invoices; unknown, mismatched, unauthorized or cross-environment results keep quarantine.",
+    "Bind approval to owner/device/server/environment/revision/digest with expiry and replay protection; a client boolean or handwritten JSON is not evidence.",
+    "Explicitly approved read-only handshake with a narrowly scoped network capability is needed; not implemented and not permitted through existing quarantine.",
+    "Only after a reviewed authoritative protocol: a local atomic state change and durably saved receipt could allow reconnect. Current setter intentionally cannot do that."
+  ],
+  "not_added": [
+    "No reconcile or approve endpoints",
+    "No database migration or production DB change",
+    "No read-only handshake exemption",
+    "No automatic retry to a real server",
+    "No production approval or network re-enable"
+  ],
+  "blocks": [
+    "Unwrapped deferred repositories",
+    "Native/Web real-device UAT",
+    "Domain idempotency review",
+    "Authentication/environment attestation design"
+  ]
+}

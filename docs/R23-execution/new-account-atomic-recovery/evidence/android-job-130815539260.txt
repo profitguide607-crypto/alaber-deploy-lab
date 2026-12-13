@@ -1,0 +1,1900 @@
+ï»¿2026-11-11T21:58:58.1720915Z Current runner version: '2.338.2'
+2026-11-11T21:58:58.1759819Z ##[group]Runner Image Provisioner
+2026-11-11T21:58:58.1761422Z Hosted Compute Agent
+2026-11-11T21:58:58.1762491Z Version: 20261028.624
+2026-11-11T21:58:58.1763750Z Commit: 54898b74c23fde5556c9b3c3a2290865feef0dfe
+2026-11-11T21:58:58.1765002Z Build Date: 2026-10-28T21:51:42Z
+2026-11-11T21:58:58.1766315Z Worker ID: {bfb697a6-6388-4cb6-af78-0bee92ef1f11}
+2026-11-11T21:58:58.1767595Z Region: eastus
+2026-11-11T21:58:58.1768538Z Cloud: Azure
+2026-11-11T21:58:58.1769585Z ##[endgroup]
+2026-11-11T21:58:58.1772545Z ##[group]Operating System
+2026-11-11T21:58:58.1773752Z Ubuntu
+2026-11-11T21:58:58.1774655Z 26.04.1
+2026-11-11T21:58:58.1775514Z LTS
+2026-11-11T21:58:58.1776488Z ##[endgroup]
+2026-11-11T21:58:58.1777425Z ##[group]Runner Image
+2026-11-11T21:58:58.1778586Z Image: ubuntu-26.04
+2026-11-11T21:58:58.1779629Z Version: 20261101.186.1
+2026-11-11T21:58:58.1782354Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261101.186/images/ubuntu/Ubuntu2604-Readme.md
+2026-11-11T21:58:58.1785182Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261101.186
+2026-11-11T21:58:58.1786938Z ##[endgroup]
+2026-11-11T21:58:58.1788940Z ##[group]GITHUB_TOKEN Permissions
+2026-11-11T21:58:58.1792226Z Contents: read
+2026-11-11T21:58:58.1793221Z Metadata: read
+2026-11-11T21:58:58.1794387Z ##[endgroup]
+2026-11-11T21:58:58.1797829Z Secret source: Actions
+2026-11-11T21:58:58.1799608Z Cache mode: write
+2026-11-11T21:58:58.1800975Z Prepare workflow directory
+2026-11-11T21:58:58.2402496Z Prepare all required actions
+2026-11-11T21:58:58.2477377Z Getting action download info
+2026-11-11T21:58:58.4823607Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-11T21:58:58.6028023Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-11-11T21:58:58.6873141Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
+2026-11-11T21:58:58.8805161Z Download action repository 'subosito/flutter-action@v2' (SHA:1a449444c387b1966244ae4d4f8c696479add0b2)
+2026-11-11T21:58:58.9773573Z Download action repository 'reactivecircus/android-emulator-runner@v2' (SHA:a421e43855164a8197daf9d8d40fe71c6996bb0d)
+2026-11-11T21:58:59.2331780Z Getting action download info
+2026-11-11T21:58:59.2906493Z Download action repository 'actions/cache@v5' (SHA:caa296126883cff596d87d8935842f9db880ef25)
+2026-11-11T21:58:59.4141072Z Complete job name: runtime_probe
+2026-11-11T21:58:59.5200475Z ##[group]Run actions/checkout@v4
+2026-11-11T21:58:59.5201589Z with:
+2026-11-11T21:58:59.5202096Z   ref: 7d4535919a296f4c871aadbb3398816e3dacc3a1
+2026-11-11T21:58:59.5202747Z   repository: yemenfasterb/Yemenfast11.11.2026
+2026-11-11T21:58:59.5206583Z   token: ***
+2026-11-11T21:58:59.5207031Z   ssh-strict: true
+2026-11-11T21:58:59.5207475Z   ssh-user: git
+2026-11-11T21:58:59.5207923Z   persist-credentials: true
+2026-11-11T21:58:59.5208416Z   clean: true
+2026-11-11T21:58:59.5208886Z   sparse-checkout-cone-mode: true
+2026-11-11T21:58:59.5209411Z   fetch-depth: 1
+2026-11-11T21:58:59.5209842Z   fetch-tags: false
+2026-11-11T21:58:59.5210290Z   show-progress: true
+2026-11-11T21:58:59.5210734Z   lfs: false
+2026-11-11T21:58:59.5211142Z   submodules: false
+2026-11-11T21:58:59.5211799Z   set-safe-directory: true
+2026-11-11T21:58:59.5212299Z   allow-unsafe-pr-checkout: false
+2026-11-11T21:58:59.5213080Z env:
+2026-11-11T21:58:59.5213505Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T21:58:59.5214041Z ##[endgroup]
+2026-11-11T21:58:59.8062879Z Syncing repository: yemenfasterb/Yemenfast11.11.2026
+2026-11-11T21:58:59.8066099Z ##[group]Getting Git version info
+2026-11-11T21:58:59.8067613Z Working directory is '/home/runner/work/Yemenfast11.11.2026/Yemenfast11.11.2026'
+2026-11-11T21:58:59.8069719Z [command]/usr/bin/git version
+2026-11-11T21:58:59.8077888Z git version 2.56.0
+2026-11-11T21:58:59.8124760Z ##[endgroup]
+2026-11-11T21:58:59.8142713Z Temporarily overriding HOME='/home/runner/work/_temp/06c69a8c-1c22-4171-b321-d33570fb2529' before making global git config changes
+2026-11-11T21:58:59.8157825Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-11T21:58:59.8163792Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Yemenfast11.11.2026/Yemenfast11.11.2026
+2026-11-11T21:58:59.8244844Z Deleting the contents of '/home/runner/work/Yemenfast11.11.2026/Yemenfast11.11.2026'
+2026-11-11T21:58:59.8247236Z ##[group]Initializing the repository
+2026-11-11T21:58:59.8272918Z [command]/usr/bin/git init /home/runner/work/Yemenfast11.11.2026/Yemenfast11.11.2026
+2026-11-11T21:58:59.8403987Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-11T21:58:59.8422509Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-11T21:58:59.8424760Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-11T21:58:59.8442436Z hint: call:
+2026-11-11T21:58:59.8447175Z hint:
+2026-11-11T21:58:59.8448335Z hint: 	git config --global init.defaultBranch <name>
+2026-11-11T21:58:59.8449578Z hint:
+2026-11-11T21:58:59.8450748Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-11T21:58:59.8452891Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-11T21:58:59.8472053Z hint:
+2026-11-11T21:58:59.8482888Z hint: 	git branch -m <name>
+2026-11-11T21:58:59.8484937Z hint:
+2026-11-11T21:58:59.8486370Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-11T21:58:59.8493644Z Initialized empty Git repository in /home/runner/work/Yemenfast11.11.2026/Yemenfast11.11.2026/.git/
+2026-11-11T21:58:59.8527268Z [command]/usr/bin/git remote add origin https://github.com/yemenfasterb/Yemenfast11.11.2026
+2026-11-11T21:58:59.8531021Z ##[endgroup]
+2026-11-11T21:58:59.8532803Z ##[group]Disabling automatic garbage collection
+2026-11-11T21:58:59.8534077Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-11T21:58:59.8603022Z ##[endgroup]
+2026-11-11T21:58:59.8604814Z ##[group]Setting up auth
+2026-11-11T21:58:59.8606402Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-11T21:58:59.8660287Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-11T21:58:59.9304730Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-11T21:58:59.9368667Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-11T21:58:59.9692710Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-11T21:58:59.9733241Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-11T21:59:00.0025593Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-11T21:59:00.0071127Z ##[endgroup]
+2026-11-11T21:59:00.0073282Z ##[group]Fetching the repository
+2026-11-11T21:59:00.0084091Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 7d4535919a296f4c871aadbb3398816e3dacc3a1
+2026-11-11T21:59:01.7154208Z From https://github.com/yemenfasterb/Yemenfast11.11.2026
+2026-11-11T21:59:01.7157083Z  * branch            7d4535919a296f4c871aadbb3398816e3dacc3a1 -> FETCH_HEAD
+2026-11-11T21:59:01.7164106Z ##[endgroup]
+2026-11-11T21:59:01.7166656Z ##[group]Determining the checkout info
+2026-11-11T21:59:01.7169648Z ##[endgroup]
+2026-11-11T21:59:01.7171974Z [command]/usr/bin/git sparse-checkout disable
+2026-11-11T21:59:01.7229559Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-11T21:59:01.7265296Z ##[group]Checking out the ref
+2026-11-11T21:59:01.7269882Z [command]/usr/bin/git checkout --progress --force 7d4535919a296f4c871aadbb3398816e3dacc3a1
+2026-11-11T21:59:02.4055022Z Note: switching to '7d4535919a296f4c871aadbb3398816e3dacc3a1'.
+2026-11-11T21:59:02.4056428Z
+2026-11-11T21:59:02.4062400Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-11-11T21:59:02.4063663Z changes and commit them, and you can discard any commits you make in this
+2026-11-11T21:59:02.4070911Z state without impacting any branches by switching back to a branch.
+2026-11-11T21:59:02.4072330Z
+2026-11-11T21:59:02.4072941Z If you want to create a new branch to retain commits you create, you may
+2026-11-11T21:59:02.4074026Z do so (now or later) by using -c with the switch command. Example:
+2026-11-11T21:59:02.4074692Z
+2026-11-11T21:59:02.4075137Z   git switch -c <new-branch-name>
+2026-11-11T21:59:02.4075706Z
+2026-11-11T21:59:02.4076121Z Or undo this operation with:
+2026-11-11T21:59:02.4076616Z
+2026-11-11T21:59:02.4077079Z   git switch -
+2026-11-11T21:59:02.4077674Z
+2026-11-11T21:59:02.4078352Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-11-11T21:59:02.4079086Z
+2026-11-11T21:59:02.4079927Z HEAD is now at 7d45359 docs(baseline): close source round and pin private Yemenfast continuity with production gates open
+2026-11-11T21:59:02.4101803Z ##[endgroup]
+2026-11-11T21:59:02.4159788Z [command]/usr/bin/git log -1 --format=%H
+2026-11-11T21:59:02.4189208Z 7d4535919a296f4c871aadbb3398816e3dacc3a1
+2026-11-11T21:59:02.4439225Z ##[group]Run test "$(git rev-parse HEAD)" = "$EXPECTED_SHA" && test -z "$(git status --porcelain)"
+2026-11-11T21:59:02.4440033Z [36;1mtest "$(git rev-parse HEAD)" = "$EXPECTED_SHA" && test -z "$(git status --porcelain)"[0m
+2026-11-11T21:59:02.4494770Z shell: /usr/bin/bash -e {0}
+2026-11-11T21:59:02.4495118Z env:
+2026-11-11T21:59:02.4495374Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T21:59:02.4495730Z   EXPECTED_SHA: 7d4535919a296f4c871aadbb3398816e3dacc3a1
+2026-11-11T21:59:02.4496128Z ##[endgroup]
+2026-11-11T21:59:02.8076120Z ##[group]Run actions/setup-node@v4
+2026-11-11T21:59:02.8076459Z with:
+2026-11-11T21:59:02.8076673Z   node-version: 22
+2026-11-11T21:59:02.8076896Z   always-auth: false
+2026-11-11T21:59:02.8077121Z   check-latest: false
+2026-11-11T21:59:02.8079470Z   token: ***
+2026-11-11T21:59:02.8079674Z env:
+2026-11-11T21:59:02.8079875Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T21:59:02.8080124Z ##[endgroup]
+2026-11-11T21:59:02.9706176Z (node:2296) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-11T21:59:02.9708421Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-11T21:59:02.9710348Z Found in cache @ /opt/hostedtoolcache/node/22.23.4/x64
+2026-11-11T21:59:02.9712074Z ##[group]Environment details
+2026-11-11T21:59:03.5452639Z node: v22.23.4
+2026-11-11T21:59:03.5460553Z npm: 10.9.9
+2026-11-11T21:59:03.5481932Z yarn: 1.22.22
+2026-11-11T21:59:03.5485213Z ##[endgroup]
+2026-11-11T21:59:03.5739238Z ##[group]Run actions/setup-java@v4
+2026-11-11T21:59:03.5739548Z with:
+2026-11-11T21:59:03.5739753Z   distribution: temurin
+2026-11-11T21:59:03.5739980Z   java-version: 21
+2026-11-11T21:59:03.5740196Z   java-package: jdk
+2026-11-11T21:59:03.5740408Z   check-latest: false
+2026-11-11T21:59:03.5740630Z   server-id: github
+2026-11-11T21:59:03.5740848Z   server-username: GITHUB_ACTOR
+2026-11-11T21:59:03.5741101Z   server-password: GITHUB_TOKEN
+2026-11-11T21:59:03.5741624Z   overwrite-settings: true
+2026-11-11T21:59:03.5741859Z   job-status: success
+2026-11-11T21:59:03.5744196Z   token: ***
+2026-11-11T21:59:03.5744436Z env:
+2026-11-11T21:59:03.5744646Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T21:59:03.5744894Z ##[endgroup]
+2026-11-11T21:59:03.7648603Z ##[warning]setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
+2026-11-11T21:59:03.7659001Z ##[group]Installed distributions
+2026-11-11T21:59:03.7700061Z Resolved Java 21.0.13+9 from tool-cache
+2026-11-11T21:59:03.7701755Z Setting Java 21.0.13+9 as the default
+2026-11-11T21:59:03.7703590Z (node:2327) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-11T21:59:03.7705557Z Creating toolchains.xml for JDK version 21 from temurin
+2026-11-11T21:59:03.7706946Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-11T21:59:03.7790184Z Writing to /home/runner/.m2/toolchains.xml
+2026-11-11T21:59:03.7791129Z
+2026-11-11T21:59:03.7791930Z Java configuration:
+2026-11-11T21:59:03.7792801Z   Distribution: temurin
+2026-11-11T21:59:03.7793558Z   Version: 21.0.13+9
+2026-11-11T21:59:03.7794763Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:03.7795715Z
+2026-11-11T21:59:03.7796506Z ##[endgroup]
+2026-11-11T21:59:03.7828519Z Creating settings.xml with server-id: github
+2026-11-11T21:59:03.7861675Z Writing to /home/runner/.m2/settings.xml
+2026-11-11T21:59:03.8381361Z ##[group]Run subosito/flutter-action@v2
+2026-11-11T21:59:03.8381873Z with:
+2026-11-11T21:59:03.8382188Z   flutter-version: 3.47.8
+2026-11-11T21:59:03.8382540Z   channel: stable
+2026-11-11T21:59:03.8382860Z   cache: true
+2026-11-11T21:59:03.8383171Z   architecture: X64
+2026-11-11T21:59:03.8383522Z   pub-cache-path: default
+2026-11-11T21:59:03.8383888Z   dry-run: false
+2026-11-11T21:59:03.8384304Z   git-source: https://github.com/flutter/flutter.git
+2026-11-11T21:59:03.8384799Z env:
+2026-11-11T21:59:03.8385099Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T21:59:03.8385669Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:03.8386471Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:03.8387092Z ##[endgroup]
+2026-11-11T21:59:03.8475210Z ##[start-action display=Make yq tool available on Windows runners;id=__subosito_flutter-action.__run]
+2026-11-11T21:59:03.8490206Z ##[end-action id=__subosito_flutter-action.__run;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-11T21:59:03.8492913Z ##[start-action display=Make setup script executable;id=__subosito_flutter-action.__run_2]
+2026-11-11T21:59:03.8523512Z ##[group]Run chmod +x "$GITHUB_ACTION_PATH/setup.sh"
+2026-11-11T21:59:03.8523915Z [36;1mchmod +x "$GITHUB_ACTION_PATH/setup.sh"[0m
+2026-11-11T21:59:03.8584481Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-11T21:59:03.8584854Z env:
+2026-11-11T21:59:03.8585062Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T21:59:03.8585447Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:03.8585995Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:03.8586399Z ##[endgroup]
+2026-11-11T21:59:03.8709632Z ##[end-action id=__subosito_flutter-action.__run_2;outcome=success;conclusion=success;duration_ms=21]
+2026-11-11T21:59:03.8712500Z ##[start-action display=Set action inputs;id=__subosito_flutter-action.flutter-action]
+2026-11-11T21:59:03.8751067Z ##[group]Run $GITHUB_ACTION_PATH/setup.sh -p \
+2026-11-11T21:59:03.8751874Z [36;1m$GITHUB_ACTION_PATH/setup.sh -p \[0m
+2026-11-11T21:59:03.8752187Z [36;1m  -n '3.47.8' \[0m
+2026-11-11T21:59:03.8752417Z [36;1m  -f '' \[0m
+2026-11-11T21:59:03.8752627Z [36;1m  -a 'X64' \[0m
+2026-11-11T21:59:03.8752833Z [36;1m  -k '' \[0m
+2026-11-11T21:59:03.8753035Z [36;1m  -c '' \[0m
+2026-11-11T21:59:03.8753225Z [36;1m  -l '' \[0m
+2026-11-11T21:59:03.8753428Z [36;1m  -d 'default' \[0m
+2026-11-11T21:59:03.8753739Z [36;1m  -g 'https://github.com/flutter/flutter.git' \[0m
+2026-11-11T21:59:03.8754068Z [36;1m  stable[0m
+2026-11-11T21:59:03.8802428Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-11T21:59:03.8802778Z env:
+2026-11-11T21:59:03.8802977Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T21:59:03.8803342Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:03.8803896Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:03.8804473Z ##[endgroup]
+2026-11-11T21:59:04.0455328Z ##[end-action id=__subosito_flutter-action.flutter-action;outcome=success;conclusion=success;duration_ms=174]
+2026-11-11T21:59:04.0460891Z ##[start-action display=Cache Flutter;id=__subosito_flutter-action.cache-flutter]
+2026-11-11T21:59:04.0517144Z ##[group]Run actions/cache@v5
+2026-11-11T21:59:04.0517489Z with:
+2026-11-11T21:59:04.0517934Z   path: /opt/hostedtoolcache/flutter/stable-3.47.8-x64
+2026-11-11T21:59:04.0518684Z   key: flutter-linux-stable-3.47.8-x64-737ba8f885dc774b53b442759999a312c9461e4e
+2026-11-11T21:59:04.0519416Z   enableCrossOsArchive: false
+2026-11-11T21:59:04.0519794Z   fail-on-cache-miss: false
+2026-11-11T21:59:04.0520165Z   lookup-only: false
+2026-11-11T21:59:04.0520474Z   save-always: false
+2026-11-11T21:59:04.0520768Z env:
+2026-11-11T21:59:04.0521054Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T21:59:04.0522048Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:04.0523290Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:04.0524062Z ##[endgroup]
+2026-11-11T21:59:04.2922891Z Cache not found for input keys: flutter-linux-stable-3.47.8-x64-737ba8f885dc774b53b442759999a312c9461e4e
+2026-11-11T21:59:04.2973934Z ##[end-action id=__subosito_flutter-action.cache-flutter;outcome=success;conclusion=success;duration_ms=251]
+2026-11-11T21:59:04.2977742Z ##[start-action display=Cache pub dependencies;id=__subosito_flutter-action.cache-pub]
+2026-11-11T21:59:04.7694098Z ##[group]Run actions/cache@v5
+2026-11-11T21:59:04.7711501Z with:
+2026-11-11T21:59:04.7711871Z   path: /home/runner/.pub-cache
+2026-11-11T21:59:04.7713052Z   key: flutter-pub-linux-stable-3.47.8-x64-737ba8f885dc774b53b442759999a312c9461e4e-b37fd00e55edb638e4bbff7fd65aa3180cc710bbd21659d24d5aa92ed20fcaf4
+2026-11-11T21:59:04.7713879Z   enableCrossOsArchive: false
+2026-11-11T21:59:04.7714140Z   fail-on-cache-miss: false
+2026-11-11T21:59:04.7714401Z   lookup-only: false
+2026-11-11T21:59:04.7714611Z   save-always: false
+2026-11-11T21:59:04.7714819Z env:
+2026-11-11T21:59:04.7715014Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T21:59:04.7715373Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:04.7715869Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:04.7716261Z ##[endgroup]
+2026-11-11T21:59:05.0573624Z Cache not found for input keys: flutter-pub-linux-stable-3.47.8-x64-737ba8f885dc774b53b442759999a312c9461e4e-b37fd00e55edb638e4bbff7fd65aa3180cc710bbd21659d24d5aa92ed20fcaf4
+2026-11-11T21:59:05.0720245Z ##[end-action id=__subosito_flutter-action.cache-pub;outcome=success;conclusion=success;duration_ms=774]
+2026-11-11T21:59:05.0724194Z ##[start-action display=Run setup script;id=__subosito_flutter-action.__run_3]
+2026-11-11T21:59:05.0779638Z ##[group]Run $GITHUB_ACTION_PATH/setup.sh \
+2026-11-11T21:59:05.0780195Z [36;1m$GITHUB_ACTION_PATH/setup.sh \[0m
+2026-11-11T21:59:05.0780665Z [36;1m  -n '3.47.8' \[0m
+2026-11-11T21:59:05.0781028Z [36;1m  -a 'x64' \[0m
+2026-11-11T21:59:05.0781960Z [36;1m  -c '/opt/hostedtoolcache/flutter/stable-3.47.8-x64' \[0m
+2026-11-11T21:59:05.0782523Z [36;1m  -d '/home/runner/.pub-cache' \[0m
+2026-11-11T21:59:05.0782958Z [36;1m  stable[0m
+2026-11-11T21:59:05.0854258Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-11T21:59:05.0854626Z env:
+2026-11-11T21:59:05.0854869Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T21:59:05.0855236Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:05.0855747Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:05.0856134Z ##[endgroup]
+2026-11-11T21:59:05.2425097Z   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+2026-11-11T21:59:05.2426734Z                                  Dload  Upload  Total   Spent   Left   Speed
+2026-11-11T21:59:05.2427350Z
+2026-11-11T21:59:06.2407832Z   0      0   0      0   0      0      0      0                              0
+2026-11-11T21:59:07.2397351Z  17  1.47G  17 258.4M   0      0 258.6M      0   00:05           00:05 258.4M
+2026-11-11T21:59:08.2389388Z  38  1.47G  38 581.7M   0      0 291.1M      0   00:05   00:01   00:04 291.0M
+2026-11-11T21:59:09.2379705Z  59  1.47G  59 896.2M   0      0 299.0M      0   00:05   00:02   00:03 298.9M
+2026-11-11T21:59:10.2356574Z  79  1.47G  79  1.17G   0      0 301.8M      0   00:04   00:03   00:01 301.7M
+2026-11-11T21:59:10.2358183Z 100  1.47G 100  1.47G   0      0 301.9M      0   00:04   00:04         301.7M
+2026-11-11T21:59:10.2359287Z 100  1.47G 100  1.47G   0      0 301.9M      0   00:04   00:04         301.7M
+2026-11-11T21:59:10.2360364Z 100  1.47G 100  1.47G   0      0 301.9M      0   00:04   00:04         301.7M
+2026-11-11T21:59:41.2102987Z ##[end-action id=__subosito_flutter-action.__run_3;outcome=success;conclusion=success;duration_ms=36137]
+2026-11-11T21:59:41.2183959Z ##[group]Run npm ci --no-audit --no-fund && npx tsc --noEmit
+2026-11-11T21:59:41.2184504Z [36;1mnpm ci --no-audit --no-fund && npx tsc --noEmit[0m
+2026-11-11T21:59:41.2236210Z shell: /usr/bin/bash -e {0}
+2026-11-11T21:59:41.2236478Z env:
+2026-11-11T21:59:41.2236674Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T21:59:41.2237040Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:41.2237534Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:41.2238030Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T21:59:41.2238409Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T21:59:41.2238668Z ##[endgroup]
+2026-11-11T21:59:45.6697647Z
+2026-11-11T21:59:45.6698628Z added 114 packages in 4s
+2026-11-11T21:59:54.0910132Z ##[group]Run flutter pub get && flutter analyze --no-pub
+2026-11-11T21:59:54.0910822Z [36;1mflutter pub get && flutter analyze --no-pub[0m
+2026-11-11T21:59:54.0977515Z shell: /usr/bin/bash -e {0}
+2026-11-11T21:59:54.0977920Z env:
+2026-11-11T21:59:54.0978233Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T21:59:54.0978838Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:54.0979665Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T21:59:54.0980502Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T21:59:54.0981125Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T21:59:54.0981702Z ##[endgroup]
+2026-11-11T21:59:59.3472917Z Resolving dependencies...
+2026-11-11T21:59:59.9055312Z Downloading packages...
+2026-11-11T22:00:06.7966973Z   archive 4.5.2 (4.6.0 available)
+2026-11-11T22:00:06.7967917Z   code_assets 2.1.0 (2.2.0 available)
+2026-11-11T22:00:06.7968791Z   cross_file 0.3.5+5 (0.4.0 available)
+2026-11-11T22:00:06.7969634Z   csv_plus 1.12.1 (1.13.0 available)
+2026-11-11T22:00:06.7975542Z   cupertino_icons 1.0.9 (2.0.0 available)
+2026-11-11T22:00:06.7976230Z   cupertino_ui 1.1.5 (1.1.6 available)
+2026-11-11T22:00:06.7976855Z   dbus 0.7.15 (0.8.0 available)
+2026-11-11T22:00:06.7977462Z   excel_plus 2.29.1 (2.29.2 available)
+2026-11-11T22:00:06.7978273Z   flutter_local_notifications 23.0.0 (23.0.1 available)
+2026-11-11T22:00:06.7979162Z   flutter_local_notifications_windows 4.0.0 (4.0.1 available)
+2026-11-11T22:00:06.7999124Z   flutter_riverpod 3.4.3 (3.5.0 available)
+2026-11-11T22:00:06.7999926Z   flutter_secure_storage 10.3.4 (11.2.0 available)
+2026-11-11T22:00:06.8000717Z   flutter_secure_storage_darwin 0.3.2 (0.4.3 available)
+2026-11-11T22:00:06.8001734Z   go_router 18.1.2 (18.1.4 available)
+2026-11-11T22:00:06.8002504Z   gsettings 0.2.8 (0.2.9 available)
+2026-11-11T22:00:06.8003217Z   image_cropper 8.1.0 (13.0.0 available)
+2026-11-11T22:00:06.8011074Z   image_cropper_for_web 6.1.0 (8.0.1 available)
+2026-11-11T22:00:06.8012099Z   image_cropper_platform_interface 7.2.0 (9.0.0 available)
+2026-11-11T22:00:06.8013049Z   image_picker_ios 0.8.13+14 (0.8.13+15 available)
+2026-11-11T22:00:06.8013803Z   jni 1.1.1 (1.1.2 available)
+2026-11-11T22:00:06.8031923Z   material_color_utilities 0.13.0 (0.13.1 available)
+2026-11-11T22:00:06.8037381Z   material_ui 1.9.0 (1.11.0 available)
+2026-11-11T22:00:06.8038141Z   native_toolchain_c 0.19.5 (0.19.6 available)
+2026-11-11T22:00:06.8038862Z   objective_c 9.6.2 (9.6.4 available)
+2026-11-11T22:00:06.8039469Z   qr 3.0.3 (4.0.1 available)
+2026-11-11T22:00:06.8040063Z   record 7.1.2 (7.2.0 available)
+2026-11-11T22:00:06.8040677Z   record_android 2.2.0 (2.3.0 available)
+2026-11-11T22:00:06.8041527Z   record_linux 2.1.3 (2.2.0 available)
+2026-11-11T22:00:06.8042267Z   record_platform_interface 2.1.0 (2.2.0 available)
+2026-11-11T22:00:06.8042975Z   record_web 2.1.3 (2.2.0 available)
+2026-11-11T22:00:06.8043605Z   record_windows 2.3.0 (2.4.0 available)
+2026-11-11T22:00:06.8044478Z ! riverpod 3.4.3 from path third_party/riverpod (overridden)
+2026-11-11T22:00:06.8045254Z   sqlite3 3.8.0 (3.9.1 available)
+2026-11-11T22:00:06.8045874Z   test_api 0.7.12 (0.7.15 available)
+2026-11-11T22:00:06.8046494Z   vector_math 2.4.0 (2.4.4 available)
+2026-11-11T22:00:06.8047121Z Got dependencies!
+2026-11-11T22:00:06.8048030Z 34 packages have newer versions incompatible with dependency constraints.
+2026-11-11T22:00:06.8048984Z Try `flutter pub outdated` for more information.
+2026-11-11T22:00:41.9302706Z Analyzing app...
+2026-11-11T22:00:41.9303889Z No issues found! (ran in 33.9s)
+2026-11-11T22:00:41.9509904Z ##[group]Run python3 scripts/check-line-limits.py
+2026-11-11T22:00:41.9510597Z [36;1mpython3 scripts/check-line-limits.py[0m
+2026-11-11T22:00:41.9512318Z [36;1mnode scripts/check-clean-product-source.mjs[0m
+2026-11-11T22:00:41.9513342Z [36;1mpython3 scripts/prepare-native-sqlite.py --app-dir app --report "$RUNNER_TEMP/flutter-sqlite.json"[0m
+2026-11-11T22:00:41.9620532Z shell: /usr/bin/bash -e {0}
+2026-11-11T22:00:41.9620948Z env:
+2026-11-11T22:00:41.9621455Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T22:00:41.9622041Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:00:41.9622861Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:00:41.9623672Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T22:00:41.9624272Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T22:00:41.9624691Z ##[endgroup]
+2026-11-11T22:00:42.3441759Z WARNING: app/lib/app/app.dart has 499 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3443484Z WARNING: app/lib/core/localization/app_strings.dart has 496 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3445437Z WARNING: app/lib/features/account/company_admin_repository.dart has 462 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3447307Z WARNING: app/lib/features/account/currency_settings_repository.dart has 484 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3449122Z WARNING: app/lib/features/account/permissions_screen.dart has 480 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3451452Z WARNING: app/lib/features/accounting/local_sales_accounting.dart has 473 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3453480Z WARNING: app/lib/features/accounting/manual_sales_screen.dart has 491 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3472529Z WARNING: app/lib/features/accounting/sales_aftercare_posting.dart has 490 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3482493Z WARNING: app/lib/features/catalog/amazon/catalog_editor_screen.dart has 461 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3484475Z WARNING: app/lib/features/catalog/amazon/catalog_models.dart has 484 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3486382Z WARNING: app/lib/features/catalog/catalog_admin_screen.dart has 453 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3488196Z WARNING: app/lib/features/catalog/catalog_hub_screen.dart has 475 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3490595Z WARNING: app/lib/features/catalog/catalog_repository_implementation.dart has 494 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3492721Z WARNING: app/lib/features/catalog/store_screen.dart has 494 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3494471Z WARNING: app/lib/features/catalog/storefront_admin_screen.dart has 454 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3496336Z WARNING: app/lib/features/orders/local_order_workflow.dart has 483 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3497910Z WARNING: app/lib/features/orders/order_desk_screens.dart has 454 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3502852Z WARNING: app/lib/features/orders/sales_aftercare_settlement_ui.dart has 463 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3504481Z WARNING: app/lib/features/payments/local_payment_service.dart has 474 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3506348Z WARNING: app/lib/features/purchasing/purchasing_screen.dart has 490 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3508690Z WARNING: app/lib/features/reports/financial_reports_screen.dart has 465 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3510823Z WARNING: app/lib/modules/assistant/chat_engine/presentation/chat_engine_view.dart has 488 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3513117Z WARNING: app/lib/modules/assistant/presentation/local_assistant_chat.dart has 480 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3515124Z WARNING: app/lib/modules/messaging/presentation/messaging_screen.dart has 477 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3516986Z WARNING: app/test/core/printing/document_preview_actions_test.dart has 469 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3518943Z WARNING: app/test/features/catalog/r18_product_contract_readonly_test.dart has 489 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3520743Z WARNING: server/src/accounting/accounting.service.ts has 462 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3522569Z WARNING: server/test/api.test.mjs has 494 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3524000Z WARNING: server/test/commerce.test.mjs has 485 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3525457Z WARNING: server/test/phase-ext.test.mjs has 451 lines (review/refactor; warning threshold is >=450).
+2026-11-11T22:00:42.3526730Z Line-limit check passed with 30 warning(s); files remain below 500 lines.
+2026-11-11T22:00:42.4180002Z {
+2026-11-11T22:00:42.4180713Z   "static_only": true,
+2026-11-11T22:00:42.4181840Z   "inspected_runtime_files": 869,
+2026-11-11T22:00:42.4182836Z   "opened_database": false,
+2026-11-11T22:00:42.4183736Z   "executed_business_transactions": false,
+2026-11-11T22:00:42.4184479Z   "built_or_deployed": false,
+2026-11-11T22:00:42.4185097Z   "passed": true,
+2026-11-11T22:00:42.4185746Z   "errors": []
+2026-11-11T22:00:42.4186307Z }
+2026-11-11T22:00:42.7932432Z {
+2026-11-11T22:00:42.7933104Z   "sqlite3_version": "3.8.0",
+2026-11-11T22:00:42.7933670Z   "release_tag": "sqlite3-3.8.0",
+2026-11-11T22:00:42.7934124Z   "assets": [
+2026-11-11T22:00:42.7934464Z     {
+2026-11-11T22:00:42.7934900Z       "asset": "libsqlite3.arm.android.so",
+2026-11-11T22:00:42.7935776Z       "sha256": "d0d6eeaf4fa1e833c9344dafce3f8cb00c952f633175e1ec224bd6d05fceecf3",
+2026-11-11T22:00:42.7936447Z       "bytes": 1899528,
+2026-11-11T22:00:42.7936764Z       "source": "official_release_https",
+2026-11-11T22:00:42.7937475Z       "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.8.0/libsqlite3.arm.android.so",
+2026-11-11T22:00:42.7938168Z       "upstream_checksum_preserved": true,
+2026-11-11T22:00:42.7938500Z       "attempt": 1
+2026-11-11T22:00:42.7939017Z     },
+2026-11-11T22:00:42.7939232Z     {
+2026-11-11T22:00:42.7939517Z       "asset": "libsqlite3.arm64.android.so",
+2026-11-11T22:00:42.7940093Z       "sha256": "3e6fb0d96f0848a42a023311b4ced7cfb58007ff6aadc7307b2ad5a44e1dc7d1",
+2026-11-11T22:00:42.7940597Z       "bytes": 1849568,
+2026-11-11T22:00:42.7940908Z       "source": "official_release_https",
+2026-11-11T22:00:42.7942079Z       "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.8.0/libsqlite3.arm64.android.so",
+2026-11-11T22:00:42.7943019Z       "upstream_checksum_preserved": true,
+2026-11-11T22:00:42.7943459Z       "attempt": 1
+2026-11-11T22:00:42.7943772Z     }
+2026-11-11T22:00:42.7944066Z   ],
+2026-11-11T22:00:42.7944435Z   "integrity_check_bypassed": false,
+2026-11-11T22:00:42.7944953Z   "package_modified": false,
+2026-11-11T22:00:42.7945420Z   "database_opened": false
+2026-11-11T22:00:42.7945816Z }
+2026-11-11T22:00:42.8080355Z ##[group]Run python3 scripts/prepare-mobile-host.py --abis x86_64 --report "$RUNNER_TEMP/mobile-runtime.json"
+2026-11-11T22:00:42.8081414Z [36;1mpython3 scripts/prepare-mobile-host.py --abis x86_64 --report "$RUNNER_TEMP/mobile-runtime.json"[0m
+2026-11-11T22:00:42.8082250Z [36;1mecho "ALABER_MOBILE_HOST_MANIFEST_SHA256=$(jq -r .manifest_sha256 "$RUNNER_TEMP/mobile-runtime.json")" >> "$GITHUB_ENV"[0m
+2026-11-11T22:00:42.8132413Z shell: /usr/bin/bash -e {0}
+2026-11-11T22:00:42.8132667Z env:
+2026-11-11T22:00:42.8132864Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T22:00:42.8133224Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:00:42.8133720Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:00:42.8134200Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T22:00:42.8134596Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T22:00:42.8134856Z ##[endgroup]
+2026-11-11T22:00:55.5234642Z
+2026-11-11T22:00:55.5235457Z added 106 packages in 3s
+2026-11-11T22:00:58.7872677Z {
+2026-11-11T22:00:58.7877067Z   "source_commit": "7d4535919a296f4c871aadbb3398816e3dacc3a1",
+2026-11-11T22:00:58.7878183Z   "manifest_sha256": "f07193f8e7ab21ef5b691e15f2469890ef53bccf8bbf0edf9835ea95f95ecb3a",
+2026-11-11T22:00:58.7879383Z   "abis": [
+2026-11-11T22:00:58.7889037Z     "x86_64"
+2026-11-11T22:00:58.7889599Z   ],
+2026-11-11T22:00:58.7890119Z   "node_version": "v24.20.0",
+2026-11-11T22:00:58.7891130Z   "archive_sha256": "f5ffbaf4f2679fa9180b0758c637c2f8fc8828300f95129badf213a028fb37bb",
+2026-11-11T22:00:58.7892406Z   "runtime_execution_verified": false,
+2026-11-11T22:00:58.7893089Z   "production_ready": false,
+2026-11-11T22:00:58.7893710Z   "native_libraries": {
+2026-11-11T22:00:58.7894376Z     "x86_64": {
+2026-11-11T22:00:58.7895362Z       "sha256": "a77db71e4ee79bd59101dcc3daaaa0685409d534fd4ce845b6bb43be6dcd9d82",
+2026-11-11T22:00:58.7896294Z       "bytes": 85885640
+2026-11-11T22:00:58.7896837Z     }
+2026-11-11T22:00:58.7897402Z   }
+2026-11-11T22:00:58.7897835Z }
+2026-11-11T22:00:58.8089900Z ##[group]Run SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+2026-11-11T22:00:58.8090598Z [36;1mSDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"[0m
+2026-11-11T22:00:58.8091722Z [36;1m"$SDK/cmdline-tools/latest/bin/sdkmanager" "ndk;28.2.13676358" "cmake;3.22.1" "platforms;android-37.0"[0m
+2026-11-11T22:00:58.8093069Z [36;1mecho 'org.gradle.jvmargs=-Xmx3072m -XX:MaxMetaspaceSize=1024m' >> app/android/gradle.properties[0m
+2026-11-11T22:00:58.8166811Z shell: /usr/bin/bash -e {0}
+2026-11-11T22:00:58.8167219Z env:
+2026-11-11T22:00:58.8167537Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T22:00:58.8168152Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:00:58.8169048Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:00:58.8169914Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T22:00:58.8170629Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T22:00:58.8171695Z   ALABER_MOBILE_HOST_MANIFEST_SHA256: f07193f8e7ab21ef5b691e15f2469890ef53bccf8bbf0edf9835ea95f95ecb3a
+2026-11-11T22:00:58.8172832Z ##[endgroup]
+2026-11-11T22:01:01.7333122Z Loading package information...
+2026-11-11T22:01:01.8509811Z Loading local repository...
+2026-11-11T22:01:01.8511358Z [                                       ] 3% Loading local repository...
+2026-11-11T22:01:02.5220074Z [                                       ] 3% Fetch remote repository...
+2026-11-11T22:01:03.3912604Z [=                                      ] 3% Fetch remote repository...
+2026-11-11T22:01:03.5552682Z [=                                      ] 4% Fetch remote repository...
+2026-11-11T22:01:03.6002677Z [=                                      ] 5% Fetch remote repository...
+2026-11-11T22:01:03.6872739Z [==                                     ] 5% Fetch remote repository...
+2026-11-11T22:01:03.7902715Z [==                                     ] 6% Fetch remote repository...
+2026-11-11T22:01:04.1328215Z [==                                     ] 7% Fetch remote repository...
+2026-11-11T22:01:04.1337914Z [==                                     ] 7% Computing updates...
+2026-11-11T22:01:04.1532143Z [===                                    ] 8% Computing updates...
+2026-11-11T22:01:04.1882331Z [===                                    ] 10% Computing updates...
+2026-11-11T22:01:04.2175182Z [===                                    ] 10% Installing CMake 3.22.1
+2026-11-11T22:01:04.2531088Z [===                                    ] 10% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.3172432Z [====                                   ] 10% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.3702405Z [====                                   ] 11% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.3913678Z [====                                   ] 12% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.4133041Z [=====                                  ] 13% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.4312075Z [=====                                  ] 14% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.4422193Z [=====                                  ] 15% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.4522347Z [======                                 ] 15% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.4723542Z [======                                 ] 16% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.4939978Z [======                                 ] 17% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.5122053Z [=======                                ] 18% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.5322102Z [=======                                ] 19% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.5393206Z [=======                                ] 20% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.5511911Z [========                               ] 20% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.5632019Z [========                               ] 21% Downloading cmake-3.22.1-linux.zip
+2026-11-11T22:01:04.8712588Z [========                               ] 21% Unzipping...
+2026-11-11T22:01:04.8912343Z [========                               ] 21% Unzipping... bin/cmake
+2026-11-11T22:01:04.9322150Z [========                               ] 22% Unzipping... bin/cmake
+2026-11-11T22:01:04.9772080Z [=========                              ] 23% Unzipping... bin/cmake
+2026-11-11T22:01:05.0172313Z [=========                              ] 24% Unzipping... bin/cmake
+2026-11-11T22:01:05.0247906Z [=========                              ] 24% Unzipping... bin/ctest
+2026-11-11T22:01:05.0431997Z [=========                              ] 25% Unzipping... bin/ctest
+2026-11-11T22:01:05.0672163Z [==========                             ] 25% Unzipping... bin/ctest
+2026-11-11T22:01:05.1070581Z [==========                             ] 26% Unzipping... bin/ctest
+2026-11-11T22:01:05.1422108Z [==========                             ] 27% Unzipping... bin/ctest
+2026-11-11T22:01:05.1532046Z [===========                            ] 28% Unzipping... bin/ctest
+2026-11-11T22:01:05.1830219Z [===========                            ] 28% Unzipping... bin/cpack
+2026-11-11T22:01:05.2182101Z [===========                            ] 29% Unzipping... bin/cpack
+2026-11-11T22:01:05.2392057Z [===========                            ] 30% Unzipping... bin/cpack
+2026-11-11T22:01:05.2542060Z [============                           ] 30% Unzipping... bin/cpack
+2026-11-11T22:01:05.2743899Z [============                           ] 31% Unzipping... bin/cpack
+2026-11-11T22:01:05.2758546Z [============                           ] 31% Unzipping... share/vim/vimfiles/in
+2026-11-11T22:01:05.2772043Z [============                           ] 31% Unzipping... share/vim/vimfiles/sy
+2026-11-11T22:01:05.2802143Z [============                           ] 31% Unzipping... share/aclocal/cmake.m
+2026-11-11T22:01:05.2804933Z [============                           ] 31% Unzipping... share/emacs/site-lisp
+2026-11-11T22:01:05.2835696Z [============                           ] 31% Unzipping... share/cmake-3.22/incl
+2026-11-11T22:01:05.7553094Z [============                           ] 31% Unzipping... share/cmake-3.22/Help
+2026-11-11T22:01:05.7672002Z [============                           ] 31% Unzipping... share/cmake-3.22/Temp
+2026-11-11T22:01:05.7693544Z [============                           ] 32% Unzipping... share/cmake-3.22/Temp
+2026-11-11T22:01:06.0043170Z [============                           ] 32% Unzipping... share/cmake-3.22/Modu
+2026-11-11T22:01:06.0062374Z [============                           ] 32% Unzipping... share/bash-completion
+2026-11-11T22:01:06.0072289Z [============                           ] 32% Unzipping... doc/cmake-3.22/Copyri
+2026-11-11T22:01:06.0082203Z [============                           ] 32% Unzipping... doc/cmake-3.22/cmzlib
+2026-11-11T22:01:06.0083110Z [============                           ] 32% Unzipping... doc/cmake-3.22/cmzstd
+2026-11-11T22:01:06.0083961Z [============                           ] 32% Unzipping... doc/cmake-3.22/cmnght
+2026-11-11T22:01:06.0084786Z [============                           ] 32% Unzipping... doc/cmake-3.22/cmsys/
+2026-11-11T22:01:06.0085593Z [============                           ] 32% Unzipping... doc/cmake-3.22/cmcurl
+2026-11-11T22:01:06.0101814Z [============                           ] 32% Unzipping... doc/cmake-3.22/cmlibr
+2026-11-11T22:01:06.0116144Z [============                           ] 32% Unzipping... doc/cmake-3.22/cmliba
+2026-11-11T22:01:06.0122511Z [============                           ] 32% Unzipping... doc/cmake-3.22/cmlibl
+2026-11-11T22:01:06.0142611Z [============                           ] 32% Unzipping... doc/cmake-3.22/cmlibu
+2026-11-11T22:01:06.0172080Z [============                           ] 32% Unzipping... doc/openssl-1.1.1l/LI
+2026-11-11T22:01:06.0181939Z [============                           ] 32% Unzipping... source.properties
+2026-11-11T22:01:06.0193229Z [============                           ] 32% Unzipping... bin/ninja
+2026-11-11T22:01:06.0202265Z [============                           ] 32% Unzipping... doc/ninja/LICENSE
+2026-11-11T22:01:06.0212698Z [============                           ] 32% Unzipping... share/cmake-3.22/Modu
+2026-11-11T22:01:06.0230520Z [=============                          ] 33% Unzipping... share/cmake-3.22/Modu
+2026-11-11T22:01:06.4123085Z [=====================                  ] 55% Unzipping... share/cmake-3.22/Modu
+2026-11-11T22:01:06.4362217Z [=====================                  ] 55% Installing NDK (Side by side) 28.2
+2026-11-11T22:01:06.5022526Z [=====================                  ] 55% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:06.7189219Z [======================                 ] 55% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:07.0973224Z [======================                 ] 56% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:07.2708246Z [======================                 ] 57% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:07.5805520Z [=======================                ] 58% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:07.7081597Z [=======================                ] 59% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:07.7927720Z [=======================                ] 60% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:07.8524888Z [========================               ] 60% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:08.2608246Z [========================               ] 61% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:08.5543042Z [========================               ] 62% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:08.7971054Z [=========================              ] 63% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:08.9472345Z [=========================              ] 64% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:09.0199489Z [=========================              ] 65% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:09.1093264Z [==========================             ] 65% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:09.2393081Z [==========================             ] 66% Downloading android-ndk-r28c-linux
+2026-11-11T22:01:09.5483050Z [==========================             ] 66% Unzipping... share/cmake-3.22/Modu
+2026-11-11T22:01:09.5493159Z [==========================             ] 66% Unzipping... android-ndk-r28c/
+2026-11-11T22:01:09.7073334Z [==========================             ] 66% Unzipping... android-ndk-r28c/READ
+2026-11-11T22:01:09.7074775Z [==========================             ] 66% Unzipping... android-ndk-r28c/meta
+2026-11-11T22:01:09.8226895Z [==========================             ] 66% Unzipping... android-ndk-r28c/shad
+2026-11-11T22:01:09.8228437Z [==========================             ] 66% Unzipping... android-ndk-r28c/ndk-
+2026-11-11T22:01:09.8252139Z [==========================             ] 66% Unzipping... android-ndk-r28c/wrap
+2026-11-11T22:01:09.8254541Z [==========================             ] 66% Unzipping... android-ndk-r28c/ndk-
+2026-11-11T22:01:09.9369452Z [==========================             ] 66% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:11.4782732Z [==========================             ] 67% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:13.0979837Z [===========================            ] 68% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:14.5716847Z [===========================            ] 69% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:15.1514635Z [===========================            ] 70% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:15.7785512Z [============================           ] 70% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:17.1470288Z [============================           ] 71% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:18.5689344Z [============================           ] 72% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:19.9082801Z [=============================          ] 73% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:20.7933209Z [=============================          ] 74% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:21.2448097Z [=============================          ] 75% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:21.6802507Z [==============================         ] 75% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:22.5821351Z [==============================         ] 76% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:23.1868834Z [==============================         ] 77% Unzipping... android-ndk-r28c/tool
+2026-11-11T22:01:23.3048648Z [==============================         ] 77% Unzipping... android-ndk-r28c/buil
+2026-11-11T22:01:23.6499989Z [==============================         ] 77% Unzipping... android-ndk-r28c/sour
+2026-11-11T22:01:23.6522642Z [==============================         ] 77% Unzipping... android-ndk-r28c/NOTI
+2026-11-11T22:01:23.6532497Z [==============================         ] 77% Unzipping... android-ndk-r28c/ndk-
+2026-11-11T22:01:23.6540386Z [==============================         ] 77% Unzipping... android-ndk-r28c/NOTI
+2026-11-11T22:01:23.6581945Z [==============================         ] 77% Unzipping... android-ndk-r28c/pyth
+2026-11-11T22:01:23.7006861Z [==============================         ] 77% Unzipping... android-ndk-r28c/preb
+2026-11-11T22:01:23.7015945Z [==============================         ] 77% Unzipping... android-ndk-r28c/ndk-
+2026-11-11T22:01:23.7032074Z [==============================         ] 77% Unzipping... android-ndk-r28c/sour
+2026-11-11T22:01:23.9280849Z [==============================         ] 77% Unzipping... android-ndk-r28c/simp
+2026-11-11T22:01:23.9282689Z [==============================         ] 77% Unzipping... android-ndk-r28c/CHAN
+2026-11-11T22:01:24.0610392Z [==============================         ] 78% Unzipping... android-ndk-r28c/CHAN
+2026-11-11T22:01:24.0632750Z [=======================================] 100% Unzipping... android-ndk-r28c/CHA
+2026-11-11T22:01:24.0676149Z
+2026-11-11T22:01:24.1050273Z ##[group]Run ./gradlew :app:externalNativeBuildDebug -Ptarget-platform=android-x64 -Pdisable-abi-filtering=true --no-daemon --stacktrace
+2026-11-11T22:01:24.1053142Z [36;1m./gradlew :app:externalNativeBuildDebug -Ptarget-platform=android-x64 -Pdisable-abi-filtering=true --no-daemon --stacktrace[0m
+2026-11-11T22:01:24.1174944Z shell: /usr/bin/bash -e {0}
+2026-11-11T22:01:24.1175214Z env:
+2026-11-11T22:01:24.1175413Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T22:01:24.1175795Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:01:24.1176315Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:01:24.1176860Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T22:01:24.1177243Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T22:01:24.1177724Z   ALABER_MOBILE_HOST_MANIFEST_SHA256: f07193f8e7ab21ef5b691e15f2469890ef53bccf8bbf0edf9835ea95f95ecb3a
+2026-11-11T22:01:24.1178230Z ##[endgroup]
+2026-11-11T22:01:24.2856328Z Downloading https://services.gradle.org/distributions/gradle-9.3.1-all.zip
+2026-11-11T22:01:27.4744326Z ................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+2026-11-11T22:01:27.4824240Z Unzipping /home/runner/.gradle/wrapper/dists/gradle-9.3.1-all/9ot9r568e8zfvvd4mn8rbu1j0/gradle-9.3.1-all.zip to /home/runner/.gradle/wrapper/dists/gradle-9.3.1-all/9ot9r568e8zfvvd4mn8rbu1j0
+2026-11-11T22:01:30.6729531Z Set executable permissions for: /home/runner/.gradle/wrapper/dists/gradle-9.3.1-all/9ot9r568e8zfvvd4mn8rbu1j0/gradle-9.3.1/bin/gradle
+2026-11-11T22:01:31.2728941Z
+2026-11-11T22:01:31.2736745Z Welcome to Gradle 9.3.1!
+2026-11-11T22:01:31.2737104Z
+2026-11-11T22:01:31.2751987Z Here are the highlights of this release:
+2026-11-11T22:01:31.2752675Z  - Test reporting improvements
+2026-11-11T22:01:31.2753259Z  - Error and warning improvements
+2026-11-11T22:01:31.2753747Z  - Build authoring improvements
+2026-11-11T22:01:31.2754032Z
+2026-11-11T22:01:31.2754520Z For more details see https://docs.gradle.org/9.3.1/release-notes.html
+2026-11-11T22:01:31.2755124Z
+2026-11-11T22:01:31.4734051Z To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+2026-11-11T22:01:33.2732591Z Daemon will be stopped at the end of the build
+2026-11-11T22:02:23.4756403Z > Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:02:53.4738146Z > Task :gradle:compileKotlin
+2026-11-11T22:03:03.4744267Z w: file:///opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter/packages/flutter_tools/gradle/src/main/kotlin/Deeplink.kt:13:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to property.
+2026-11-11T22:03:03.4759967Z - To opt in to applying to both value parameter and property, add '-Xannotation-default-target=param-property' to your compiler arguments.
+2026-11-11T22:03:03.4786329Z - To keep applying to the value parameter only, use the '@param:' annotation target.
+2026-11-11T22:03:03.4811593Z
+2026-11-11T22:03:03.4815898Z See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+2026-11-11T22:03:03.4833815Z w: file:///opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter/packages/flutter_tools/gradle/src/main/kotlin/Deeplink.kt:15:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to property.
+2026-11-11T22:03:03.4853681Z - To opt in to applying to both value parameter and property, add '-Xannotation-default-target=param-property' to your compiler arguments.
+2026-11-11T22:03:03.4872099Z - To keep applying to the value parameter only, use the '@param:' annotation target.
+2026-11-11T22:03:03.4883196Z
+2026-11-11T22:03:03.4884005Z See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+2026-11-11T22:03:03.4886747Z w: file:///opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter/packages/flutter_tools/gradle/src/main/kotlin/Deeplink.kt:17:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to property.
+2026-11-11T22:03:03.4889664Z - To opt in to applying to both value parameter and property, add '-Xannotation-default-target=param-property' to your compiler arguments.
+2026-11-11T22:03:03.4891660Z - To keep applying to the value parameter only, use the '@param:' annotation target.
+2026-11-11T22:03:03.4893589Z
+2026-11-11T22:03:03.4894387Z See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+2026-11-11T22:03:03.4898421Z w: file:///opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter/packages/flutter_tools/gradle/src/main/kotlin/Deeplink.kt:19:5 This annotation is currently applied to the value parameter only, but in the future it will also be applied to property.
+2026-11-11T22:03:03.4901483Z - To opt in to applying to both value parameter and property, add '-Xannotation-default-target=param-property' to your compiler arguments.
+2026-11-11T22:03:03.4903367Z - To keep applying to the value parameter only, use the '@param:' annotation target.
+2026-11-11T22:03:03.4904126Z
+2026-11-11T22:03:03.4904777Z See https://youtrack.jetbrains.com/issue/KT-73255 for more details.
+2026-11-11T22:03:03.4907622Z w: file:///opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter/packages/flutter_tools/gradle/src/main/kotlin/FlutterPlugin.kt:12:8 'interface ApkVariant : Any, BaseVariant, InstallableVariant, AndroidArtifactVariant, InternalBaseVariant' is deprecated. Deprecated in Java.
+2026-11-11T22:03:03.4912049Z w: file:///opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter/packages/flutter_tools/gradle/src/main/kotlin/FlutterPlugin.kt:664:69 'interface ApkVariant : Any, BaseVariant, InstallableVariant, AndroidArtifactVariant, InternalBaseVariant' is deprecated. Deprecated in Java.
+2026-11-11T22:03:03.4916607Z w: file:///opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter/packages/flutter_tools/gradle/src/main/kotlin/FlutterPluginUtils.kt:766:29 Condition is always 'true'.
+2026-11-11T22:03:03.4920058Z w: file:///opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter/packages/flutter_tools/gradle/src/main/kotlin/plugins/PluginHandler.kt:168:70 Unchecked cast of 'NamedDomainObjectContainer<out BuildType>' to 'NamedDomainObjectContainer<BuildType>'.
+2026-11-11T22:03:03.4924317Z w: file:///opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter/packages/flutter_tools/gradle/src/main/kotlin/plugins/PluginHandler.kt:169:75 Unchecked cast of 'NamedDomainObjectContainer<out BuildType>' to 'NamedDomainObjectContainer<BuildType>'.
+2026-11-11T22:03:03.6719390Z
+2026-11-11T22:03:03.6741963Z > Task :gradle:compileJava NO-SOURCE
+2026-11-11T22:03:03.6758639Z > Task :gradle:compileGroovy NO-SOURCE
+2026-11-11T22:03:03.6759622Z > Task :gradle:pluginDescriptors
+2026-11-11T22:03:03.6782149Z > Task :gradle:processResources
+2026-11-11T22:03:03.6793879Z > Task :gradle:classes
+2026-11-11T22:03:03.7713711Z > Task :gradle:jar
+2026-11-11T22:03:46.3741864Z
+2026-11-11T22:03:46.3753422Z > Configure project :app
+2026-11-11T22:03:46.3793828Z WARNING: The option setting 'android.builtInKotlin=false' is deprecated.
+2026-11-11T22:03:46.3811790Z The current default is 'true'.
+2026-11-11T22:03:46.3832102Z It will be removed in version 10.0 of the Android Gradle plugin.
+2026-11-11T22:03:46.3852030Z WARNING: The option setting 'android.newDsl=false' is deprecated.
+2026-11-11T22:03:46.3853032Z The current default is 'true'.
+2026-11-11T22:03:46.3872053Z It will be removed in version 10.0 of the Android Gradle plugin.
+2026-11-11T22:03:49.5724232Z w: file:///home/runner/work/Yemenfast11.11.2026/Yemenfast11.11.2026/app/android/app/build.gradle.kts:26:1: 'fun Project.android(configure: Action<BaseAppModuleExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.ApplicationExtension.
+2026-11-11T22:03:49.5742639Z This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+2026-11-11T22:03:50.8733524Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:03:50.8745283Z The 'org.jetbrains.kotlin.android' plugin in project ':app' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:03:50.8762691Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:03:50.8782075Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:03:50.8782775Z
+2026-11-11T22:04:18.9714963Z
+2026-11-11T22:04:18.9762377Z > Configure project :audio_session
+2026-11-11T22:04:18.9783836Z w: file:///home/runner/.pub-cache/hosted/pub.dev/audio_session-0.2.4/android/build.gradle.kts:34:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+2026-11-11T22:04:18.9796900Z This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+2026-11-11T22:04:18.9833018Z w: file:///home/runner/.pub-cache/hosted/pub.dev/audio_session-0.2.4/android/build.gradle.kts:49:18: 'fun srcDirs(vararg srcDirs: Any): Any' is deprecated. Use `directories` mutable set instead.
+2026-11-11T22:04:18.9836117Z w: file:///home/runner/.pub-cache/hosted/pub.dev/audio_session-0.2.4/android/build.gradle.kts:52:18: 'fun srcDirs(vararg srcDirs: Any): Any' is deprecated. Use `directories` mutable set instead.
+2026-11-11T22:04:19.2722199Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:04:19.2732617Z The 'org.jetbrains.kotlin.android' plugin in project ':audio_session' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:04:19.2752696Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:04:19.2762012Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:04:19.2771644Z
+2026-11-11T22:04:41.9731875Z
+2026-11-11T22:04:41.9752374Z > Configure project :file_selector_android
+2026-11-11T22:04:41.9793661Z w: file:///home/runner/.pub-cache/hosted/pub.dev/file_selector_android-0.5.2+11/android/build.gradle.kts:34:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+2026-11-11T22:04:41.9832726Z This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+2026-11-11T22:04:42.1731005Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:04:42.1762605Z The 'org.jetbrains.kotlin.android' plugin in project ':file_selector_android' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:04:42.1782699Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:04:42.1801985Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:04:42.1831475Z
+2026-11-11T22:04:56.7722778Z
+2026-11-11T22:04:56.7732132Z > Configure project :flutter_local_notifications
+2026-11-11T22:04:56.7734499Z w: file:///home/runner/.pub-cache/hosted/pub.dev/flutter_local_notifications-23.0.0/android/build.gradle.kts:26:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+2026-11-11T22:04:56.7737789Z This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+2026-11-11T22:04:56.9742956Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:04:56.9789650Z The 'org.jetbrains.kotlin.android' plugin in project ':flutter_local_notifications' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:04:56.9832759Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:04:56.9851863Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:04:56.9871542Z
+2026-11-11T22:05:00.3724366Z
+2026-11-11T22:05:00.3725368Z > Configure project :flutter_plugin_android_lifecycle
+2026-11-11T22:05:00.3743546Z w: file:///home/runner/.pub-cache/hosted/pub.dev/flutter_plugin_android_lifecycle-2.0.35/android/build.gradle.kts:26:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+2026-11-11T22:05:00.3778511Z This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+2026-11-11T22:05:00.4733088Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:05:00.4734948Z The 'org.jetbrains.kotlin.android' plugin in project ':flutter_plugin_android_lifecycle' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:05:00.4737136Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:05:00.4738611Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:05:00.4739279Z
+2026-11-11T22:05:14.7730598Z
+2026-11-11T22:05:14.7732405Z > Configure project :flutter_secure_storage
+2026-11-11T22:05:14.7752397Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:05:14.7779431Z The 'org.jetbrains.kotlin.android' plugin in project ':flutter_secure_storage' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:05:14.7802507Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:05:14.7821977Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:05:14.7833495Z
+2026-11-11T22:05:16.6716290Z
+2026-11-11T22:05:16.6719208Z > Configure project :geolocator_android
+2026-11-11T22:05:16.6782409Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:05:16.6802622Z The 'org.jetbrains.kotlin.android' plugin in project ':geolocator_android' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:05:16.6812639Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:05:16.6825744Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:05:16.6860693Z
+2026-11-11T22:05:35.2720772Z
+2026-11-11T22:05:35.2742276Z > Configure project :image_cropper
+2026-11-11T22:05:35.2754997Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:05:35.2762586Z The 'org.jetbrains.kotlin.android' plugin in project ':image_cropper' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:05:35.2782661Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:05:35.2798640Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:05:35.2821527Z
+2026-11-11T22:05:39.4727717Z
+2026-11-11T22:05:39.4732165Z > Configure project :image_picker_android
+2026-11-11T22:05:39.4762956Z w: file:///home/runner/.pub-cache/hosted/pub.dev/image_picker_android-0.8.13+25/android/build.gradle.kts:34:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+2026-11-11T22:05:39.4782571Z This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+2026-11-11T22:05:39.5720812Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:05:39.5732611Z The 'org.jetbrains.kotlin.android' plugin in project ':image_picker_android' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:05:39.5752666Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:05:39.5772117Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:05:39.5772816Z
+2026-11-11T22:05:40.1731674Z
+2026-11-11T22:05:40.1752019Z > Configure project :jni
+2026-11-11T22:05:40.1772220Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:05:40.1792287Z The 'org.jetbrains.kotlin.android' plugin in project ':jni' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:05:40.1824592Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:05:40.1852050Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:05:40.1852565Z
+2026-11-11T22:05:40.3718469Z
+2026-11-11T22:05:40.3732154Z > Configure project :jni_flutter
+2026-11-11T22:05:40.3749306Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:05:40.3752368Z The 'org.jetbrains.kotlin.android' plugin in project ':jni_flutter' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:05:40.3792540Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:05:40.3794046Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:05:40.3811582Z
+2026-11-11T22:05:42.5721565Z
+2026-11-11T22:05:42.5736986Z > Configure project :just_audio
+2026-11-11T22:05:42.5773157Z w: file:///home/runner/.pub-cache/hosted/pub.dev/just_audio-0.10.6/android/build.gradle.kts:42:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+2026-11-11T22:05:42.5818786Z This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+2026-11-11T22:05:42.7732669Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:05:42.7752498Z The 'org.jetbrains.kotlin.android' plugin in project ':just_audio' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:05:42.7782696Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:05:42.7810310Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:05:42.7821528Z
+2026-11-11T22:06:04.3741829Z
+2026-11-11T22:06:04.3772078Z > Configure project :package_info_plus
+2026-11-11T22:06:04.3833640Z w: file:///home/runner/.pub-cache/hosted/pub.dev/package_info_plus-10.2.2/android/build.gradle.kts:47:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+2026-11-11T22:06:04.3867214Z This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+2026-11-11T22:06:04.4723281Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:06:04.4725212Z The 'org.jetbrains.kotlin.android' plugin in project ':package_info_plus' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:06:04.4742882Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:06:04.4761995Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:06:04.4781445Z
+2026-11-11T22:06:26.0717924Z
+2026-11-11T22:06:26.0722146Z > Configure project :printing
+2026-11-11T22:06:26.0742449Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:06:26.0762404Z The 'org.jetbrains.kotlin.android' plugin in project ':printing' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:06:26.0774889Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:06:26.0788468Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:06:26.0801560Z
+2026-11-11T22:06:39.0722491Z
+2026-11-11T22:06:39.0752629Z > Configure project :record_android
+2026-11-11T22:06:39.0755141Z w: file:///home/runner/.pub-cache/hosted/pub.dev/record_android-2.2.0/android/build.gradle.kts:28:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+2026-11-11T22:06:39.0758234Z This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+2026-11-11T22:06:39.2723172Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:06:39.2725025Z The 'org.jetbrains.kotlin.android' plugin in project ':record_android' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:06:39.2742758Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:06:39.2751832Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:06:39.2752547Z
+2026-11-11T22:06:40.6712171Z
+2026-11-11T22:06:40.6722311Z > Configure project :share_plus
+2026-11-11T22:06:40.6743456Z w: file:///home/runner/.pub-cache/hosted/pub.dev/share_plus-13.3.1/android/build.gradle.kts:48:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+2026-11-11T22:06:40.6762638Z This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+2026-11-11T22:06:40.6782165Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:06:40.6802306Z The 'org.jetbrains.kotlin.android' plugin in project ':share_plus' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:06:40.6804383Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:06:40.6822042Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:06:40.6841487Z
+2026-11-11T22:06:42.0723232Z
+2026-11-11T22:06:42.0752175Z > Configure project :url_launcher_android
+2026-11-11T22:06:42.0764261Z w: file:///home/runner/.pub-cache/hosted/pub.dev/url_launcher_android-6.3.33/android/build.gradle.kts:34:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+2026-11-11T22:06:42.0802627Z This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+2026-11-11T22:06:42.0804332Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:06:42.0805849Z The 'org.jetbrains.kotlin.android' plugin in project ':url_launcher_android' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:06:42.0832558Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:06:42.0914776Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:06:42.0915427Z
+2026-11-11T22:07:10.8715851Z
+2026-11-11T22:07:10.8742634Z WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): video_compress
+2026-11-11T22:07:10.8743525Z > Configure project :video_compress
+2026-11-11T22:07:10.8772260Z Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+2026-11-11T22:07:10.8773671Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:10.8821490Z
+2026-11-11T22:07:10.8822506Z The 'org.jetbrains.kotlin.android' plugin in project ':video_compress' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:10.8824820Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:10.8852608Z Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+2026-11-11T22:07:10.8862064Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:10.8892318Z If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+2026-11-11T22:07:10.8893016Z
+2026-11-11T22:07:10.8942973Z an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+2026-11-11T22:07:10.8952747Z
+2026-11-11T22:07:10.9003099Z If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+2026-11-11T22:07:12.4713620Z
+2026-11-11T22:07:12.4722523Z > Task :app:validateCompileSdkVersion
+2026-11-11T22:07:12.4723480Z > Task :app:preBuild
+2026-11-11T22:07:12.4741972Z > Task :app:preDebugBuild
+2026-11-11T22:07:13.9737325Z > Task :app:configureCMakeDebug[x86_64]
+2026-11-11T22:07:15.5714633Z > Task :app:buildCMakeDebug[x86_64]
+2026-11-11T22:07:15.5717634Z > Task :audio_session:preBuild UP-TO-DATE
+2026-11-11T22:07:15.5718277Z > Task :audio_session:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:15.6736698Z > Task :audio_session:mergeDebugJniLibFolders
+2026-11-11T22:07:15.6752221Z > Task :audio_session:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:15.6772247Z > Task :audio_session:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:15.6792508Z > Task :file_selector_android:preBuild UP-TO-DATE
+2026-11-11T22:07:15.6811929Z > Task :file_selector_android:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:15.6813068Z > Task :file_selector_android:mergeDebugJniLibFolders
+2026-11-11T22:07:15.6832119Z > Task :file_selector_android:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:15.6852086Z > Task :file_selector_android:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:15.6871899Z > Task :flutter_local_notifications:preBuild UP-TO-DATE
+2026-11-11T22:07:15.6873285Z > Task :flutter_local_notifications:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:15.6891957Z > Task :flutter_local_notifications:mergeDebugJniLibFolders
+2026-11-11T22:07:15.6912132Z > Task :flutter_local_notifications:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:15.6923901Z > Task :flutter_local_notifications:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:15.6925164Z > Task :flutter_plugin_android_lifecycle:preBuild UP-TO-DATE
+2026-11-11T22:07:15.6926346Z > Task :flutter_plugin_android_lifecycle:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:15.7714664Z > Task :flutter_plugin_android_lifecycle:mergeDebugJniLibFolders
+2026-11-11T22:07:15.7719110Z > Task :flutter_plugin_android_lifecycle:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:15.7720159Z > Task :flutter_plugin_android_lifecycle:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:15.7720972Z > Task :flutter_secure_storage:preBuild UP-TO-DATE
+2026-11-11T22:07:15.7725429Z > Task :flutter_secure_storage:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:15.7726150Z > Task :flutter_secure_storage:mergeDebugJniLibFolders
+2026-11-11T22:07:15.7727003Z > Task :flutter_secure_storage:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:15.7727812Z > Task :flutter_secure_storage:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:15.7728904Z > Task :geolocator_android:preBuild UP-TO-DATE
+2026-11-11T22:07:15.7729626Z > Task :geolocator_android:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:15.7730347Z > Task :geolocator_android:mergeDebugJniLibFolders
+2026-11-11T22:07:15.7731365Z > Task :geolocator_android:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:15.7732231Z > Task :geolocator_android:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:15.7732930Z > Task :image_cropper:preBuild UP-TO-DATE
+2026-11-11T22:07:15.7733589Z > Task :image_cropper:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:15.7734272Z > Task :image_cropper:mergeDebugJniLibFolders
+2026-11-11T22:07:15.7734979Z > Task :image_cropper:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:15.7735717Z > Task :image_cropper:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:15.7736470Z > Task :image_picker_android:preBuild UP-TO-DATE
+2026-11-11T22:07:15.7737156Z > Task :image_picker_android:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:15.7737864Z > Task :image_picker_android:mergeDebugJniLibFolders
+2026-11-11T22:07:15.7738619Z > Task :image_picker_android:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:15.7739394Z > Task :image_picker_android:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:15.7740022Z > Task :jni:preBuild UP-TO-DATE
+2026-11-11T22:07:15.7740439Z > Task :jni:preProfileBuild UP-TO-DATE
+2026-11-11T22:07:15.9723759Z > Task :jni:configureCMakeDebug[arm64-v8a]
+2026-11-11T22:07:16.2713641Z > Task :jni:buildCMakeDebug[arm64-v8a]
+2026-11-11T22:07:16.3789646Z > Task :jni:configureCMakeDebug[armeabi-v7a]
+2026-11-11T22:07:16.6713164Z > Task :jni:buildCMakeDebug[armeabi-v7a]
+2026-11-11T22:07:16.8732958Z > Task :jni:configureCMakeDebug[x86]
+2026-11-11T22:07:17.0712999Z > Task :jni:buildCMakeDebug[x86]
+2026-11-11T22:07:17.1782515Z > Task :jni:configureCMakeDebug[x86_64]
+2026-11-11T22:07:17.4722702Z > Task :jni:buildCMakeDebug[x86_64]
+2026-11-11T22:07:17.4728521Z > Task :jni:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:17.4746503Z > Task :jni:mergeDebugJniLibFolders
+2026-11-11T22:07:17.4762355Z > Task :jni:mergeDebugNativeLibs
+2026-11-11T22:07:17.4765437Z > Task :jni:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:17.4766273Z > Task :jni_flutter:preBuild UP-TO-DATE
+2026-11-11T22:07:17.4767083Z > Task :jni_flutter:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:17.4767941Z > Task :jni_flutter:mergeDebugJniLibFolders
+2026-11-11T22:07:17.4768838Z > Task :jni_flutter:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:17.4769742Z > Task :jni_flutter:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:17.4770538Z > Task :just_audio:preBuild UP-TO-DATE
+2026-11-11T22:07:17.4771662Z > Task :just_audio:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:17.5761873Z > Task :just_audio:mergeDebugJniLibFolders
+2026-11-11T22:07:17.5781873Z > Task :just_audio:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:17.5782781Z > Task :just_audio:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:17.5801761Z > Task :package_info_plus:preBuild UP-TO-DATE
+2026-11-11T22:07:17.5822294Z > Task :package_info_plus:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:17.5841695Z > Task :package_info_plus:mergeDebugJniLibFolders
+2026-11-11T22:07:17.5842517Z > Task :package_info_plus:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:17.5862353Z > Task :package_info_plus:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:17.5881601Z > Task :printing:preBuild UP-TO-DATE
+2026-11-11T22:07:17.5882216Z > Task :printing:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:17.5901964Z > Task :printing:mergeDebugJniLibFolders
+2026-11-11T22:07:17.5921760Z > Task :printing:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:17.5941641Z > Task :printing:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:17.5942266Z > Task :record_android:preBuild UP-TO-DATE
+2026-11-11T22:07:17.5962145Z > Task :record_android:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:17.5981983Z > Task :record_android:mergeDebugJniLibFolders
+2026-11-11T22:07:17.5992414Z > Task :record_android:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:17.6012075Z > Task :record_android:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:17.6012879Z > Task :share_plus:preBuild UP-TO-DATE
+2026-11-11T22:07:17.6031911Z > Task :share_plus:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:17.6061869Z > Task :share_plus:mergeDebugJniLibFolders
+2026-11-11T22:07:17.6062768Z > Task :share_plus:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:17.6081689Z > Task :share_plus:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:17.6101979Z > Task :url_launcher_android:preBuild UP-TO-DATE
+2026-11-11T22:07:17.6121681Z > Task :url_launcher_android:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:17.6122414Z > Task :url_launcher_android:mergeDebugJniLibFolders
+2026-11-11T22:07:17.6141950Z > Task :url_launcher_android:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:17.6161694Z > Task :url_launcher_android:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:17.6162353Z > Task :video_compress:preBuild UP-TO-DATE
+2026-11-11T22:07:17.6181973Z > Task :video_compress:preDebugBuild UP-TO-DATE
+2026-11-11T22:07:17.6201704Z > Task :video_compress:mergeDebugJniLibFolders
+2026-11-11T22:07:17.6212078Z > Task :video_compress:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:07:17.6231949Z > Task :video_compress:copyDebugJniLibsProjectOnly
+2026-11-11T22:07:17.7752361Z > Task :app:externalNativeBuildDebug
+2026-11-11T22:07:17.7771705Z
+2026-11-11T22:07:17.7813524Z [Incubating] Problems report is available at: file:///home/runner/work/Yemenfast11.11.2026/Yemenfast11.11.2026/app/build/reports/problems/problems-report.html
+2026-11-11T22:07:17.7822607Z
+2026-11-11T22:07:17.7842287Z Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+2026-11-11T22:07:17.7862054Z
+2026-11-11T22:07:17.7875719Z You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+2026-11-11T22:07:17.7895139Z
+2026-11-11T22:07:17.7912935Z For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+2026-11-11T22:07:17.7931593Z
+2026-11-11T22:07:17.7952298Z BUILD SUCCESSFUL in 5m 53s
+2026-11-11T22:07:17.7971794Z 51 actionable tasks: 51 executed
+2026-11-11T22:07:17.8723835Z Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.3.1/userguide/configuration_cache_enabling.html
+2026-11-11T22:07:18.2292566Z ##[group]Run ./gradlew :app:assembleDebug :app:assembleDebugAndroidTest -Ptarget-platform=android-x64 -Pdisable-abi-filtering=true --no-daemon --stacktrace
+2026-11-11T22:07:18.2294720Z [36;1m./gradlew :app:assembleDebug :app:assembleDebugAndroidTest -Ptarget-platform=android-x64 -Pdisable-abi-filtering=true --no-daemon --stacktrace[0m
+2026-11-11T22:07:18.2679561Z shell: /usr/bin/bash -e {0}
+2026-11-11T22:07:18.2679883Z env:
+2026-11-11T22:07:18.2680129Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T22:07:18.2680588Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:07:18.2681489Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:07:18.2682125Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T22:07:18.2682626Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T22:07:18.2683280Z   ALABER_MOBILE_HOST_MANIFEST_SHA256: f07193f8e7ab21ef5b691e15f2469890ef53bccf8bbf0edf9835ea95f95ecb3a
+2026-11-11T22:07:18.2683873Z ##[endgroup]
+2026-11-11T22:07:19.5848513Z To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+2026-11-11T22:07:21.2827365Z Daemon will be stopped at the end of the build
+2026-11-11T22:07:29.2819062Z > Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:07:29.6859703Z > Task :gradle:compileKotlin UP-TO-DATE
+2026-11-11T22:07:29.6860849Z > Task :gradle:compileJava NO-SOURCE
+2026-11-11T22:07:29.6877829Z > Task :gradle:compileGroovy NO-SOURCE
+2026-11-11T22:07:29.6902074Z > Task :gradle:pluginDescriptors UP-TO-DATE
+2026-11-11T22:07:29.6921814Z > Task :gradle:processResources UP-TO-DATE
+2026-11-11T22:07:29.7826357Z > Task :gradle:classes UP-TO-DATE
+2026-11-11T22:07:29.7837476Z > Task :gradle:jar UP-TO-DATE
+2026-11-11T22:07:34.2832392Z
+2026-11-11T22:07:34.2844683Z > Configure project :app
+2026-11-11T22:07:34.2852171Z WARNING: The option setting 'android.builtInKotlin=false' is deprecated.
+2026-11-11T22:07:34.2871766Z The current default is 'true'.
+2026-11-11T22:07:34.2887615Z It will be removed in version 10.0 of the Android Gradle plugin.
+2026-11-11T22:07:34.2911994Z WARNING: The option setting 'android.newDsl=false' is deprecated.
+2026-11-11T22:07:34.2912974Z The current default is 'true'.
+2026-11-11T22:07:34.2932392Z It will be removed in version 10.0 of the Android Gradle plugin.
+2026-11-11T22:07:36.7819441Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:36.7829715Z The 'org.jetbrains.kotlin.android' plugin in project ':app' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:36.7832190Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:36.7852181Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:36.7873639Z
+2026-11-11T22:07:38.7852112Z
+2026-11-11T22:07:38.7872102Z > Configure project :audio_session
+2026-11-11T22:07:38.7996687Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:38.7998421Z The 'org.jetbrains.kotlin.android' plugin in project ':audio_session' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:38.8000808Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:38.8002649Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:38.8003653Z
+2026-11-11T22:07:40.8812148Z
+2026-11-11T22:07:40.8822325Z > Configure project :file_selector_android
+2026-11-11T22:07:40.8842522Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:40.8862725Z The 'org.jetbrains.kotlin.android' plugin in project ':file_selector_android' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:40.8883017Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:40.8891673Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:40.8921489Z
+2026-11-11T22:07:42.2822558Z
+2026-11-11T22:07:42.2842357Z > Configure project :flutter_local_notifications
+2026-11-11T22:07:42.2847623Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:42.2862775Z The 'org.jetbrains.kotlin.android' plugin in project ':flutter_local_notifications' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:42.2872921Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:42.2881307Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:42.2884077Z
+2026-11-11T22:07:43.1811833Z
+2026-11-11T22:07:43.1813566Z > Configure project :flutter_plugin_android_lifecycle
+2026-11-11T22:07:43.1842441Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:43.1869112Z The 'org.jetbrains.kotlin.android' plugin in project ':flutter_plugin_android_lifecycle' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:43.1898703Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:43.1900370Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:43.1919214Z
+2026-11-11T22:07:45.0806853Z
+2026-11-11T22:07:45.0818759Z > Configure project :flutter_secure_storage
+2026-11-11T22:07:45.0826433Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:45.0829961Z The 'org.jetbrains.kotlin.android' plugin in project ':flutter_secure_storage' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:45.0835027Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:45.0842384Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:45.0844742Z
+2026-11-11T22:07:45.6811797Z
+2026-11-11T22:07:45.6830327Z > Configure project :geolocator_android
+2026-11-11T22:07:45.6831880Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:45.6833208Z The 'org.jetbrains.kotlin.android' plugin in project ':geolocator_android' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:45.6834317Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:45.6835105Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:45.6835426Z
+2026-11-11T22:07:47.0814864Z
+2026-11-11T22:07:47.0832524Z > Configure project :image_cropper
+2026-11-11T22:07:47.0852553Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:47.0864478Z The 'org.jetbrains.kotlin.android' plugin in project ':image_cropper' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:47.0872620Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:47.0902123Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:47.0902934Z
+2026-11-11T22:07:47.9824704Z
+2026-11-11T22:07:47.9862368Z > Configure project :image_picker_android
+2026-11-11T22:07:47.9901768Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:47.9903273Z The 'org.jetbrains.kotlin.android' plugin in project ':image_picker_android' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:47.9922772Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:47.9942615Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:47.9961701Z
+2026-11-11T22:07:48.3817879Z
+2026-11-11T22:07:48.3832566Z > Configure project :jni
+2026-11-11T22:07:48.3852392Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:48.3853794Z The 'org.jetbrains.kotlin.android' plugin in project ':jni' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:48.3872825Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:48.3892107Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:48.3898076Z
+2026-11-11T22:07:48.5832370Z
+2026-11-11T22:07:48.5852145Z > Configure project :jni_flutter
+2026-11-11T22:07:48.5867836Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:48.5872498Z The 'org.jetbrains.kotlin.android' plugin in project ':jni_flutter' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:48.5892674Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:48.5912036Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:48.5922177Z
+2026-11-11T22:07:49.1810710Z
+2026-11-11T22:07:49.1814444Z > Configure project :just_audio
+2026-11-11T22:07:49.1822839Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:49.1841006Z The 'org.jetbrains.kotlin.android' plugin in project ':just_audio' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:49.1845061Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:49.1852994Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:49.1861378Z
+2026-11-11T22:07:50.8811683Z
+2026-11-11T22:07:50.8827695Z > Configure project :package_info_plus
+2026-11-11T22:07:50.8862423Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:50.8918405Z The 'org.jetbrains.kotlin.android' plugin in project ':package_info_plus' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:50.8940119Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:50.8943455Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:50.8951661Z
+2026-11-11T22:07:52.3810728Z
+2026-11-11T22:07:52.3811775Z > Configure project :printing
+2026-11-11T22:07:52.3813385Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:52.3815056Z The 'org.jetbrains.kotlin.android' plugin in project ':printing' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:52.3817253Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:52.3819024Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:52.3819745Z
+2026-11-11T22:07:53.1831842Z
+2026-11-11T22:07:53.1842391Z > Configure project :record_android
+2026-11-11T22:07:53.1856687Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:53.1877454Z The 'org.jetbrains.kotlin.android' plugin in project ':record_android' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:53.1906293Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:53.1931793Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:53.1933254Z
+2026-11-11T22:07:53.3822887Z
+2026-11-11T22:07:53.3842168Z > Configure project :share_plus
+2026-11-11T22:07:53.3882515Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:53.3903006Z The 'org.jetbrains.kotlin.android' plugin in project ':share_plus' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:53.3922648Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:53.3942162Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:53.3981565Z
+2026-11-11T22:07:53.4830235Z
+2026-11-11T22:07:53.4837946Z > Configure project :url_launcher_android
+2026-11-11T22:07:53.4862920Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:53.4864380Z The 'org.jetbrains.kotlin.android' plugin in project ':url_launcher_android' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:53.4866211Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:53.4867307Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:53.4867597Z
+2026-11-11T22:07:55.3814114Z
+2026-11-11T22:07:55.3828916Z WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): video_compress
+2026-11-11T22:07:55.3829910Z > Configure project :video_compress
+2026-11-11T22:07:55.3832336Z Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+2026-11-11T22:07:55.3863753Z w: â ï¸ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+2026-11-11T22:07:55.3864780Z
+2026-11-11T22:07:55.3866006Z The 'org.jetbrains.kotlin.android' plugin in project ':video_compress' is no longer required for Kotlin support since AGP 9.0.
+2026-11-11T22:07:55.3882547Z Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+2026-11-11T22:07:55.3884265Z Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+2026-11-11T22:07:55.3902247Z If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+2026-11-11T22:07:55.3905335Z See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+2026-11-11T22:07:55.3923125Z an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+2026-11-11T22:07:55.3941768Z
+2026-11-11T22:07:55.3942491Z
+2026-11-11T22:07:55.3957489Z If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+2026-11-11T22:07:55.9845329Z WARNING: We recommend using a newer Android Gradle plugin to use compile SDK version 37.0
+2026-11-11T22:07:55.9861615Z
+2026-11-11T22:07:55.9892061Z This Android Gradle plugin (9.1.0) was tested up to compile SDK version 36.1.
+2026-11-11T22:07:55.9892632Z
+2026-11-11T22:07:55.9917180Z You are strongly encouraged to update your project to use a newer
+2026-11-11T22:07:55.9959203Z Android Gradle plugin that has been tested with compile SDK version 37.0.
+2026-11-11T22:07:55.9991076Z
+2026-11-11T22:07:55.9992012Z If you are already using the latest version of the Android Gradle plugin,
+2026-11-11T22:07:55.9993169Z you may need to wait until a newer version with support for compile SDK version 37.0 is available.
+2026-11-11T22:07:55.9993804Z
+2026-11-11T22:07:55.9994176Z For more information refer to the compatibility table:
+2026-11-11T22:07:55.9994895Z https://d.android.com/r/tools/api-level-support
+2026-11-11T22:07:55.9995281Z
+2026-11-11T22:07:55.9995533Z To suppress this warning, add/update
+2026-11-11T22:07:55.9996113Z     android.suppressUnsupportedCompileSdk=37.0
+2026-11-11T22:07:55.9996737Z to this project's gradle.properties.
+2026-11-11T22:08:01.4811784Z
+2026-11-11T22:08:01.4823933Z > Task :app:DebugMinSdkCheck
+2026-11-11T22:08:01.4851870Z > Task :app:validateCompileSdkVersion
+2026-11-11T22:08:01.5810821Z > Task :app:preBuild
+2026-11-11T22:08:01.5834424Z > Task :app:preDebugBuild
+2026-11-11T22:08:01.5852530Z > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+2026-11-11T22:08:01.5872118Z > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:08:01.5891816Z > Task :app:generateDebugBuildConfig
+2026-11-11T22:08:01.5911862Z > Task :app:cleanMergeDebugAssets UP-TO-DATE
+2026-11-11T22:08:31.5816357Z > Task :app:compileFlutterBuildDebug
+2026-11-11T22:08:42.3810985Z > Task :app:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.3822602Z > Task :audio_session:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.3823378Z > Task :audio_session:preBuild UP-TO-DATE
+2026-11-11T22:08:42.3824059Z > Task :audio_session:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.4841590Z > Task :audio_session:mergeDebugAssets
+2026-11-11T22:08:42.4872066Z > Task :file_selector_android:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.4879693Z > Task :file_selector_android:preBuild UP-TO-DATE
+2026-11-11T22:08:42.4888433Z > Task :file_selector_android:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.4941508Z > Task :file_selector_android:mergeDebugAssets
+2026-11-11T22:08:42.4946353Z > Task :flutter_local_notifications:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.4974295Z > Task :flutter_local_notifications:preBuild UP-TO-DATE
+2026-11-11T22:08:42.4981373Z > Task :flutter_local_notifications:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.5008471Z > Task :flutter_local_notifications:mergeDebugAssets
+2026-11-11T22:08:42.5033262Z > Task :flutter_plugin_android_lifecycle:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.5055840Z > Task :flutter_plugin_android_lifecycle:preBuild UP-TO-DATE
+2026-11-11T22:08:42.5097764Z > Task :flutter_plugin_android_lifecycle:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.5822650Z > Task :flutter_plugin_android_lifecycle:mergeDebugAssets
+2026-11-11T22:08:42.5837982Z > Task :flutter_secure_storage:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.5879997Z > Task :flutter_secure_storage:preBuild UP-TO-DATE
+2026-11-11T22:08:42.5901698Z > Task :flutter_secure_storage:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.5902771Z > Task :flutter_secure_storage:mergeDebugAssets
+2026-11-11T22:08:42.5912188Z > Task :geolocator_android:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.5913100Z > Task :geolocator_android:preBuild UP-TO-DATE
+2026-11-11T22:08:42.5913936Z > Task :geolocator_android:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.5914734Z > Task :geolocator_android:mergeDebugAssets
+2026-11-11T22:08:42.5915534Z > Task :image_cropper:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.5916301Z > Task :image_cropper:preBuild UP-TO-DATE
+2026-11-11T22:08:42.5917092Z > Task :image_cropper:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.5917886Z > Task :image_cropper:mergeDebugAssets
+2026-11-11T22:08:42.5918792Z > Task :image_picker_android:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.5919720Z > Task :image_picker_android:preBuild UP-TO-DATE
+2026-11-11T22:08:42.5920558Z > Task :image_picker_android:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.5921542Z > Task :image_picker_android:mergeDebugAssets
+2026-11-11T22:08:42.5951111Z > Task :jni:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.5958062Z > Task :jni:preBuild UP-TO-DATE
+2026-11-11T22:08:42.6001966Z > Task :jni:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.6002789Z > Task :jni:mergeDebugAssets
+2026-11-11T22:08:42.6012146Z > Task :jni_flutter:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.6013154Z > Task :jni_flutter:preBuild UP-TO-DATE
+2026-11-11T22:08:42.6013988Z > Task :jni_flutter:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.6014845Z > Task :jni_flutter:mergeDebugAssets
+2026-11-11T22:08:42.6015688Z > Task :just_audio:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.6016513Z > Task :just_audio:preBuild UP-TO-DATE
+2026-11-11T22:08:42.6017313Z > Task :just_audio:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.6018088Z > Task :just_audio:mergeDebugAssets
+2026-11-11T22:08:42.6018948Z > Task :package_info_plus:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.6019855Z > Task :package_info_plus:preBuild UP-TO-DATE
+2026-11-11T22:08:42.6020714Z > Task :package_info_plus:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.6022031Z > Task :package_info_plus:mergeDebugAssets
+2026-11-11T22:08:42.6045285Z > Task :printing:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.6061820Z > Task :printing:preBuild UP-TO-DATE
+2026-11-11T22:08:42.6084834Z > Task :printing:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.6100177Z > Task :printing:mergeDebugAssets
+2026-11-11T22:08:42.6101062Z > Task :record_android:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.6130352Z > Task :record_android:preBuild UP-TO-DATE
+2026-11-11T22:08:42.6141932Z > Task :record_android:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.6155071Z > Task :record_android:mergeDebugAssets
+2026-11-11T22:08:42.6173434Z > Task :share_plus:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.6182730Z > Task :share_plus:preBuild UP-TO-DATE
+2026-11-11T22:08:42.6189858Z > Task :share_plus:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.6831908Z > Task :share_plus:mergeDebugAssets
+2026-11-11T22:08:42.6842317Z > Task :url_launcher_android:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.6862294Z > Task :url_launcher_android:preBuild UP-TO-DATE
+2026-11-11T22:08:42.6882045Z > Task :url_launcher_android:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.6902178Z > Task :url_launcher_android:mergeDebugAssets
+2026-11-11T22:08:42.6922096Z > Task :video_compress:generateDebugAssets UP-TO-DATE
+2026-11-11T22:08:42.6923134Z > Task :video_compress:preBuild UP-TO-DATE
+2026-11-11T22:08:42.6941947Z > Task :video_compress:preDebugBuild UP-TO-DATE
+2026-11-11T22:08:42.6961763Z > Task :video_compress:mergeDebugAssets
+2026-11-11T22:08:54.0834600Z > Task :app:mergeDebugAssets
+2026-11-11T22:08:54.4816827Z > Task :app:copyFlutterAssetsDebug
+2026-11-11T22:08:54.4819367Z > Task :app:generateDebugResources
+2026-11-11T22:08:54.5818899Z > Task :app:packageDebugResources
+2026-11-11T22:08:54.5830421Z > Task :audio_session:processDebugNavigationResources
+2026-11-11T22:08:54.5851557Z > Task :file_selector_android:processDebugNavigationResources
+2026-11-11T22:08:54.5881645Z > Task :flutter_local_notifications:processDebugNavigationResources
+2026-11-11T22:08:54.5893104Z > Task :flutter_plugin_android_lifecycle:processDebugNavigationResources
+2026-11-11T22:08:54.5933271Z > Task :flutter_secure_storage:processDebugNavigationResources
+2026-11-11T22:08:54.5967532Z > Task :geolocator_android:processDebugNavigationResources
+2026-11-11T22:08:54.6807642Z > Task :image_cropper:processDebugNavigationResources
+2026-11-11T22:08:54.6839101Z > Task :image_picker_android:processDebugNavigationResources
+2026-11-11T22:08:54.6857434Z > Task :jni:processDebugNavigationResources
+2026-11-11T22:08:54.6876553Z > Task :jni_flutter:processDebugNavigationResources
+2026-11-11T22:08:54.6906244Z > Task :just_audio:processDebugNavigationResources
+2026-11-11T22:08:54.6910634Z > Task :package_info_plus:processDebugNavigationResources
+2026-11-11T22:08:54.6941957Z > Task :printing:processDebugNavigationResources
+2026-11-11T22:08:54.6954723Z > Task :record_android:processDebugNavigationResources
+2026-11-11T22:08:54.6973830Z > Task :share_plus:processDebugNavigationResources
+2026-11-11T22:08:54.6992080Z > Task :url_launcher_android:processDebugNavigationResources
+2026-11-11T22:08:54.7006570Z > Task :video_compress:processDebugNavigationResources
+2026-11-11T22:08:54.8832320Z > Task :app:processDebugNavigationResources
+2026-11-11T22:08:55.5825568Z > Task :app:parseDebugLocalResources
+2026-11-11T22:08:55.6810329Z > Task :app:generateDebugRFile
+2026-11-11T22:08:55.6822219Z > Task :audio_session:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:08:55.6841858Z > Task :audio_session:generateDebugResources
+2026-11-11T22:08:55.6851749Z > Task :audio_session:packageDebugResources
+2026-11-11T22:08:56.8815114Z > Task :audio_session:parseDebugLocalResources
+2026-11-11T22:08:56.8816158Z > Task :audio_session:generateDebugRFile
+2026-11-11T22:09:15.8809534Z > Task :audio_session:compileDebugKotlin
+2026-11-11T22:09:15.8821756Z > Task :audio_session:javaPreCompileDebug
+2026-11-11T22:09:15.8822999Z > Task :audio_session:compileDebugJavaWithJavac NO-SOURCE
+2026-11-11T22:09:15.9812877Z > Task :audio_session:bundleLibCompileToJarDebug
+2026-11-11T22:09:15.9814021Z > Task :file_selector_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:09:15.9814888Z > Task :file_selector_android:generateDebugResources
+2026-11-11T22:09:15.9815541Z > Task :file_selector_android:packageDebugResources
+2026-11-11T22:09:17.0822620Z > Task :file_selector_android:parseDebugLocalResources
+2026-11-11T22:09:17.0823846Z > Task :file_selector_android:generateDebugRFile
+2026-11-11T22:09:21.2813059Z > Task :file_selector_android:compileDebugKotlin
+2026-11-11T22:09:21.2842881Z > Task :file_selector_android:javaPreCompileDebug
+2026-11-11T22:09:32.3812541Z > Task :file_selector_android:compileDebugJavaWithJavac
+2026-11-11T22:09:32.3832131Z > Task :file_selector_android:bundleLibCompileToJarDebug
+2026-11-11T22:09:32.3852328Z > Task :flutter_local_notifications:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:09:32.3872073Z > Task :flutter_local_notifications:generateDebugResources
+2026-11-11T22:09:32.4807466Z > Task :flutter_local_notifications:packageDebugResources
+2026-11-11T22:09:32.4810423Z > Task :flutter_local_notifications:parseDebugLocalResources
+2026-11-11T22:09:32.4811582Z > Task :flutter_local_notifications:generateDebugRFile
+2026-11-11T22:09:32.4812530Z > Task :flutter_local_notifications:compileDebugKotlin NO-SOURCE
+2026-11-11T22:09:32.4813494Z > Task :flutter_local_notifications:javaPreCompileDebug
+2026-11-11T22:09:38.4811637Z Note: /home/runner/.pub-cache/hosted/pub.dev/flutter_local_notifications-23.0.0/android/src/main/java/com/dexterous/flutterlocalnotifications/FlutterLocalNotificationsPlugin.java uses or overrides a deprecated API.
+2026-11-11T22:09:38.4822035Z Note: Recompile with -Xlint:deprecation for details.
+2026-11-11T22:09:38.4822514Z
+2026-11-11T22:09:38.4842101Z > Task :flutter_local_notifications:compileDebugJavaWithJavac
+2026-11-11T22:09:40.6807349Z
+2026-11-11T22:09:40.6832360Z > Task :flutter_local_notifications:bundleLibCompileToJarDebug
+2026-11-11T22:09:40.6834034Z > Task :flutter_plugin_android_lifecycle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:09:40.7807605Z > Task :flutter_plugin_android_lifecycle:generateDebugResources
+2026-11-11T22:09:40.7825621Z > Task :flutter_plugin_android_lifecycle:packageDebugResources
+2026-11-11T22:09:40.7826946Z > Task :flutter_plugin_android_lifecycle:parseDebugLocalResources
+2026-11-11T22:09:40.7828004Z > Task :flutter_plugin_android_lifecycle:generateDebugRFile
+2026-11-11T22:09:40.7829082Z > Task :flutter_plugin_android_lifecycle:compileDebugKotlin NO-SOURCE
+2026-11-11T22:09:40.7830151Z > Task :flutter_plugin_android_lifecycle:javaPreCompileDebug
+2026-11-11T22:09:41.1852803Z > Task :flutter_plugin_android_lifecycle:compileDebugJavaWithJavac
+2026-11-11T22:09:41.1881551Z > Task :flutter_plugin_android_lifecycle:bundleLibCompileToJarDebug
+2026-11-11T22:09:41.1939456Z > Task :flutter_secure_storage:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:09:41.1940774Z > Task :flutter_secure_storage:generateDebugBuildConfig
+2026-11-11T22:09:41.1966272Z > Task :flutter_secure_storage:generateDebugResources
+2026-11-11T22:09:41.1981920Z > Task :flutter_secure_storage:packageDebugResources
+2026-11-11T22:09:41.2001873Z > Task :flutter_secure_storage:parseDebugLocalResources
+2026-11-11T22:09:41.2827058Z > Task :flutter_secure_storage:generateDebugRFile
+2026-11-11T22:09:41.2828160Z > Task :flutter_secure_storage:compileDebugKotlin NO-SOURCE
+2026-11-11T22:09:41.2860174Z > Task :flutter_secure_storage:javaPreCompileDebug
+2026-11-11T22:09:43.8808560Z > Task :flutter_secure_storage:compileDebugJavaWithJavac
+2026-11-11T22:09:43.8822221Z > Task :flutter_secure_storage:bundleLibCompileToJarDebug
+2026-11-11T22:09:43.8852589Z > Task :geolocator_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:09:43.8858002Z > Task :geolocator_android:generateDebugResources
+2026-11-11T22:09:43.9806963Z > Task :geolocator_android:packageDebugResources
+2026-11-11T22:09:43.9812506Z > Task :geolocator_android:parseDebugLocalResources
+2026-11-11T22:09:43.9813445Z > Task :geolocator_android:generateDebugRFile
+2026-11-11T22:09:43.9814327Z > Task :geolocator_android:compileDebugKotlin NO-SOURCE
+2026-11-11T22:09:43.9815172Z > Task :geolocator_android:javaPreCompileDebug
+2026-11-11T22:09:45.8822771Z warning: [options] source value 8 is obsolete and will be removed in a future release
+2026-11-11T22:09:45.8823744Z
+2026-11-11T22:09:45.8842534Z warning: [options] target value 8 is obsolete and will be removed in a future release
+2026-11-11T22:09:45.8843512Z > Task :geolocator_android:compileDebugJavaWithJavac
+2026-11-11T22:09:45.8862306Z warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+2026-11-11T22:09:45.8863668Z Java compiler version 21 has deprecated support for compiling with source/target version 8.
+2026-11-11T22:09:45.8872139Z Note: /home/runner/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/src/main/java/com/baseflow/geolocator/location/LocationMapper.java uses or overrides a deprecated API.
+2026-11-11T22:09:45.8873677Z Try one of the following options:
+2026-11-11T22:09:45.8882056Z Note: Recompile with -Xlint:deprecation for details.
+2026-11-11T22:09:45.8882872Z     1. [Recommended] Use Java toolchain with a lower language version
+2026-11-11T22:09:45.8885230Z     2. Set a higher source/target version
+2026-11-11T22:09:45.8886179Z     3. Use a lower version of the JDK running the build (if you're not using Java toolchain)
+2026-11-11T22:09:45.8887900Z For more details on how to configure these settings, see https://developer.android.com/build/jdks.
+2026-11-11T22:09:45.8889648Z To suppress this warning, set android.javaCompile.suppressSourceTargetDeprecationWarning=true in gradle.properties.
+2026-11-11T22:09:45.8890717Z 3 warnings
+2026-11-11T22:09:45.8891009Z
+2026-11-11T22:09:45.8892078Z > Task :geolocator_android:bundleLibCompileToJarDebug
+2026-11-11T22:09:45.8893134Z > Task :image_cropper:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:09:45.8894111Z > Task :image_cropper:generateDebugResources
+2026-11-11T22:09:45.8894869Z > Task :image_cropper:packageDebugResources
+2026-11-11T22:09:45.8895640Z > Task :image_cropper:parseDebugLocalResources
+2026-11-11T22:09:45.8896385Z > Task :image_cropper:generateDebugRFile
+2026-11-11T22:09:45.8897142Z > Task :image_cropper:compileDebugKotlin NO-SOURCE
+2026-11-11T22:09:45.8897892Z > Task :image_cropper:javaPreCompileDebug
+2026-11-11T22:09:51.0832566Z > Task :image_cropper:compileDebugJavaWithJavac
+2026-11-11T22:09:51.0833881Z > Task :image_cropper:bundleLibCompileToJarDebug
+2026-11-11T22:09:51.0852281Z > Task :image_picker_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:09:51.0872157Z > Task :image_picker_android:generateDebugResources
+2026-11-11T22:09:51.1807036Z > Task :image_picker_android:packageDebugResources
+2026-11-11T22:09:51.1809219Z > Task :image_picker_android:parseDebugLocalResources
+2026-11-11T22:09:51.1810267Z > Task :image_picker_android:generateDebugRFile
+2026-11-11T22:09:55.4832648Z > Task :image_picker_android:compileDebugKotlin
+2026-11-11T22:09:55.4841988Z > Task :image_picker_android:javaPreCompileDebug
+2026-11-11T22:09:56.2824160Z > Task :image_picker_android:compileDebugJavaWithJavac
+2026-11-11T22:09:56.2832178Z > Task :image_picker_android:bundleLibCompileToJarDebug
+2026-11-11T22:09:56.2862005Z > Task :jni:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:09:56.2881868Z > Task :jni:generateDebugResources
+2026-11-11T22:09:56.2901830Z > Task :jni:packageDebugResources
+2026-11-11T22:09:56.2929398Z > Task :jni:parseDebugLocalResources
+2026-11-11T22:09:56.3842440Z > Task :jni:generateDebugRFile
+2026-11-11T22:09:56.3862175Z > Task :jni:compileDebugKotlin NO-SOURCE
+2026-11-11T22:09:56.3881876Z > Task :jni:javaPreCompileDebug
+2026-11-11T22:09:56.5812556Z > Task :jni:compileDebugJavaWithJavac
+2026-11-11T22:09:56.5831928Z > Task :jni:bundleLibCompileToJarDebug
+2026-11-11T22:09:56.5849867Z > Task :jni_flutter:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:09:56.5870969Z > Task :jni_flutter:generateDebugResources
+2026-11-11T22:09:56.5874659Z > Task :jni_flutter:packageDebugResources
+2026-11-11T22:09:56.6825926Z > Task :jni_flutter:parseDebugLocalResources
+2026-11-11T22:09:56.6827081Z > Task :jni_flutter:generateDebugRFile
+2026-11-11T22:09:56.6842294Z > Task :jni_flutter:compileDebugKotlin NO-SOURCE
+2026-11-11T22:09:56.6881990Z > Task :jni_flutter:javaPreCompileDebug
+2026-11-11T22:09:56.7821595Z > Task :jni_flutter:compileDebugJavaWithJavac
+2026-11-11T22:09:56.7842198Z > Task :jni_flutter:bundleLibCompileToJarDebug
+2026-11-11T22:09:56.7872251Z > Task :just_audio:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:09:56.7900116Z > Task :just_audio:generateDebugResources
+2026-11-11T22:09:56.8815103Z > Task :just_audio:packageDebugResources
+2026-11-11T22:09:56.8831999Z > Task :just_audio:parseDebugLocalResources
+2026-11-11T22:09:56.8851743Z > Task :just_audio:generateDebugRFile
+2026-11-11T22:09:56.8852657Z > Task :just_audio:compileDebugKotlin NO-SOURCE
+2026-11-11T22:09:56.8872014Z > Task :just_audio:javaPreCompileDebug
+2026-11-11T22:09:58.9834946Z > Task :just_audio:compileDebugJavaWithJavac
+2026-11-11T22:09:58.9881358Z > Task :just_audio:bundleLibCompileToJarDebug
+2026-11-11T22:09:58.9883857Z > Task :package_info_plus:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:09:58.9896833Z > Task :package_info_plus:generateDebugResources
+2026-11-11T22:09:58.9897745Z > Task :package_info_plus:packageDebugResources
+2026-11-11T22:09:58.9898616Z > Task :package_info_plus:parseDebugLocalResources
+2026-11-11T22:09:58.9899432Z > Task :package_info_plus:generateDebugRFile
+2026-11-11T22:10:00.2810446Z > Task :package_info_plus:compileDebugKotlin
+2026-11-11T22:10:00.2811827Z > Task :package_info_plus:javaPreCompileDebug
+2026-11-11T22:10:00.2813023Z > Task :package_info_plus:compileDebugJavaWithJavac NO-SOURCE
+2026-11-11T22:10:00.3806747Z > Task :package_info_plus:bundleLibCompileToJarDebug
+2026-11-11T22:10:00.3808065Z > Task :printing:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:10:00.3809345Z > Task :printing:generateDebugResources
+2026-11-11T22:10:00.3810202Z > Task :printing:packageDebugResources
+2026-11-11T22:10:01.5807361Z > Task :printing:parseDebugLocalResources
+2026-11-11T22:10:01.5831824Z > Task :printing:generateDebugRFile
+2026-11-11T22:10:01.5832616Z > Task :printing:compileDebugKotlin NO-SOURCE
+2026-11-11T22:10:01.5851684Z > Task :printing:javaPreCompileDebug
+2026-11-11T22:10:02.5806127Z
+2026-11-11T22:10:02.5815062Z warning: [options] source value 8 is obsolete and will be removed in a future release
+2026-11-11T22:10:02.5816012Z > Task :printing:compileDebugJavaWithJavac
+2026-11-11T22:10:02.5826001Z warning: [options] target value 8 is obsolete and will be removed in a future release
+2026-11-11T22:10:02.5827344Z Java compiler version 21 has deprecated support for compiling with source/target version 8.
+2026-11-11T22:10:02.5832794Z warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+2026-11-11T22:10:02.5833753Z Try one of the following options:
+2026-11-11T22:10:02.5837006Z 3 warnings
+2026-11-11T22:10:02.5837825Z     1. [Recommended] Use Java toolchain with a lower language version
+2026-11-11T22:10:02.5842073Z     2. Set a higher source/target version
+2026-11-11T22:10:02.5887959Z     3. Use a lower version of the JDK running the build (if you're not using Java toolchain)
+2026-11-11T22:10:02.6102744Z For more details on how to configure these settings, see https://developer.android.com/build/jdks.
+2026-11-11T22:10:02.6104827Z To suppress this warning, set android.javaCompile.suppressSourceTargetDeprecationWarning=true in gradle.properties.
+2026-11-11T22:10:02.6289280Z
+2026-11-11T22:10:02.6291919Z > Task :printing:bundleLibCompileToJarDebug
+2026-11-11T22:10:02.6292905Z > Task :record_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:10:02.6293833Z > Task :record_android:generateDebugResources
+2026-11-11T22:10:02.6294490Z > Task :record_android:packageDebugResources
+2026-11-11T22:10:02.6295439Z > Task :record_android:parseDebugLocalResources
+2026-11-11T22:10:02.6296119Z > Task :record_android:generateDebugRFile
+2026-11-11T22:10:11.0822599Z > Task :record_android:compileDebugKotlin
+2026-11-11T22:10:11.1806941Z > Task :record_android:javaPreCompileDebug
+2026-11-11T22:10:11.1810441Z > Task :record_android:compileDebugJavaWithJavac NO-SOURCE
+2026-11-11T22:10:11.1811786Z > Task :record_android:bundleLibCompileToJarDebug
+2026-11-11T22:10:11.1812872Z > Task :share_plus:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:10:11.1813945Z > Task :share_plus:generateDebugResources
+2026-11-11T22:10:11.1814900Z > Task :share_plus:packageDebugResources
+2026-11-11T22:10:11.1815747Z > Task :share_plus:parseDebugLocalResources
+2026-11-11T22:10:11.1816578Z > Task :share_plus:generateDebugRFile
+2026-11-11T22:10:13.5835733Z > Task :share_plus:compileDebugKotlin
+2026-11-11T22:10:13.5842258Z > Task :share_plus:javaPreCompileDebug
+2026-11-11T22:10:13.5862019Z > Task :share_plus:compileDebugJavaWithJavac NO-SOURCE
+2026-11-11T22:10:13.5903941Z > Task :share_plus:bundleLibCompileToJarDebug
+2026-11-11T22:10:13.5932343Z > Task :url_launcher_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:10:13.5952480Z > Task :url_launcher_android:generateDebugBuildConfig
+2026-11-11T22:10:13.5972519Z > Task :url_launcher_android:generateDebugResources
+2026-11-11T22:10:13.5992022Z > Task :url_launcher_android:packageDebugResources
+2026-11-11T22:10:13.6011903Z > Task :url_launcher_android:parseDebugLocalResources
+2026-11-11T22:10:13.6032157Z > Task :url_launcher_android:generateDebugRFile
+2026-11-11T22:10:15.8822638Z > Task :url_launcher_android:compileDebugKotlin
+2026-11-11T22:10:15.8842352Z > Task :url_launcher_android:javaPreCompileDebug
+2026-11-11T22:10:17.1818378Z > Task :url_launcher_android:compileDebugJavaWithJavac
+2026-11-11T22:10:17.1819999Z > Task :url_launcher_android:bundleLibCompileToJarDebug
+2026-11-11T22:10:17.1842438Z > Task :video_compress:checkKotlinGradlePluginConfigurationErrors SKIPPED
+2026-11-11T22:10:17.1861942Z > Task :video_compress:generateDebugResources
+2026-11-11T22:10:17.1862918Z > Task :video_compress:packageDebugResources
+2026-11-11T22:10:17.1882402Z > Task :video_compress:parseDebugLocalResources
+2026-11-11T22:10:17.2812351Z > Task :video_compress:generateDebugRFile
+2026-11-11T22:10:19.4821755Z
+2026-11-11T22:10:19.4848077Z > Task :video_compress:compileDebugKotlin
+2026-11-11T22:10:19.4883386Z w: file:///home/runner/.pub-cache/hosted/pub.dev/video_compress-3.1.4/android/src/main/kotlin/com/example/video_compress/Utility.kt:45:49 Java type mismatch: inferred type is 'String?', but 'String' was expected.
+2026-11-11T22:10:19.4893296Z w: file:///home/runner/.pub-cache/hosted/pub.dev/video_compress-3.1.4/android/src/main/kotlin/com/example/video_compress/Utility.kt:46:46 Java type mismatch: inferred type is 'String?', but 'String' was expected.
+2026-11-11T22:10:19.4913521Z w: file:///home/runner/.pub-cache/hosted/pub.dev/video_compress-3.1.4/android/src/main/kotlin/com/example/video_compress/Utility.kt:47:47 Java type mismatch: inferred type is 'String?', but 'String' was expected.
+2026-11-11T22:10:19.4936302Z w: file:///home/runner/.pub-cache/hosted/pub.dev/video_compress-3.1.4/android/src/main/kotlin/com/example/video_compress/Utility.kt:110:22 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Bitmap'.
+2026-11-11T22:10:19.4945011Z w: file:///home/runner/.pub-cache/hosted/pub.dev/video_compress-3.1.4/android/src/main/kotlin/com/example/video_compress/VideoCompressPlugin.kt:148:59 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
+2026-11-11T22:10:19.5817041Z
+2026-11-11T22:10:19.5822863Z > Task :video_compress:javaPreCompileDebug
+2026-11-11T22:10:19.5824153Z > Task :video_compress:compileDebugJavaWithJavac NO-SOURCE
+2026-11-11T22:10:19.5825284Z > Task :video_compress:bundleLibCompileToJarDebug
+2026-11-11T22:10:27.6811788Z
+2026-11-11T22:10:27.6842207Z > Task :app:compileDebugKotlin
+2026-11-11T22:10:27.6864197Z w: file:///home/runner/work/Yemenfast11.11.2026/Yemenfast11.11.2026/app/android/app/src/main/kotlin/com/alaber/app/MobileHostService.kt:48:129 'constructor(p0: Context!): Notification.Builder' is deprecated. Deprecated in Java.
+2026-11-11T22:10:27.8821908Z
+2026-11-11T22:10:27.8842662Z > Task :app:javaPreCompileDebug
+2026-11-11T22:10:28.1806838Z > Task :app:compileDebugJavaWithJavac
+2026-11-11T22:10:31.3807558Z > Task :app:compressDebugAssets
+2026-11-11T22:10:44.8817930Z > Task :app:l8DexDesugarLibDebug
+2026-11-11T22:10:44.8822232Z > Task :just_audio:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:45.5822564Z > Task :audio_session:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:46.1812883Z > Task :file_selector_android:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:46.7812180Z > Task :flutter_local_notifications:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:47.5820289Z > Task :image_picker_android:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:48.0812710Z > Task :flutter_plugin_android_lifecycle:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:48.1812738Z > Task :flutter_secure_storage:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:48.9832712Z > Task :geolocator_android:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:49.2812532Z > Task :image_cropper:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:49.3812609Z > Task :jni_flutter:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:49.4808305Z > Task :jni:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:49.5812584Z > Task :package_info_plus:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:49.6812558Z > Task :printing:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:49.7807102Z > Task :record_android:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:50.6806966Z > Task :share_plus:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:50.8820475Z > Task :url_launcher_android:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:51.2806754Z > Task :video_compress:bundleLibRuntimeToJarDebug
+2026-11-11T22:10:51.4823412Z > Task :app:desugarDebugFileDependencies
+2026-11-11T22:10:51.5812448Z > Task :audio_session:writeDebugAarMetadata
+2026-11-11T22:10:51.5872318Z > Task :file_selector_android:writeDebugAarMetadata
+2026-11-11T22:10:51.7812547Z > Task :flutter_local_notifications:writeDebugAarMetadata
+2026-11-11T22:10:51.7832347Z > Task :flutter_plugin_android_lifecycle:writeDebugAarMetadata
+2026-11-11T22:10:51.7872127Z > Task :flutter_secure_storage:writeDebugAarMetadata
+2026-11-11T22:10:51.7896119Z > Task :geolocator_android:writeDebugAarMetadata
+2026-11-11T22:10:51.7931896Z > Task :image_cropper:writeDebugAarMetadata
+2026-11-11T22:10:51.7972024Z > Task :image_picker_android:writeDebugAarMetadata
+2026-11-11T22:10:51.7991813Z > Task :jni:writeDebugAarMetadata
+2026-11-11T22:10:51.7992462Z > Task :jni_flutter:writeDebugAarMetadata
+2026-11-11T22:10:51.7993102Z > Task :just_audio:writeDebugAarMetadata
+2026-11-11T22:10:51.7993792Z > Task :package_info_plus:writeDebugAarMetadata
+2026-11-11T22:10:51.7994540Z > Task :printing:writeDebugAarMetadata
+2026-11-11T22:10:51.7995197Z > Task :record_android:writeDebugAarMetadata
+2026-11-11T22:10:51.7996249Z > Task :share_plus:writeDebugAarMetadata
+2026-11-11T22:10:51.7996970Z > Task :url_launcher_android:writeDebugAarMetadata
+2026-11-11T22:10:51.7997678Z > Task :video_compress:writeDebugAarMetadata
+2026-11-11T22:10:52.1812467Z > Task :app:checkDebugAarMetadata
+2026-11-11T22:10:52.1821999Z > Task :app:mapDebugSourceSetPaths
+2026-11-11T22:10:52.3812507Z > Task :app:compileDebugNavigationResources
+2026-11-11T22:10:54.8807326Z > Task :app:mergeDebugResources
+2026-11-11T22:10:54.8830808Z > Task :app:createDebugCompatibleScreenManifests
+2026-11-11T22:10:54.8831776Z > Task :app:extractDeepLinksDebug
+2026-11-11T22:10:54.8834284Z > Task :audio_session:extractDeepLinksDebug
+2026-11-11T22:10:54.9812495Z > Task :audio_session:processDebugManifest
+2026-11-11T22:10:54.9832326Z > Task :file_selector_android:extractDeepLinksDebug
+2026-11-11T22:10:55.0837871Z
+2026-11-11T22:10:55.0872457Z > Task :file_selector_android:processDebugManifest
+2026-11-11T22:10:55.0893542Z package="dev.flutter.packages.file_selector_android" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/file_selector_android-0.5.2+11/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.0945539Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.0973697Z Recommendation: remove package="dev.flutter.packages.file_selector_android" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/file_selector_android-0.5.2+11/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.0975327Z
+2026-11-11T22:10:55.0992139Z > Task :flutter_local_notifications:extractDeepLinksDebug
+2026-11-11T22:10:55.1023163Z
+2026-11-11T22:10:55.1042158Z > Task :flutter_local_notifications:processDebugManifest
+2026-11-11T22:10:55.1054003Z package="com.dexterous.flutterlocalnotifications" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/flutter_local_notifications-23.0.0/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1082806Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.1087818Z Recommendation: remove package="com.dexterous.flutterlocalnotifications" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/flutter_local_notifications-23.0.0/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1113788Z
+2026-11-11T22:10:55.1132134Z > Task :flutter_plugin_android_lifecycle:extractDeepLinksDebug
+2026-11-11T22:10:55.1141045Z
+2026-11-11T22:10:55.1172317Z > Task :flutter_plugin_android_lifecycle:processDebugManifest
+2026-11-11T22:10:55.1197331Z package="io.flutter.plugins.flutter_plugin_android_lifecycle" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/flutter_plugin_android_lifecycle-2.0.35/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1233412Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.1236667Z Recommendation: remove package="io.flutter.plugins.flutter_plugin_android_lifecycle" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/flutter_plugin_android_lifecycle-2.0.35/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1268745Z
+2026-11-11T22:10:55.1292150Z > Task :flutter_secure_storage:extractDeepLinksDebug
+2026-11-11T22:10:55.1311897Z > Task :flutter_secure_storage:processDebugManifest
+2026-11-11T22:10:55.1312913Z > Task :geolocator_android:extractDeepLinksDebug
+2026-11-11T22:10:55.1319206Z
+2026-11-11T22:10:55.1319850Z > Task :geolocator_android:processDebugManifest
+2026-11-11T22:10:55.1321998Z package="com.baseflow.geolocator" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1324383Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.1327220Z Recommendation: remove package="com.baseflow.geolocator" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/geolocator_android-5.2.1/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1328783Z
+2026-11-11T22:10:55.1329309Z > Task :image_cropper:extractDeepLinksDebug
+2026-11-11T22:10:55.1329906Z
+2026-11-11T22:10:55.1330416Z > Task :image_cropper:processDebugManifest
+2026-11-11T22:10:55.1332574Z package="vn.hunghd.flutter.plugins.imagecropper" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/image_cropper-8.1.0/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1335107Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.1337858Z Recommendation: remove package="vn.hunghd.flutter.plugins.imagecropper" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/image_cropper-8.1.0/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1339491Z
+2026-11-11T22:10:55.1340361Z > Task :image_picker_android:extractDeepLinksDebug
+2026-11-11T22:10:55.1341002Z
+2026-11-11T22:10:55.1341709Z > Task :image_picker_android:processDebugManifest
+2026-11-11T22:10:55.1346349Z package="io.flutter.plugins.imagepicker" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/image_picker_android-0.8.13+25/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1348853Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.1351768Z Recommendation: remove package="io.flutter.plugins.imagepicker" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/image_picker_android-0.8.13+25/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1353434Z
+2026-11-11T22:10:55.1353929Z > Task :jni:extractDeepLinksDebug
+2026-11-11T22:10:55.1832076Z
+2026-11-11T22:10:55.1833268Z > Task :jni:processDebugManifest
+2026-11-11T22:10:55.1853210Z package="com.github.dart_lang.jni" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/jni-1.1.1/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1872630Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.1893919Z Recommendation: remove package="com.github.dart_lang.jni" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/jni-1.1.1/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1895403Z
+2026-11-11T22:10:55.1912379Z > Task :jni_flutter:extractDeepLinksDebug
+2026-11-11T22:10:55.1931630Z
+2026-11-11T22:10:55.1951991Z > Task :jni_flutter:processDebugManifest
+2026-11-11T22:10:55.1973272Z package="com.github.dart_lang.jni_flutter" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/jni_flutter-1.0.4+1/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.1976271Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.2006443Z Recommendation: remove package="com.github.dart_lang.jni_flutter" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/jni_flutter-1.0.4+1/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.2031658Z
+2026-11-11T22:10:55.2051881Z > Task :just_audio:extractDeepLinksDebug
+2026-11-11T22:10:55.2052796Z > Task :just_audio:processDebugManifest
+2026-11-11T22:10:55.2072002Z > Task :package_info_plus:extractDeepLinksDebug
+2026-11-11T22:10:55.2105079Z
+2026-11-11T22:10:55.2122004Z > Task :package_info_plus:processDebugManifest
+2026-11-11T22:10:55.2124141Z package="dev.fluttercommunity.plus.packageinfo" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/package_info_plus-10.2.2/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.2142651Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.2163215Z Recommendation: remove package="dev.fluttercommunity.plus.packageinfo" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/package_info_plus-10.2.2/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.2181608Z
+2026-11-11T22:10:55.2201953Z > Task :printing:extractDeepLinksDebug
+2026-11-11T22:10:55.2202556Z
+2026-11-11T22:10:55.2222016Z > Task :printing:processDebugManifest
+2026-11-11T22:10:55.2242899Z package="net.nfet.flutter.printing" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/printing-5.15.1/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.2262663Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.2265167Z Recommendation: remove package="net.nfet.flutter.printing" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/printing-5.15.1/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.2281984Z
+2026-11-11T22:10:55.2301955Z > Task :record_android:extractDeepLinksDebug
+2026-11-11T22:10:55.2826823Z > Task :record_android:processDebugManifest
+2026-11-11T22:10:55.2838282Z > Task :share_plus:extractDeepLinksDebug
+2026-11-11T22:10:55.2862911Z
+2026-11-11T22:10:55.2871993Z > Task :share_plus:processDebugManifest
+2026-11-11T22:10:55.2873905Z package="dev.fluttercommunity.plus.share" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/share_plus-13.3.1/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.2876003Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.2878350Z Recommendation: remove package="dev.fluttercommunity.plus.share" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/share_plus-13.3.1/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.2879661Z
+2026-11-11T22:10:55.2880008Z > Task :url_launcher_android:extractDeepLinksDebug
+2026-11-11T22:10:55.2880393Z
+2026-11-11T22:10:55.2880714Z > Task :url_launcher_android:processDebugManifest
+2026-11-11T22:10:55.2882671Z package="io.flutter.plugins.urllauncher" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/url_launcher_android-6.3.33/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.2884791Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.2922792Z Recommendation: remove package="io.flutter.plugins.urllauncher" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/url_launcher_android-6.3.33/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.2924004Z
+2026-11-11T22:10:55.2924329Z > Task :video_compress:extractDeepLinksDebug
+2026-11-11T22:10:55.2925014Z
+2026-11-11T22:10:55.2925317Z > Task :video_compress:processDebugManifest
+2026-11-11T22:10:55.2926951Z package="com.example.video_compress" found in source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/video_compress-3.1.4/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.2929136Z Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+2026-11-11T22:10:55.2946231Z Recommendation: remove package="com.example.video_compress" from the source AndroidManifest.xml: /home/runner/.pub-cache/hosted/pub.dev/video_compress-3.1.4/android/src/main/AndroidManifest.xml.
+2026-11-11T22:10:55.6806371Z
+2026-11-11T22:10:55.6812124Z > Task :app:processDebugMainManifest
+2026-11-11T22:10:55.7832383Z > Task :app:outputDebugAppLinkSettings
+2026-11-11T22:10:56.0807283Z > Task :app:processDebugManifest
+2026-11-11T22:10:56.0822308Z > Task :app:processDebugManifestForPackage
+2026-11-11T22:10:56.0842233Z > Task :audio_session:mapDebugSourceSetPaths
+2026-11-11T22:10:56.1820769Z > Task :audio_session:compileDebugLibraryResources
+2026-11-11T22:10:56.1842237Z > Task :file_selector_android:mapDebugSourceSetPaths
+2026-11-11T22:10:56.1862310Z > Task :file_selector_android:compileDebugLibraryResources
+2026-11-11T22:10:56.1882076Z > Task :flutter_local_notifications:mapDebugSourceSetPaths
+2026-11-11T22:10:56.1883198Z > Task :flutter_local_notifications:compileDebugLibraryResources
+2026-11-11T22:10:56.1902119Z > Task :flutter_plugin_android_lifecycle:mapDebugSourceSetPaths
+2026-11-11T22:10:56.1917886Z > Task :flutter_plugin_android_lifecycle:compileDebugLibraryResources
+2026-11-11T22:10:56.1942077Z > Task :flutter_secure_storage:mapDebugSourceSetPaths
+2026-11-11T22:10:56.1943105Z > Task :flutter_secure_storage:compileDebugLibraryResources
+2026-11-11T22:10:56.1962100Z > Task :geolocator_android:mapDebugSourceSetPaths
+2026-11-11T22:10:56.1982059Z > Task :geolocator_android:compileDebugLibraryResources
+2026-11-11T22:10:56.1997343Z > Task :image_cropper:mapDebugSourceSetPaths
+2026-11-11T22:10:56.2001949Z > Task :image_cropper:compileDebugLibraryResources
+2026-11-11T22:10:56.2032484Z > Task :image_picker_android:mapDebugSourceSetPaths
+2026-11-11T22:10:56.2052083Z > Task :image_picker_android:compileDebugLibraryResources
+2026-11-11T22:10:56.2808664Z > Task :jni:mapDebugSourceSetPaths
+2026-11-11T22:10:56.2823606Z > Task :jni:compileDebugLibraryResources
+2026-11-11T22:10:56.2832071Z > Task :jni_flutter:mapDebugSourceSetPaths
+2026-11-11T22:10:56.2849606Z > Task :jni_flutter:compileDebugLibraryResources
+2026-11-11T22:10:56.2872001Z > Task :just_audio:mapDebugSourceSetPaths
+2026-11-11T22:10:56.2872994Z > Task :just_audio:compileDebugLibraryResources
+2026-11-11T22:10:56.2892030Z > Task :package_info_plus:mapDebugSourceSetPaths
+2026-11-11T22:10:56.2912070Z > Task :package_info_plus:compileDebugLibraryResources
+2026-11-11T22:10:56.2913150Z > Task :printing:mapDebugSourceSetPaths
+2026-11-11T22:10:56.2932051Z > Task :printing:compileDebugLibraryResources
+2026-11-11T22:10:56.2951958Z > Task :record_android:mapDebugSourceSetPaths
+2026-11-11T22:10:56.2971962Z > Task :record_android:compileDebugLibraryResources
+2026-11-11T22:10:56.2992029Z > Task :share_plus:mapDebugSourceSetPaths
+2026-11-11T22:10:56.2992979Z > Task :share_plus:compileDebugLibraryResources
+2026-11-11T22:10:56.3012061Z > Task :url_launcher_android:mapDebugSourceSetPaths
+2026-11-11T22:10:56.3029196Z > Task :url_launcher_android:compileDebugLibraryResources
+2026-11-11T22:10:56.3052097Z > Task :video_compress:mapDebugSourceSetPaths
+2026-11-11T22:10:56.3808336Z > Task :video_compress:compileDebugLibraryResources
+2026-11-11T22:10:57.9813022Z > Task :app:processDebugResources
+2026-11-11T22:10:58.7807101Z > Task :app:dexBuilderDebug
+2026-11-11T22:11:25.2812006Z
+2026-11-11T22:11:25.2822482Z > Task :app:mergeDebugGlobalSynthetics
+2026-11-11T22:11:25.2843651Z WARNING: /home/runner/.gradle/caches/9.3.1/transforms/9acee83f6eaf40f4d1eaa68994b86457/transformed/play-services-location-21.2.0-runtime.jar: D8: The companion object Companion could not be found in class com.google.android.gms.internal.location.zze
+2026-11-11T22:12:21.8808988Z
+2026-11-11T22:12:21.8832534Z > Task :app:processDebugJavaRes
+2026-11-11T22:12:21.8852038Z > Task :audio_session:processDebugJavaRes
+2026-11-11T22:12:21.8857309Z > Task :file_selector_android:processDebugJavaRes
+2026-11-11T22:12:21.8882194Z > Task :flutter_local_notifications:processDebugJavaRes NO-SOURCE
+2026-11-11T22:12:21.8902040Z > Task :flutter_plugin_android_lifecycle:processDebugJavaRes NO-SOURCE
+2026-11-11T22:12:21.8903249Z > Task :flutter_secure_storage:processDebugJavaRes NO-SOURCE
+2026-11-11T22:12:21.8922209Z > Task :geolocator_android:processDebugJavaRes NO-SOURCE
+2026-11-11T22:12:21.8962073Z > Task :image_cropper:processDebugJavaRes NO-SOURCE
+2026-11-11T22:12:21.9836083Z > Task :image_picker_android:processDebugJavaRes
+2026-11-11T22:12:21.9837213Z > Task :jni:processDebugJavaRes NO-SOURCE
+2026-11-11T22:12:21.9869513Z > Task :jni_flutter:processDebugJavaRes NO-SOURCE
+2026-11-11T22:12:21.9879470Z > Task :just_audio:processDebugJavaRes NO-SOURCE
+2026-11-11T22:12:21.9892036Z > Task :package_info_plus:processDebugJavaRes
+2026-11-11T22:12:21.9912138Z > Task :printing:processDebugJavaRes NO-SOURCE
+2026-11-11T22:12:21.9953135Z > Task :record_android:processDebugJavaRes
+2026-11-11T22:12:21.9972158Z > Task :share_plus:processDebugJavaRes
+2026-11-11T22:12:21.9990168Z > Task :url_launcher_android:processDebugJavaRes
+2026-11-11T22:12:22.0030465Z > Task :video_compress:processDebugJavaRes
+2026-11-11T22:12:25.6823154Z > Task :app:mergeDebugJavaResource
+2026-11-11T22:12:26.0820104Z > Task :app:checkDebugDuplicateClasses
+2026-11-11T22:12:33.8824540Z > Task :app:mergeExtDexDebug
+2026-11-11T22:12:33.8882240Z > Task :just_audio:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:34.1810279Z > Task :audio_session:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:34.3813603Z > Task :file_selector_android:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:34.5806990Z > Task :flutter_local_notifications:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:34.8822596Z > Task :image_picker_android:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:35.1813203Z > Task :flutter_plugin_android_lifecycle:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:35.2842601Z > Task :flutter_secure_storage:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:35.8824395Z > Task :geolocator_android:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:36.3806995Z > Task :image_cropper:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:36.4807101Z > Task :jni_flutter:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:36.6806968Z > Task :jni:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:36.7822472Z > Task :package_info_plus:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:36.9832607Z > Task :printing:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:37.2812659Z > Task :record_android:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:37.6813534Z > Task :share_plus:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:37.7822680Z > Task :url_launcher_android:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:37.9806942Z > Task :video_compress:bundleLibRuntimeToDirDebug
+2026-11-11T22:12:38.3812006Z > Task :app:mergeLibDexDebug
+2026-11-11T22:12:38.9812510Z > Task :app:mergeProjectDexDebug
+2026-11-11T22:12:38.9813245Z > Task :app:configureCMakeDebug[x86_64]
+2026-11-11T22:12:38.9814519Z > Task :app:buildCMakeDebug[x86_64]
+2026-11-11T22:12:39.0819207Z > Task :app:copyJniLibsflutterBuildDebug
+2026-11-11T22:12:39.0845951Z > Task :app:mergeDebugJniLibFolders
+2026-11-11T22:12:39.0872377Z > Task :audio_session:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.0875641Z > Task :audio_session:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.0887070Z > Task :audio_session:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.0888132Z > Task :file_selector_android:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.0889242Z > Task :file_selector_android:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.0890812Z > Task :file_selector_android:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.0892598Z > Task :flutter_local_notifications:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.0893733Z > Task :flutter_local_notifications:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.0894962Z > Task :flutter_local_notifications:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.0896202Z > Task :flutter_plugin_android_lifecycle:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.0897421Z > Task :flutter_plugin_android_lifecycle:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.0898666Z > Task :flutter_plugin_android_lifecycle:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.0899865Z > Task :flutter_secure_storage:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.0900909Z > Task :flutter_secure_storage:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.0902389Z > Task :flutter_secure_storage:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.0903500Z > Task :geolocator_android:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.0904512Z > Task :geolocator_android:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.0905551Z > Task :geolocator_android:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.0906557Z > Task :image_cropper:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.0907467Z > Task :image_cropper:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.0908406Z > Task :image_cropper:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.0909401Z > Task :image_picker_android:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.0910389Z > Task :image_picker_android:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.0911634Z > Task :image_picker_android:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.0912585Z > Task :jni:preProfileBuild UP-TO-DATE
+2026-11-11T22:12:39.0913330Z > Task :jni:configureCMakeDebug[arm64-v8a]
+2026-11-11T22:12:39.0914061Z > Task :jni:buildCMakeDebug[arm64-v8a]
+2026-11-11T22:12:39.1827947Z > Task :jni:configureCMakeDebug[armeabi-v7a]
+2026-11-11T22:12:39.1882730Z > Task :jni:buildCMakeDebug[armeabi-v7a]
+2026-11-11T22:12:39.1901683Z > Task :jni:configureCMakeDebug[x86]
+2026-11-11T22:12:39.1903770Z > Task :jni:buildCMakeDebug[x86]
+2026-11-11T22:12:39.1922431Z > Task :jni:configureCMakeDebug[x86_64]
+2026-11-11T22:12:39.2813779Z > Task :jni:buildCMakeDebug[x86_64]
+2026-11-11T22:12:39.2832371Z > Task :jni:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.2843031Z > Task :jni:mergeDebugNativeLibs UP-TO-DATE
+2026-11-11T22:12:39.2852300Z > Task :jni:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.2872194Z > Task :jni_flutter:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.2892228Z > Task :jni_flutter:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.2913162Z > Task :jni_flutter:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.2933123Z > Task :just_audio:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.2934222Z > Task :just_audio:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.2953157Z > Task :just_audio:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.2973265Z > Task :package_info_plus:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.3012798Z > Task :package_info_plus:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.3033325Z > Task :package_info_plus:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.3034314Z > Task :printing:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.3051942Z > Task :printing:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.3071998Z > Task :printing:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.3113146Z > Task :record_android:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.3131985Z > Task :record_android:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.3151605Z > Task :record_android:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.3171941Z > Task :share_plus:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.3191941Z > Task :share_plus:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.3202891Z > Task :share_plus:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.3212026Z > Task :url_launcher_android:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.3242869Z > Task :url_launcher_android:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.3265059Z > Task :url_launcher_android:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:39.3271996Z > Task :video_compress:mergeDebugJniLibFolders UP-TO-DATE
+2026-11-11T22:12:39.3292803Z > Task :video_compress:mergeDebugNativeLibs NO-SOURCE
+2026-11-11T22:12:39.3302853Z > Task :video_compress:copyDebugJniLibsProjectOnly UP-TO-DATE
+2026-11-11T22:12:44.1806627Z > Task :app:mergeDebugNativeLibs
+2026-11-11T22:12:45.9807663Z > Task :app:stripDebugDebugSymbols
+2026-11-11T22:12:47.4806899Z > Task :app:validateSigningDebug
+2026-11-11T22:12:47.4829476Z > Task :app:writeDebugAppMetadata
+2026-11-11T22:12:47.4844512Z > Task :app:writeDebugSigningConfigVersions
+2026-11-11T22:12:51.1842307Z > Task :app:packageDebug
+2026-11-11T22:12:51.1843567Z > Task :app:createDebugApkListingFileRedirect
+2026-11-11T22:12:51.3806944Z > Task :app:assembleDebug
+2026-11-11T22:12:51.9807319Z > Task :app:bundleDebugClassesToCompileJar
+2026-11-11T22:12:51.9808506Z > Task :app:preDebugAndroidTestBuild SKIPPED
+2026-11-11T22:12:53.4830797Z > Task :app:processDebugAndroidTestManifest
+2026-11-11T22:12:53.4854842Z > Task :app:generateDebugAndroidTestBuildConfig
+2026-11-11T22:12:53.4872024Z > Task :app:generateDebugAndroidTestResources
+2026-11-11T22:12:53.4892281Z > Task :app:packageDebugAndroidTestResources
+2026-11-11T22:12:53.4893662Z > Task :app:processDebugAndroidTestNavigationResources
+2026-11-11T22:12:53.4912194Z > Task :app:parseDebugAndroidTestLocalResources
+2026-11-11T22:12:53.4988700Z > Task :app:generateDebugAndroidTestRFile
+2026-11-11T22:12:58.2822904Z > Task :app:compileDebugAndroidTestKotlin
+2026-11-11T22:12:58.2862325Z > Task :app:javaPreCompileDebugAndroidTest
+2026-11-11T22:12:59.3817796Z > Task :app:compileDebugAndroidTestJavaWithJavac
+2026-11-11T22:12:59.3828550Z > Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+2026-11-11T22:12:59.4808200Z > Task :app:mergeDebugAndroidTestAssets
+2026-11-11T22:12:59.4824113Z > Task :app:compressDebugAndroidTestAssets
+2026-11-11T22:12:59.4844834Z > Task :app:desugarDebugAndroidTestFileDependencies
+2026-11-11T22:12:59.4865955Z > Task :app:checkDebugAndroidTestAarMetadata
+2026-11-11T22:12:59.4871906Z > Task :app:mapDebugAndroidTestSourceSetPaths
+2026-11-11T22:12:59.4912074Z > Task :app:compileDebugAndroidTestNavigationResources
+2026-11-11T22:12:59.4922063Z > Task :app:mergeDebugAndroidTestResources
+2026-11-11T22:12:59.6807024Z > Task :app:processDebugAndroidTestResources
+2026-11-11T22:12:59.7806746Z > Task :app:dexBuilderDebugAndroidTest
+2026-11-11T22:13:02.9806419Z > Task :app:mergeDebugAndroidTestGlobalSynthetics
+2026-11-11T22:13:02.9808017Z > Task :app:processDebugAndroidTestJavaRes
+2026-11-11T22:13:03.0842916Z > Task :app:mergeDebugAndroidTestJavaResource
+2026-11-11T22:13:03.0882164Z > Task :app:checkDebugAndroidTestDuplicateClasses
+2026-11-11T22:13:03.2812677Z > Task :app:mergeExtDexDebugAndroidTest
+2026-11-11T22:13:03.2842035Z > Task :app:mergeLibDexDebugAndroidTest
+2026-11-11T22:13:03.2865489Z > Task :app:mergeProjectDexDebugAndroidTest
+2026-11-11T22:13:03.2882088Z > Task :app:mergeDebugAndroidTestJniLibFolders
+2026-11-11T22:13:03.2922156Z > Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+2026-11-11T22:13:03.2941915Z > Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
+2026-11-11T22:13:03.2961821Z > Task :app:validateSigningDebugAndroidTest
+2026-11-11T22:13:03.2981828Z > Task :app:writeDebugAndroidTestSigningConfigVersions
+2026-11-11T22:13:03.3812592Z > Task :app:packageDebugAndroidTest
+2026-11-11T22:13:03.3842153Z > Task :app:createDebugAndroidTestApkListingFileRedirect
+2026-11-11T22:13:03.3881983Z > Task :app:assembleDebugAndroidTest
+2026-11-11T22:13:03.3901469Z
+2026-11-11T22:13:03.3922769Z [Incubating] Problems report is available at: file:///home/runner/work/Yemenfast11.11.2026/Yemenfast11.11.2026/app/build/reports/problems/problems-report.html
+2026-11-11T22:13:03.3941625Z
+2026-11-11T22:13:03.3961515Z Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+2026-11-11T22:13:03.3981443Z
+2026-11-11T22:13:03.4002684Z You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+2026-11-11T22:13:03.4021420Z
+2026-11-11T22:13:03.4062713Z For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+2026-11-11T22:13:03.4081451Z
+2026-11-11T22:13:03.4809898Z BUILD SUCCESSFUL in 5m 45s
+2026-11-11T22:13:03.4818434Z 413 actionable tasks: 373 executed, 40 up-to-date
+2026-11-11T22:13:03.8943061Z ##[group]Run echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+2026-11-11T22:13:03.8944385Z [36;1mecho 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules[0m
+2026-11-11T22:13:03.8945282Z [36;1msudo udevadm control --reload-rules[0m
+2026-11-11T22:13:03.8945784Z [36;1msudo udevadm trigger --name-match=kvm[0m
+2026-11-11T22:13:03.9024239Z shell: /usr/bin/bash -e {0}
+2026-11-11T22:13:03.9024646Z env:
+2026-11-11T22:13:03.9024962Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T22:13:03.9025539Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:13:03.9026346Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:13:03.9027148Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T22:13:03.9027776Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T22:13:03.9028640Z   ALABER_MOBILE_HOST_MANIFEST_SHA256: f07193f8e7ab21ef5b691e15f2469890ef53bccf8bbf0edf9835ea95f95ecb3a
+2026-11-11T22:13:03.9029428Z ##[endgroup]
+2026-11-11T22:13:03.9304266Z KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"
+2026-11-11T22:13:04.0658519Z ##[group]Run reactivecircus/android-emulator-runner@v2
+2026-11-11T22:13:04.0658881Z with:
+2026-11-11T22:13:04.0659094Z   api-level: 35
+2026-11-11T22:13:04.0659640Z   arch: x86_64
+2026-11-11T22:13:04.0659977Z   target: google_apis
+2026-11-11T22:13:04.0660370Z   disable-animations: true
+2026-11-11T22:13:04.0661989Z   script: cd app/android && ./gradlew :app:connectedDebugAndroidTest -Ptarget-platform=android-x64 -Pdisable-abi-filtering=true -Pandroid.testInstrumentationRunnerArguments.class=com.alaber.app.MobileHostRuntimeTest --no-daemon --stacktrace
+2026-11-11T22:13:04.0663044Z   cores: 2
+2026-11-11T22:13:04.0663237Z   avd-name: test
+2026-11-11T22:13:04.0663456Z   force-avd-creation: true
+2026-11-11T22:13:04.0664014Z   emulator-boot-timeout: 600
+2026-11-11T22:13:04.0664438Z   emulator-port: 5554
+2026-11-11T22:13:04.0665129Z   emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+2026-11-11T22:13:04.0665969Z   disable-spellchecker: false
+2026-11-11T22:13:04.0666462Z   disable-linux-hw-accel: auto
+2026-11-11T22:13:04.0666918Z   enable-hw-keyboard: false
+2026-11-11T22:13:04.0667259Z   channel: stable
+2026-11-11T22:13:04.0667456Z env:
+2026-11-11T22:13:04.0667661Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T22:13:04.0668015Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:13:04.0668511Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:13:04.0669005Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T22:13:04.0669380Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T22:13:04.0669849Z   ALABER_MOBILE_HOST_MANIFEST_SHA256: f07193f8e7ab21ef5b691e15f2469890ef53bccf8bbf0edf9835ea95f95ecb3a
+2026-11-11T22:13:04.0670338Z ##[endgroup]
+2026-11-11T22:13:04.1709280Z ##[group]Configure emulator
+2026-11-11T22:13:04.1709863Z API level: 35
+2026-11-11T22:13:04.1710307Z System image API level: 35
+2026-11-11T22:13:04.1710749Z target: google_apis
+2026-11-11T22:13:04.1711373Z CPU architecture: x86_64
+2026-11-11T22:13:04.1711812Z Hardware profile:
+2026-11-11T22:13:04.1712798Z Cores: 2
+2026-11-11T22:13:04.1713842Z RAM size:
+2026-11-11T22:13:04.1714420Z Heap size:
+2026-11-11T22:13:04.1715047Z SD card path or size:
+2026-11-11T22:13:04.1716785Z Disk size:
+2026-11-11T22:13:04.1717435Z AVD name: test
+2026-11-11T22:13:04.1722820Z force avd creation: true
+2026-11-11T22:13:04.1723557Z Emulator boot timeout: 600
+2026-11-11T22:13:04.1724184Z emulator port: 5554
+2026-11-11T22:13:04.1725363Z emulator options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+2026-11-11T22:13:04.1727431Z disable animations: true
+2026-11-11T22:13:04.1728117Z disable spellchecker: false
+2026-11-11T22:13:04.1728933Z disable Linux hardware acceleration: false
+2026-11-11T22:13:04.1729777Z enable hardware keyboard: false
+2026-11-11T22:13:04.1730530Z Channel: 0 (stable)
+2026-11-11T22:13:04.1731127Z Script:
+2026-11-11T22:13:04.1733645Z cd app/android && ./gradlew :app:connectedDebugAndroidTest -Ptarget-platform=android-x64 -Pdisable-abi-filtering=true -Pandroid.testInstrumentationRunnerArguments.class=com.alaber.app.MobileHostRuntimeTest --no-daemon --stacktrace
+2026-11-11T22:13:04.1735881Z Pre emulator launch script:
+2026-11-11T22:13:04.1737034Z ##[endgroup]
+2026-11-11T22:13:04.1739284Z ##[group]Install Android SDK
+2026-11-11T22:13:04.1787888Z [command]/usr/bin/sh -c \yes | sdkmanager --licenses > /dev/null
+2026-11-11T22:13:07.8537237Z Installing latest build tools, platform tools, and platform.
+2026-11-11T22:13:07.8560466Z [command]/usr/bin/sh -c \sdkmanager --install 'build-tools;37.0.0' platform-tools 'platforms;android-35'> /dev/null
+2026-11-11T22:13:10.3856515Z Installing latest emulator.
+2026-11-11T22:13:10.3874511Z [command]/usr/bin/sh -c \sdkmanager --install emulator --channel=0 > /dev/null
+2026-11-11T22:13:22.8364238Z Installing system images.
+2026-11-11T22:13:22.8389205Z [command]/usr/bin/sh -c \sdkmanager --install 'system-images;android-35;google_apis;x86_64' --channel=0 > /dev/null
+2026-11-11T22:13:50.7264720Z ##[warning]You are running out of disk space. The runner will stop working when the machine runs out of disk space. Free space left: 18 MB
+2026-11-11T22:13:51.3038379Z Warning: An error occurred while preparing SDK package Google APIs Intel x86_64 Atom System Image: No space left on device.
+2026-11-11T22:13:52.2108070Z ##[endgroup]
+2026-11-11T22:13:52.2108782Z ##[group]Terminate Emulator
+2026-11-11T22:13:52.2132625Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 emu kill
+2026-11-11T22:13:52.5651381Z error: could not connect to TCP port 5554: Connection refused
+2026-11-11T22:13:52.5655713Z The process '/usr/local/lib/android/sdk/platform-tools/adb' failed with exit code 1
+2026-11-11T22:13:52.5657275Z ##[endgroup]
+2026-11-11T22:13:52.5663139Z ##[error]The process '/usr/bin/sh' failed with exit code 1
+2026-11-11T22:13:52.5774817Z ##[group]Run test ! -f "$RUNNER_TEMP/mobile-runtime.json" || cat "$RUNNER_TEMP/mobile-runtime.json"
+2026-11-11T22:13:52.5775563Z [36;1mtest ! -f "$RUNNER_TEMP/mobile-runtime.json" || cat "$RUNNER_TEMP/mobile-runtime.json"[0m
+2026-11-11T22:13:52.5776296Z [36;1mfind app/build -path '*/outputs/androidTest-results/*' -name 'TEST-*.xml' -type f -exec cat '{}' \; 2>/dev/null || true[0m
+2026-11-11T22:13:52.5777080Z [36;1mecho 'production_ready=false; identity_data_authority=false; physical_device_acceptance=false'[0m
+2026-11-11T22:13:52.5828979Z shell: /usr/bin/bash -e {0}
+2026-11-11T22:13:52.5829248Z env:
+2026-11-11T22:13:52.5829464Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T22:13:52.5829836Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:13:52.5830368Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T22:13:52.5830887Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T22:13:52.5831584Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T22:13:52.5832094Z   ALABER_MOBILE_HOST_MANIFEST_SHA256: f07193f8e7ab21ef5b691e15f2469890ef53bccf8bbf0edf9835ea95f95ecb3a
+2026-11-11T22:13:52.5832635Z   ANDROID_AVD_HOME: /home/runner/.android/avd
+2026-11-11T22:13:52.5833248Z ##[endgroup]
+2026-11-11T22:13:52.5950138Z {
+2026-11-11T22:13:52.5951011Z   "source_commit": "7d4535919a296f4c871aadbb3398816e3dacc3a1",
+2026-11-11T22:13:52.5952295Z   "manifest_sha256": "f07193f8e7ab21ef5b691e15f2469890ef53bccf8bbf0edf9835ea95f95ecb3a",
+2026-11-11T22:13:52.5953155Z   "abis": [
+2026-11-11T22:13:52.5953652Z     "x86_64"
+2026-11-11T22:13:52.5954131Z   ],
+2026-11-11T22:13:52.5961515Z   "node_version": "v24.20.0",
+2026-11-11T22:13:52.5962744Z   "archive_sha256": "f5ffbaf4f2679fa9180b0758c637c2f8fc8828300f95129badf213a028fb37bb",
+2026-11-11T22:13:52.5963830Z   "runtime_execution_verified": false,
+2026-11-11T22:13:52.5964596Z   "production_ready": false,
+2026-11-11T22:13:52.5965213Z   "native_libraries": {
+2026-11-11T22:13:52.5965628Z     "x86_64": {
+2026-11-11T22:13:52.5966316Z       "sha256": "a77db71e4ee79bd59101dcc3daaaa0685409d534fd4ce845b6bb43be6dcd9d82",
+2026-11-11T22:13:52.5967037Z       "bytes": 85885640
+2026-11-11T22:13:52.5967402Z     }
+2026-11-11T22:13:52.5967698Z   }
+2026-11-11T22:13:52.5968005Z }
+2026-11-11T22:13:52.8399662Z production_ready=false; identity_data_authority=false; physical_device_acceptance=false
+2026-11-11T22:13:52.8574530Z Post job cleanup.
+2026-11-11T22:13:52.8578889Z ##[start-action display=Cache pub dependencies;id=__a9cb145e-eb86-4e8b-8a69-e2ce664200c3.cache-pub]
+2026-11-11T22:13:52.8581575Z ##[end-action id=__a9cb145e-eb86-4e8b-8a69-e2ce664200c3.cache-pub;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-11T22:13:52.8583667Z ##[start-action display=Cache Flutter;id=__a9cb145e-eb86-4e8b-8a69-e2ce664200c3.cache-flutter]
+2026-11-11T22:13:52.8585712Z ##[end-action id=__a9cb145e-eb86-4e8b-8a69-e2ce664200c3.cache-flutter;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-11T22:13:52.8666100Z Post job cleanup.
+2026-11-11T22:13:53.0242910Z (node:4458) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-11T22:13:53.0244655Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-11T22:13:53.0607222Z Post job cleanup.
+2026-11-11T22:13:53.1882210Z [command]/usr/bin/git version
+2026-11-11T22:13:53.1933261Z git version 2.56.0
+2026-11-11T22:13:53.2004912Z Temporarily overriding HOME='/home/runner/work/_temp/cbe8d11f-b92e-4e3b-8950-13fcedb37255' before making global git config changes
+2026-11-11T22:13:53.2022146Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-11T22:13:53.2024483Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Yemenfast11.11.2026/Yemenfast11.11.2026
+2026-11-11T22:13:53.2155242Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-11T22:13:53.2246172Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-11T22:13:53.2913193Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-11T22:13:53.2986783Z http.https://github.com/.extraheader
+2026-11-11T22:13:53.3054759Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-11T22:13:53.3195909Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-11T22:13:53.3846253Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-11T22:13:53.3933788Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-11T22:13:53.4644452Z Cleaning up orphan processes
+2026-11-11T22:13:53.5170012Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,156 @@
+{
+  "source_commit": "ef35506aad771ece00a6ba37311cb2fc3e5d2233",
+  "flutter_files": 107,
+  "flutter_passed": 568,
+  "flutter_all_passed": true,
+  "server_passed": 234,
+  "release_policy_tests": 14,
+  "checks": {
+    "analyze": 0,
+    "line_limits": 0,
+    "diff": 0,
+    "server": 0,
+    "release_policy": 0,
+    "dependency_audit": 0
+  },
+  "web": {
+    "source_commit": "ef35506aad771ece00a6ba37311cb2fc3e5d2233",
+    "exit_code": 0,
+    "production_ready": false,
+    "live_deployment": false,
+    "version": "1.0.23+23",
+    "main_dart_js_sha256": "717be47d228c51c1f59ab5c4386f1966204c4b770c08643c31fc0dc4e61494bc",
+    "main_dart_js_bytes": 7140862,
+    "artifact_scan_exit": 0
+  },
+  "android": {
+    "source_commit": "ef35506aad771ece00a6ba37311cb2fc3e5d2233",
+    "exit_code": 0,
+    "signing": "debug-review-only",
+    "offline_review": true,
+    "production_ready": false,
+    "version": "1.0.23+23",
+    "files": [
+      {
+        "file": "ALABER-v23-R7-app-arm64-v8a-release.apk",
+        "bytes": 32787499,
+        "sha256": "4addfef5b3ac905bf6b68940063867693cb6e62fa2463a3ee3ed56902e1d6e04"
+      },
+      {
+        "file": "ALABER-v23-R7-app-armeabi-v7a-release.apk",
+        "bytes": 31412419,
+        "sha256": "cceea76fea0610704ad7f09851f9f2214713a94b6c711b4513dcc256b4419753"
+      }
+    ],
+    "initial_failure": "JRE 21 installation did not include javac; installed full JDK 21 before retry",
+    "serial_assemble_exit": 0,
+    "build_strategy": "Standalone Flutter release assemble followed by Gradle packaging; same source, flags, ABI targets; avoids simultaneous Java and Dart compiler memory pressure.",
+    "memory_recovery": "Confirmed kernel OOM-killer event for Java; packaged prebuilt AOT using bounded 640MB Gradle heap and SerialGC; only disposable SDK/compiler caches cleared."
+  },
+  "apk_verification": {
+    "files": [
+      {
+        "file": "ALABER-v23-R7-app-arm64-v8a-release.apk",
+        "signature_valid": true,
+        "review_debug_certificate": true,
+        "package": "com.alaber.app",
+        "version_code": "2023",
+        "version_name": "1.0.23",
+        "native_abis": [
+          "arm64-v8a"
+        ],
+        "native_libraries_present": true,
+        "launcher_icon_matches": true,
+        "debuggable": false,
+        "zip_integrity": true,
+        "bytes": 32787499,
+        "sha256": "4addfef5b3ac905bf6b68940063867693cb6e62fa2463a3ee3ed56902e1d6e04",
+        "physical_device_run": false,
+        "passed": true
+      },
+      {
+        "file": "ALABER-v23-R7-app-armeabi-v7a-release.apk",
+        "signature_valid": true,
+        "review_debug_certificate": true,
+        "package": "com.alaber.app",
+        "version_code": "1023",
+        "version_name": "1.0.23",
+        "native_abis": [
+          "armeabi-v7a"
+        ],
+        "native_libraries_present": true,
+        "launcher_icon_matches": true,
+        "debuggable": false,
+        "zip_integrity": true,
+        "bytes": 31412419,
+        "sha256": "cceea76fea0610704ad7f09851f9f2214713a94b6c711b4513dcc256b4419753",
+        "physical_device_run": false,
+        "passed": true
+      }
+    ],
+    "all_passed": true,
+    "production_signing": false,
+    "physical_device_run": false
+  },
+  "browser": {
+    "source_commit": "ef35506aad771ece00a6ba37311cb2fc3e5d2233",
+    "served_js_sha256": "717be47d228c51c1f59ab5c4386f1966204c4b770c08643c31fc0dc4e61494bc",
+    "isolated_browser_context": true,
+    "live_deployment": false,
+    "checks": [
+      {
+        "action": "login_password_gate",
+        "passed": true
+      },
+      {
+        "action": "change_password_temporary_context",
+        "passed": true
+      },
+      {
+        "route": "/admin/receipt-vouchers",
+        "passed": true,
+        "title": "سندات القبض"
+      },
+      {
+        "action": "administrative_dialog_and_counterpart",
+        "passed": true
+      },
+      {
+        "route": "/admin/journals",
+        "passed": true,
+        "title": "القيود اليومية"
+      },
+      {
+        "route": "/admin/banks",
+        "passed": true,
+        "title": "الحسابات البنكية"
+      },
+      {
+        "route": "/admin/catalog",
+        "passed": true,
+        "title": "الكتالوج"
+      },
+      {
+        "action": "catalog_add_form",
+        "passed": true,
+        "verified_by": "actual name field and save control, not canvas title text"
+      },
+      {
+        "action": "cold_route_restore",
+        "passed": true
+      }
+    ],
+    "errors": [],
+    "all_passed": true
+  },
+  "physical_device_tested": false,
+  "live_deployment": false,
+  "production_ready": false,
+  "line_warnings": 15,
+  "review_constraints": [
+    "Debug signing only",
+    "Local offline Android review, no cloud settlement",
+    "Generated icon source retains Genspark watermark",
+    "No deployed site content removed or replaced"
+  ]
+}

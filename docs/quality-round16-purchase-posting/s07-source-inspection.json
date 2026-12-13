@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-03",
+  "phase": "R16-S07-source-inspection",
+  "reference_checkpoint": "9b10be8986bd4fcdfde73037957b66ba5901ba05",
+  "source_only": true,
+  "findings": [
+    {
+      "id": "S07-FX-01",
+      "source": "app/lib/features/accounting/local_journal.dart: fxEntry",
+      "verified_source_fact": "يقيد المبلغ المحول كله مقابل حساب فروق العملات، ويثبت YER ويستعمل double. لا يحمل كمية المركز الأجنبي أو قيمته الدفترية السابقة، فلا يعد تنفيذاً لفروق عملات محققة.",
+      "status": "open_software_blocker",
+      "required_fix": "سجل مستقل للكمية الأجنبية والقيمة الدفترية مرتبط بالمستند والحساب والعملة الوظيفية، وتسوية/إعادة تقييم مثبتة مع ربط الأدوار القائمة دون اعتبار كامل التحويل ربحاً."
+    },
+    {
+      "id": "S07-ROUNDING-01",
+      "source": "app/lib/features/accounting/default_chart_other.dart: accounts 5200, 5210, 5220; app/lib/features/accounting/local_journal.dart: fxEntry comment",
+      "verified_source_fact": "5200 حساب تجميعي غير قابل للترحيل، و5210/5220 مخصصان لفروق عملات محققة وغير محققة. تعليق الإحالة إلى 5200 لا يثبت وجود حساب تحليلي مستقل للتقريب أو فرق تكلفة المخزون.",
+      "status": "open_mapping_and_software_blocker",
+      "limits": "هذا فحص قالب المصدر، وليس فحصاً لحسابات المستخدم الفعلية؛ لم تُفتح قاعدة أعمال أو يُفترض غياب حساب في بياناته.",
+      "required_fix": "تحقق من الحساب الفعلي وربط إداري مصرح لحساب تحليلي قائم للتقريب وحساب لفرق التكلفة، منفصلين عن FX، وحفظ الربط وإصداره في المستند."
+    },
+    {
+      "id": "S07-CATALOG-01",
+      "source": "app/lib/features/catalog/engine/catalog_engine_repository.dart: save inventory difference",
+      "verified_source_fact": "مسار تعديل كمية الكتالوج يستخدم finalDraft.costPrice لحركة الصرف، وقد يستورد افتتاحاً من كمية البطاقة بدلاً من قيمة موثقة. إصلاح شحن المبيعات لا يصلح هذا المسار.",
+      "status": "open_software_and_accounting_acceptance",
+      "required_fix": "تقييم الإخراج بالقيمة المرجحة وحساب تسوية مصرح، ومنع إثبات افتتاح غير موثق دون مستند/قيد مطابقين."
+    },
+    {
+      "id": "S07-RETURN-01",
+      "source": "app/lib/features/purchasing/purchase_posting_return.dart: carrying versus allocated inventory_base_minor",
+      "verified_source_fact": "دفعة S06 تحجب المردود إذا اختلفت تكلفة الإخراج المرجحة عن أساس المورد. لم تحذف الفرق أو تفرضه على حساب FX.",
+      "status": "open_cost_variance_dependency",
+      "required_fix": "افصل أساس تخفيض المورد وضريبة المدخلات عن القيمة المخزنية الخارجة، واربط الفرق بحساب مصرح ثم اختبر القيود والتقارير من الواجهة."
+    }
+  ],
+  "S07_implemented": false,
+  "S07_financially_accepted": false,
+  "no_speculative_account_mapping_committed": true,
+  "historical_business_data_opened_or_modified": false,
+  "final_delivery_completed": false
+}

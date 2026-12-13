@@ -1,0 +1,28 @@
+{
+  "upstream_package": "sqlite3",
+  "version": "3.8.0",
+  "source_file": "lib/src/wasm/vfs/indexed_db.dart",
+  "upstream_sha256": "18e25349388e3251be1dd8f02b28342146f7dcb93b4ca59b8d0e16ed858d328b",
+  "license": "MIT",
+  "changes": [
+    "initial block read cursor replaced by paired getAllKeys/getAll pages of256 in same readonly transaction",
+    "range key and block-length validation added",
+    "class renamed and split into parts below499lines",
+    "meta annotations removed; compatible upstream internals imports pinned",
+    "failed initial read closes its IndexedDB handle without scheduling writes"
+  ],
+  "unchanged": [
+    "IndexedDB database name and schema",
+    "4096byte block format and legacy Blob support",
+    "file write/flush/close implementations",
+    "application workspace lock and terminal open deadline"
+  ],
+  "no_live_migration": true,
+  "adapter_sha256": {
+    "LICENSE": "67e5d73a3a0c6e41f33d688a672b1161bf7f16e04da9ae48a7a14f1ba7436a4d",
+    "batched_indexeddb.dart": "8a58b4e2aadf21f63cbc3e73b3502719257fe11cca8e60e8e308e2806da77ef2",
+    "indexeddb_files.dart": "9faa8a23021bc2a8d62691bf7377f82f618013bf6df435d67c911a0f067f5102",
+    "indexeddb_storage.dart": "e87e7869d60eb23f48fdd1767abf4b2bb7795119eba85d8a8808192514ff4439",
+    "indexeddb_work.dart": "64b32b7a89f757a786a801bd8ebe17577f658b43b37f52bf988784d88dea44e6"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "failed_re_review_invalidates_old_consent",
+    "status": "VERIFIED_6_CASES",
+    "detail": "storage/offline/revocation/profile/response/network; same original settings restored before stale confirmation"
+  },
+  {
+    "criterion": "concurrent_late_preview_cannot_publish",
+    "status": "VERIFIED"
+  },
+  {
+    "criterion": "pending_secure_read_cannot_queue_superseded_consent",
+    "status": "VERIFIED"
+  },
+  {
+    "criterion": "frozen_operation_retained_and_replayable",
+    "status": "VERIFIED_EXISTING_ENGINE",
+    "detail": "same operation payload and request hash, retained secure proof"
+  },
+  {
+    "criterion": "actual_widget_action_invalidated_then_reenabled",
+    "status": "VERIFIED_WIDGET_TAPS_NOT_DEVICE_ACCEPTANCE"
+  },
+  {
+    "criterion": "local_business_authority_and_cart_order_adoption",
+    "status": "OPEN_NOT_IMPLEMENTED"
+  },
+  {
+    "criterion": "production_readiness",
+    "status": "NOT_APPROVED"
+  }
+]

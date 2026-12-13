@@ -1,0 +1,108 @@
+TAP version 13
+# (node:30428) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: review plan preserves IDs and sums only reviewed bounded cart quantities
+ok 1 - review plan preserves IDs and sums only reviewed bounded cart quantities
+  ---
+  duration_ms: 3.157364
+  type: 'test'
+  ...
+# Subtest: authenticated guest ownership link is scoped, consented, atomic, idempotent and does not grant privileges
+ok 2 - authenticated guest ownership link is scoped, consented, atomic, idempotent and does not grant privileges
+  ---
+  duration_ms: 698.852529
+  type: 'test'
+  ...
+# (node:30440) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 077 upgrades v76 metadata without changing IDs, hashes, customers or any applied migration fingerprint
+ok 3 - 077 upgrades v76 metadata without changing IDs, hashes, customers or any applied migration fingerprint
+  ---
+  duration_ms: 817.155658
+  type: 'test'
+  ...
+# (node:30447) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: real HTTP rejects forged authorization, route injection, hostile CORS and oversized input without data mutation
+ok 4 - real HTTP rejects forged authorization, route injection, hostile CORS and oversized input without data mutation
+  ---
+  duration_ms: 509.850841
+  type: 'test'
+  ...
+# (node:30455) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Dart local verifier authenticates through real HTTP without granting administrative permission
+ok 5 - Dart local verifier authenticates through real HTTP without granting administrative permission
+  ---
+  duration_ms: 1268.186688
+  type: 'test'
+  ...
+# (node:30467) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Node CommonJS can load portable Argon2 and accepts unchanged Dart verifier
+ok 6 - Node CommonJS can load portable Argon2 and accepts unchanged Dart verifier
+  ---
+  duration_ms: 939.610534
+  type: 'test'
+  ...
+# Subtest: existing scrypt hashes still verify without rehash or password change
+ok 7 - existing scrypt hashes still verify without rehash or password change
+  ---
+  duration_ms: 618.472545
+  type: 'test'
+  ...
+# Subtest: legacy passwords retain DTO Unicode emoji and presentation-selector length semantics
+ok 8 - legacy passwords retain DTO Unicode emoji and presentation-selector length semantics
+  ---
+  duration_ms: 677.494323
+  type: 'test'
+  ...
+# Subtest: malformed formats, arbitrary costs and oversized values fail before derivation
+ok 9 - malformed formats, arbitrary costs and oversized values fail before derivation
+  ---
+  duration_ms: 1.74885
+  type: 'test'
+  ...
+# Subtest: KDF admission is bounded, releases thrown work and never exceeds two derivations
+ok 10 - KDF admission is bounded, releases thrown work and never exceeds two derivations
+  ---
+  duration_ms: 276.905976
+  type: 'test'
+  ...
+# Subtest: real AuthService login preserves identifier verifier and grants no new roles
+ok 11 - real AuthService login preserves identifier verifier and grants no new roles
+  ---
+  duration_ms: 1066.45205
+  type: 'test'
+  ...
+# (node:30478) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: phone normalization never guesses country and rejects malformed identifiers
+ok 12 - phone normalization never guesses country and rejects malformed identifiers
+  ---
+  duration_ms: 1.718555
+  type: 'test'
+  ...
+# Subtest: real HTTP extends unchanged auth, profiles and sessions without contact-based identity merging
+ok 13 - real HTTP extends unchanged auth, profiles and sessions without contact-based identity merging
+  ---
+  duration_ms: 3242.133184
+  type: 'test'
+  ...
+# (node:30491) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: full AppModule boots with the additive wait controller; private authority stays quarantined
+ok 14 - full AppModule boots with the additive wait controller; private authority stays quarantined
+  ---
+  duration_ms: 455.487481
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 14135.421964

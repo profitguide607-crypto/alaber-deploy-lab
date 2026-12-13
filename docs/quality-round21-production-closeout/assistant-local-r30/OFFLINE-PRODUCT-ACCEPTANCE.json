@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "checks": [
+    "real_published_product_description_and_registered_YER_price_from_company1_selected_Nova_warehouse_without_network",
+    "guide_query_runs_with_browser_context_network_disabled",
+    "same_sku_unpublished_in_company2_not_retrieved_as_published_company1_product"
+  ],
+  "browser_context_offline": true,
+  "requests_observed_during_queries": [],
+  "query_network_requests": 0,
+  "errors": [],
+  "real_ui_only": true,
+  "financial_transactions_created": false,
+  "LLM_used": false
+}

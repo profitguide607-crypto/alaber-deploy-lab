@@ -1,0 +1,12 @@
+name: Source Closure Gate
+# Behavioral acceptance belongs to the ready application UI, not background seeds.
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  static-quality:
+    uses: ./.github/workflows/quality.yml

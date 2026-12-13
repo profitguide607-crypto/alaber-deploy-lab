@@ -1,0 +1,66 @@
+{
+  "repository": "yemenfasterb/Yemenfast11.11.2026",
+  "workflow": "r23-review-candidates.yml",
+  "source_commit": "0b53d8ea0554c6bb8ae9c3c75128826859ad57f9",
+  "dispatch_accepted": true,
+  "remote_verified": true,
+  "signer_identity_changed": false,
+  "billing_settings_changed": false,
+  "paid_ai_service_used": false,
+  "production_ready": false,
+  "purpose": "original_signed_acceptance_candidates_not_production_approval",
+  "run_id": 43142149762,
+  "run_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/43142149762",
+  "status": "completed",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 130931415125,
+      "name": "verify",
+      "status": "completed",
+      "conclusion": "success",
+      "active_steps": [],
+      "failed_steps": []
+    },
+    {
+      "id": 130932130508,
+      "name": "native_linux",
+      "status": "completed",
+      "conclusion": "success",
+      "active_steps": [],
+      "failed_steps": []
+    },
+    {
+      "id": 130932130578,
+      "name": "web",
+      "status": "completed",
+      "conclusion": "success",
+      "active_steps": [],
+      "failed_steps": []
+    },
+    {
+      "id": 130932130617,
+      "name": "android",
+      "status": "completed",
+      "conclusion": "success",
+      "active_steps": [],
+      "failed_steps": []
+    },
+    {
+      "id": 130932130771,
+      "name": "native_windows",
+      "status": "completed",
+      "conclusion": "success",
+      "active_steps": [],
+      "failed_steps": []
+    },
+    {
+      "id": 130948361703,
+      "name": "publish_review",
+      "status": "completed",
+      "conclusion": "success",
+      "active_steps": [],
+      "failed_steps": []
+    }
+  ]
+}

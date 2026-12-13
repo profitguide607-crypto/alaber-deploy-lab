@@ -1,0 +1,27 @@
+{
+  "source_commit": "2faf9be88138305e8e661c89ecb9dca0a2078cbc",
+  "baseline_commit": "6f4634c0d96b5cb187f35e266412950196c96e16",
+  "accepted_gates": 15,
+  "total_gates": 38,
+  "open_gates": 23,
+  "acceptance_percent": 39.5,
+  "new_gates_accepted": 0,
+  "developer_work_fully_closed": false,
+  "developer_tasks_in_this_register": 15,
+  "isolated_tests_passed": 17,
+  "full_app_integration_acceptance": false,
+  "live_shipping_or_payment_config_created": false,
+  "new_orders": 0,
+  "new_receipts": 0,
+  "new_journals": 0,
+  "production_build_or_deployment": false,
+  "production_signatures_created": false,
+  "release_allowed": false,
+  "limitations": [
+    "فحوص المكونات باستجابات معزولة ليست فحص إدارة-مستودع-سلة فعلياً.",
+    "اختيار أيقونة الجهاز مفعّل للشركة المحلية فقط؛ لم يكتمل عقد رفع سحابي مخصص.",
+    "لم يُستكمل تحرير الوجهات وإعدادات حقول العميل أو أيقونة التطبيق وكل حقول الملفات.",
+    "لم تُنفذ G1/G2/G4/G5/G6 وظيفياً في هذه الدفعة؛ أعمال المطور المتبقية مفتوحة ولا تنسب كلها إلى البيئة."
+  ],
+  "resolved_execution_issue": "استُكمل maxKm الإلزامي في fixture اختبار العرض؛ أُعيد التحليل ونجحت الاختبارات الثلاثة. سجل التحليل السابق محفوظ."
+}

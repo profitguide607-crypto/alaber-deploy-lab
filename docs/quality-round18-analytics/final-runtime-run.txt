@@ -1,0 +1,131 @@
+{
+  "source_commit": "7c648306375dcbc77a0e3847ebad4925eae9bc43",
+  "test": "full-app bounded-open failure visibility, no sign-in or financial actions",
+  "existing_isolated_profile": true,
+  "service_workers": "blocked_for_preview_cache_isolation_not_workspace_lock_bypass",
+  "expected_main_js_sha256": "b3531aff2b3462768009b461b0ac5da20d8d6d8e12f4ddc07ab15550506a7ae5",
+  "loaded_main_js_verified": true,
+  "observations": [
+    {
+      "seconds": 6.8,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 13.7,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 20.6,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 27.3,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 34.2,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 41.0,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 47.8,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 54.7,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 61.5,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 68.2,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 75.0,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 81.6,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 88.4,
+      "stages": [],
+      "sign_in_button_count": 1,
+      "hash": "#/sign-in"
+    }
+  ],
+  "financial_actions_executed": 0,
+  "credentials_read_or_entered": false,
+  "refund_reservation_225_YER_changed": false,
+  "G5_2_repeated": false,
+  "gate_acceptance": false,
+  "served_main_js_sha256": "b3531aff2b3462768009b461b0ac5da20d8d6d8e12f4ddc07ab15550506a7ae5",
+  "safe_timeout_message_visible": true,
+  "database_metadata": [
+    {
+      "name": "alaber_read_cache",
+      "version": 1
+    }
+  ],
+  "wasm_resource_count": 1,
+  "no_alternate_database_observed": true,
+  "runtime_safe_failure_verified": true,
+  "page_errors": [],
+  "final_stages": [],
+  "original_indexeddb_unchanged": true
+}

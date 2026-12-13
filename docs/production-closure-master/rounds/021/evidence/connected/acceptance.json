@@ -1,0 +1,34 @@
+{
+  "stage": "done",
+  "checks": {
+    "registration_ui_completed": true,
+    "no_server_enrollment_observed": true,
+    "pairing_requires_existing_authority_account": true,
+    "no_page_errors": true,
+    "no_external_requests": true,
+    "no_missing_assets": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [],
+  "font_assets": [
+    "/assets/assets/fonts/NotoEmoji-Variable.ttf"
+  ],
+  "baseline_commit": "8846df89e9307c490a22833159d3a61d45a530a1",
+  "main_js_sha256": "6c9814438aac3332dd9839c1aebb8efa6e4e519687c688a5a5649221e2d2b3c7",
+  "limits": {
+    "local_only": true,
+    "profile": true,
+    "physical_android": false,
+    "live_sync": false,
+    "fixture_injection": false,
+    "business_transactions_created": false,
+    "actors_created_through_ui": [
+      "عميل اختبار النقل 021"
+    ]
+  },
+  "api": [],
+  "registrationHttpRequests": 0,
+  "connected_acceptance": false,
+  "ok": true
+}

@@ -1,0 +1,40 @@
+{
+  "catalog_engine": {
+    "passed": 6,
+    "failed": 4,
+    "exit": 1
+  },
+  "round5_routing_safety": {
+    "passed": 6,
+    "failed": 3,
+    "runs": 3,
+    "stable": true,
+    "exit": 1
+  },
+  "live_readonly_4": {
+    "passed": 0,
+    "failed": 4,
+    "timed_out": 4,
+    "exit": 124,
+    "cause": "metadata host stopped; unconfirmed"
+  },
+  "r18_batched_vfs_browser": {
+    "passed": 3,
+    "platform": "chromium"
+  },
+  "full_flutter_suite": {
+    "total": null,
+    "passed": null,
+    "failed": null,
+    "skipped": null,
+    "not_executed": null,
+    "timed_out": null,
+    "status": "not completed — hang previously localized inside test/core/"
+  },
+  "npm_server_suite": {
+    "passed": 1047,
+    "failed": 0,
+    "exit": 0,
+    "note": "verified R101, unchanged server code"
+  }
+}

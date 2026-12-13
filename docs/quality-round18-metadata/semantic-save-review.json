@@ -1,0 +1,109 @@
+{
+  "source_commit": "10699e188ba2686c39b8a6b4b06d8fb666256408",
+  "review_scope": "Four current workstreams only; prior reviews retained unchanged.",
+  "reviews": [
+    {
+      "id": "FR08.3",
+      "status": "implemented_component_verified_server_runtime_pending",
+      "paths": [
+        "app/lib/features/reports/cost_center_admin_repository.dart",
+        "app/lib/features/reports/cost_center_admin_screen.dart",
+        "app/lib/features/reports/cost_center_admin_dialogs.dart",
+        "app/lib/features/reports/cost_center_result.dart"
+      ],
+      "change": "Server-only scoped IO, pin actor/company/DB/network/Dio/base; existing companies:manage vs accounting:read and server company-wide checks retained. Reject local/offline/quarantined/legacy-pending mutation authority. No new pending create/assignment/access or stale scope cache fallback. Match exact create/assignment/grant/revoke response fields before acknowledged result. Await create inside modal and block duplicate/pop/fresh retry after uncertainty. Encode path segments and disable redirects. Access transitions remain separate; no actual grant/revoke.",
+      "limits": [
+        "Server API/backend scope behaviour not executed.",
+        "No local cost-center contract was invented; offline writes now fail closed instead of falsely claiming saved.",
+        "Historical optimistic rows retained for approved reconciliation; no auto-delete/replay.",
+        "A new session after manual review still needs authoritative reconciliation; no new durable server idempotency contract."
+      ],
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/reports/cost_center_admin_repository.dart": "656a9815298c626efc737a6d14b855a63343e0bd3938eed1e2a41ee019261fe3",
+        "app/lib/features/reports/cost_center_admin_screen.dart": "736f46f56b3b3def0c11d28056db7ecc6c9f3da73020b8ab153af405ebde92b4",
+        "app/lib/features/reports/cost_center_admin_dialogs.dart": "c0a71884a370b73c33d556556a470d25055de59b42aa0024783286c3c088f1b1",
+        "app/lib/features/reports/cost_center_result.dart": "7a1851502447ce9f4eff319018f65c971bd61d8f405e729b36d2e5b8068b73bd"
+      }
+    },
+    {
+      "id": "FR08.4",
+      "status": "implemented_component_verified_sqlite_server_pending",
+      "paths": [
+        "app/lib/features/account/tax_policy_screen.dart",
+        "app/lib/features/account/tax_policy_actions.dart",
+        "app/lib/features/account/sales_tax_rule_dialog.dart",
+        "app/lib/features/account/commercial_settings_repository.dart",
+        "app/lib/features/account/sales_tax_draft_acknowledgement.dart",
+        "app/lib/features/accounting/local_sales_tax_policy.dart"
+      ],
+      "change": "Busy and context pinned before account lookup/dialog. Modal waits for original guarded repository, retains inputs and blocks fresh retry on uncertain completion. Validate server draft response against exact fields; no offline fallback. Local addDraft transaction rejects existing/pending rule/audit identity and reads back rule+audit against original draft. Reuse old owner/financial authority and separate approval; no rate default, activation, invoice rewrite or live tax draft. Clear stale settings on missing company; scope invalidation cannot show old success. Separate action part keeps source below500.",
+      "limits": [
+        "Pure acknowledgement checks and widget callbacks do not prove SQLite rollback/flush or server transactions.",
+        "Existing settings/approval commands remain separate; complete settings/approval durable write acceptance still open.",
+        "No full-app/native tax acceptance."
+      ],
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/account/tax_policy_screen.dart": "8db3632dcf58ad1aad377d4cfa53d9a3f33977467756628f99fc7c1a6b0209f0",
+        "app/lib/features/account/tax_policy_actions.dart": "71471bcf060a39e43efc17ae0c14064993e1244726f949ffe9fd58e2ba3862a8",
+        "app/lib/features/account/sales_tax_rule_dialog.dart": "7322991368c81a0e606c22320ab34aeb7699457c8dc81eb9465f06b9a75ef044",
+        "app/lib/features/account/commercial_settings_repository.dart": "8a52b136ad94107f4196a8ae29d5e2a36a2a7d4f9ca7f6b7cd1b09d3aa45ae74",
+        "app/lib/features/account/sales_tax_draft_acknowledgement.dart": "633d63aef61482cb5e1b2251c7daad7b6b15d3392d701d9792bbd5079b161617",
+        "app/lib/features/accounting/local_sales_tax_policy.dart": "33192c4b243bc7f067b2f7446d12a1b3f79577fa965b5272a522f88dd27c3c68"
+      }
+    },
+    {
+      "id": "FR14",
+      "status": "implemented_8_presentation_cases_no_live_restore",
+      "paths": [
+        "app/lib/features/account/backup_action_buttons.dart",
+        "app/lib/features/account/local_data_management_screen.dart",
+        "app/lib/features/account/local_data_management_widgets.dart",
+        "app/lib/features/account/local_data_management_actions.dart"
+      ],
+      "change": "Use full-width stacked action buttons below560 logical pixels or large text so Arabic label words stay horizontal; retain side-by-side wide layout. Existing owner/maintenance/flush/lease/quarantine checks retained and actor/DB pin added around maintenance. Explicit true result only after original restore+flush+quarantine check; show persistent success dialog after maintenance lease ends, before provider invalidation. Only موافق acknowledges then reopens/closes screen; barrier/back cannot hide notice.",
+      "limits": [
+        "No actual import/export or data replacement was executed.",
+        "Completion dialog tests invoke presentation function only; they are not proof of importing a real bundle or durable storage.",
+        "The scope is existing local SQLite bundle screen, not every possible third-party import route."
+      ],
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/account/backup_action_buttons.dart": "7054778c84f26fe61837f257ecf028d041770a03b3d307ae03427f1c0944c93c",
+        "app/lib/features/account/local_data_management_screen.dart": "0da014dc0ec611e511a126e7c5d1ea8a8748a82e27cfb2951446cc76207f4d50",
+        "app/lib/features/account/local_data_management_widgets.dart": "6750c07ecc424382b68e7547b146c689225253fa6ab3e0bb603d6513440472d4",
+        "app/lib/features/account/local_data_management_actions.dart": "89b404903a38f701f0c0233f80ce6adeac7a3cb41bf7da89ad74dcd26798c9a3"
+      }
+    },
+    {
+      "id": "FR15",
+      "status": "official_Cairo_headings_integrated_7_cases_full_app_and_Somar_pending",
+      "paths": [
+        "app/pubspec.yaml",
+        "app/assets/fonts/Cairo-Variable.ttf",
+        "app/assets/fonts/CAIRO-OFL.txt",
+        "app/lib/core/theme/app_theme.dart",
+        "app/lib/core/theme/theme_controls.dart",
+        "app/lib/core/theme/font_licenses.dart",
+        "app/lib/main.dart"
+      ],
+      "change": "Fetched official Google Fonts/Cairo and Outfit metadata, binaries and OFL1.1. FontTools sample coverage plus real Flutter proof and320/360/480px RTL1.5x checks. Cairo covers inspected Arabic sample; Outfit has no Arabic encoded codepoints in inspected binary. Include unmodified599548byte Cairo for main headings only, with existing Noto body/buttons/palette preserved and license asset/registry. Outfit proof only, no runtime bundle; SomarGX exact source/license not verified so not distributed.",
+      "limits": [
+        "Proof widget and raster are not full-app/web/native acceptance.",
+        "SomarGX source/license unresolved; Cairo-Regular PostScript metadata is not evidence SomarGX=Cairo.",
+        "Glyph-table sample coverage is bounded, not proof of every Arabic/Farsi/Urdu character or shaping combination."
+      ],
+      "accepted": false,
+      "source_sha256": {
+        "app/pubspec.yaml": "730333878c96e91d049841ca3a600717671f0611b3e26518b19b31d13c4b74d2",
+        "app/assets/fonts/Cairo-Variable.ttf": "667c987182391c91f4e57a2f455b1794fb5e3ee6ca4ef3383e86bb690fa9c964",
+        "app/assets/fonts/CAIRO-OFL.txt": "aa2b13bf0770c59a7fb7a3b793a7df5162c9cb5ad540ec81b0c0c1385946845d",
+        "app/lib/core/theme/app_theme.dart": "4be536e795a0427c1c380354781db18987ecb964e7462a0c23d7d764fde36fb4",
+        "app/lib/core/theme/theme_controls.dart": "ff010dcce962ec4b96b8370fedc1c732c9a703c6ce5dc62e292fd8d45e08444c",
+        "app/lib/core/theme/font_licenses.dart": "efb1afc6cffa70ce6e0582cf9c28f2905e160a395d7bad40b49c7e9a06d75e45",
+        "app/lib/main.dart": "77322f68b03be30ed697110f2d398539724f2a3d942a1fd54bb12926e44f988d"
+      }
+    }
+  ]
+}

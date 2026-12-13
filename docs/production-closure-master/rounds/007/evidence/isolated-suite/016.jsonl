@@ -1,0 +1,45 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":21669,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":6,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2294}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":19,"line":null,"column":null,"url":null},"type":"group","time":2296}
+{"test":{"id":3,"name":"review is inert; explicit consent atomically queues one secret-free immutable command","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":32,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":2296}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2575}
+{"test":{"id":4,"name":"review consent rejects changed warehouse without queueing","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":75,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":2575}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2619}
+{"test":{"id":5,"name":"review consent rejects changed account without queueing","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":75,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":2620}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2658}
+{"test":{"id":6,"name":"review consent rejects changed settings without queueing","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":75,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":2658}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2696}
+{"test":{"id":7,"name":"review consent rejects changed maintenance without queueing","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":75,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":2697}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2733}
+{"test":{"id":8,"name":"review consent rejects changed local_company without queueing","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":75,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":2734}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2763}
+{"test":{"id":9,"name":"new preview invalidates stale consent; a queued command cannot be replaced by a fresh revision","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":112,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":2764}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2824}
+{"test":{"id":10,"name":"existing SyncEngine targets the domain adapter and acknowledges only matching scope","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":133,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":2825}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2879}
+{"test":{"id":11,"name":"bad owner acknowledgement is held for review, never applied or rekeyed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":173,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":2879}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2919}
+{"test":{"id":12,"name":"bad operation acknowledgement is held for review, never applied or rekeyed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":173,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":2919}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2955}
+{"test":{"id":13,"name":"bad company acknowledgement is held for review, never applied or rekeyed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":173,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":2955}
+{"testID":13,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2991}
+{"test":{"id":14,"name":"bad guest acknowledgement is held for review, never applied or rekeyed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":173,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":2992}
+{"testID":14,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3025}
+{"test":{"id":15,"name":"bad grant acknowledgement is held for review, never applied or rekeyed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":173,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":3026}
+{"testID":15,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3056}
+{"test":{"id":16,"name":"bad count acknowledgement is held for review, never applied or rekeyed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":173,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":3057}
+{"testID":16,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3090}
+{"test":{"id":17,"name":"bad revision acknowledgement is held for review, never applied or rekeyed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":173,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":3091}
+{"testID":17,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3121}
+{"test":{"id":18,"name":"unknown committed result replays the exact command and original proof without guest revalidation","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":205,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":3121}
+{"testID":18,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3163}
+{"test":{"id":19,"name":"private credential storage failures never leak into persisted sync errors","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":253,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":3164}
+{"testID":19,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3191}
+{"test":{"id":20,"name":"tampered queued intent cannot bypass existing immutable operation evidence","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":278,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":3191}
+{"testID":20,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3216}
+{"test":{"id":21,"name":"sync-disabled runtime and another selected scope cannot send or retarget a queued consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":303,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_queue_readonly_test.dart"},"type":"testStart","time":3217}
+{"testID":21,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3246}
+{"success":true,"type":"done","time":3266}

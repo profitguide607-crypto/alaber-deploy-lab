@@ -1,0 +1,252 @@
+{
+  "passed": true,
+  "static_only": true,
+  "financial_runtime_tests_executed": 0,
+  "checks": [
+    {
+      "name": "Cash starts with no quantity or inferred opening value",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Account and currency identify independent monetary positions",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Replay validates contiguous sequence and previous state fingerprint",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Every cash event matches its journal and independently rebuilt plan",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "No source cash acquisition writes to product or supplier control records",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Full disbursement consumes the entire carrying residue",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Partial disbursement allocates carrying by actual remaining quantity",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Functional balance deducts all foreign carrying on the same analytic account",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Negative position or residual values fail safe integer validation",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Quantity zero cannot retain an unrealized amount",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Account currency support and analytic cash role are mandatory",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Duplicate analytic cash codes are rejected",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "FX role cannot be reused as a dedicated cost purpose",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Cash operations cannot predate the last position event or be future-dated",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Exchange validates both actual amounts and disallows self exchange",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Same-currency transfer preserves carrying rather than recognizing a fake gain",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Base-to-foreign acquisition carries actual base paid, not a synthetic rate gain",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "FX-to-FX conversion uses destination amount and approved rate independently",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Generic disbursement cannot bypass supplier or inventory document workflows",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Revaluation applies to the full remaining foreign cash only",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Asset valuation gain credits FX and debits cash asset",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Zero-difference valuation produces no entry",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Unrealized changes have quantity zero and separate carrying movement",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Disposed unrealized amount is released proportionally and reclassified",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Same-currency transfer moves unrealized attribution without realizing it",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Reclassification uses two dedicated FX roles without changing net profit",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Prior-year unrealized does not silently become current-year income",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Foreign cash quote pins source ID, precision, currencies and date",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Actual available source funds are checked before posting",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "One transaction contains journal cash event and audit writes",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Reason reference actor and company are mandatory",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Retry validates existing request and replays evidence instead of duplicating",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Current reviewed basis is compared before first journal write",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Post-write functional residuals are checked within the transaction",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Reversal is limited to latest event and cannot reverse a reversal",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Reversal inverts actual original lines and cash legs without editing source",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Reversal cannot consume functional money already spent by another workflow",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Prior-year reversal remains a visible review requirement",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Shared local journal put and queued-write paths validate closed periods",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Journal mutation and deletion require append-only reversal",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Closed periods in local and copied server projections are checked",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Malformed period evidence fails closed rather than being skipped",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "UI uses existing currency-settings route and scoped repository authorization",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "UI requires preview and preserves operation ID on a failed write",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "UI exposes positions journals and reference rather than hiding evidence",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "No source business fixtures or automatic balance plugs",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Rate input uses the approved six-decimal rational parser, not the four-decimal money parser",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Existing supplier settlement UI receives the same real UI-discovered rate fix",
+      "passed": true,
+      "category": "static_source_contract"
+    },
+    {
+      "name": "Rate micro conversion is exact and bounded rather than floating-point",
+      "passed": true,
+      "category": "static_source_contract"
+    }
+  ]
+}

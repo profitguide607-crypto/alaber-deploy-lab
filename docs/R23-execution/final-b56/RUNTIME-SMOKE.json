@@ -1,0 +1,16 @@
+{
+  "source_commit": "c8379a634f26941a0dda6cc07bc1aadde73ecff9",
+  "scope": "loopback_schema_boot_and_auth_rejection_only",
+  "commercial_transactions_created": false,
+  "public_backend_accepted": false,
+  "production_ready": false,
+  "checks": [
+    "all_migrations_and_nest_boot_health_200",
+    "unauthenticated_return_list_submit_review_rejected_401",
+    "guest_order_ownership_not_leaked_404",
+    "no_business_rows_and_foreign_key_check_clean"
+  ],
+  "migration_count": 75,
+  "foreign_key_check_empty": true,
+  "success": true
+}

@@ -1,0 +1,71 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":24876,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"suite","time":5}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":6}
+{"count":1,"time":12,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":6431}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":32,"line":null,"column":null,"url":null},"type":"group","time":6438}
+{"test":{"id":3,"name":"intent statement: كشف حسابي","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":41,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6438}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6482}
+{"test":{"id":4,"name":"intent statement: my balance","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":41,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6483}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6489}
+{"test":{"id":5,"name":"intent cart: السلة","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":41,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6489}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6493}
+{"test":{"id":6,"name":"intent orders: طلباتي","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":41,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6493}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6498}
+{"test":{"id":7,"name":"intent payment: أرقام الحسابات والدفع","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":41,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6498}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6500}
+{"test":{"id":8,"name":"intent delivery: سعر التوصيل","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":41,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6500}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6503}
+{"test":{"id":9,"name":"intent approval: الموافقات","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":41,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6504}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6505}
+{"test":{"id":10,"name":"intent offers: العروض والخصم","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":41,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6506}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6507}
+{"test":{"id":11,"name":"intent product: أريد منتج","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":41,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6507}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6509}
+{"test":{"id":12,"name":"intent handoff: تواصل مع مسؤول","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":41,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6509}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6513}
+{"test":{"id":13,"name":"no permissions means no executable route: product","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6513}
+{"testID":13,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6516}
+{"test":{"id":14,"name":"no permissions means no executable route: cart","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6517}
+{"testID":14,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6518}
+{"test":{"id":15,"name":"no permissions means no executable route: orders","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6518}
+{"testID":15,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6525}
+{"test":{"id":16,"name":"no permissions means no executable route: payment","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6525}
+{"testID":16,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6529}
+{"test":{"id":17,"name":"no permissions means no executable route: delivery","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6530}
+{"testID":17,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6533}
+{"test":{"id":18,"name":"no permissions means no executable route: statement","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6533}
+{"testID":18,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6535}
+{"test":{"id":19,"name":"no permissions means no executable route: approval","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6535}
+{"testID":19,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6540}
+{"test":{"id":20,"name":"no permissions means no executable route: offers","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6541}
+{"testID":20,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6544}
+{"test":{"id":21,"name":"no permissions means no executable route: handoff","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6544}
+{"testID":21,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6546}
+{"test":{"id":22,"name":"no permissions means no executable route: inventory","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6546}
+{"testID":22,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6547}
+{"test":{"id":23,"name":"no permissions means no executable route: purchasing","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6548}
+{"testID":23,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6550}
+{"test":{"id":24,"name":"no permissions means no executable route: reports","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6550}
+{"testID":24,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6552}
+{"test":{"id":25,"name":"no permissions means no executable route: knowledge","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6552}
+{"testID":25,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6554}
+{"test":{"id":26,"name":"no permissions means no executable route: privacy","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6554}
+{"testID":26,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6557}
+{"test":{"id":27,"name":"no permissions means no executable route: backup","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6558}
+{"testID":27,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6561}
+{"test":{"id":28,"name":"no permissions means no executable route: general","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6561}
+{"testID":28,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6563}
+{"test":{"id":29,"name":"approval route needs both permissions and opens existing screen","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":50,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6563}
+{"testID":29,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6565}
+{"test":{"id":30,"name":"persona customerSupport cannot read another user statement","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6565}
+{"testID":30,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6572}
+{"test":{"id":31,"name":"persona activityAdvisor cannot read another user statement","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6572}
+{"testID":31,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6575}
+{"test":{"id":32,"name":"persona sales cannot read another user statement","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6575}
+{"testID":32,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6577}
+{"test":{"id":33,"name":"persona personal cannot read another user statement","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6577}
+{"testID":33,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6582}
+{"test":{"id":34,"name":"own statement remains private, and missing permission denies it","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":79,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r31_assistant_intent_readonly_test.dart"},"type":"testStart","time":6582}
+{"testID":34,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6589}
+{"success":true,"type":"done","time":6627}

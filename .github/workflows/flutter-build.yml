@@ -1,0 +1,166 @@
+name: Flutter Build
+
+on:
+  workflow_call:
+    inputs:
+      api_base_url:
+        type: string
+        required: false
+        default: 'https://staging.example.invalid/v1'
+      production_release:
+        type: boolean
+        required: false
+        default: false
+      upload_artifacts:
+        type: boolean
+        required: false
+        default: false
+  workflow_dispatch:
+    inputs:
+      api_base_url:
+        description: 'Staging API for preview; production URL must be allowlisted'
+        required: false
+        default: 'https://staging.example.invalid/v1'
+      production_release:
+        description: 'Build a production artifact using the protected production environment and signing key'
+        type: boolean
+        required: false
+        default: false
+      upload_artifacts:
+        description: 'Upload preview or production artifacts'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: ${{ vars.ALABER_CANDIDATES_APPROVED == 'true' && !inputs.production_release }}
+    runs-on: ubuntu-latest
+    env:
+      API_BASE_URL: ${{ inputs.api_base_url || 'https://staging.example.invalid/v1' }}
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+      - name: Verify toolchain
+        run: flutter --version
+      - name: Install dependencies
+        run: flutter pub get
+      - name: Analyze
+        run: flutter analyze --no-fatal-infos
+      - name: Enforce clean product source
+        run: node ../scripts/check-clean-product-source.mjs
+      - name: Build preview Web
+        run: flutter build web --release --dart-define="API_BASE_URL=$API_BASE_URL"
+      - name: Build preview Android APKs
+        run: |
+          rm -rf release-artifacts/android-preview
+          mkdir -p release-artifacts/android-preview
+          flutter build apk --release --split-per-abi --dart-define="API_BASE_URL=$API_BASE_URL"
+          cp -a build/app/outputs/flutter-apk/*.apk release-artifacts/android-preview/
+          test -s release-artifacts/android-preview/app-armeabi-v7a-release.apk
+      - name: Scan preview Web and APK artifacts
+        run: node ../scripts/check-production-artifacts.mjs --web-dir build/web --apk release-artifacts/android-preview
+      - name: Upload preview Web artifact
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.upload_artifacts && !inputs.production_release }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: alaber-web-preview
+          path: app/build/web
+          if-no-files-found: error
+      - name: Upload preview APK artifacts
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.upload_artifacts && !inputs.production_release }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: alaber-apk-preview
+          path: app/release-artifacts/android-preview/*.apk
+          if-no-files-found: error
+
+  production-release:
+    if: ${{ vars.ALABER_CANDIDATES_APPROVED == 'true' && github.event_name == 'workflow_dispatch' && inputs.production_release }}
+    runs-on: ubuntu-latest
+    environment: production
+    env:
+      API_BASE_URL: ${{ inputs.api_base_url }}
+      ALABER_PRODUCTION_RELEASE: 'true'
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.13.0'
+      - name: Validate protected release configuration
+        env:
+          ALABER_PRODUCTION_RELEASE_ENABLED: ${{ vars.ALABER_PRODUCTION_RELEASE_ENABLED }}
+          ALABER_PRODUCTION_API_URLS: ${{ vars.ALABER_PRODUCTION_API_URLS }}
+          ALABER_ANDROID_KEYSTORE_BASE64: ${{ secrets.ALABER_ANDROID_KEYSTORE_BASE64 }}
+          ALABER_ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ALABER_ANDROID_KEYSTORE_PASSWORD }}
+          ALABER_ANDROID_KEY_ALIAS: ${{ secrets.ALABER_ANDROID_KEY_ALIAS }}
+          ALABER_ANDROID_KEY_PASSWORD: ${{ secrets.ALABER_ANDROID_KEY_PASSWORD }}
+        run: node ../scripts/validate-production-release.mjs
+      - name: Decode protected Android signing keystore
+        env:
+          ALABER_ANDROID_KEYSTORE_BASE64: ${{ secrets.ALABER_ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          umask 077
+          printf '%s' "$ALABER_ANDROID_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/alaber-production.jks"
+          test -s "$RUNNER_TEMP/alaber-production.jks"
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+      - name: Verify toolchain and dependencies
+        run: |
+          flutter --version
+          flutter pub get
+      - name: Analyze and test
+        run: |
+          flutter analyze --no-fatal-infos
+          node ../scripts/check-clean-product-source.mjs
+      - name: Build production Web
+        run: flutter build web --release --dart-define="API_BASE_URL=$ALABER_VALIDATED_API_BASE_URL" --dart-define=ALABER_PRODUCTION_RELEASE=true
+      - name: Build production Android APKs
+        env:
+          ALABER_ANDROID_KEYSTORE_FILE: ${{ runner.temp }}/alaber-production.jks
+          ALABER_ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ALABER_ANDROID_KEYSTORE_PASSWORD }}
+          ALABER_ANDROID_KEY_ALIAS: ${{ secrets.ALABER_ANDROID_KEY_ALIAS }}
+          ALABER_ANDROID_KEY_PASSWORD: ${{ secrets.ALABER_ANDROID_KEY_PASSWORD }}
+        run: |
+          rm -rf release-artifacts/android-production
+          mkdir -p release-artifacts/android-production
+          flutter build apk --release --split-per-abi --dart-define="API_BASE_URL=$ALABER_VALIDATED_API_BASE_URL" --dart-define=ALABER_PRODUCTION_RELEASE=true
+          cp -a build/app/outputs/flutter-apk/*.apk release-artifacts/android-production/
+          test -s release-artifacts/android-production/app-armeabi-v7a-release.apk
+      - name: Scan production Web and APK artifacts
+        run: node ../scripts/check-production-artifacts.mjs --web-dir build/web --apk release-artifacts/android-production
+      - name: Upload production Web artifact
+        if: ${{ inputs.upload_artifacts }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: alaber-web-production
+          path: app/build/web
+          if-no-files-found: error
+      - name: Upload production APK artifacts
+        if: ${{ inputs.upload_artifacts }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: alaber-apk-production
+          path: app/release-artifacts/android-production/*.apk
+          if-no-files-found: error

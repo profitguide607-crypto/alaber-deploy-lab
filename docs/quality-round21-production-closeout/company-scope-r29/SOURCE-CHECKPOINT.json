@@ -1,0 +1,21 @@
+{
+  "phase": "company-scope verification requested by owner",
+  "version": "3.1.0+43",
+  "review_web_authorized": true,
+  "android_build_requested_this_step": false,
+  "production_ready": false,
+  "backup_scope": "entire device workspace, owner only, not selected company",
+  "before_upgrade_backup_saved_and_reselected_ui": true,
+  "current_company2": "exists, USD; approved UI functional-currency setup needed for external YER file",
+  "planned_checks": [
+    "same owner sign-in choosing each company",
+    "dedicated company-scoped user",
+    "third and fourth company via signed four-company grant",
+    "NovaClear external catalog import to company2",
+    "workspace export and restore from selected company2",
+    "store-filter isolation"
+  ],
+  "no_runtime_demo_data_added": true,
+  "architecture_changed": false,
+  "assistant": "read-only foundation only; not claimed as completed UI"
+}

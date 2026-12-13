@@ -1,0 +1,243 @@
+{
+  "repository": "yemenfasterb/Yemenfast11.11.2026",
+  "workflow_id": 415121626,
+  "workflow_path": ".github/workflows/mobile-host-probe.yml",
+  "source_commit": "7d4535919a296f4c871aadbb3398816e3dacc3a1",
+  "dispatch_accepted": true,
+  "other_workflows_disabled": true,
+  "production_ready": false,
+  "billing_changed": false,
+  "signing_secrets_transferred": false,
+  "run_id": 43107774231,
+  "run_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/43107774231",
+  "status": "completed",
+  "conclusion": "failure",
+  "jobs": [
+    {
+      "id": 130815539260,
+      "name": "runtime_probe",
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-11T21:58:58Z",
+          "completed_at": "2026-11-11T21:58:59Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-11T21:58:59Z",
+          "completed_at": "2026-11-11T21:59:02Z"
+        },
+        {
+          "name": "Pin source and prohibit application-data writes",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-11T21:59:02Z",
+          "completed_at": "2026-11-11T21:59:02Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-11T21:59:02Z",
+          "completed_at": "2026-11-11T21:59:03Z"
+        },
+        {
+          "name": "Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-11T21:59:03Z",
+          "completed_at": "2026-11-11T21:59:03Z"
+        },
+        {
+          "name": "Run subosito/flutter-action@v2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-11T21:59:03Z",
+          "completed_at": "2026-11-11T21:59:41Z"
+        },
+        {
+          "name": "Run npm ci --no-audit --no-fund && npx tsc --noEmit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-11-11T21:59:41Z",
+          "completed_at": "2026-11-11T21:59:54Z"
+        },
+        {
+          "name": "Run flutter pub get && flutter analyze --no-pub",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-11-11T21:59:54Z",
+          "completed_at": "2026-11-11T22:00:41Z"
+        },
+        {
+          "name": "Source and SQLite integrity gates",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-11-11T22:00:41Z",
+          "completed_at": "2026-11-11T22:00:42Z"
+        },
+        {
+          "name": "Package pinned full Node mobile runtime and the existing server",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-11-11T22:00:42Z",
+          "completed_at": "2026-11-11T22:00:58Z"
+        },
+        {
+          "name": "Install matching native toolchain",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-11-11T22:00:58Z",
+          "completed_at": "2026-11-11T22:01:24Z"
+        },
+        {
+          "name": "Compile JNI entrypoint before the full application",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-11-11T22:01:24Z",
+          "completed_at": "2026-11-11T22:07:18Z"
+        },
+        {
+          "name": "Compile isolated JNI host and Android metadata probe",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-11-11T22:07:18Z",
+          "completed_at": "2026-11-11T22:13:03Z"
+        },
+        {
+          "name": "Enable hardware virtualization",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-11-11T22:13:03Z",
+          "completed_at": "2026-11-11T22:13:04Z"
+        },
+        {
+          "name": "Execute real Android runtime, SQLite quarantine and stop probe",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 15,
+          "started_at": "2026-11-11T22:13:04Z",
+          "completed_at": "2026-11-11T22:13:52Z"
+        },
+        {
+          "name": "Retain bounded metadata-only probe outcome in job log",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-11-11T22:13:52Z",
+          "completed_at": "2026-11-11T22:13:52Z"
+        },
+        {
+          "name": "Post Run subosito/flutter-action@v2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 29,
+          "started_at": "2026-11-11T22:13:52Z",
+          "completed_at": "2026-11-11T22:13:52Z"
+        },
+        {
+          "name": "Post Run actions/setup-java@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 30,
+          "started_at": "2026-11-11T22:13:52Z",
+          "completed_at": "2026-11-11T22:13:53Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 31,
+          "started_at": "2026-11-11T22:13:53Z",
+          "completed_at": "2026-11-11T22:13:53Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-11-11T22:13:53Z",
+          "completed_at": "2026-11-11T22:13:53Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-11-11T22:13:53Z",
+          "completed_at": "2026-11-11T22:13:53Z"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "path": ".github",
+      "blob_href": "https://github.com/yemenfasterb/Yemenfast11.11.2026/blob/7d4535919a296f4c871aadbb3398816e3dacc3a1/.github",
+      "start_line": 2,
+      "start_column": null,
+      "end_line": 2,
+      "end_column": null,
+      "annotation_level": "warning",
+      "title": "",
+      "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+      "raw_details": ""
+    },
+    {
+      "path": ".github",
+      "blob_href": "https://github.com/yemenfasterb/Yemenfast11.11.2026/blob/7d4535919a296f4c871aadbb3398816e3dacc3a1/.github",
+      "start_line": 66,
+      "start_column": null,
+      "end_line": 66,
+      "end_column": null,
+      "annotation_level": "failure",
+      "title": "",
+      "message": "The process '/usr/bin/sh' failed with exit code 1",
+      "raw_details": ""
+    },
+    {
+      "path": ".github",
+      "blob_href": "https://github.com/yemenfasterb/Yemenfast11.11.2026/blob/7d4535919a296f4c871aadbb3398816e3dacc3a1/.github",
+      "start_line": 16,
+      "start_column": null,
+      "end_line": 16,
+      "end_column": null,
+      "annotation_level": "warning",
+      "title": "",
+      "message": "setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.",
+      "raw_details": ""
+    },
+    {
+      "path": ".github",
+      "blob_href": "https://github.com/yemenfasterb/Yemenfast11.11.2026/blob/7d4535919a296f4c871aadbb3398816e3dacc3a1/.github",
+      "start_line": 1,
+      "start_column": null,
+      "end_line": 1,
+      "end_column": null,
+      "annotation_level": "notice",
+      "title": "",
+      "message": "\"The ubuntu-latest label will migrate to Ubuntu 26 beginning October 19, 2026. For more information, see https://github.com/actions/runner-images/issues/14748\"",
+      "raw_details": ""
+    }
+  ]
+}

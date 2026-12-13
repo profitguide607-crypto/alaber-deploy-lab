@@ -1,0 +1,60 @@
+{
+  "baseline_commit": "defa4c049fc497e7ad53fb34258ee04e46286fac",
+  "source_commit": "ad0205dc3213b980da425bdf3dc5fec971288fbe",
+  "verified_application_source": "e36d467",
+  "branch": "main",
+  "source_matches_remote": true,
+  "workspace_recovered": true,
+  "reviewer_authenticated": true,
+  "reviewer_refund_permissions_granted": false,
+  "owner_authentication_verified": false,
+  "owner_attempt_timeout_preserved": true,
+  "financial_actions_executed": 0,
+  "new_orders_created_via_UI": 0,
+  "new_collection_or_refund_actions": 0,
+  "last_verified_reserved_refund_YER": 225,
+  "current_reservation_balance_reread": false,
+  "full_sales_cycle_accepted": false,
+  "new_unique_affected_tests_passed": {
+    "browser_VFS_byte_compatibility": 3,
+    "explicit_refund_role": 2
+  },
+  "repeated_broad_business_tests": false,
+  "G5_2_repeated": false,
+  "live_database_path_or_schema_changed": false,
+  "source_integrity_script_passed": true,
+  "static_analysis_clean": true,
+  "all_source_files_below500": true,
+  "test_builds": 2,
+  "build_tiers": [
+    "O0",
+    "O1"
+  ],
+  "production_builds_or_signatures": 0,
+  "latest_role_notice_full_app_verified": false,
+  "accepted_gates": 15,
+  "total_gates": 38,
+  "percent": 39.5,
+  "new_gates": 0,
+  "release_allowed": false,
+  "all_possible_developer_work_completed": false,
+  "measurements": {
+    "existing_blocks": 1894,
+    "file_bytes": 7757824,
+    "readonly_getAll_comparison_ms": 337,
+    "observed_signin_ready_seconds": [
+      15.28,
+      14.07,
+      16.2
+    ],
+    "credential_wait_seconds_optimized_keyboard_run": 63.68
+  },
+  "interpretation_limits": [
+    "Raw getAll timing is not a full application startup benchmark",
+    "O1 and real keyboard input changed together; do not attribute login success to compiler optimization alone",
+    "VFS binary-byte tests create disposable nonbusiness browser databases, not company financial records",
+    "Original 90s safe-failure evidence is retained; success now comes from changed VFS read path",
+    "Existing transaction and resource-timeout unit tests were not rerun; final byte test rerun was specific to changed failed-open cleanup",
+    "No reduction in Argon2id parameters, credential override or reviewer privilege escalation"
+  ]
+}

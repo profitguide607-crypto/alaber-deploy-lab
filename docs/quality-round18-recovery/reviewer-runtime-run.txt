@@ -1,0 +1,62 @@
+startup-with-batched-vfs
+- group:
+  - text: AlABER
+  - button "English"
+  - text: AlABER بوابتك إلى تجارة أذكى عزل واضح لكل شركة يعمل بلا إنترنت ادخل إلى مساحة عملك بثقة، أو استكشف المتجر كزائر في لحظات. تسجيل الدخول
+  - textbox "اسم المستخدم"
+  - textbox "كلمة المرور"
+  - button "إظهار كلمة المرور"
+  - button "الشركة كل الشركات المسموح بها"
+  - checkbox "تذكرني على هذا الجهاز" [checked]
+  - button "تسجيل الدخول"
+  - button "دخول كعميل (زائر)"
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+reviewer-login-failure-redacted
+- group:
+  - text: AlABER
+  - button "English"
+  - text: AlABER بوابتك إلى تجارة أذكى عزل واضح لكل شركة يعمل بلا إنترنت ادخل إلى مساحة عملك بثقة، أو استكشف المتجر كزائر في لحظات. تسجيل الدخول
+  - textbox "اسم المستخدم": r18-reviewer@example.invalid
+  - textbox "كلمة المرور"
+  - button "إظهار كلمة المرور"
+  - text: الشركة
+  - checkbox "تذكرني على هذا الجهاز" [checked] [disabled]
+  - text: session_startup_stage:verifyingCredentials التحقق من بيانات الدخول · 42s الانتظار أطول من المعتاد. المرحلة المعروضة تشخيص فقط؛ لا تعني اكتمال الدخول. لا تمسح البيانات أو ملف القفل لتجاوز الانتظار.
+  - button "دخول كعميل (زائر)" [disabled]
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+{
+  "source_commit": "e36d467",
+  "existing_isolated_profile": true,
+  "expected_js_sha256": "b61cfa1b5a0305451e6028f1905b9cce5768b81a690faed5ebc74158a971ebf9",
+  "loaded_js_verified": true,
+  "financial_actions": 0,
+  "gate_accepted": false,
+  "sign_in_ready_seconds": 15.28,
+  "exception_class": "AssertionError",
+  "exception_detail_safe": "Reviewer authentication not verified",
+  "original_indexeddb_unchanged": true
+}

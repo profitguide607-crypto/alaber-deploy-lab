@@ -1,0 +1,11 @@
+Analyzing app...
+
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/catalog/catalog_batch_import.dart:42:11 • curly_braces_in_flow_control_structures
+   info • Use the null-aware marker '?' rather than a null check via an 'if'. Try using '?' • lib/features/catalog/catalog_batch_import.dart:48:34 • use_null_aware_elements
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/catalog/catalog_batch_import.dart:103:11 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/catalog/catalog_import_export_panel.dart:52:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/catalog/catalog_import_export_panel.dart:131:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/catalog/catalog_local_identity_guard.dart:27:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/catalog/catalog_local_identity_guard.dart:41:11 • curly_braces_in_flow_control_structures
+
+7 issues found. (ran in 4.6s)

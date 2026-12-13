@@ -1,0 +1,64 @@
+{
+  "implemented": [
+    {
+      "surface": "قائمة المستخدم: الأعلى والأسفل",
+      "path": "app/lib/features/orders/account_screen.dart",
+      "behavior": "زرّان يستخدمان مسار جلسة واحداً، مع قفل العملية المتزامنة وبدون صلاحيات إدارة",
+      "verification": "shared_widget_and_controller_tests"
+    },
+    {
+      "surface": "محرر الكتالوج متعدد السجلات",
+      "path": "app/lib/features/catalog/catalog_hub_editor_dialog.dart",
+      "behavior": "يبقى مفتوحاً، يحمي التعديلات عند السابق/التالي/الإغلاق، ويمنع التفاعل أثناء الحفظ؛ الصور المتأخرة لا تنتقل لسجل آخر",
+      "verification": "static_integration_only_shared_feedback_component_tested"
+    },
+    {
+      "surface": "ملف الشركة",
+      "path": "app/lib/features/account/company_profile_screen.dart",
+      "behavior": "يبقى مفتوحاً، رسالة الحفظ تفصل المحلي والمعلق وتأكيد الخادم؛ لا اعتماد لتعديل وصل بعد بدء الحفظ أو سياق تغير",
+      "verification": "static_integration_only_shared_feedback_component_tested"
+    },
+    {
+      "surface": "السياسة المالية وحسابات فروق التكلفة",
+      "path": "app/lib/features/account/company_policy_panel.dart",
+      "behavior": "يبقى مفتوحاً؛ لا يتغير عقد الاعتماد أو ربط الحسابات أو بداية السنة؛ لا أخضر عند فشل إعادة القراءة",
+      "verification": "static_integration_only_shared_feedback_component_tested"
+    },
+    {
+      "surface": "فئة التوصيل المحلية أحادية العملية",
+      "path": "app/lib/features/shipping/delivery_categories_screen.dart",
+      "behavior": "تنفذ الكتابة المصرح بها قبل الإغلاق؛ تبقى النافذة وقيمها عند الفشل",
+      "verification": "static_only_not_business_acceptance"
+    }
+  ],
+  "shared_contract": {
+    "dirty": "red_with_save_label",
+    "saving": "neutral_white_disabled_with_progress_no_success_claim",
+    "persisted": "green_with_saved_text_for_two_seconds",
+    "clean": "white_disabled_until_actual_edit",
+    "failed": "red_retry_keep_draft",
+    "late_edit": "remains_dirty_not_falsely_acknowledged",
+    "unchanged": "no_duplicate_save",
+    "color_is_not_only_status_signal": true
+  },
+  "coverage_complete": false,
+  "pending_surfaces": [
+    {
+      "path": "app/lib/features/account/currency_settings_screen.dart",
+      "status": "existing_behavior_unchanged_needs_individual_persistent_form_review"
+    },
+    {
+      "path": "app/lib/features/shipping/delivery_categories_cloud.dart",
+      "status": "unchanged_command_intent_and_uncertain_outcome_workflow_must_not_be_replaced_with_blind_retry"
+    },
+    {
+      "path": "app/lib/features/orders/account_screen.dart#_showAddressForm",
+      "status": "existing_save_then_close_unchanged_not_retested"
+    },
+    {
+      "path": "app/lib/features/account/local_user_editor.dart",
+      "status": "unchanged_permission_mutation_requires_own_context_review"
+    }
+  ],
+  "rest_of_app": "Not exhaustively classified; shared component is not a claim of app-wide migration."
+}

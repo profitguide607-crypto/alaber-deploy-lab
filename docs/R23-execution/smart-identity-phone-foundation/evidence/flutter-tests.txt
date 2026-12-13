@@ -1,0 +1,12 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart: model preserves unique login phone separately from shared contact
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart: offline phone alias uses only the bound existing credential and never the shared contact
+00:01 +2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart
+00:01 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: stale cloud tokens never select the first cached local admin implicitly
+00:02 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: new installations default to offline with the configured API URL
+00:02 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: restores and authenticates a saved user entirely offline
+00:02 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: local admin password change remains offline and device-scoped
+00:03 +6: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/auth_repository_test.dart
+00:03 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/auth_repository_test.dart: phone registration omits email and preserves server identity aliases
+00:03 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/auth_repository_test.dart: cloud password changes are sent to the auth API
+00:03 +8: All tests passed!

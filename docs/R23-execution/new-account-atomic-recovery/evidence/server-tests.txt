@@ -1,0 +1,306 @@
+TAP version 13
+# (node:15574) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: single-use pairing binds current user/company/device without granting permissions
+ok 1 - single-use pairing binds current user/company/device without granting permissions
+  ---
+  duration_ms: 208.172218
+  type: 'test'
+  ...
+# Subtest: expired ticket and main-server role cannot be claimed; revoked issuer is rechecked
+ok 2 - expired ticket and main-server role cannot be claimed; revoked issuer is rechecked
+  ---
+  duration_ms: 237.046622
+  type: 'test'
+  ...
+# Subtest: device ID collision rolls back ticket and never overwrites main/server role
+ok 3 - device ID collision rolls back ticket and never overwrites main/server role
+  ---
+  duration_ms: 207.330817
+  type: 'test'
+  ...
+# Subtest: pairing transport rejects unencrypted LAN and spoofed forwarded TLS
+ok 4 - pairing transport rejects unencrypted LAN and spoofed forwarded TLS
+  ---
+  duration_ms: 0.476933
+  type: 'test'
+  ...
+# Subtest: paired sync guard rejects downgrade, missing proof and body/header device mismatch
+ok 5 - paired sync guard rejects downgrade, missing proof and body/header device mismatch
+  ---
+  duration_ms: 0.35995
+  type: 'test'
+  ...
+# Subtest: mobile bootstrap uses existing AppModule, private binding, quarantine and owned secrets
+ok 6 - mobile bootstrap uses existing AppModule, private binding, quarantine and owned secrets
+  ---
+  duration_ms: 1253.146104
+  type: 'test'
+  ...
+# Subtest: symlinked launch configuration cannot establish a host
+ok 7 - symlinked launch configuration cannot establish a host
+  ---
+  duration_ms: 40.014745
+  type: 'test'
+  ...
+# (node:15615) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: full AppModule boots with the additive wait controller; private authority stays quarantined
+ok 8 - full AppModule boots with the additive wait controller; private authority stays quarantined
+  ---
+  duration_ms: 477.428097
+  type: 'test'
+  ...
+# (node:15623) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: real process SIGKILL after-domain-commit retains all metadata or none
+ok 9 - real process SIGKILL after-domain-commit retains all metadata or none
+  ---
+  duration_ms: 54.856645
+  type: 'test'
+  ...
+# Subtest: real process SIGKILL after-event retains all metadata or none
+ok 10 - real process SIGKILL after-event retains all metadata or none
+  ---
+  duration_ms: 46.133507
+  type: 'test'
+  ...
+# Subtest: real process SIGKILL after-ack retains all metadata or none
+ok 11 - real process SIGKILL after-ack retains all metadata or none
+  ---
+  duration_ms: 46.272014
+  type: 'test'
+  ...
+# Subtest: real process SIGKILL after-outer-commit retains all metadata or none
+ok 12 - real process SIGKILL after-outer-commit retains all metadata or none
+  ---
+  duration_ms: 51.329597
+  type: 'test'
+  ...
+# (node:15658) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: synchronous effect and acknowledgement commit together with service transaction calls unchanged
+ok 13 - synchronous effect and acknowledgement commit together with service transaction calls unchanged
+  ---
+  duration_ms: 3.027568
+  type: 'test'
+  ...
+# Subtest: failure after domain COMMIT but before acknowledgement rolls back the effect
+ok 14 - failure after domain COMMIT but before acknowledgement rolls back the effect
+  ---
+  duration_ms: 0.894799
+  type: 'test'
+  ...
+# Subtest: failure inside a service transaction does not persist an effect or an ack
+ok 15 - failure inside a service transaction does not persist an effect or an ack
+  ---
+  duration_ms: 0.771717
+  type: 'test'
+  ...
+# Subtest: existing command-local savepoints and recoverable nested rollbacks preserve original semantics
+ok 16 - existing command-local savepoints and recoverable nested rollbacks preserve original semantics
+  ---
+  duration_ms: 1.018759
+  type: 'test'
+  ...
+# Subtest: multiple synchronous service commits remain inside one atomic envelope
+ok 17 - multiple synchronous service commits remain inside one atomic envelope
+  ---
+  duration_ms: 0.686409
+  type: 'test'
+  ...
+# Subtest: async callbacks are rejected before invocation and custom thenables cannot commit
+ok 18 - async callbacks are rejected before invocation and custom thenables cannot commit
+  ---
+  duration_ms: 0.466393
+  type: 'test'
+  ...
+# Subtest: unbalanced service transaction is rolled back and the connection remains usable
+ok 19 - unbalanced service transaction is rolled back and the connection remains usable
+  ---
+  duration_ms: 0.677141
+  type: 'test'
+  ...
+# Subtest: outer transaction ownership is not stolen or rolled back
+ok 20 - outer transaction ownership is not stolen or rolled back
+  ---
+  duration_ms: 0.483383
+  type: 'test'
+  ...
+# Subtest: reentrant scope, bare COMMIT and compound transaction control fail closed
+ok 21 - reentrant scope, bare COMMIT and compound transaction control fail closed
+  ---
+  duration_ms: 0.921763
+  type: 'test'
+  ...
+# Subtest: comment-prefixed control and opaque exec cannot escape the envelope
+ok 22 - comment-prefixed control and opaque exec cannot escape the envelope
+  ---
+  duration_ms: 0.89559
+  type: 'test'
+  ...
+# Subtest: connection method descriptors are restored exactly after success and failure
+ok 23 - connection method descriptors are restored exactly after success and failure
+  ---
+  duration_ms: 0.532253
+  type: 'test'
+  ...
+# Subtest: audited domain allowlist excludes network/assistant and unknown operations before dispatch
+ok 24 - audited domain allowlist excludes network/assistant and unknown operations before dispatch
+  ---
+  duration_ms: 0.224241
+  type: 'test'
+  ...
+# (node:15668) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the actual push coordinator commits counter effect, feed and ack once across a lost response retry
+ok 25 - the actual push coordinator commits counter effect, feed and ack once across a lost response retry
+  ---
+  duration_ms: 4.190016
+  type: 'test'
+  ...
+# Subtest: ack persistence failure after a service commit leaves no effect/event and retry is safe
+ok 26 - ack persistence failure after a service commit leaves no effect/event and retry is safe
+  ---
+  duration_ms: 2.100108
+  type: 'test'
+  ...
+# Subtest: event persistence failure rolls back the fake effect before acknowledgement and releases the entity lease
+ok 27 - event persistence failure rolls back the fake effect before acknowledgement and releases the entity lease
+  ---
+  duration_ms: 0.956371
+  type: 'test'
+  ...
+# Subtest: unsupported asynchronous path is refused before the applier is ever invoked
+ok 28 - unsupported asynchronous path is refused before the applier is ever invoked
+  ---
+  duration_ms: 1.154761
+  type: 'test'
+  ...
+# Subtest: returns only a hint, never data or an advanced durable cursor
+ok 29 - returns only a hint, never data or an advanced durable cursor
+  ---
+  duration_ms: 1.560087
+  type: 'test'
+  ...
+# Subtest: no visible event gives bounded timeout without global cursor leakage
+ok 30 - no visible event gives bounded timeout without global cursor leakage
+  ---
+  duration_ms: 0.393504
+  type: 'test'
+  ...
+# Subtest: in-flight account/device revocation rejects before another pull
+ok 31 - in-flight account/device revocation rejects before another pull
+  ---
+  duration_ms: 0.557056
+  type: 'test'
+  ...
+# Subtest: disconnect releases the request without reading additional data
+ok 32 - disconnect releases the request without reading additional data
+  ---
+  duration_ms: 0.198507
+  type: 'test'
+  ...
+# Subtest: one principal cannot hold more than two requests; release restores capacity
+ok 33 - one principal cannot hold more than two requests; release restores capacity
+  ---
+  duration_ms: 0.521239
+  type: 'test'
+  ...
+# Subtest: malformed, negative, fractional and unsafe cursors fail before pull
+ok 34 - malformed, negative, fractional and unsafe cursors fail before pull
+  ---
+  duration_ms: 0.689305
+  type: 'test'
+  ...
+# Subtest: an event visible after reconnect wakes the same authorized feed
+ok 35 - an event visible after reconnect wakes the same authorized feed
+  ---
+  duration_ms: 0.289547
+  type: 'test'
+  ...
+# (node:15683) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: pull scopes cart metadata to actor AND registered company, keeping personal addresses private
+ok 36 - pull scopes cart metadata to actor AND registered company, keeping personal addresses private
+  ---
+  duration_ms: 3.614473
+  type: 'test'
+  ...
+# Subtest: latest version excludes unowned legacy company records and other actors personal carts
+ok 37 - latest version excludes unowned legacy company records and other actors personal carts
+  ---
+  duration_ms: 0.799231
+  type: 'test'
+  ...
+# Subtest: pull rejects malformed cursors and invalid limits before any database access
+ok 38 - pull rejects malformed cursors and invalid limits before any database access
+  ---
+  duration_ms: 0.966357
+  type: 'test'
+  ...
+# Subtest: valid page limits and safe cursor boundaries retain deterministic cursor progression
+ok 39 - valid page limits and safe cursor boundaries retain deterministic cursor progression
+  ---
+  duration_ms: 1.022711
+  type: 'test'
+  ...
+# Subtest: resolution keys isolate identical operation IDs by account and device, preserving legacy metadata
+ok 40 - resolution keys isolate identical operation IDs by account and device, preserving legacy metadata
+  ---
+  duration_ms: 1.318694
+  type: 'test'
+  ...
+# Subtest: legacy resolution without device remains supported only when unambiguous
+ok 41 - legacy resolution without device remains supported only when unambiguous
+  ---
+  duration_ms: 2.24753
+  type: 'test'
+  ...
+# Subtest: accepted operations, invalid metadata and another account cannot become conflict resolutions
+ok 42 - accepted operations, invalid metadata and another account cannot become conflict resolutions
+  ---
+  duration_ms: 1.096984
+  type: 'test'
+  ...
+# Subtest: device revocation, lost membership and company mismatch block resolution writes
+ok 43 - device revocation, lost membership and company mismatch block resolution writes
+  ---
+  duration_ms: 0.957373
+  type: 'test'
+  ...
+# Subtest: repeated resolution updates only the same scoped metadata row
+ok 44 - repeated resolution updates only the same scoped metadata row
+  ---
+  duration_ms: 0.995663
+  type: 'test'
+  ...
+# Subtest: a pre-existing mismatched owner at the scoped key is never overwritten
+ok 45 - a pre-existing mismatched owner at the scoped key is never overwritten
+  ---
+  duration_ms: 1.966996
+  type: 'test'
+  ...
+# Subtest: controller binds resolution lookup to the device proof already checked by its guard
+ok 46 - controller binds resolution lookup to the device proof already checked by its guard
+  ---
+  duration_ms: 0.332427
+  type: 'test'
+  ...
+# (node:15691) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: HTTP wait route enforces auth, paired device, TLS and cursor before emitting a hint
+ok 47 - HTTP wait route enforces auth, paired device, TLS and cursor before emitting a hint
+  ---
+  duration_ms: 90.308069
+  type: 'test'
+  ...
+1..47
+# tests 47
+# suites 0
+# pass 47
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5270.612708

@@ -1,0 +1,28 @@
+{
+  "stage": "done",
+  "checks": {
+    "owner_signed_in": true,
+    "compiled_answer_visible": true,
+    "five_minute_real_elapsed": true,
+    "exchange_hidden_after_real_expiry": true,
+    "no_page_errors": true,
+    "no_missing_assets": true,
+    "no_external_requests": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [],
+  "source_commit": "7ce9ba29cdb79bedc1a716c71db4251f3888bc16",
+  "main_js_sha256": "de3f24ac31ccb470d18619438b052cc1d044fc01f3ced97af018ce65f7597e4c",
+  "limits": {
+    "profile_build": true,
+    "optimization": 0,
+    "local_only": true,
+    "physical_android": false,
+    "external_sync": false,
+    "business_transactions_created": false,
+    "fixture_injection": false
+  },
+  "actual_wait_ms": 303102,
+  "ok": true
+}

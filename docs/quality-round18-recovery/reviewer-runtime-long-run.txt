@@ -1,0 +1,66 @@
+startup-with-batched-vfs-long-check
+- img
+- img
+- group:
+  - text: AlABER
+  - button "English"
+  - text: AlABER بوابتك إلى تجارة أذكى عزل واضح لكل شركة يعمل بلا إنترنت ادخل إلى مساحة عملك بثقة، أو استكشف المتجر كزائر في لحظات. تسجيل الدخول
+  - textbox "اسم المستخدم"
+  - textbox "كلمة المرور"
+  - button "إظهار كلمة المرور"
+  - button "الشركة كل الشركات المسموح بها"
+  - checkbox "تذكرني على هذا الجهاز" [checked]
+  - button "تسجيل الدخول"
+  - button "دخول كعميل (زائر)"
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+reviewer-login-long-failure-redacted
+- group:
+  - text: AlABER
+  - button "English"
+  - text: AlABER بوابتك إلى تجارة أذكى عزل واضح لكل شركة يعمل بلا إنترنت ادخل إلى مساحة عملك بثقة، أو استكشف المتجر كزائر في لحظات. تسجيل الدخول
+  - textbox "اسم المستخدم"
+  - textbox "كلمة المرور" [invalid]
+  - button "إظهار كلمة المرور"
+  - text: كلمة المرور
+  - button "الشركة كل الشركات المسموح بها"
+  - checkbox "تذكرني على هذا الجهاز" [checked]
+  - button "تسجيل الدخول"
+  - button "دخول كعميل (زائر)"
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+{
+  "source_commit": "e36d467",
+  "existing_isolated_profile": true,
+  "expected_js_sha256": "b61cfa1b5a0305451e6028f1905b9cce5768b81a690faed5ebc74158a971ebf9",
+  "loaded_js_verified": true,
+  "financial_actions": 0,
+  "gate_accepted": false,
+  "sign_in_ready_seconds": 14.07,
+  "verification_wait_expired": true,
+  "credential_wait_seconds": 185.16,
+  "exception_class": "AssertionError",
+  "exception_detail_safe": "Reviewer authentication not verified",
+  "original_indexeddb_unchanged": true
+}

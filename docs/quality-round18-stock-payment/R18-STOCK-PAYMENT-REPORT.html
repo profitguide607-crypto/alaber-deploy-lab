@@ -1,0 +1,97 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>تقدم R18 — المخزون وإقرار الدفع</title><style>body{font:16px Tahoma,sans-serif;background:#f4f6f9;color:#19344b;max-width:1120px;margin:30px auto;padding:24px;line-height:1.9}section{background:white;border-radius:12px;padding:24px;margin:18px 0}h1,h2{color:#164c68}code{direction:ltr;unicode-bidi:embed;overflow-wrap:anywhere}.warning{border-right:6px solid #b87400}li{margin:12px 0}pre{white-space:pre-wrap;direction:ltr;text-align:left}</style><h1>تقدم R18 — FR08.5C جزئي</h1><section class="warning"><b>القبول15/38=39.5% ثابت؛ G3 مفتوحة والإنتاج محجوب.</b><p>لا إغلاق FR08.5C أو FR08.5B أو R18، ولا قبول تشغيلي جديد.</p></section><section><h2>التحقق</h2><p>مصدر التنفيذ: <code>68515ef59a60834fdf208e1d9e5070b0dec7527f</code><br>خط الأساس: <code>8ae63e5aa0bdb073eff0dd1d15914d25140f63cb</code></p><p>تحليل نظيف؛ 521=151جديدًا+370رجوعًا في تشغيل واحد. الجديد:44مخزون+28سياق+32إقرار بعيد+31قراءة خرائط محلية+5حوارات+11حواف.</p><p>16ملف مصدر واختبار:4معدلة و12جديدة؛ أكبر مصدر متغير371سطرًا، وأكبر تشغيل371؛ جميعها أقل500. بصمات3458ملفًا سابقًا ثابتة. لا أعمال تجارية أو قواعد أو بناء أو نشر.</p></section><section><h2>المنفذ</h2><ul><li>احتفاظ لوحة المخزون بمفتاح المحاولة ونسخة حمولة عميقة مرتبطة بالشركة والمستودع والمتغير والعملة؛ لا تمسح المفتاح عند pending أو unposted_local أو الرد غير المؤكد. الإرسال يتوقف داخل اللوحة للمراجعة بدل إنشاء مفتاح بديل أو إعادة تلقائية قد تتنافس مع outbox.</li><li>تظل unposted_local مع posted:false مسودة غير مرحلة بلا تغيير الرصيد الرسمي. نتيجة pending تتطلب requires_online_commit ومطابقة النطاق والمفتاح، ولا تعلن نجاح الترحيل. يمسح مفتاح المحاولة داخل الذاكرة فقط بعد مطابقة إقرار الترحيل المتاح.</li><li>تثبيت سياق المستخدم والشركة والقاعدة والشبكة وDio وعنوانه قبل الانتظار، مع runRepositoryWork والصلاحيات الأصلية inventory:write وpayments:write؛ رفض إعادة التحميل والسياق المتغير وعدم تخمين عملة الشركة.</li><li>إقرار المخزون يطابق الشركة والمستودع وخطوط الاستلام أو التسوية والكميات والتكاليف والعملة والمجاميع الصحيحة الآمنة باستخدام BigInt. لا يحوّل إلغاء الصيانة أو السياق إلى بديل شبكة، ولا يقبل الرد المشوه كنجاح.</li><li>review الدفع يعيد إقرارًا ماليًا نوعيًا بدل Future&lt;void&gt;. الرد البعيد المقبول يطابق الشركة والفاتورة والعميل والمبلغ الصحيح والعملة والطريقة ومفتاح payment-proof:&lt;proofId&gt; وهوية ورقم السند والقيد ووجود وجهة بنك أو محفظة واحدة.</li><li>رفض الإثبات له إقرار مستقل يطابق الإثبات والشركة وحالة الرفض والسبب، ولا يدعي إنشاء سند. القبول المحلي يستخدم خدمة الترحيل القائمة بلا تغيير، ثم يفحص قراءة الإثبات والتحصيل والسند والقيد وارتباطاتها.</li><li>حفظ فصل مقدم الإثبات عن المراجع، والتحقق اليدوي من كشف الشركة ومرجعه؛ الصورة ليست دليل وصول. لا تغيير في مصدر الخادم أو خدمة الترحيل المحلي أو أدوار المستخدمين أو الترحيلات.</li><li>لوحة الدفع لا تعلن السند قبل الإقرار، وتحتفظ بعلامة مراجعة عند عدم اليقين وتمنع إعادة الإرسال داخل نفس اللوحة. حوار الرفض مستقل مع إعادة استخدام حوار وصول التحويل الحالي واختبارات RTL عند320/360/480 وتكبير1.5x.</li></ul></section><section><h2>حدود الدليل والأعمال المفتوحة</h2><ul><li>151 حالة جديدة و370 رجوعًا اختبارات مكونات معزولة بلا SQLite أو خادم أو مخزون أو تحصيل فعلي. خرائط الاختبار خاملة وليست معاملات أو إيصالات أو أدلة مالية أصلية. اختبارات القراءة المحلية تفحص خرائط وليست قبول قراءة قاعدة أو دوام commit/rollback/flush/lease.</li><li>مفتاح محاولة المخزون وعلامة مراجعة الدفع داخل ذاكرة اللوحة فقط. الاستمرار بعد إغلاق الشاشة أو انهيار التطبيق، والمصالحة الدائمة مع outbox والتعارض وإعادة المحاولة عبر الجلسات ما زالت مفتوحة. لا إعادة إرسال من شاشة جديدة قبل مراجعة السجل الأصلي.</li><li>إقرار المخزون يطابق الحقول التي يعيدها الخادم الحالي؛ لا تعيد كل الأوامر المفتاح أو مرجع المصدر أو هوية القيد، لذلك ليس دليل ترحيل مستقلًا ولا قبول جرد أو مصالحة دفترية.</li><li>قائمة إثباتات الدفع البعيدة لا تعيد هوية البنك/المحفظة المقررة كاملة؛ إقرار العميل يتحقق من وجود وجهة واحدة وطريقة متوافقة بينما مطابقة هوية الوجهة وتكرارها بالمعاملة تبقى على ضمان مصدر الخادم الحالي. لم تثبت قراءة خادمية مستقلة لمرجع الكشف أو هوية المراجع أو ربط السند من مصدر مستقل.</li><li>الحراسة قبل I/O اختُبرت بمزودات لا تفتح قاعدة؛ حالات الإقرار وترتيب callbacks والحوارات لا تمثل اختبارًا للشاشتين الكاملتين. تغيّر السياق بعد الترحيل لا يعني إلغاء المعاملة؛ يلزم مراجعة السجل الأصلي دون تعويض أو تكرار تلقائي.</li><li>تكافؤ النشر المحلي ما زال محجوبًا عمدًا، والاستيراد متعدد الصفوف والصور بعد فقد الرد، وتعارض تعديل SKU المحلي، والوسائط ومرشحو الحفظ الباقون مفتوحة. 68 ملفًا حصر لفظي لا 68 عملية مكتملة.</li><li>FR08.5C وFR08.5B وFR08.5 وR18 غير مغلقة، والقبول15/38 وG3 مفتوحة والإنتاج محجوب. لا قبول G1–G6 جديد ولا إعادة G5.2.</li></ul></section><section><h2>التشخيص والموارد</h2><ul><li>First formatter stopped on library directive order; corrected by splitting inventory read declarations without claiming their full review.</li><li>Initial analysis found import/type/lint issues; corrected. Later bracing diagnostics were corrected before final verification.</li><li>First new no-business-IO run passed140 cases; after edge hardening11 more cases were added. Final source ran521=151+370 successfully. Partial analyzer runs did not count as test success.</li></ul></section><section><h2>نقطة الاستمرارية</h2><p style="white-space:pre-wrap">نقطة الاستمرارية — R18 / FR08.5C (تقدم مصدر ومكونات، لا إغلاق)
+
+المستودع: https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026.git
+مصدر التنفيذ المدفوع: 68515ef59a60834fdf208e1d9e5070b0dec7527f
+خط الأساس: 8ae63e5aa0bdb073eff0dd1d15914d25140f63cb
+HEAD التوثيقي النهائي في بيان التسليم؛ تحقق من النظافة ومطابقة البعيد وأن الفرق عن مصدر التنفيذ توثيق وأدلة فقط.
+
+اقرأ AGENTS.md ثم docs/quality-round18-stock-payment/:
+CONTINUE-R18.txt، developer-tasks.json، remaining-work.json، verification.json، semantic-save-review.json، save-candidate-disposition.json، open-acceptance-matrix.json، gate-register.json.
+أبقِ product-commands وcatalog-category وmetadata مرجعًا محفوظًا ولا تعدل أدلتها.
+
+القبول ثابت15/38=39.5%؛ G3 مفتوحة والإنتاج محجوب. FR08.5C وFR08.5B وFR08.5 وR18 غير مغلقة.
+نجح التحليل و521 اختبار مكونات في تشغيل واحد:151 جديدًا(44 محاولة مخزون،28 حدود سياق،32 إقرار دفع،31 خرائط قراءة محلية،5 حوارات،11 حواف)+370 رجوعًا. هذه خرائط وبدائل خاملة، لا معاملات ولا أدلة صرف ولا قبول SQLite أو خادم أو شاشة كاملة.
+أكبر مصدر متغير 371 سطرًا وأكبر تشغيل 371؛ الجميع أقل500. تحققت بصمات3458 ملفًا سابقًا؛067/068 وروابط البنك والمحفظة والأدلة محفوظة. فحص VFS بصمات لا قبول تشغيل.
+
+المنفذ:
+احتفاظ المخزون بمفتاح المحاولة والحمولة داخل اللوحة عند pending أو unposted_local أو فقد الرد؛ يتوقف الإرسال للمراجعة ولا يُنشأ مفتاح بديل. المسودة posted:false لا تصبح مخزونًا رسميًا. رد الترحيل يُطابق الحقول التي يعيدها الخادم لا دليل دفتر مستقل.
+الدفع يعيد إقرارًا ماليًا مستقلاً؛ مطابقة الفاتورة/الشركة/العميل/المبلغ/العملة/مفتاح الإثبات/السند/القيد قبل رسالة النجاح. الرفض لا يدعي سندًا. قراءة محلية بعد خدمة الترحيل القائمة بلا تغيير لها. الصلاحيات وفصل المقدم عن المراجع ومرجع كشف الشركة محفوظة.
+
+التالي — أعمال مفتوحة:
+1) FR08.5C-durability: احتفاظ المحاولة داخل ذاكرة اللوحة فقط؛ راجع الاستمرار عبر إغلاق/إعادة فتح التطبيق ومصالحة outbox والتعارض وفقد الرد. لا تحذف معلّقًا أو تبدل مفتاحًا أو تعيد إرسال أمر حقيقي.
+2) FR08.5C-receipt-readback: لا تعيد القائمة البعيدة كامل هوية الوجهة؛ مطابقة هوية البنك/المحفظة ومرجع الكشف وهوية المراجع والسند من قراءة مستقلة تحتاج مراجعة. حالياً تحقق وجود وجهة واحدة ومطابقة حقول الإقرار، مع بقاء ضمانات الخادم دون تعديل. اختبارات القراءة المحلية خرائط لا اختبار قاعدة.
+3) استمر في تكافؤ النشر المحلي والاستيراد الجماعي والصور وفقد الرد وتصادم تعديل SKU المحلي والوسائط ومرشحي الحفظ؛ النشر المحلي المبسط محجوب عمدًا. 68 ملفًا حصر لفظي لا مهام مغلقة.
+4) القبول التشغيلي للتخزين والخادم والشاشتين ودورة البيع/المرتجع/المخزون/المصالحة والتقارير والتكامل وفق G1–G6 بعد اكتمال الخطة وتوفر البيئة والتفويض والأدلة الأصلية، من الواجهة الحقيقية فقط.
+
+قيود ثابتة: لا معاملات حقيقية أو API مالي أو SQL تجاري أو قاعدة موازية؛ لا تغيير صلاحيات أو كلمات مرور أو استعادة أو مزامنة أو بناء أو نشر أو تجاوز أقفال أو توقيع مؤقت. لا تكررG5.2. 225ر.ي مرجع حجز تاريخي لم يُعد فحصه وليس دليل صرف؛ لا استرداد دون تفويض ودليل صرف أصلي ومراجعة مستقلة.
+
+الموارد: أزيل فقط مخبأ اختبارات مولّد غير متتبع وغير نشط وملفا app.dill مولّدان بإجمالي278871664بايت، موثقة بالأسماء والبصمات في cache-reclamation.json. لم تحذف قواعد أو بيانات مستخدم أو مصدر أو أدلة أو حزم سابقة. المتاح قبل التغليف نحو256MiB؛ قِس الفعلي قبل أي اختبار موسع. لا حذف بيانات لتجاوز قيد الموارد.
+
+التحليل الأولي وتعثر التنسيق محفوظان، ثم نجحت140حالة أولية وبعد إضافة11حالة نجح521على المصدر النهائي. لا تُحسب محاولات التحليل المتوقفة اختبارات ناجحة.
+Cairo للعناوين، Noto للنصوص والأزرار، Outfit خارج الأصول، SomarGX يحتاج المصدر والترخيص المحددين. SHA256 بصمة تكامل وليست توقيع إصدار. سلّم كل دفعة بالمصدر والتقرير والبصمات ونقطة استمرارية، ولا ترفع القبول دون دليل.
+</p></section><section><h2>بصمات المصدر</h2><pre>{
+  &quot;app/lib/features/catalog/inventory_admin_repository.dart&quot;: {
+    &quot;sha256&quot;: &quot;8fe20522693457a3e80911e82b8a984c35f27172f22896eb4f41dae23ab892ff&quot;,
+    &quot;lines&quot;: 371
+  },
+  &quot;app/lib/features/catalog/inventory_command_attempt.dart&quot;: {
+    &quot;sha256&quot;: &quot;3e3ae9d24c98eac6e205ab34728dce4657e33f8e364915e934231c55c5dbc375&quot;,
+    &quot;lines&quot;: 226
+  },
+  &quot;app/lib/features/catalog/inventory_command_scope.dart&quot;: {
+    &quot;sha256&quot;: &quot;ecacc659cc166ecb34715d7d7bf15334fe65366ad95f8d837f410713ae6c880c&quot;,
+    &quot;lines&quot;: 107
+  },
+  &quot;app/lib/features/catalog/inventory_operations_panel.dart&quot;: {
+    &quot;sha256&quot;: &quot;14da911dddbf8a1abb5123090ee31aeb8e3510bb2847b6edc8d0b08202493f83&quot;,
+    &quot;lines&quot;: 234
+  },
+  &quot;app/lib/features/catalog/inventory_repository_reads.dart&quot;: {
+    &quot;sha256&quot;: &quot;f16635152cec7839cbddd3bd454518a6e0221e8ee4e7f8850fd6744ebfd43078&quot;,
+    &quot;lines&quot;: 148
+  },
+  &quot;app/lib/features/payments/payment_proof_review_panel.dart&quot;: {
+    &quot;sha256&quot;: &quot;8156e7bc3253d96a22f2d8ebb09b7dd021f49f54717ef020735a711918471e48&quot;,
+    &quot;lines&quot;: 279
+  },
+  &quot;app/lib/features/payments/payment_proofs_repository.dart&quot;: {
+    &quot;sha256&quot;: &quot;0064a2049f4d06bfa1028fb0a1d72388f512500ea35ecd480a4c590bca0b661d&quot;,
+    &quot;lines&quot;: 302
+  },
+  &quot;app/lib/features/payments/payment_rejection_dialog.dart&quot;: {
+    &quot;sha256&quot;: &quot;7892666f57537f65b96c6473b42fa74deca944d7373bff5f1a3339fdee1cabbc&quot;,
+    &quot;lines&quot;: 47
+  },
+  &quot;app/lib/features/payments/payment_review_acknowledgement.dart&quot;: {
+    &quot;sha256&quot;: &quot;8c7c89ac74f65ae81cae5468725ee15ee5a76a1abda5e3a90c7fbaa2e661b6c9&quot;,
+    &quot;lines&quot;: 275
+  },
+  &quot;app/lib/features/payments/payment_review_work.dart&quot;: {
+    &quot;sha256&quot;: &quot;e812dd38e6285672eba0692747db69757777ad7385c04cb0a40b842f440093c0&quot;,
+    &quot;lines&quot;: 132
+  },
+  &quot;app/test/features/catalog/r18_inventory_attempt_readonly_test.dart&quot;: {
+    &quot;sha256&quot;: &quot;9bcabebd3d0fcf914cf19f019b72d946c268731f5fb36a9319eece58930d533d&quot;,
+    &quot;lines&quot;: 363
+  },
+  &quot;app/test/features/catalog/r18_stock_payment_context_readonly_test.dart&quot;: {
+    &quot;sha256&quot;: &quot;56d1a79266b681a3fcf2a3bffb131a920cf775650fc624175243df5fcfd67c35&quot;,
+    &quot;lines&quot;: 156
+  },
+  &quot;app/test/features/payments/r18_payment_ack_readonly_test.dart&quot;: {
+    &quot;sha256&quot;: &quot;4e235b4ff8fa6f4fea890e3637a6a575397e025b745423a10f2c0992d593ebb1&quot;,
+    &quot;lines&quot;: 221
+  },
+  &quot;app/test/features/payments/r18_payment_local_readback_readonly_test.dart&quot;: {
+    &quot;sha256&quot;: &quot;75fd6ab0704e294dc4162cfda4be8535f89f7da5bdfedf312909a3b0d284aeab&quot;,
+    &quot;lines&quot;: 171
+  },
+  &quot;app/test/features/payments/r18_payment_scope_edges_readonly_test.dart&quot;: {
+    &quot;sha256&quot;: &quot;1c785ac203e0089d64416878b73995c22b0852e3f96d152fb95cd07bb67b56ce&quot;,
+    &quot;lines&quot;: 96
+  },
+  &quot;app/test/features/payments/r18_review_dialogs_readonly_test.dart&quot;: {
+    &quot;sha256&quot;: &quot;938932c764583a16d922bc739f0f55c76d12817838889c20efea81dd935845ca&quot;,
+    &quot;lines&quot;: 81
+  }
+}</pre></section></html>

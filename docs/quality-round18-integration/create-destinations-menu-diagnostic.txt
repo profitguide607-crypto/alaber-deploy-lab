@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/user/round18-integration/ui_create_destinations.py", line 8, in <module>
+    u.pick('ربط حساب دليل الحسابات',ledger);u.snap(kind+'-ledger-selected')
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/round18-integration/ui_common.py", line 27, in pick
+    self.click(title,True);o=self.g.get_by_role('option',name=re.compile(text));assert o.count()==1,(text,self.g.locator('body').aria_snapshot());o.click();self.g.wait_for_timeout(250)
+                                                                                       ^^^^^^^^^^^^
+AssertionError: ('^1110', '- menu "قائمة منبثقة":\n  - group:\n    - menuitem "1110 · بنك رقم 1"\n    - menuitem "1120 · بنك رقم 2"\n    - menuitem "1130 · محفظة رقم 1"\n    - menuitem "1140 · محفظة رقم 2"\n    - menuitem "1150 · محفظة رقم 3"\n    - menuitem "1160 · الصندوق النقدي"\n    - menuitem "1170 · تحصيل الدفع عند التسليم"\n    - menuitem "1181 · محصل رقم 1"\n    - menuitem "1182 · محصل رقم 2"\n    - menuitem "1183 · محصل رقم 3"\n    - menuitem "1191 · موصل رقم 1"\n    - menuitem "1192 · موصل رقم 2"\n    - menuitem "1193 · موصل رقم 3"\n    - menuitem "1194 · موصل رقم 4"\n    - menuitem "1210 · عميل نقدي رقم 1"\n    - menuitem "1211 · عميل نقدي رقم 2"\n    - menuitem "1220 · عميل آجل رقم 1"\n    - menuitem "1221 · عميل آجل رقم 2"\n    - menuitem "1230 · ذمم متنوعة"\n    - menuitem "1310 · مخزون المستودع الرئيسي"\n    - menuitem "1320 · مخزون المستودع الفرعي"\n    - menuitem "1330 · بضاعة في الطريق"\n    - menuitem "2220 · ضريبة مشتريات قابلة للخصم"')

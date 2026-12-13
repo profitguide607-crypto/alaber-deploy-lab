@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "bc9e4208a5ca5ca58480575c5a7cdc24a41bbef5",
+  "implementation_commit": "980da3855f08a037d2a005ce802541ee140df8a5",
+  "remote_push_verified": true,
+  "changed_source_files": [
+    "app/lib/core/sync/guest_link_sync_transport.dart",
+    "app/test/core/guest_authority_live_http_readonly_test.dart",
+    "app/test/core/guest_authority_test_support.dart",
+    "app/test/core/guest_link_owner_contract_readonly_test.dart",
+    "app/test/core/guest_link_queue_readonly_test.dart",
+    "server/src/commerce/guest-account-link.ts",
+    "server/src/commerce/guest.controller.ts",
+    "server/src/commerce/guest.dto.ts",
+    "server/test/guest-account-link-http-readonly.test.mjs",
+    "server/test/guest-link-owner-contract-http-readonly.test.mjs"
+  ],
+  "P1": "PARTIAL_SERVER_LINK_OWNER_BOUND_REPLAY_VERIFIED_LOCAL_BUSINESS_AUTHORITY_OPEN",
+  "production_ready": false,
+  "functional_production_ready": false,
+  "all_requested_tasks_completed": false,
+  "scope": "DEFENSE_IN_DEPTH_EXPECTED_ACCOUNT_AND_BACKEND_CAPABILITY_CONTRACT_ONLY",
+  "important_basis": "Existing cartRevision already includes the account ID. This round is explicit pre-transaction defense in depth and downgrade protection, NOT proof of a previous successful account takeover.",
+  "implemented": [
+    "Server DTO requires expectedOwnerUserId and domain service compares it to authenticated actor before database access or cart adoption",
+    "Authenticated GET guest/link/capabilities declares owner contract and current server actor; client must match all required fields before irreversible POST",
+    "Client derives expectedOwnerUserId from original immutable queued actorId without changing queue commands, operation IDs or request hashes",
+    "Unsupported/older backend, wrong actor, or malformed capability is held for review with no POST and no guest bearer disclosure to the capability endpoint",
+    "Actual token swap after capability negotiation is rejected by server before ownership/audit writes",
+    "Original account restoration in isolated test retains the same key and payload and still recovers one committed receipt after expiry"
+  ],
+  "compatibility": {
+    "old_queue_payloads_and_request_hashes": "UNCHANGED; expected owner derived at send time",
+    "old_receipt_hashes_and_responses": "UNCHANGED",
+    "legacy_unbound_link_http_requests": "REJECTED_400_ON_NEW_BACKEND; deliberate security boundary, update client/server together",
+    "new_client_old_backend": "NO_POST_IF_CAPABILITY_ENDPOINT_OR_CONTRACT_MISSING",
+    "existing_login_registration_sessions": "UNCHANGED"
+  },
+  "tests": {
+    "flutter_passed": 123,
+    "flutter_failed_final": 0,
+    "flutter_skipped_final": 0,
+    "new_client_owner_contract_cases": 10,
+    "server_passed": 13,
+    "server_failed_final": 0,
+    "server_skipped_final": 0,
+    "new_server_owner_contract_cases": 2,
+    "real_http_cross_runtime_extended": true,
+    "real_http_wrong_token_result": {
+      "new_links": 0,
+      "link_audits": 0
+    },
+    "real_http_correct_account_after_ack_loss_and_expiry": {
+      "links": 1,
+      "link_audits": 1,
+      "same_operation": true,
+      "same_post_body": true
+    },
+    "business_rows_manufactured": false,
+    "flutter_analysis_clean": true,
+    "typescript_analysis_compile_clean": true,
+    "scope": "isolated identity metadata, real loopback HTTP, unit regressions, existing widget tests; NOT full cart/receipt UI or hardware biometric acceptance"
+  },
+  "new_screenshots": [],
+  "ui_changed": false,
+  "new_tables": [],
+  "new_dependencies": [],
+  "open": [
+    "Owner-reviewed local workspace/company identity and business-data authority mapping remains incomplete; no conversion based on matching IDs",
+    "Full local cart/order/history adoption and receipt/customer activation through actual UI",
+    "Phone/name-only device enrollment, merchant/agent review, optional SMS, biometric device keys/challenges/revocation/recovery, passkeys",
+    "Four assistant personas and draggable button position acceptance",
+    "Secure LAN/multi-device sync conflicts and SQLite-plus-images UI recovery",
+    "Web update after required implementation/acceptance, then production build approval"
+  ],
+  "P2_to_P5": "NOT_IMPLEMENTED",
+  "web_updated": false,
+  "new_builds": false,
+  "stores_published": false,
+  "paid_ai_used": false
+}

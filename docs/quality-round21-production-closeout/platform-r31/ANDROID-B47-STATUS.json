@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "source_commit": "ac01b181696bdaf5ed4a6f7cc23660041ee221eb",
+  "version": "3.1.0+47",
+  "run_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42702283983",
+  "apks": [
+    {
+      "name": "app-arm64-v8a-release.apk",
+      "bytes": 35973395,
+      "sha256": "f8c80e54b095da91629bd101f618b3db842b94968c21fac388ba99b800773646",
+      "owner_signature_verified_locally": true,
+      "version_code": 2047,
+      "base_build_number": 47
+    },
+    {
+      "name": "app-armeabi-v7a-release.apk",
+      "bytes": 34827691,
+      "sha256": "65c22903566e05515fc138d229aad0af5d9d03f244cbf5324d946e1f590ccc6b",
+      "owner_signature_verified_locally": true,
+      "version_code": 1047,
+      "base_build_number": 47
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "Alaber-v25-owner-android-candidates",
+      "sha256": "76f2870f71f98f22fcb4c5fcf17c0676c137bdd7edd2415df67905c71289b3f6",
+      "github_digest_verified": true
+    }
+  ],
+  "sqlite_integrity_preserved": true,
+  "version_code_policy": "Flutter split APK: base 47 + ABI offset 2000/1000 (existing Gradle contract)",
+  "device_acceptance": "owner deferred nonblocking, not tested",
+  "production_ready": false
+}

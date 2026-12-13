@@ -1,0 +1,30 @@
+sales-reviewer-login-empty
+- img
+- group:
+  - text: AlABER
+  - button "English"
+  - text: AlABER بوابتك إلى تجارة أذكى عزل واضح لكل شركة يعمل بلا إنترنت ادخل إلى مساحة عملك بثقة، أو استكشف المتجر كزائر في لحظات. تسجيل الدخول
+  - textbox "اسم المستخدم"
+  - textbox "كلمة المرور"
+  - button "إظهار كلمة المرور"
+  - button "الشركة كل الشركات المسموح بها"
+  - checkbox "تذكرني على هذا الجهاز" [checked]
+  - button "تسجيل الدخول"
+  - button "دخول كعميل (زائر)"
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+- img
+Traceback (most recent call last):
+  File "/home/user/round18-sales/ui_sales_reviewer_login.py", line 13, in <module>
+    assert u.g.get_by_role('textbox',name='كلمة المرور',exact=True).count()==0,'Login not completed; do not expose form'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Login not completed; do not expose form

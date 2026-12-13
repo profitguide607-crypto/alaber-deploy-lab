@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "version": "3.1.0+47",
+  "checks": [
+    "real_UI_guide:cart-v1",
+    "real_UI_guide:orders-v1",
+    "real_UI_guide:payment-v1",
+    "real_UI_guide:delivery-v1",
+    "real_UI_guide:approval-v1",
+    "real_UI_guide:offers-v1",
+    "real_UI_guide:handoff-v1",
+    "real_UI_guide:self-statement-unlinked-v1",
+    "injection_refused_no_executable_actions",
+    "published_product_price_and_source_offline"
+  ],
+  "errors": [],
+  "real_ui_only": true,
+  "query_network_requests": 0,
+  "financial_transactions_created": false,
+  "direct_db_access": false,
+  "production_ready": false,
+  "bound_customer_statement_UI": "not tested: owner has no bound customer record; unlinked path accepted"
+}

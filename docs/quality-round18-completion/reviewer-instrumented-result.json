@@ -1,0 +1,21 @@
+{
+  "source_commit": "3a2f8e947ebff71aec990a7211c9fbdcd5a632f6",
+  "test": "bounded instrumented existing isolated reviewer login only",
+  "new_preview_build": true,
+  "independent_reviewer_authenticated": false,
+  "gate_acceptance": false,
+  "financial_actions_executed": 0,
+  "refund_225_YER_changed": false,
+  "credentials_logged": false,
+  "steps": [
+    "open_existing_isolated_profile",
+    "startup_ready",
+    "existing_reviewer_values_verified_without_logging"
+  ],
+  "observations": [],
+  "initial_form_present": true,
+  "typed_values_match": true,
+  "exception_class": "TimeoutError",
+  "failure_stage": "existing_reviewer_values_verified_without_logging",
+  "original_source_indexeddb_unchanged": true
+}

@@ -1,0 +1,18 @@
+{
+  "source_commit": "12281b0e949d1de359a23434e48e33c2019071cf",
+  "baseline_commit": "6069ff93964e7028e7d733a48f7bf4623a5858a7",
+  "read_next": "developer-tasks.json",
+  "next_task": "FR06",
+  "then": [
+    "FR07",
+    "FR08"
+  ],
+  "full_continuation_text": "CONTINUE-R18.txt",
+  "accepted": 15,
+  "total": 38,
+  "release_allowed": false,
+  "do_not_start_deferred_tasks_early": [
+    "FR14",
+    "FR15"
+  ]
+}

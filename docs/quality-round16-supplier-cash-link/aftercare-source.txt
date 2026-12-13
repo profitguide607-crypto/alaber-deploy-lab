@@ -1,0 +1,219 @@
+{
+  "phase": "R14",
+  "mode": "static_source_text_only",
+  "passed": true,
+  "opened_database": false,
+  "executed_business_transactions": false,
+  "ui_acceptance_executed": false,
+  "built_or_deployed": false,
+  "checks": [
+    {
+      "name": "New migration registered after 064 and services wired",
+      "passed": true
+    },
+    {
+      "name": "No business seed or historical-document mutation in additive migration",
+      "passed": true
+    },
+    {
+      "name": "Failure closure requires unrecognized shipped invoice and explicit failed shipment",
+      "passed": true
+    },
+    {
+      "name": "Closures are unique by order and invoice and append-only",
+      "passed": true
+    },
+    {
+      "name": "Refund requests events and external references are immutable",
+      "passed": true
+    },
+    {
+      "name": "Only one terminal decision and one journal per request",
+      "passed": true
+    },
+    {
+      "name": "External payout reference deduplicated per company and asset",
+      "passed": true
+    },
+    {
+      "name": "Available balance excludes active reservations and posted refunds",
+      "passed": true
+    },
+    {
+      "name": "Reservation cannot exceed company invoice customer credit",
+      "passed": true
+    },
+    {
+      "name": "Closed invoices reject collection receipt return and reopen",
+      "passed": true
+    },
+    {
+      "name": "Terminal refund requires independent reviewer and posted matching journal",
+      "passed": true
+    },
+    {
+      "name": "Failure service validates actor permissions and warehouse cost-center access",
+      "passed": true
+    },
+    {
+      "name": "Failure closure requires physical warehouse confirmation and reviewed paid amount",
+      "passed": true
+    },
+    {
+      "name": "Failure refuses prior receipt closure or sales return",
+      "passed": true
+    },
+    {
+      "name": "Only exact transit/inventory two-line journal may be reversed",
+      "passed": true
+    },
+    {
+      "name": "Stock return uses original dispatch evidence and exact unit valuation",
+      "passed": true
+    },
+    {
+      "name": "Unsupported zero-cost physical inventory is blocked rather than invented",
+      "passed": true
+    },
+    {
+      "name": "Historical cash is not inferred as customer advance",
+      "passed": true
+    },
+    {
+      "name": "Failure moves actual advances to credit liability without claiming refund",
+      "passed": true
+    },
+    {
+      "name": "Failure reverses order commission and saves audit in accounting transaction",
+      "passed": true
+    },
+    {
+      "name": "Idempotency binds action company actor exact request hash",
+      "passed": true
+    },
+    {
+      "name": "Unresolved payment proofs or ANY provider intent history block aftercare",
+      "passed": true
+    },
+    {
+      "name": "Refund destinations are active configured cash bank wallet in supported currency",
+      "passed": true
+    },
+    {
+      "name": "Reservation creates no payout and uses safe amount",
+      "passed": true
+    },
+    {
+      "name": "Uncertainty remains reserved and never marks cash as posted",
+      "passed": true
+    },
+    {
+      "name": "Recorded payout needs executed confirmation evidence and second reviewer",
+      "passed": true
+    },
+    {
+      "name": "Reservation release requires manager permission and independent reviewer",
+      "passed": true
+    },
+    {
+      "name": "Refund journal debits customer credits and credits immutable asset destination",
+      "passed": true
+    },
+    {
+      "name": "Refund services never call an external transfer API",
+      "passed": true
+    },
+    {
+      "name": "Protected controller uses validated bounded inputs and stable keys",
+      "passed": true
+    },
+    {
+      "name": "Both services registered with existing commerce controller module",
+      "passed": true
+    },
+    {
+      "name": "Local failure requires failed shipment and blocks pending payment evidence",
+      "passed": true
+    },
+    {
+      "name": "Local stock release checks shipment warehouse currency quantity and original transit posting",
+      "passed": true
+    },
+    {
+      "name": "Local advance evidence is checked against receipt register and journal credits",
+      "passed": true
+    },
+    {
+      "name": "Local closure preserves financial evidence and records cash not refunded",
+      "passed": true
+    },
+    {
+      "name": "Legacy direct local cash refund is intentionally blocked",
+      "passed": true
+    },
+    {
+      "name": "Local refund reserves only available same-currency credit",
+      "passed": true
+    },
+    {
+      "name": "Local payout requires independent actor executed confirmation and unused reference",
+      "passed": true
+    },
+    {
+      "name": "Local event replay checks actor request decision confirmation note and reference",
+      "passed": true
+    },
+    {
+      "name": "Local payout and audit are within one transaction",
+      "passed": true
+    },
+    {
+      "name": "Repository guards session selected company database and current local actor permissions",
+      "passed": true
+    },
+    {
+      "name": "Durable intent captured before network; all actors blocked from creating replacement",
+      "passed": true
+    },
+    {
+      "name": "Replay reuses stored input key owner and API destination",
+      "passed": true
+    },
+    {
+      "name": "No redirected network mutation or restore-quarantine bypass",
+      "passed": true
+    },
+    {
+      "name": "Acknowledgement scope is validated before local confirmation",
+      "passed": true
+    },
+    {
+      "name": "Existing workflow and aftercare write methods wrapped against delayed context changes",
+      "passed": true
+    },
+    {
+      "name": "Incoming transfer receipt credits advances before recognition and uses effective balance",
+      "passed": true
+    },
+    {
+      "name": "Invoice queries shopper details and printing expose effective balances without editing original totals",
+      "passed": true
+    },
+    {
+      "name": "Existing UI explains manual proof and independent review; no provider transfer promise",
+      "passed": true
+    },
+    {
+      "name": "Snapshot copies all business entity rows while preserving restore quarantine",
+      "passed": true
+    },
+    {
+      "name": "Critical local writes reject outstanding outbox and verify actual persistence",
+      "passed": true
+    },
+    {
+      "name": "Existing orphan financial journals are held for review, never silently reused",
+      "passed": true
+    }
+  ]
+}

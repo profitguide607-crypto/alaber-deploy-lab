@@ -1,0 +1,103 @@
+{
+  "round": "R19 مستقل — ترخيص المنتج وجاهزية المستخدم النهائي",
+  "prepared_date": "2026-11-07",
+  "status": "plan_prepared_not_enforced",
+  "requested_policy": {
+    "free_trial": "one month, exact period and activation definition to be finalized before enforcement",
+    "included_companies": 1,
+    "second_company": "paid feature; show developer-contact upgrade dialog before creation"
+  },
+  "display_identity": {
+    "name": "Alaber B2B",
+    "version": "3.1",
+    "publisher_requested": "Yemen fast erb",
+    "package_preserved": "com.alaber.app"
+  },
+  "no_current_company_limit_or_trial_timer_applied": true,
+  "no_existing_company_deleted_or_disabled": true,
+  "dependencies": [
+    "successful Android build on a larger runner",
+    "owner signing key and protected issuance environment for official release",
+    "R18 acceptance and production gates remain open"
+  ],
+  "tasks": [
+    {
+      "id": "R19-01",
+      "title": "سياسة الترخيص والمدة",
+      "deliverable": "تثبيت شهر التجربة المجاني وشركة واحدة بوثيقة سياسة موحدة؛ تحديد هل الشهر تقويمي أم30يومًا، ونقطة بداية موثوقة، وأحكام انتهاء المدة قبل أي تنفيذ.",
+      "acceptance": "لا يبدأ عدّاد وهمي عند فتح شاشة؛ اختبارات حدود الشهر والسنوات الكبيسة والمناطق الزمنية وتغيير الساعة.",
+      "status": "planned_not_implemented"
+    },
+    {
+      "id": "R19-02",
+      "title": "هوية وترخيص المنتج",
+      "deliverable": "شاشة مستقلة بحسابي: حالة الترخيص، الصلاحية، عدد الشركات المشمولة، الباقة وطلب الترقية. إعادة استخدام شاشة حول التطبيق الحالية؛ لا تغيير package ID أو اسم قاعدة البيانات.",
+      "acceptance": "عربية/إنجليزية،RTL،320/390/800px وتكبيرنص1.5x، وحالات تحميل وخطأ واضحة دون معلومات برمجية.",
+      "status": "planned_not_implemented"
+    },
+    {
+      "id": "R19-03",
+      "title": "استحقاق شركة واحدة في التجربة",
+      "deliverable": "فحص موحد ومحروس عند إنشاء شركة ثانية، مع نافذة ميزة مدفوعة قبل أية كتابة. تغطية الإنشاء والاستيراد والاستعادة والطلبات المتزامنة دون قاعدة موازية.",
+      "acceptance": "رفض الإضافة الثانية بلا إنشاء جزئي؛ عدم حذف أو تعطيل الشركات الموجودة بأثر رجعي؛لا مسح restore_review_required أو تجاوز صيانة.",
+      "status": "planned_not_implemented"
+    },
+    {
+      "id": "R19-04",
+      "title": "التواصل مع المطور للترقية",
+      "deliverable": "نافذة ترقية بنفس فلسفة التواصل المطلوبة. التحقق أولًا من مسار التواصل بالنسخ الاحتياطي إن وُجد وإعادة استخدامه؛لا ادعاء أن الربط قائم قبل الفحص. قناة اتصال مطور موثقة من المالك فقط، بلا رقم مستنتج من كلمة مرور.",
+      "acceptance": "طلب أو تواصل لا يفعّل الترخيص تلقائيًا، لا دفع وهمي ولا إرسال دون ضغط المستخدم، ورسالة مفهومة إذا لم تُضبط وسيلة التواصل.",
+      "status": "planned_not_implemented"
+    },
+    {
+      "id": "R19-05",
+      "title": "توثيق الترخيص وتوقيعه",
+      "deliverable": "عقد استحقاق موقّع يضم هويةالمصدر ومعرف الترخيص والشركة/مساحة العمل والمدة والحد؛مفتاح التحقق العام فقط في العميل. المفتاح الخاص محفوظ خارج الكود والدردشة. عقد موحد للويب وAndroid.",
+      "acceptance": "رفض توقيع خاطئ أوتعديلبيانات أوترخيص لجهةأخرى؛اختبارات انتهاء/إلغاء/استعادة ونقلجهاز دون فقد بيانات.",
+      "status": "planned_not_implemented"
+    },
+    {
+      "id": "R19-06",
+      "title": "التوقيت والعمل دون اتصال وانتهاء التجربة",
+      "deliverable": "وقت موثوق وسياسة سماح معلنة للعمل المحلي؛منع إعادةبدءالتجربةبتغييرالساعةأوإعادةفتحاللوحة، مع مسار مراجعة لاستعادةنسخةقديمة.",
+      "acceptance": "لا تعطيل قراءة أو نسخ احتياطي أو تصدير بيانات العميل كوسيلة ضغط؛لا حذف معاملات عند انتهاء الترخيص.",
+      "status": "planned_not_implemented"
+    },
+    {
+      "id": "R19-07",
+      "title": "حقوق الملكية والتراخيص الخارجية",
+      "deliverable": "عرض Yemen fast erb وحقوق الشركة بناءًعلىطلبالمالك؛مراجعة صياغةالاسم القانوني وإثباتسلطةالتوزيع منفصلان عن العرض. إبقاء LICENSE وTHIRD-PARTY-NOTICES وتراخيصالخطوط والمكتبات كما هي.",
+      "acceptance": "شاشة إشعارات التراخيص متاحة؛لا ادعاء أن عبارة حقوق النشر أو التوقيع التقني شهادة ملكية قانونية.",
+      "status": "about_display_done_legal_review_planned"
+    },
+    {
+      "id": "R19-08",
+      "title": "توقيع Android الرسمي وسلسلة التحديث",
+      "deliverable": "مفتاح إصدار مملوك ومحفوظ لدىالمالك داخلبيئةمحمية، ومعرف com.alaber.app ثابت، وإصدار codeتصاعدي، وبصمة شهادة وتحقق APK/AAB. فصل مفاتيح توقيع التطبيق عن توقيع الاستحقاق وعن تسجيل الدخول.",
+      "acceptance": "لا استخدام كلمة مرور حساب كبديل شهادة؛لا رفع مفتاح خاص للدردشة؛لا وصف debug signing بأنه رسمي. اختبار تثبيت وترقية فعلي بعد بناء ناجح.",
+      "status": "blocked_owner_key_and_acceptance_required"
+    },
+    {
+      "id": "R19-09",
+      "title": "مراجعة واجهات المستخدم النهائي",
+      "deliverable": "خريطةالشاشات وحالاتفارغة/خطأ/دون اتصال/صلاحية/ترخيص؛إزالة stack traces وعناوين API ومعلوماتالمفاتيح من الواجهات. مراجعة تنقل حولالتطبيق ضمن حسابي؛كشف أي خلل تحديد تبويب نشط.",
+      "acceptance": "المعاينة الحالية تغطي الدخول/المتجر/التصنيفات/حسابي/حول علىهاتفوحاسوب،وليستقبولًالكلشاشاتالأعمال. سجل مستقل لكل مسار فعلي.",
+      "status": "representative_smoke_done_full_audit_planned"
+    },
+    {
+      "id": "R19-10",
+      "title": "قبول بيانات الأعمال وإصدار المستخدم النهائي",
+      "deliverable": "إبقاء سجلR18المخزني/الدفع/المصالحة/التكافؤ/G3مرجعًا،وتنفيذ قبول واجهة مصرح به فقط على البيئة المجهزة ثم نسخة SQLiteوالصورالتحققية.",
+      "acceptance": "لا معاملات من سكربت أو APIخلفي ولا قواعد موازية؛لا غلق الإنتاج لمجرد نجاح الويب أو اختبارات المكونات.",
+      "status": "blocked_R18_acceptance_open"
+    }
+  ],
+  "closure_requirements": [
+    "all functional gates evidenced in real UI",
+    "native APK/AAB built and verified with expected signer",
+    "fresh install and update verified on devices",
+    "product-license verification accepted on web and Android",
+    "no current data loss or hidden company takeover",
+    "external licenses preserved and secure customer-visible errors"
+  ]
+}

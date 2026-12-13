@@ -1,0 +1,18 @@
+{
+  "branch": "main",
+  "tested_code_commit": "034e1e1a6edabeb5c0e7d55bc9c45f8f45d88343",
+  "next_steps": [
+    "Review this source-only change set before allowing any new release build.",
+    "Perform human UAT: guest checkout → staff approval → dispatch → customer receipt, paid and credit, both companies.",
+    "Show and retain the unique login identifier for explicitly duplicated contact accounts in any future account-enrollment UI.",
+    "Configure OTP/email/SMS only through verified providers; never expose an address or prior order based on a phone number alone.",
+    "Design failed-delivery cancellation/refund while revenue is still unrecognized.",
+    "After approval only, apply migrations 062 and 063 to a backed-up staging database and run browser/end-to-end migration acceptance."
+  ],
+  "do_not": [
+    "Do not rebuild Android or Web without a new instruction.",
+    "Do not modify or replace the existing Surge deployment in this round.",
+    "Do not reinterpret previously issued invoices with the new recognition policy.",
+    "Do not sum currencies or accept client-asserted paid flags as evidence of collection."
+  ]
+}

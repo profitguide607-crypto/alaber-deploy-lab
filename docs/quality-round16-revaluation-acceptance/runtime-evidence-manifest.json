@@ -1,0 +1,319 @@
+{
+  "baseline_commit": "ce2691042bd65972e6a9db258428d23a82989ac6",
+  "tested_source_commit": "90501489086b34f176253d5476e17a3649799639",
+  "source_changed_since_tested_build": false,
+  "new_successful_UI_documents": 4,
+  "successful_UI_documents_total": 9,
+  "new_documents": [
+    {
+      "mode": "reversal",
+      "reference": "R16-USD-REVERSE-FULL-01",
+      "journal_id": "cash:local-admin-company:cash-reverse-1793717718647000",
+      "UI_reviewed_lines": [
+        {
+          "code": "1110",
+          "debit_minor": 100,
+          "credit_minor": 0
+        },
+        {
+          "code": "1160",
+          "debit_minor": 0,
+          "credit_minor": 100
+        }
+      ],
+      "saved_visible_in_UI": true,
+      "evidence": "ui/reversal-result.json"
+    },
+    {
+      "mode": "revalue",
+      "reference": "R16-USD-REVALUE-12-01",
+      "journal_id": "cash:local-admin-company:cash-1793717745013000",
+      "UI_reviewed_lines": [
+        {
+          "code": "1110",
+          "debit_minor": 20,
+          "credit_minor": 0
+        },
+        {
+          "code": "5220",
+          "debit_minor": 0,
+          "credit_minor": 20
+        }
+      ],
+      "saved_visible_in_UI": true,
+      "evidence": "ui/revalue-result.json"
+    },
+    {
+      "mode": "partial",
+      "reference": "R16-USD-RENT-REVALUED-01",
+      "journal_id": "cash:local-admin-company:cash-1793717825590000",
+      "UI_reviewed_lines": [
+        {
+          "code": "1110",
+          "debit_minor": 0,
+          "credit_minor": 60
+        },
+        {
+          "code": "5320",
+          "debit_minor": 60,
+          "credit_minor": 0
+        },
+        {
+          "code": "5220",
+          "debit_minor": 10,
+          "credit_minor": 0
+        },
+        {
+          "code": "5210",
+          "debit_minor": 0,
+          "credit_minor": 10
+        }
+      ],
+      "saved_visible_in_UI": true,
+      "evidence": "ui/partial-result.json"
+    },
+    {
+      "mode": "full",
+      "reference": "R16-USD-SELL-REVALUED-01",
+      "journal_id": "cash:local-admin-company:cash-1793717854529000",
+      "UI_reviewed_lines": [
+        {
+          "code": "1110",
+          "debit_minor": 0,
+          "credit_minor": 60
+        },
+        {
+          "code": "1160",
+          "debit_minor": 60,
+          "credit_minor": 0
+        },
+        {
+          "code": "5220",
+          "debit_minor": 10,
+          "credit_minor": 0
+        },
+        {
+          "code": "5210",
+          "debit_minor": 0,
+          "credit_minor": 10
+        }
+      ],
+      "saved_visible_in_UI": true,
+      "evidence": "ui/full-result.json"
+    }
+  ],
+  "execution": "UI clicks on actual local application; no business API calls, no scripted accounting engine execution, no database injections",
+  "prior_document_history_preserved": true,
+  "no_duplicate_UI_save_retries": true,
+  "unsuccessful_attempts": [
+    {
+      "evidence": "automation-attempts/partial-first-scroll-result.json",
+      "classification": "automation_viewport_failure_not_accounting_validation_failure",
+      "detail": "المعاينة ناجحة validation_passed=true والزر في نص الواجهة. بعد نسخ السجل أصبح الزر خارج viewport واختفى من شجرة دلالات Flutter؛ لم يُنقر الحفظ. أعيدت المعاينة بعد حفظ المحاولة السابقة واستُخدم تمرير عادي لإظهار الزر دون force أو تعديل DOM."
+    }
+  ],
+  "reconciliation": "ui/reconciliation.json",
+  "UI_exported_reports": [
+    "ui/trial-balance.csv",
+    "ui/profit-and-loss.csv",
+    "ui/balance-sheet.csv"
+  ],
+  "currency_position_UI": "ui/ledger-reports.json",
+  "limited_same_year_cash_cycle_accepted": true,
+  "supplier_statement_matched": false,
+  "inventory_statement_matched": false,
+  "closed_period_year_transition_tested": false,
+  "full_S06_S07_acceptance": false,
+  "files": [
+    {
+      "path": "automation-attempts/partial-first-scroll-preview.png",
+      "sha256": "1ec98d58e29508bda7471da8da30412f499b1f0c56b6592375b33e5beb9832f4",
+      "bytes": 148774
+    },
+    {
+      "path": "automation-attempts/partial-first-scroll-result.json",
+      "sha256": "5db215d907dc43ee8b685b1c9529a6f84ab36fa4044ed8a93cf44cae413e0a3e",
+      "bytes": 8532
+    },
+    {
+      "path": "ui/balance-sheet.csv",
+      "sha256": "3d98ebaba2d1809ea036058aa436713e388c09f3278f341df686f6e33ba6f594",
+      "bytes": 629
+    },
+    {
+      "path": "ui/balance-sheet.png",
+      "sha256": "57b1f01f36f3b7b9e3d5ea90871e6af9c19a6d6296584ddaf862e804a2d8715e",
+      "bytes": 121375
+    },
+    {
+      "path": "ui/currency-position.png",
+      "sha256": "474684f539db3b1bb7d62cb754e81c7ef0ba1a6fa598fc68319e4362bba23cbf",
+      "bytes": 304829
+    },
+    {
+      "path": "ui/full-posted.png",
+      "sha256": "a67bbb699b44a46f385c1d88d5330c7e140631b28a11bb6f03749ab9284cbc12",
+      "bytes": 205003
+    },
+    {
+      "path": "ui/full-preview.png",
+      "sha256": "c5522247d886c33c8647d4db1c813026c820e68b29869c3eee27f970abd5c6c2",
+      "bytes": 145486
+    },
+    {
+      "path": "ui/full-result.json",
+      "sha256": "4b8be63e7b26ed9de7de8b6b972a6124e96868b59c98f40da2d88b9db789fe35",
+      "bytes": 11147
+    },
+    {
+      "path": "ui/full-selected.png",
+      "sha256": "7784fde9b87712947d28e455afe6a9feb7eab65f439e2f41d440ce2fe2771a14",
+      "bytes": 190511
+    },
+    {
+      "path": "ui/journal-1.png",
+      "sha256": "5898b6e9cd41fce26bb44190564602af0ee9ceda5e27c975b5ba0fa7f9868dc9",
+      "bytes": 147389
+    },
+    {
+      "path": "ui/journal-2.png",
+      "sha256": "b9d7d890ae390d0db9a111334b110de2c284ed0abf9d3bd42ebf50ab4672c57a",
+      "bytes": 169303
+    },
+    {
+      "path": "ui/journal-3.png",
+      "sha256": "adf11a4e3b801084956e400f0b1b3dba50fa4ea744018c719eadbc18b813fb89",
+      "bytes": 180583
+    },
+    {
+      "path": "ui/journal-4.png",
+      "sha256": "45477adecabfc864c41c3434b36500493a09c0475dada3b6d2844c8334aafd52",
+      "bytes": 189502
+    },
+    {
+      "path": "ui/journal-5.png",
+      "sha256": "b6224653afd6a1593b1b5e19b9e749d09d65ab3e96901e17628917767cce4ae3",
+      "bytes": 199419
+    },
+    {
+      "path": "ui/journal-6.png",
+      "sha256": "0f7f12c990df733a6193df68f12d89cb9fa52daf8aefd10c0da84dc5ad2ade04",
+      "bytes": 209903
+    },
+    {
+      "path": "ui/journal-7.png",
+      "sha256": "94a12966c6405c05b5532980a0f7c3d28dab29f443d9a4e70235ecaf599f8a9c",
+      "bytes": 219734
+    },
+    {
+      "path": "ui/journal-8.png",
+      "sha256": "4d35bacae3fd2fb9909d02a82634968b58bf6e4f68a4f87b3240d0aa9aae8791",
+      "bytes": 228602
+    },
+    {
+      "path": "ui/journal-9.png",
+      "sha256": "5878da83cf18e537524bb781c79fb4d64694f31583797ba8b231c018f6401e3c",
+      "bytes": 239492
+    },
+    {
+      "path": "ui/journals-expanded.png",
+      "sha256": "5878da83cf18e537524bb781c79fb4d64694f31583797ba8b231c018f6401e3c",
+      "bytes": 239492
+    },
+    {
+      "path": "ui/ledger-reports.json",
+      "sha256": "1ca0629d85f97e9ebda3fac388d21c1215c3da447b27f3eb09fc2183b5813b4e",
+      "bytes": 10036
+    },
+    {
+      "path": "ui/partial-posted.png",
+      "sha256": "f7af983aa869f6add850e0fdb395c8efc72b9aebf99c1ab12f8ebc7631b0fdb1",
+      "bytes": 197575
+    },
+    {
+      "path": "ui/partial-preview.png",
+      "sha256": "1ec98d58e29508bda7471da8da30412f499b1f0c56b6592375b33e5beb9832f4",
+      "bytes": 148774
+    },
+    {
+      "path": "ui/partial-result.json",
+      "sha256": "00872f6e1468a24fa39a3e9e026dfeb0271168553f86cd3f33605705b03a7d49",
+      "bytes": 10696
+    },
+    {
+      "path": "ui/partial-selected.png",
+      "sha256": "14a8eb5f3fe40b21673e66954ff562e96bd6cb4053e2cac91e3925e121f67aa9",
+      "bytes": 194310
+    },
+    {
+      "path": "ui/profit-and-loss.csv",
+      "sha256": "82f95800c2500c0b68ff1f64dc8334af202749654b00e20e892bf731a89799de",
+      "bytes": 540
+    },
+    {
+      "path": "ui/profit-and-loss.png",
+      "sha256": "4cdedac22e077a5c8405a4e94faece05304951a8438ade48b77a2016d03d705c",
+      "bytes": 118984
+    },
+    {
+      "path": "ui/rate-12-approved.png",
+      "sha256": "78b94ae5aebad81efbe41c14566d3c464d2bfc04237b1bdf68082b0224d74357",
+      "bytes": 92590
+    },
+    {
+      "path": "ui/reconciliation.json",
+      "sha256": "9b016ae8729809b7e09af2d84d07b23594765ccd6b59aba4658ed95a3ff3e84d",
+      "bytes": 4559
+    },
+    {
+      "path": "ui/revalue-posted.png",
+      "sha256": "25dca94a82ebef2e384f82ac35a018cbf482812e06197d2b3e3b80b105b8a8cc",
+      "bytes": 197006
+    },
+    {
+      "path": "ui/revalue-preview.png",
+      "sha256": "01b71da10925949fb3b52218bbbfcd12b6deccc869ab63823f96c2525aec35ea",
+      "bytes": 169692
+    },
+    {
+      "path": "ui/revalue-result.json",
+      "sha256": "f6193c8e7faba1a63932ad927942ee4968b773b807f7d3dd0e876a8ebbd16bcd",
+      "bytes": 9012
+    },
+    {
+      "path": "ui/revalue-selected.png",
+      "sha256": "c858e0fe5113fd6e4dcc5425a196e16f20b40e87467d74153850ac25f617a044",
+      "bytes": 188006
+    },
+    {
+      "path": "ui/reversal-posted.png",
+      "sha256": "c4b2796cdaf2301d3570d1a9ffee50dc78651f891bf737e0170384dd9ca160e9",
+      "bytes": 184414
+    },
+    {
+      "path": "ui/reversal-preview.png",
+      "sha256": "cf69bc6326d44095fa3b3947f4e3836f31b5942c17692b6e952878b0976daaf3",
+      "bytes": 166710
+    },
+    {
+      "path": "ui/reversal-result.json",
+      "sha256": "70d48f7b190059e22793db62aa86cd438c51bdffdeafaad327529e528b331d68",
+      "bytes": 7662
+    },
+    {
+      "path": "ui/reversal-selected.png",
+      "sha256": "a3690ab3521dc29ce9fa76e06a38617919d20b35bb48726ac522192a321c19be",
+      "bytes": 175005
+    },
+    {
+      "path": "ui/trial-balance.csv",
+      "sha256": "f088b8c5aff0195c637ba52d4e20fdd270bd77a46caced7b20057481cdd5dcbf",
+      "bytes": 983
+    },
+    {
+      "path": "ui/trial-balance.png",
+      "sha256": "655b9dd78aedac02b08dcda049b48d66f00b69398e24ac56cd904f420b43dc4d",
+      "bytes": 144355
+    }
+  ]
+}

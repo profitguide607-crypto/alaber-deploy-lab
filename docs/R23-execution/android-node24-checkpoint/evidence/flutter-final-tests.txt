@@ -1,0 +1,80 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart: native signed-build pin is read without launching a process
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart: invalid build metadata never enables native host {manifestPin: , platform: android, authorityReady: false}
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart: invalid build metadata never enables native host {manifestPin: bad, platform: android, authorityReady: false}
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart: invalid build metadata never enables native host {manifestPin: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, platform: ios, authorityReady: false}
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart: invalid build metadata never enables native host {manifestPin: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, platform: android, authorityReady: true}
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart: older client without bundled runtime stays safely disabled
+00:00 +6: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: accepts only build-pinned process with launch proof and loopback endpoint
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {launchProof: forged} and confirms stop
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {manifestPin: forged} and confirms stop
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {authorityReady: true} and confirms stop
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {endpoint: http://192.168.1.5:3000/v1/} and confirms stop
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {endpoint: http://127.0.0.1:49191/v1/?secret=x} and confirms stop
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {runtimeVerified: false} and confirms stop
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {pid: -1} and confirms stop
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: failed native stop retains ownership and prevents a replacement host
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: invalid workspace/pin never reaches native bridge
+00:00 +16: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_process_readonly_test.dart
+00:01 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_process_readonly_test.dart: device credentials cannot cross authority, account or company
+00:01 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_process_readonly_test.dart: actual bundled Node boots private schema, blocks business and stops
+00:01 +17 ~1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_process_readonly_test.dart: manifest tampering fails before any process or data directory is created
+00:01 +17 ~2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_change_watch_readonly_test.dart
+00:02 +17 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_change_watch_readonly_test.dart: one watcher and request despite repeated starts
+00:02 +18 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_change_watch_readonly_test.dart: offline gate stays silent and reconnect resumes automatically
+00:02 +19 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_change_watch_readonly_test.dart: maintenance cancels in-flight response even after policy resumes
+00:02 +20 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_change_watch_readonly_test.dart: disposing a live request never invokes synchronization
+00:02 +21 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_change_watch_readonly_test.dart: connection failure uses bounded retry instead of busy-looping
+00:02 +22 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_change_watch_readonly_test.dart: HTTP 401 preserves periodic fallback without retry storm
+00:02 +23 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_change_watch_readonly_test.dart: HTTP 403 preserves periodic fallback without retry storm
+00:02 +24 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_change_watch_readonly_test.dart: HTTP 404 preserves periodic fallback without retry storm
+00:02 +25 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_change_watch_readonly_test.dart: HTTP 405 preserves periodic fallback without retry storm
+00:02 +26 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_change_watch_readonly_test.dart: retained hint is paced while the existing engine settles
+00:02 +27 ~2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_cursor_scope_readonly_test.dart
+00:02 +27 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_cursor_scope_readonly_test.dart: cursor keys isolate account, company and authority without encoding plaintext
+00:02 +28 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_cursor_scope_readonly_test.dart: cursor boundaries cannot collide by concatenating identity text
+00:02 +29 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_cursor_scope_readonly_test.dart: new authority starts from zero, preserving former and legacy cursors
+00:03 +30 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_cursor_scope_readonly_test.dart: delayed pull from a former scope cannot advance either cursor
+00:03 +31 ~2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart
+00:03 +31 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart: pull-only changes invalidate views and partial failure is not success
+00:03 +32 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart: queued revision wakes existing engine without duplicate timers
+00:03 +33 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart: maintenance and restore review block wake-ups
+00:03 +34 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart: closed database prevents a scheduled run
+00:03 +35 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart: offline gate creates no timer or transport traffic
+00:03 +36 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart: concurrent wake-ups coalesce into the same in-flight run
+00:03 +37 ~2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/network_defaults_test.dart
+00:04 +37 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/network_defaults_test.dart: the application defaults to offline-only and requires explicit network mode
+00:04 +38 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/network_defaults_test.dart: automatic sync must be explicitly enabled
+00:04 +39 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/network_defaults_test.dart: effective endpoint follows the device role and management policy
+00:04 +40 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/network_defaults_test.dart: invalid endpoint values fall back safely and ApiClient rejects unsafe URLs
+00:04 +41 ~2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_server_package_readonly_test.dart
+00:05 +41 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_server_package_readonly_test.dart: original b56 archive is pinned and never claims a running host
+00:05 +42 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_server_package_readonly_test.dart: tampered bytes and manifest are rejected without extraction
+00:05 +43 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_server_package_readonly_test.dart: package is in the actual Flutter asset bundle
+00:05 +44 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_server_package_readonly_test.dart: explicit local link applies to main and customer roles without grants
+00:05 +45 ~2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart
+00:05 +45 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: exact scheme, host, port and API-path boundary, never arbitrary absolute URL
+00:05 +46 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: unbound legacy online tokens are retained but never transmitted
+00:05 +47 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: another issuer cannot receive access token or trigger refresh
+00:05 +48 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: absolute URL override cannot bypass base URL authority
+00:05 +49 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: matching authority attaches one bearer and disables redirects
+00:06 +50 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: login never forwards a former bearer or follows redirects
+00:06 +51 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: delayed response from former authority is rejected without erasing tokens
+00:06 +52 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: logout body with former refresh token cannot cross authority
+00:06 +53 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: secure storage writes issuer and token pair as one versioned record
+00:06 +54 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: legacy storage is not guessed, silently rebound or erased
+00:06 +55 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: ephemeral session retains issuer but persists no online credentials
+00:06 +56 ~2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart
+00:06 +56 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: parallel unauthorized requests share one refresh rotation and replay with new access token
+00:06 +57 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: authenticated auth endpoints retain the bearer token
+00:06 +58 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: expired refresh clears tokens and notifies the session exactly once
+00:06 +59 ~2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_auth_service_test.dart
+00:07 +59 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_auth_service_test.dart: stores only an Argon2id verifier and verifies the exact password
+00:07 +60 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_auth_service_test.dart: rejects malformed local credential records
+00:07 +61 ~2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart
+00:08 +61 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: stale cloud tokens never select the first cached local admin implicitly
+00:08 +62 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: new installations default to offline with the configured API URL
+00:08 +63 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: restores and authenticates a saved user entirely offline
+00:09 +64 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: local admin password change remains offline and device-scoped
+00:09 +65 ~2: All tests passed!

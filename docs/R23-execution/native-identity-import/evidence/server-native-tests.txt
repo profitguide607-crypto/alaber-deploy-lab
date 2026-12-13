@@ -1,0 +1,18 @@
+TAP version 13
+# (node:814) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: encrypted private native import commits exact existing identities once, rolls back atomically and never releases quarantine
+ok 1 - encrypted private native import commits exact existing identities once, rolls back atomically and never releases quarantine
+  ---
+  duration_ms: 959.74671
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1512.371982

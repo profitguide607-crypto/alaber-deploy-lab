@@ -1,0 +1,18 @@
+{
+  "source_commit": "e776774ee841a936ef3d428be28ecdd4a01636fa",
+  "ui_build_optimization": "O0",
+  "ui_build_passed": true,
+  "production_web_passed": false,
+  "OOM_kill_proven": true,
+  "kernel_log": "kernel-oom-evidence.txt",
+  "heap_O2_result": "compiler-heap-O2-result.json",
+  "heap_O1_result": "compiler-heap-O1-result.json",
+  "swap_activation": "Operation not permitted; allocated swap file removed without changing system swap",
+  "Android_production_build": "FAILED_missing_ALABER_ANDROID_KEYSTORE_FILE",
+  "Android_log": "android-production-build.txt",
+  "iOS_build": "ipa subcommand unavailable on Linux host",
+  "iOS_log": "ios-platform-availability.txt",
+  "Surge_V24_deployed": false,
+  "public_web_link": null,
+  "remaining_blockers_are_blocking": true
+}

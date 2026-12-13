@@ -1,0 +1,21 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":20477,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2069}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":null,"column":null,"url":null},"type":"group","time":2071}
+{"test":{"id":3,"name":"drag moves the icon diagonally and keeps the free position","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":48,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart"},"type":"testStart","time":2071}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2727}
+{"test":{"id":4,"name":"down-right drag is kept too, with no forced corner","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":67,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart"},"type":"testStart","time":2728}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2807}
+{"test":{"id":5,"name":"a control beside the icon still receives its tap","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":82,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart"},"type":"testStart","time":2810}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2885}
+{"test":{"id":6,"name":"a nudge under the threshold is not persisted as a move","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":110,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart"},"type":"testStart","time":2886}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2955}
+{"test":{"id":7,"name":"long press offers hiding the icon for the session","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":124,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart"},"type":"testStart","time":2956}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3157}
+{"test":{"id":8,"name":"each persona maps to its own commerce glyph","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":143,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart"},"type":"testStart","time":3158}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3160}
+{"test":{"id":9,"name":"every glyph label exists in both languages","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":166,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart"},"type":"testStart","time":3161}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3163}
+{"success":true,"type":"done","time":3181}

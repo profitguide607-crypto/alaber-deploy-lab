@@ -1,0 +1,76 @@
+{
+  "reason": "git diff --cached --check rejected Flutter log terminal spaces; no source/tests/results changed",
+  "raw_evidence_preserved": true,
+  "files": [
+    {
+      "path": "analyze-exchange.txt",
+      "raw_sha256": "64e254b58ba18edcbe45aaae89d41f992474885827b8b7876671974ef8027cbe",
+      "normalized_sha256": "cb3ec3f11f1e5b2b5906a806cf7c562a812b8e57d937bfcd07b29aa2987fbc0d",
+      "original_gzip": "analyze-exchange.txt.raw.gz",
+      "rule": "Remove terminal line whitespace only; complete original bytes retained as .raw.gz and in untouched processing logs."
+    },
+    {
+      "path": "analyze-final-source.txt",
+      "raw_sha256": "f9786195a58421fbaddb39a3bd18041794b8533053599393083f45d2e29f69d7",
+      "normalized_sha256": "b1662db7f5942e9f3e8dd4f2402a1e8eafffbb64ee4edbcd7386310ae43ef5da",
+      "original_gzip": "analyze-final-source.txt.raw.gz",
+      "rule": "Remove terminal line whitespace only; complete original bytes retained as .raw.gz and in untouched processing logs."
+    },
+    {
+      "path": "analyze-followups-final.txt",
+      "raw_sha256": "f88aadaa352a8f1785194ebec8efc882d4f269ba0ed81f20cf66b5d6cca48fdc",
+      "normalized_sha256": "0d53952d32c09f9962ff78daf0593abfaca3e36aef92fd0b3c80fdf6c92d2abb",
+      "original_gzip": "analyze-followups-final.txt.raw.gz",
+      "rule": "Remove terminal line whitespace only; complete original bytes retained as .raw.gz and in untouched processing logs."
+    },
+    {
+      "path": "analyze-followups-first.txt",
+      "raw_sha256": "d77906b1cbac455004da5e76917c7d66a67ae031b469daf854c9793eafba0bd8",
+      "normalized_sha256": "5cc080eb2aa17939b6eadca65fd87ec5d5ad8e75e7476c3205cefd5a62936926",
+      "original_gzip": "analyze-followups-first.txt.raw.gz",
+      "rule": "Remove terminal line whitespace only; complete original bytes retained as .raw.gz and in untouched processing logs."
+    },
+    {
+      "path": "analyze.txt",
+      "raw_sha256": "64e254b58ba18edcbe45aaae89d41f992474885827b8b7876671974ef8027cbe",
+      "normalized_sha256": "cb3ec3f11f1e5b2b5906a806cf7c562a812b8e57d937bfcd07b29aa2987fbc0d",
+      "original_gzip": "analyze.txt.raw.gz",
+      "rule": "Remove terminal line whitespace only; complete original bytes retained as .raw.gz and in untouched processing logs."
+    },
+    {
+      "path": "category-isolated-verbose.txt",
+      "raw_sha256": "47e96c33b7f6096f4daa9f69b595e6f7e334b616a70213b3e6f6728c27645ee6",
+      "normalized_sha256": "00e0947235af682c508b9c180f298bb78311e2c63f1c0c94883d3cf5cfd34d6d",
+      "original_gzip": "category-isolated-verbose.txt.raw.gz",
+      "rule": "Remove terminal line whitespace only; complete original bytes retained as .raw.gz and in untouched processing logs."
+    },
+    {
+      "path": "combined-final-source.txt",
+      "raw_sha256": "f1de0edde1035aeeafb17d12558aff3ce0ec1d07419d9ed21a99479eb48f6b8f",
+      "normalized_sha256": "0a937da2e9f4a66d716fd7c136b7a5027200d59000f5f02b7706d81f0b312dd3",
+      "original_gzip": "combined-final-source.txt.raw.gz",
+      "rule": "Remove terminal line whitespace only; complete original bytes retained as .raw.gz and in untouched processing logs."
+    },
+    {
+      "path": "combined-followups-final-source.txt",
+      "raw_sha256": "79e6452755ad8e96b5b5892054da0067138c302f2872d62dc98f6b3f5d298f78",
+      "normalized_sha256": "9473178be19928ee5795416d8178ad9ce9a58d647d32bf358b15a30964112a01",
+      "original_gzip": "combined-followups-final-source.txt.raw.gz",
+      "rule": "Remove terminal line whitespace only; complete original bytes retained as .raw.gz and in untouched processing logs."
+    },
+    {
+      "path": "intermediate-756-analyze-final-source.txt",
+      "raw_sha256": "454709ed5f2b2037a18faeeeca6deb771cf58d909628019a9d8eb012064f6038",
+      "normalized_sha256": "15adece6372ffb9f353324209629e6debde79a73069b917f82ce2382c01d91db",
+      "original_gzip": "intermediate-756-analyze-final-source.txt.raw.gz",
+      "rule": "Remove terminal line whitespace only; complete original bytes retained as .raw.gz and in untouched processing logs."
+    },
+    {
+      "path": "intermediate-756-combined-followups-final-source.txt",
+      "raw_sha256": "60b2aa6087df5e0cbd5c707715246bac95978af43938d19dbe398a622a71a2ad",
+      "normalized_sha256": "732249849ab8943d7f7256079e9496027ef469d221cab5d27c31e6406ad38ed7",
+      "original_gzip": "intermediate-756-combined-followups-final-source.txt.raw.gz",
+      "rule": "Remove terminal line whitespace only; complete original bytes retained as .raw.gz and in untouched processing logs."
+    }
+  ]
+}

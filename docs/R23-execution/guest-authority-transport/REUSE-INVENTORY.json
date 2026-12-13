@@ -1,0 +1,37 @@
+[
+  {
+    "component": "VisitorIdentity/local principal",
+    "reuse": "existing unchanged",
+    "change": "scope key only, never renamed or verified by transport"
+  },
+  {
+    "component": "guest_sessions/GuestController/CommerceService",
+    "reuse": "existing guest transport",
+    "change": "GET scope validation + original create returns existing server guest ID"
+  },
+  {
+    "component": "SecureSessionStorage/AuthInterceptor",
+    "reuse": "existing implementations",
+    "change": "scoped guest credential record; no account bearer/refresh for guest session route"
+  },
+  {
+    "component": "guest-account-link v1 preview",
+    "reuse": "existing server endpoint unchanged",
+    "change": "client verifies account/profile and all scope fields before summary"
+  },
+  {
+    "component": "AccountScreen/AppTheme",
+    "reuse": "existing Flutter screen/theme",
+    "change": "explicit consented guest preparation and read-only preview card"
+  },
+  {
+    "component": "cart/order/outbox/receipt/account activation",
+    "reuse": "existing engines preserved",
+    "change": "not yet integrated or accepted; not replaced"
+  },
+  {
+    "component": "biometric/passkey/assistants",
+    "reuse": "prior audited entry points",
+    "change": "not implemented in this batch"
+  }
+]

@@ -1,0 +1,189 @@
+{
+  "mode": "static_source_contracts_only",
+  "behavioral_acceptance": false,
+  "opened_database": false,
+  "executed_business_transactions": false,
+  "checks": [
+    {
+      "name": "Recovery module is part of the existing local database",
+      "passed": true
+    },
+    {
+      "name": "Inspection covers every non-applied entity without deleting any",
+      "passed": true
+    },
+    {
+      "name": "Canonical address eligibility binds payload owner ID action and request hash",
+      "passed": true
+    },
+    {
+      "name": "Canonical cart checkout eligibility validates original fingerprint",
+      "passed": true
+    },
+    {
+      "name": "Legacy corrupt operations stay held and conflicts exclude retry",
+      "passed": true
+    },
+    {
+      "name": "Live leases and permanent failures do not qualify for retry",
+      "passed": true
+    },
+    {
+      "name": "Review rejects changed state hash or unauthorized owner",
+      "passed": true
+    },
+    {
+      "name": "Retry audit and conditional status update are transactional",
+      "passed": true
+    },
+    {
+      "name": "Retry never replaces operation key payload or hash",
+      "passed": true
+    },
+    {
+      "name": "Recovery cannot clear restore quarantine or mark accepted by note",
+      "passed": true
+    },
+    {
+      "name": "Guarded review revalidates same database actor company and fresh owner",
+      "passed": true
+    },
+    {
+      "name": "Explicit retry requires live network sync and nonlocal actor",
+      "passed": true
+    },
+    {
+      "name": "UI carries observed hash and status through typed review service",
+      "passed": true
+    },
+    {
+      "name": "Receipt route is authenticated and actor comes from request only",
+      "passed": true
+    },
+    {
+      "name": "Receipt helper is SELECT only and validates scope kind and key",
+      "passed": true
+    },
+    {
+      "name": "Receipt absence is not treated as proof of non-execution",
+      "passed": true
+    },
+    {
+      "name": "Receipt does not return request body or business response",
+      "passed": true
+    },
+    {
+      "name": "Chart guards fresh actor selected company and correct read edit manage permissions",
+      "passed": true
+    },
+    {
+      "name": "Ledger currency addition reuses one ledger and validates registered active currency",
+      "passed": true
+    },
+    {
+      "name": "Server currency change and audit share one transaction",
+      "passed": true
+    },
+    {
+      "name": "Generic ledger API extends existing account currency service without new table",
+      "passed": true
+    },
+    {
+      "name": "Ledger currency removal is held pending activity review",
+      "passed": true
+    },
+    {
+      "name": "Currency dialog rejects context changes after loading and before saving",
+      "passed": true
+    },
+    {
+      "name": "Account creation preserves explicit multi-currency mode",
+      "passed": true
+    },
+    {
+      "name": "Local fee comes from active shipping category and matching currency",
+      "passed": true
+    },
+    {
+      "name": "Delivery amount added once and bounded to safe integer",
+      "passed": true
+    },
+    {
+      "name": "Shipping writes recheck live actor DB company manage permission",
+      "passed": true
+    },
+    {
+      "name": "Shipping source rejects unknown currencies and unsafe amount",
+      "passed": true
+    },
+    {
+      "name": "Cart uses authoritative shipping categories rather than distance-based quotes",
+      "passed": true
+    },
+    {
+      "name": "Cloud checkout replaces blanket fee block only with explicit server quote review",
+      "passed": true
+    },
+    {
+      "name": "Payment asynchronous admin submit and review use guarded scope",
+      "passed": true
+    },
+    {
+      "name": "Payment publication honors supported currencies and pending proof is not settlement",
+      "passed": true
+    },
+    {
+      "name": "Catalog editor exposes existing brand and attributes with duplicate-key validation",
+      "passed": true
+    },
+    {
+      "name": "Inventory totals separated by company and currency with mixed aggregate refusal",
+      "passed": true
+    },
+    {
+      "name": "Dashboard does not accidentally call mixed-currency numeric getters",
+      "passed": true
+    },
+    {
+      "name": "Catalog accounting UI labels every account balance by currency",
+      "passed": true
+    },
+    {
+      "name": "Search service callback expires on provider database actor company warehouse changes",
+      "passed": true
+    },
+    {
+      "name": "Search selection rechecks actor and permission after options are rendered",
+      "passed": true
+    },
+    {
+      "name": "WhatsApp replies contain no fixed refund promise operating hours or shipping ETA",
+      "passed": true
+    },
+    {
+      "name": "WhatsApp public handoff validates number and respects network disable",
+      "passed": true
+    },
+    {
+      "name": "Meta setup limitation is explained in existing settings not duplicate screen",
+      "passed": true
+    },
+    {
+      "name": "Financial reports guard all requested companies and require one report currency",
+      "passed": true
+    },
+    {
+      "name": "CSV sanitizer includes control-prefixed formulas and transport cancellations never become offline cache",
+      "passed": true
+    },
+    {
+      "name": "Business document title box added without altering numerical totals",
+      "passed": true
+    },
+    {
+      "name": "Address retries never forward owner headers through HTTP redirects",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

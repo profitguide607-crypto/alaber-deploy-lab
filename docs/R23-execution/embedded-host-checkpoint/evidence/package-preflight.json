@@ -1,0 +1,30 @@
+{
+  "archive_verified": true,
+  "artifact_source_commit": "c8379a634f26941a0dda6cc07bc1aadde73ecff9",
+  "archive_sha256": "fcc85c7cc80a593d9b3fc3d336b0d4fb4550a46405a76b96deec56c825d0e52d",
+  "archive_bytes": 1042267,
+  "archive_entries": 478,
+  "direct_runtime_dependencies": 12,
+  "runtime_included": false,
+  "production_dependencies_included": false,
+  "opened_database": false,
+  "executed_business_transactions": false,
+  "network_used": false,
+  "embedded_host_running": false,
+  "production_ready": false,
+  "blockers": [
+    "package_requires_platform_node_runtime_with_node_sqlite",
+    "locked_production_dependencies_not_bundled",
+    "local_flutter_entity_store_and_server_relational_identity_binding_unverified",
+    "android_ios_native_host_lifecycle_not_implemented",
+    "trusted_lan_discovery_pairing_and_tls_not_accepted",
+    "all_domain_realtime_change_feed_and_multidevice_conflicts_not_accepted"
+  ],
+  "environment_runtime_probe": {
+    "version": "v22.23.4",
+    "platform": "linux",
+    "arch": "x64",
+    "databaseSync": true
+  },
+  "probe_is_not_embedded_runtime_acceptance": true
+}

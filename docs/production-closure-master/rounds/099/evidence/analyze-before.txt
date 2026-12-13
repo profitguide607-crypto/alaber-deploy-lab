@@ -1,0 +1,10 @@
+=== BEFORE: analyze issues ===
+Analyzing app...                                                
+
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/account/company_business_recovery_actions.dart:72:15 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/features/account/company_business_recovery_actions.dart:87:20 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/account/company_business_recovery_actions.dart:109:11 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/features/account/company_business_recovery_actions.dart:121:20 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/account/company_profile_backup_actions.dart:63:13 • curly_braces_in_flow_control_structures
+
+5 issues found. (ran in 2.2s)

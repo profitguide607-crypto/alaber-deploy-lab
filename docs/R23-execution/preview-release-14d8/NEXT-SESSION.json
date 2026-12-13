@@ -1,0 +1,60 @@
+{
+  "source_base": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+  "accepted_base_sha256": "918ed74865a95aa17d071d58bbbfee031aff571fb4cb528ca41aa199ed0b6b6c",
+  "preview_source": "dddf1b46d70cc24df5670fa5aa24fe748aeb2c14",
+  "release_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/preview-not-production-20261117-14d8e57e",
+  "web_sha256": "855b69d78e37a07fbf39a663f59b4f89e4f2ba78ff6aee93cc7c8342709cf771",
+  "apk_sha256": "9f805480724297544a26e49c6938a2ccdc59561408c154ea99de93d239cbf1f8",
+  "current_state": "TWO_PRIVATE_PREVIEW_ARTIFACTS_BUILT_HASH_VERIFIED_AWAIT_OWNER_SIGNATURES",
+  "owner_closed_items_not_reopened": true,
+  "source_backups_verified_before_cleanup": true,
+  "workflow_approval_variables_restored": true,
+  "runtime_activated": false,
+  "production_ready": false,
+  "issues": [
+    {
+      "id": "PRODUCTION-GATES",
+      "description": "Transport, actual secure storage and deployed-host acceptance remain open; P0 mitigated, not closed.",
+      "impact": "Production gate only; not re-opened closed source/review items and not used to refuse preview.",
+      "next": "Await owner signatures on exact two delivered previews before any production discussion/build/store."
+    },
+    {
+      "id": "ANDROID-DEVICE",
+      "description": "APK built arm64 only and verified cryptographically; not installed on a real Android device, no actual Keystore runtime or power-cut acceptance.",
+      "impact": "No real-device or secure-storage-readiness claim.",
+      "next": "Use a separate test device/profile. Do not uninstall/overwrite existing owner app or delete its data to bypass signature/version mismatch."
+    },
+    {
+      "id": "LOCAL-WEB-SIGKILL",
+      "description": "Old local compiler exit -9 is proven; exact original OS cause unproven (no kernel OOM evidence). Successful GitHub build measured peak1887036KiB on7.7GiB RAM +3GiB swap vs old1.9GiB/no swap.",
+      "impact": "Memory pressure is supported as a plausible explanation, not retrospectively proved.",
+      "next": "Retain measurements and avoid claiming a definitive old OOM. No renderer change required for successful current build."
+    },
+    {
+      "id": "BUILD-FIXES",
+      "description": "SDK setup requested removed tools package; platform37 package named android-37.0; actual first Gradle compilation failed OutOfMemoryError:Metaspace at320m.",
+      "impact": "Fixed runner/setup only; final run both jobs success. Native project source/Gradle/SDK target unchanged.",
+      "next": "Retain explicit platform-tools, verified API37 alias and runner-only heap3072m/meta1024m."
+    },
+    {
+      "id": "SIGNATURE-RECONCILIATION",
+      "description": "Initial CI APK was a valid Android Debug signature but did not match restored pinned test certificate. Re-signed without changing any non-signature payload entry; final certificate is exact backed-up dedicated test key. Internal cause of initial default-key selection not independently proved.",
+      "impact": "Initial valid debug-signed CI APK archived; final release APK exact dedicated backed test certificate, payload entries unchanged.",
+      "next": "Use ONLY final test-signed asset and its SHA256; do not treat archived initial APK as final."
+    },
+    {
+      "id": "PRIVATE-ACCESS",
+      "description": "Private prerelease in an access-controlled repository, not a public deployment. Owner signs into GitHub with repository access.",
+      "impact": "Private download URLs may not work without GitHub authentication; no public mirror created.",
+      "next": "Owner review/signatures; do not publish publicly just to bypass access controls."
+    },
+    {
+      "id": "BROWSER-ACCESSIBILITY",
+      "description": "Visible banner verified in actual screenshots; DOM text probe false in Flutter canvas.",
+      "impact": "No claim full assistive-tech acceptance.",
+      "next": "Record as untested accessibility acceptance, no scope expansion or redesign now."
+    }
+  ],
+  "next_safe_step": "Wait for owner signatures on these exact preview artifact hashes. Do not start production build/store or public deployment. Keep source base and backups immutable.",
+  "no_more_builds_dispatched": true
+}

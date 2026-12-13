@@ -1,0 +1,17 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":27463,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":11,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2869}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":null,"column":null,"url":null},"type":"group","time":2871}
+{"test":{"id":3,"name":"owner selects missing links and approves canonical definitions in the reused action","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":22,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart"},"type":"testStart","time":2871}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5408}
+{"test":{"id":4,"name":"cancel after reviewing links sends no chunk","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":39,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart"},"type":"testStart","time":5409}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6302}
+{"test":{"id":5,"name":"scope change hides prior definition approval and prevents all uploads","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":47,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart"},"type":"testStart","time":6303}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7157}
+{"test":{"id":6,"name":"390px ar explicit mapping fields do not overflow","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":71,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart"},"type":"testStart","time":7159}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7289}
+{"test":{"id":7,"name":"390px en explicit mapping fields do not overflow","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":71,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_action_readonly_test.dart"},"type":"testStart","time":7290}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7423}
+{"success":true,"type":"done","time":7452}

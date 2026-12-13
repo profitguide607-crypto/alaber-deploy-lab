@@ -1,0 +1,25 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: existing row starts clean and a new record starts dirty
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: reverting to the exact saved snapshot removes dirty status
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: validation and tap do not imply persistence or green success
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: failure preserves the draft and allows explicit retry
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: late programmatic edit is not acknowledged as saved
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: loading another row cannot reset an in-flight operation
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: success called without a write in flight cannot claim success
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: green success becomes white without a second write
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: old success timer cannot erase a newer unsaved edit
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: loading another row cancels the previous green flash
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: dispose cancels pending success transitions
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: button is red, busy-neutral, green then white and accessible
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: failure has retry text and never displays saved state
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_save_feedback_readonly_test.dart: caller authorization can disable dirty button
+00:00 +14: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_account_sign_out_readonly_test.dart
+00:08 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_account_sign_out_readonly_test.dart: top and bottom actions serialize one sign-out operation
+00:08 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_account_sign_out_readonly_test.dart: reentrant listener cannot start another logout
+00:08 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_account_sign_out_readonly_test.dart: failed logout clears busy and permits retry without hiding error
+00:08 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_account_sign_out_readonly_test.dart: disposing during sign-out does not notify a dead widget
+00:08 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_account_sign_out_readonly_test.dart: both controls work for an ordinary user with no admin rights
+00:08 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_account_sign_out_readonly_test.dart: bottom action uses the same session operation
+00:08 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_account_sign_out_readonly_test.dart: no session exposes neither logout action
+00:08 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_account_sign_out_readonly_test.dart: failure stays on account screen and re-enables both controls
+00:09 +22: All tests passed!

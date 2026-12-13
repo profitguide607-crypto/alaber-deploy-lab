@@ -1,0 +1,61 @@
+{
+  "phase": "R16-S06-S07-supplier-monetary",
+  "date": "2026-11-03",
+  "baseline_commit": "76079b7938d592f57e809c640436c976d0b422ac",
+  "inherits": "../quality-round16-cost-basis/tasks.json",
+  "prior_task_logs_byte_unchanged": true,
+  "S06_closed": false,
+  "S07_closed": false,
+  "tasks": [
+    {
+      "id": "R16-S07-M01",
+      "task": "إعادة بناء ذمة المورد الأجنبية وقيمتها الدفترية من الفاتورة ومردوداتها وأحداثها الموثقة، مع مطابقة الحساب الرقابي كاملاً.",
+      "status": "source_implemented_static_verified_NOT_financially_accepted"
+    },
+    {
+      "id": "R16-S07-M02",
+      "task": "سداد جزئي/كامل من حساب نقدي بالعملة الوظيفية، وتحرير نسبة من الدفترية واستهلاك كامل الباقي في السداد النهائي.",
+      "status": "source_implemented_static_verified_NOT_financially_accepted"
+    },
+    {
+      "id": "R16-S07-M03",
+      "task": "إعادة تقييم الكمية الأجنبية المتبقية بسعر معتمد وتسجيل فرقها عن آخر دفترية في دور FX غير المحقق.",
+      "status": "source_implemented_static_verified_NOT_financially_accepted"
+    },
+    {
+      "id": "R16-S07-M04",
+      "task": "ربط فرق السداد بدور FX المحقق، ومنع مشاركة حسابات فروق التكلفة والتقريب والجرد؛ لا حسابات جديدة ولا قيد لسد عجز.",
+      "status": "source_implemented_static_verified_NOT_financially_accepted"
+    },
+    {
+      "id": "R16-S07-M05",
+      "task": "كتابة القيد ودفتر المورد ودليل العملية والتدقيق ضمن savepoint واحد، مع بصمة معاينة ومفتاح إعادة محاولة ومطابقة بعد الكتابة.",
+      "status": "source_implemented_static_verified_NOT_runtime_accepted"
+    },
+    {
+      "id": "R16-S07-M06",
+      "task": "إظهار الرصيد والقيمة الدفترية والمعاينة والحسابات والسبب وسجل الأحداث داخل تفاصيل الفاتورة الحالية، وتوسيع كشف المورد لتمييز السداد.",
+      "status": "source_ui_connected_NOT_compiled_or_clicked"
+    },
+    {
+      "id": "R16-S07-M07",
+      "task": "حماية مردود جديد بعد السداد أو إعادة التقييم من تطبيق أساس الفاتورة القديم؛ إعادة محاولة مردود محفوظ سابقاً ما زالت عبر مسارها الأصلي.",
+      "status": "source_guard_implemented_integrated_return_path_OPEN"
+    },
+    {
+      "id": "R16-S07-M08",
+      "task": "المراكز النقدية الأجنبية نفسها: مصادر اكتساب فعلية وقيمة دفترية وكميات منفصلة وصرف من تلك المراكز وتحويل عملتين.",
+      "status": "OPEN_software_blocker_NOT_implemented"
+    },
+    {
+      "id": "R16-S07-M09",
+      "task": "إكمال مردود/إشعار مورد بعد السداد أو إعادة التقييم واسترداد المورد، وإعادة التصنيف/العكس عند الحاجة للسياسة والتقارير.",
+      "status": "OPEN_software_blocker"
+    },
+    {
+      "id": "R16-S07-M10",
+      "task": "قبول فعلي من الواجهة لكل المشتريات والمردود والتكلفة والتقريب والجرد والعملات والتقارير ومصالحة مستقلة.",
+      "status": "NOT_RUN_software_prerequisites_incomplete"
+    }
+  ]
+}

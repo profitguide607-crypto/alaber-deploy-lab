@@ -1,0 +1,30 @@
+{
+  "stage": "done",
+  "checks": {
+    "initial_chat_access": true,
+    "permission_unchecked_in_editor": true,
+    "chat_create_unavailable_after_revocation": true,
+    "no_page_errors": true,
+    "no_missing_assets": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [],
+  "font_assets": [
+    "/assets/assets/fonts/NotoEmoji-Variable.ttf"
+  ],
+  "baseline_commit": "7ce9ba29cdb79bedc1a716c71db4251f3888bc16",
+  "main_js_sha256": "de3f24ac31ccb470d18619438b052cc1d044fc01f3ced97af018ce65f7597e4c",
+  "limits": {
+    "local_only": true,
+    "profile": true,
+    "physical_android": false,
+    "live_sync": false,
+    "fixture_injection": false,
+    "business_transactions_created": false,
+    "actors_created_through_ui": [
+      "عضو قبول 014"
+    ]
+  },
+  "ok": true
+}

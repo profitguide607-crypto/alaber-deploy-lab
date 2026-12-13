@@ -1,0 +1,66 @@
+{
+  "version": "3.1.0+46",
+  "compiled_source_commit": "094c2bb33e240ba50bcc34c1e196382ac449b95b",
+  "web_url": "https://alaber-v25.surge.sh/",
+  "main_js_sha256": "e1e0f1c768bdf7bbb1a778aae1068a4dbd33a0d7d17176a6ff7317040616692a",
+  "web_hash_verified": true,
+  "local_assistant": "source-backed deterministic local retrieval; not a generative model or FTS5",
+  "module_path": "lib/modules/assistant",
+  "source_flutter_tests": 141,
+  "chat_widget_tests": 3,
+  "preserved_flutter_regressions": 58,
+  "web_contracts": 11,
+  "native_integrity_tests": 14,
+  "real_offline_queries_zero_network_requests": true,
+  "approved_faq_and_company_scoped_settings_ui_pass": true,
+  "stock_tab_one_company_financial_guard_ui_pass": true,
+  "conversation_memory": "in-session only, 0/5/15min; monotonic expiry, explicit delete, max12 answers",
+  "backup": {
+    "success": true,
+    "backup_name": "V25-B46-Trial-Workspace.alabersqlite",
+    "backup_bytes": 23978251,
+    "backup_sha256": "9d3d4ca18db4576b5bc1eb54b38977e683a65c2dbffc57202ba93104d4ec1f77",
+    "company_counts_after_restore": [
+      53,
+      40,
+      0,
+      0
+    ],
+    "assistant_config_and_approved_faq_restored": true,
+    "faq_retrieval_after_restore": true,
+    "restore_quarantine_preserved": true,
+    "backup_scope": "workspace_all_four_companies",
+    "no_direct_db_access": true,
+    "financial_transactions_created": false,
+    "errors": []
+  },
+  "no_financial_transactions_generated": true,
+  "no_runtime_demo_data_added": true,
+  "physical_device_attached": false,
+  "production_ready": false,
+  "all_tasks_closed": false,
+  "task_count": 162,
+  "latest_android_delivered": "3.1.0+42; not falsely labelled b46",
+  "no_intermediate_binary_or_source_archive_upload": true,
+  "remaining_required_external": [
+    "real Android/Windows/printer acceptance and thermal58/80mm",
+    "production server security headers/CORS/auth/upload provider acceptance; review host lacks hardening headers",
+    "complete financial write-path/mid-write fault-injection acceptance not proved"
+  ],
+  "remaining_requested_assistant_capabilities": [
+    "optional FTS5 index and local SLM/cloud adapters not implemented",
+    "read-only financial advisor actual analytics not implemented",
+    "interactive product cards and selectable icon glyph not implemented",
+    "memory export and approved knowledge sync not implemented",
+    "anonymous guest assistant not enabled",
+    "executable agent deliberately not enabled"
+  ],
+  "design_limits_preserved": [
+    "company-only restore unsupported; backup is workspace-wide",
+    "company selection before local authentication unavailable; after login selection works"
+  ],
+  "intermediate_failures_resolved": [
+    "b45 answer text semantics corrected in b46",
+    "offline store selector probe corrected to use actual store scope, without data/state injection"
+  ]
+}

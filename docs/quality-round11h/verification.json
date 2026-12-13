@@ -1,0 +1,102 @@
+{
+  "phase": "R11-H",
+  "date": "2026-11-02",
+  "base_commit": "e0e454689ab71fd84c09d9ed04fba401019551fd",
+  "mode": "static_source_only",
+  "checks": [
+    {
+      "name": "dart-format",
+      "exit_code": 0,
+      "passed": true,
+      "log": "dart-format.log"
+    },
+    {
+      "name": "flutter-analyze",
+      "exit_code": 0,
+      "passed": true,
+      "log": "flutter-analyze.log"
+    },
+    {
+      "name": "typescript",
+      "exit_code": 0,
+      "passed": true,
+      "log": "typescript.log"
+    },
+    {
+      "name": "clean-source",
+      "exit_code": 0,
+      "passed": true,
+      "log": "clean-source.log"
+    },
+    {
+      "name": "backup-source-contracts",
+      "exit_code": 0,
+      "passed": true,
+      "log": "backup-source-contracts.log"
+    },
+    {
+      "name": "company-commerce-contracts",
+      "exit_code": 0,
+      "passed": true,
+      "log": "company-commerce-contracts.log"
+    },
+    {
+      "name": "address-outbox-contracts",
+      "exit_code": 0,
+      "passed": true,
+      "log": "address-outbox-contracts.log"
+    },
+    {
+      "name": "company-contract-syntax",
+      "exit_code": 0,
+      "passed": true,
+      "log": "company-contract-syntax.log"
+    },
+    {
+      "name": "address-contract-syntax",
+      "exit_code": 0,
+      "passed": true,
+      "log": "address-contract-syntax.log"
+    },
+    {
+      "name": "line-limits",
+      "exit_code": 0,
+      "passed": true,
+      "log": "line-limits.log"
+    },
+    {
+      "name": "diff-check",
+      "exit_code": 0,
+      "passed": true,
+      "log": "diff-check.log"
+    },
+    {
+      "name": "scope-invariants",
+      "exit_code": 0,
+      "passed": true,
+      "log": "scope-invariants.log"
+    }
+  ],
+  "static_checks_passed": true,
+  "source_contracts_total": 94,
+  "source_contracts_by_suite": [
+    40,
+    26,
+    28
+  ],
+  "line_limit_warnings": 15,
+  "opened_database": false,
+  "executed_business_transactions": false,
+  "behavioral_tests_executed": false,
+  "ui_acceptance_executed": false,
+  "builds_executed": false,
+  "deployed": false,
+  "sqlite_data_backup_created": false,
+  "demo_data_created": false,
+  "address_single_sender_implemented_in_source": true,
+  "legacy_address_automatic_replay_blocked_in_source": true,
+  "address_protocol_behaviorally_accepted": false,
+  "restore_review_cleared": false,
+  "all_cart_paths_guarded": false,
+  "production_ready": false
+}

@@ -1,0 +1,16 @@
+- alertdialog:
+  - text: Add address
+  - group:
+    - textbox "Recipient" [invalid]
+    - text: Recipient
+    - textbox "Phone (optional)" [invalid]
+    - button "Select country, YE +967 ▾"
+    - text: Check country and phone number
+    - textbox "City" [invalid]
+    - text: City
+    - textbox "Address line" [invalid]
+    - text: Address line
+    - textbox "Country code (2 letters)" [invalid]
+    - text: Country code (2 letters) 2 characters remaining
+  - button "Cancel"
+  - button "Save"

@@ -1,0 +1,11 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart
+00:00 +0: failed re-review storage invalidates earlier unsaved consent
+00:00 +1: failed re-review offline invalidates earlier unsaved consent
+00:00 +2: failed re-review revoked invalidates earlier unsaved consent
+00:00 +3: failed re-review profile invalidates earlier unsaved consent
+00:00 +4: failed re-review response invalidates earlier unsaved consent
+00:00 +5: failed re-review network invalidates earlier unsaved consent
+00:00 +6: a rejected concurrent preview cannot let the earlier response republish consent
+00:00 +7: superseding preview during secure read cannot queue stale consent
+00:00 +8: failed re-review never deletes an already frozen operation or prevents its exact replay
+00:00 +9: All tests passed!

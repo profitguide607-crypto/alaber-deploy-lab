@@ -1,0 +1,287 @@
+{
+  "percent_definition": "نسبة البوابات المسماة المقبولة في هذه المصفوفة، وليست نسبة اكتمال حجم الكود أو المنتج. النتائج السابقة محتفظة بنطاقها دون إعادة تشغيل. G6.5 تستكمل ببيان تسليم خارج Commit الأدلة.",
+  "groups": [
+    {
+      "name": "المحاسبة العامة وانتقال السنوات",
+      "gates": [
+        {
+          "id": "G1.1",
+          "title": "نتيجة الفترة المحلية ومصالحتها في R17",
+          "accepted": true,
+          "evidence": "docs/quality-round17-closure-progress/reconciliation.json"
+        },
+        {
+          "id": "G1.2",
+          "title": "الإقفال السنوي الفعلي",
+          "accepted": false,
+          "evidence": "غير منفذ؛ المراجعة قراءة فقط"
+        },
+        {
+          "id": "G1.3",
+          "title": "الافتتاح الفعلي ومطابقة الأرصدة",
+          "accepted": false,
+          "evidence": "لم يثبت بمستندات افتتاح وإقفال"
+        },
+        {
+          "id": "G1.4",
+          "title": "انتقال الفروق غير المحققة",
+          "accepted": false,
+          "evidence": "حواجز السنوات ما زالت فعالة"
+        },
+        {
+          "id": "G1.5",
+          "title": "العكس وإعادة التصنيف بين السنوات",
+          "accepted": false,
+          "evidence": "لم يقبل عبر الواجهة"
+        },
+        {
+          "id": "G1.6",
+          "title": "قبول منع الترحيل إلى فترة مغلقة في المسار النهائي",
+          "accepted": false,
+          "evidence": "فحص المصدر ليس قبول واجهة"
+        }
+      ],
+      "accepted_gate_count": 1,
+      "gate_count": 6,
+      "gate_acceptance_percent": 16.7,
+      "closed": false
+    },
+    {
+      "name": "المشتريات والنقد الأجنبي والمخزون",
+      "gates": [
+        {
+          "id": "G2.1",
+          "title": "مردود قبل السداد",
+          "accepted": true,
+          "evidence": "docs/quality-round17-closure-progress/before-return-run.txt"
+        },
+        {
+          "id": "G2.2",
+          "title": "مردود بعد سداد جزئي",
+          "accepted": true,
+          "evidence": "docs/quality-round17-closure-progress/partial-return-run.txt"
+        },
+        {
+          "id": "G2.3",
+          "title": "مردود بعد السداد الكامل واسترداد نقدي مرتبط",
+          "accepted": true,
+          "evidence": "docs/quality-round16-return-finance/"
+        },
+        {
+          "id": "G2.4",
+          "title": "مردود بعد إعادة تقييم الذمة ضمن السنة",
+          "accepted": true,
+          "evidence": "docs/quality-round17-closure-progress/revalued-return-run.txt"
+        },
+        {
+          "id": "G2.5",
+          "title": "نقص جرد بالتكلفة المرجحة",
+          "accepted": true,
+          "evidence": "docs/quality-round17-closure-progress/reconciliation.json"
+        },
+        {
+          "id": "G2.6",
+          "title": "حركات تقريب غير صفري مع أثر متوازن",
+          "accepted": true,
+          "evidence": "docs/quality-round17-closure-progress/rounding-return-run.txt"
+        },
+        {
+          "id": "G2.7",
+          "title": "تحويل USD إلى EUR",
+          "accepted": true,
+          "evidence": "docs/quality-round16-closure-attempt/"
+        },
+        {
+          "id": "G2.8",
+          "title": "التاريخ القديم للسداد بعد إعادة التقييم",
+          "accepted": false,
+          "evidence": "حارس المراجعة ما زال مانعاً"
+        }
+      ],
+      "accepted_gate_count": 7,
+      "gate_count": 8,
+      "gate_acceptance_percent": 87.5,
+      "closed": false
+    },
+    {
+      "name": "المبيعات والمتجر والكتالوج",
+      "gates": [
+        {
+          "id": "G3.1",
+          "title": "الكتالوج والبحث والتصفية وتطابق العرض",
+          "accepted": false,
+          "evidence": "عرض منتج سابق لا يغطي دورة قبول المتجر"
+        },
+        {
+          "id": "G3.2",
+          "title": "إنشاء الطلب وحجز المخزون دون تكرار",
+          "accepted": false,
+          "evidence": "لم ينفذ قبول R18"
+        },
+        {
+          "id": "G3.3",
+          "title": "انتقالات التعديل والإلغاء والتسليم",
+          "accepted": false,
+          "evidence": "قرارات تاريخية دون مصالحة مكتملة"
+        },
+        {
+          "id": "G3.4",
+          "title": "البيع النقدي والآجل والتحصيل",
+          "accepted": false,
+          "evidence": "لم يثبت القبول الشامل"
+        },
+        {
+          "id": "G3.5",
+          "title": "مرتجع البيع والاسترداد وتكلفة البضاعة",
+          "accepted": false,
+          "evidence": "الربط بالمزود والدفتر غير مكتمل"
+        },
+        {
+          "id": "G3.6",
+          "title": "العملاء والعناوين وسجل الطلبات",
+          "accepted": false,
+          "evidence": "لم يثبت القبول الشامل"
+        }
+      ],
+      "accepted_gate_count": 0,
+      "gate_count": 6,
+      "gate_acceptance_percent": 0.0,
+      "closed": false
+    },
+    {
+      "name": "التقارير والمصالحات",
+      "gates": [
+        {
+          "id": "G4.1",
+          "title": "ميزان المراجعة المحلي",
+          "accepted": true,
+          "evidence": "docs/quality-round17-closure-progress/ui/trial-balance.csv"
+        },
+        {
+          "id": "G4.2",
+          "title": "القوائم المالية المحلية",
+          "accepted": true,
+          "evidence": "docs/quality-round17-closure-progress/reconciliation.json"
+        },
+        {
+          "id": "G4.3",
+          "title": "كشف المورد ومطابقته مع السيطرة",
+          "accepted": true,
+          "evidence": "docs/quality-round17-closure-progress/statement-run.txt"
+        },
+        {
+          "id": "G4.4",
+          "title": "كشف العملاء وأعمار الذمم",
+          "accepted": false,
+          "evidence": "لا قبول شامل متاح"
+        },
+        {
+          "id": "G4.5",
+          "title": "تقارير المبيعات والفلاتر والتصدير",
+          "accepted": false,
+          "evidence": "لا قبول شامل متاح"
+        },
+        {
+          "id": "G4.6",
+          "title": "إصلاح ميزانية الخادم عبر الخدمة والواجهة",
+          "accepted": false,
+          "evidence": "أصلحت الصيغة؛ تم تحقق عددي من أدلة سابقة فقط"
+        }
+      ],
+      "accepted_gate_count": 3,
+      "gate_count": 6,
+      "gate_acceptance_percent": 50.0,
+      "closed": false
+    },
+    {
+      "name": "المزامنة والتعارضات والتكاملات",
+      "gates": [
+        {
+          "id": "G5.1",
+          "title": "القراءة المحلية والحجر بعد الاستعادة",
+          "accepted": true,
+          "evidence": "docs/quality-round17-closure-progress/verification.json"
+        },
+        {
+          "id": "G5.2",
+          "title": "رسالة قفل التبويب الثاني في التطبيق الكامل",
+          "accepted": false,
+          "evidence": "نجح اختبار الوحدة فقط"
+        },
+        {
+          "id": "G5.3",
+          "title": "push/pull مع خادم وهوية معتمدين",
+          "accepted": false,
+          "evidence": "الحجر لم يرفع ولا توجد جلسة خدمة معتمدة"
+        },
+        {
+          "id": "G5.4",
+          "title": "التعارض وإعادة المحاولة ومنع الكتابة المكررة",
+          "accepted": false,
+          "evidence": "تحسين المصدر ليس قبول خادم"
+        },
+        {
+          "id": "G5.5",
+          "title": "استئناف محركي مزامنة والجلسات",
+          "accepted": false,
+          "evidence": "أضيف تسلسل مشترك؛ قبول التشغيل معلق"
+        },
+        {
+          "id": "G5.6",
+          "title": "الأجهزة والمزودات الخارجية",
+          "accepted": false,
+          "evidence": "لا أجهزة أو اعتماد مزود فعلي"
+        }
+      ],
+      "accepted_gate_count": 1,
+      "gate_count": 6,
+      "gate_acceptance_percent": 16.7,
+      "closed": false
+    },
+    {
+      "name": "البناء والتوقيع والنشر والتسليم",
+      "gates": [
+        {
+          "id": "G6.1",
+          "title": "Web محسن إنتاجي",
+          "accepted": false,
+          "evidence": "OOM مثبت؛ لم تكرر المحاولة نفسها"
+        },
+        {
+          "id": "G6.2",
+          "title": "Android موقع إنتاجياً",
+          "accepted": false,
+          "evidence": "ملف التوقيع المعتمد غير متاح"
+        },
+        {
+          "id": "G6.3",
+          "title": "iOS عند شمول المنصة",
+          "accepted": false,
+          "evidence": "Linux دون أدوات وتوقيع Apple"
+        },
+        {
+          "id": "G6.4",
+          "title": "Surge V24 والتحقق من التشغيل",
+          "accepted": false,
+          "evidence": "بوابة الإصدار غير مجتازة؛ لا رابط جديد"
+        },
+        {
+          "id": "G6.5",
+          "title": "حزمة مصدر نظيفة ذات بصمة",
+          "accepted": false,
+          "evidence": "تستكمل في بيان التسليم بعد commit الأدلة"
+        },
+        {
+          "id": "G6.6",
+          "title": "SQLite مشفرة مجتازة الاستعادة ومحفوظة",
+          "accepted": true,
+          "evidence": "docs/quality-round17-closure-progress/backup-roundtrip-comparison.json"
+        }
+      ],
+      "accepted_gate_count": 1,
+      "gate_count": 6,
+      "gate_acceptance_percent": 16.7,
+      "closed": false
+    }
+  ]
+}

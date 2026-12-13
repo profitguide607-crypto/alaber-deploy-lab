@@ -1,0 +1,85 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r26_purchase_currency_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r26_purchase_currency_readonly_test.dart: new invoice uses company currency, not first registry entry
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r26_purchase_currency_readonly_test.dart: functional currency takes precedence
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r26_purchase_currency_readonly_test.dart: explicit registered selection survives a rebuild
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r26_purchase_currency_readonly_test.dart: changing company changes only a new draft default
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r26_purchase_currency_readonly_test.dart: unknown selected code does not silently replace financial precision
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r26_purchase_currency_readonly_test.dart: missing company does not invent a currency
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r26_purchase_currency_readonly_test.dart: unregistered company currency does not use EUR
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r26_purchase_currency_readonly_test.dart: invalid functional code does not downgrade to another code
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r26_purchase_currency_readonly_test.dart: return waits for original invoice currency rather than company default
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r26_purchase_currency_readonly_test.dart: invalid precision is rejected
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r26_purchase_currency_readonly_test.dart: screen connects same selected code to totals and keeps reset fence
+00:00 +11: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: empty history changes nothing
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: legacy partial payment allocates signed loss; foreign=false
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: full payment releases exact residual; foreign=false
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: legacy partial payment allocates signed loss; foreign=true
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: full payment releases exact residual; foreign=true
+00:00 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: negative gain allocation never changes sign through rounding
+00:00 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: already versioned payment never requests another correction
+00:00 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: zero rounded allocation emits no synthetic correction
+00:00 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: return releases the already allocated residual only
+00:00 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: reject duplicate sequence without writes
+00:01 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: reject duplicate id without writes
+00:01 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: reject unknown event without writes
+00:01 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: reject unsafe amount without writes
+00:01 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: reject negative payment without writes
+00:01 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: reject negative residual without writes
+00:01 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: reject mismatched release basis without writes
+00:01 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/purchasing/r18_supplier_fx_history_readonly_test.dart: reject legacy return with orphan FX without writes
+00:01 +28: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart
+00:04 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: commission uses fixed minor units plus explicitly selected basis
+00:04 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: rounding half-up stays exact with large native and JS-safe integers
+00:04 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: negative or invalid percentage never produces a commission
+00:04 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: new administrative routes are explicitly covered and fail closed
+00:04 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: repository local scope guards protect saves and contract binding
+00:04 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: binding captures revision and currency before shipping; no price rewrite
+00:04 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: receipt must exist before accrual; automatic hook is atomic
+00:04 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: carrier configuration does not write accounting transactions
+00:04 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: navigation adds one carrier destination and keeps original bank routes
+00:04 +37: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_receipt_entries_readonly_test.dart
+00:05 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_receipt_entries_readonly_test.dart: lib/features/orders/orders_screen.dart routes receipt-policy delivery through local consent screen
+00:05 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_receipt_entries_readonly_test.dart: lib/features/orders/order_desk_screens.dart routes receipt-policy delivery through local consent screen
+00:05 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_receipt_entries_readonly_test.dart: local carrier editor favors company functional currency
+00:05 +40: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart
+00:05 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart: Arabic labels explain offers without changing wire identifiers
+00:05 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart: English locale and safe unknown labels are retained
+00:05 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart: UI options are immutable
+00:05 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart: absent and unsupported expiry facts never imply lot tracking
+00:05 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart: intro distinguishes local workflow from optional marketplace
+00:05 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart: screen uses localized filters without unsupported capability claim
+00:05 +46: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart
+00:06 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: legacy address remains available in another warehouse without writes
+00:06 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: other account and other company remain excluded
+00:06 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: missing or mismatched payload owner fails closed
+00:06 +49: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: canonical tombstone never resurrects a legacy address
+00:06 +50: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: ambiguous legacy ids are not merged or guessed
+00:06 +51: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: canonical row has priority and immutable projection
+00:06 +52: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: malformed keys or payloads cannot expose rows
+00:06 +53: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: scope separator injection does not read legacy rows
+00:06 +54: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: empty saved address book is explanatory, not a dead dropdown
+00:07 +55: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: existing address can be selected through the actual dropdown
+00:08 +56: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: address fix retains remote scope and does not alter commercial scopes
+00:08 +57: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart
+00:10 +57: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: unpublished zero-stock definition needs no warehouse, price or image
+00:10 +58: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: company ownership stays required
+00:10 +59: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: publication still requires a warehouse
+00:10 +60: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: nonzero stock cannot precede warehouse linking
+00:10 +61: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: drafts do not leak to storefront through missing status
+00:10 +62: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: CSV preflight has no warehouse and never rescales price
+00:10 +63: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: reject mixed case duplicate symbols before writes
+00:10 +64: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: invalid currency is not silently guessed
+00:10 +65: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: reject unsafe archive path ../c.csv
+00:10 +66: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: reject unsafe archive path /c.csv
+00:10 +67: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: reject unsafe archive path a/../c.csv
+00:10 +68: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: reject unsafe archive path a\c.csv
+00:10 +69: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: reject unsafe archive path a:c.csv
+00:10 +70: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: case-colliding archive names rejected before decoding
+00:10 +71: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: declared expansion limit rejected before output allocation
+00:10 +72: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: local importer uses guarded atomic definitions rather than cloud commands
+00:10 +73: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: maintenance refresh does not close/reopen live SQLite provider
+00:10 +74: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: neutral defaults are not a business-data generator
+00:10 +75: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: external owner attachment preflight and export/import image roundtrip
+  Skip: External attachment not supplied
+00:10 +75 ~1: All tests passed!

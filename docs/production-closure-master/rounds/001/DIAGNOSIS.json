@@ -1,0 +1,33 @@
+{
+  "date_utc": "2026-11-18",
+  "baseline": "110f7e33c6940ab8c96f023abcf55b284d491992",
+  "user_report": {
+    "assistant_image": "https://www.genspark.ai/api/files/s/c8oV5bjE",
+    "login_image": "https://www.genspark.ai/api/files/s/V1v9XZ8g",
+    "mode": "local per user",
+    "visible_biometric_message": "لم تكتمل البصمة",
+    "registration_failed_on_phone": true
+  },
+  "findings": [
+    {
+      "fact": "The biometric handler treated every failure as incomplete/cancelled; the screenshot cannot identify a native root cause.",
+      "status": "error classification repaired, native root cause open"
+    },
+    {
+      "fact": "Android registration defaults to biometric enrollment; the successful earlier compiled browser flow exercised password enrollment.",
+      "status": "different paths; Android report not closed by browser success"
+    },
+    {
+      "fact": "assistant preference save required persistent local_session_user_id == actor even for valid temporary sessions where it is intentionally empty.",
+      "status": "reproduced by failing regression then repaired; compiled/device acceptance still pending"
+    }
+  ],
+  "constraints_preserved": [
+    "same existing free server only",
+    "no server endpoint/migration/media-encryption changes",
+    "no business transactions through scripts or APIs",
+    "no device/real biometric success claims"
+  ],
+  "reference_checked": "https://developer.android.com/identity/sign-in/biometric-auth",
+  "reference_scope": "Reviewed native cryptographic authentication and authenticator compatibility; documentation does not establish the cause on the user phone."
+}

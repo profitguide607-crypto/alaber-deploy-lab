@@ -1,0 +1,57 @@
+[
+  {
+    "criterion": "existing_accounts",
+    "status": "PARTIAL_TARGETED_REGRESSION_VERIFIED",
+    "evidence_scope": "46 scoped tests, not full historical account matrix"
+  },
+  {
+    "criterion": "guest_without_forced_registration",
+    "status": "SOURCE_AND_EXISTING_LOGIN_WIDGET_VERIFIED",
+    "evidence_scope": "No guest gate added; no full checkout acceptance"
+  },
+  {
+    "criterion": "guest_to_customer_preserves_cart_orders",
+    "status": "OPEN",
+    "evidence_scope": "Local/server activation and real UI cycle not complete"
+  },
+  {
+    "criterion": "supported_device_biometrics",
+    "status": "NOT_IMPLEMENTED",
+    "evidence_scope": "No hardware-backed signing in this batch"
+  },
+  {
+    "criterion": "biometric_failure_account_recovery",
+    "status": "NOT_IMPLEMENTED",
+    "evidence_scope": "No claim from UI placeholders"
+  },
+  {
+    "criterion": "revoked_key_rejected",
+    "status": "NOT_IMPLEMENTED",
+    "evidence_scope": "Requires device credential phase"
+  },
+  {
+    "criterion": "device_session_isolation",
+    "status": "PARTIAL_METADATA_AND_AUTHORITY_TESTED",
+    "evidence_scope": "Exact guest match, distinct workspace IDs, no hardware multi-device acceptance"
+  },
+  {
+    "criterion": "offline_sync_policy",
+    "status": "PARTIAL_QUARANTINE_PRESERVED",
+    "evidence_scope": "No server-verified status granted by local metadata"
+  },
+  {
+    "criterion": "biometric_not_payment_admin_approval",
+    "status": "UNCHANGED_RULES_NOT_BIOMETRIC_ACCEPTANCE",
+    "evidence_scope": "All server/accounting sources unchanged"
+  },
+  {
+    "criterion": "no_duplicate_identity_system",
+    "status": "VERIFIED_IN_THIS_DIFF",
+    "evidence_scope": "Existing services/tables reused, no new runtime class/service"
+  },
+  {
+    "criterion": "no_functional_regression",
+    "status": "SCOPED_REGRESSION_ONLY",
+    "evidence_scope": "46 passed; full business and platforms remain open"
+  }
+]

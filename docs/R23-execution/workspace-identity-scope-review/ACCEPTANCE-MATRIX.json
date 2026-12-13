@@ -1,0 +1,27 @@
+{
+  "verified": [
+    "Existing network-settings panel, no duplicate route/session/database/sync engine",
+    "Existing local owner password verified using existing Argon2id credential; identifier lookup must be unambiguous and owner active, not forced password change",
+    "Read-only authenticated /auth/workspace-scope checks expected account, active company/warehouse, company access and BOTH companies:manage/users:manage using live DB grants",
+    "Explicit local-to-remote company/warehouse choices; ID or name equality never proves ownership; nonce-bound response, no redirects, exact issuer, short expiry and no-store",
+    "Separate real-widget confirmation rechecks local owner/credential and remote scope revision; credential revocation during the HTTP await blocks persistence",
+    "Device-local immutable correspondence in existing app_settings only; stale contexts, changed sessions/authority/warehouse, maintenance and restore review reject",
+    "Existing mapping is not silently replaced; same correspondence can be re-reviewed without another record; private mapping excluded from business snapshot by existing app_settings exclusion"
+  ],
+  "boundaries": {
+    "server": "Isolated real loopback HTTP and identity/permission metadata; no commercial fixtures; expected token owner mismatch and insufficient/revoked rights denied; total_changes unchanged by successful/rejected reads",
+    "dart": "Real existing Argon2id verifier plus mock HTTP/secure storage; six actual panel widget tests; existing guest HTTP opt-in regression executed",
+    "new_workspace_mapping_dart_to_nest_end_to_end": "NOT_RUN; new server HTTP and Dart/Widgets tested separately",
+    "physical_keystore_biometrics_business_ui": "NOT_RUN; source and Widget evidence is not production acceptance"
+  },
+  "open": [
+    "Atomic import/reconciliation of existing business data, history, media and pending operations into server authority",
+    "Activation or removal of native-host authority quarantine; domain cart/order/history transfer and customer activation",
+    "Name/phone-only secure enrollment, device keys, biometric challenges, recovery and passkeys",
+    "R34 complete voice/forward/share/media flow and reference-based assistant artwork",
+    "Full cross-screen product-copy/dead-code audit; complete Flutter analysis gate",
+    "Actual UI commercial cycle, owner LAN/TLS/two-device sync and verified SQLite+images recovery",
+    "Production deployment, new signed packages or store publication"
+  ],
+  "production_accepted": false
+}

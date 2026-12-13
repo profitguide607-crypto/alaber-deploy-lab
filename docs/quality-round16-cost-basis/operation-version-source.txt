@@ -1,0 +1,92 @@
+{
+  "static_only": true,
+  "business_acceptance": false,
+  "multi_device_acceptance": false,
+  "checks": [
+    {
+      "name": "Evidence lives in the existing entity table, not a new SQL store",
+      "passed": true
+    },
+    {
+      "name": "Evidence has its own protocol and immutable operation version",
+      "passed": true
+    },
+    {
+      "name": "Evidence binds operation identity type key action and request hash",
+      "passed": true
+    },
+    {
+      "name": "Evidence verifies actual payload digest independently of caller hash",
+      "passed": true
+    },
+    {
+      "name": "Digest normalizes map key order rather than object insertion order",
+      "passed": true
+    },
+    {
+      "name": "Invalid or absent historical evidence means review, not latest-version inference",
+      "passed": true
+    },
+    {
+      "name": "Generic pending projection uses pinned evidence or zero review marker",
+      "passed": true
+    },
+    {
+      "name": "Claim independently requires proof inside a transaction",
+      "passed": true
+    },
+    {
+      "name": "Engine holds unproven operations before attempting any send",
+      "passed": true
+    },
+    {
+      "name": "Enqueue and evidence are atomic with the local projection",
+      "passed": true
+    },
+    {
+      "name": "Generic versions advance and remain bounded exact integers",
+      "passed": true
+    },
+    {
+      "name": "An old command retry does not rewrite a newer local entity",
+      "passed": true
+    },
+    {
+      "name": "Changed generic payload cannot reuse an id even with the same caller hash",
+      "passed": true
+    },
+    {
+      "name": "Public and remote writes cannot forge reserved operation evidence",
+      "passed": true
+    },
+    {
+      "name": "Offline mutation replay receipt uses pinned version, not latest projection",
+      "passed": true
+    },
+    {
+      "name": "Canonical address/cart/checkout protocols remain distinct from generic order events",
+      "passed": true
+    },
+    {
+      "name": "Reserved evidence is local-only in the existing entity registry",
+      "passed": true
+    },
+    {
+      "name": "SQLite snapshots retain evidence through entity_records and preserve quarantine",
+      "passed": true
+    },
+    {
+      "name": "Dead-letter operations still protect local projections from cache/pull overwrite",
+      "passed": true
+    },
+    {
+      "name": "Technical JSON and SQLite tests check evidence and restore quarantine",
+      "passed": true
+    },
+    {
+      "name": "Later generic commands wait for earlier unresolved commands regardless of backoff or clock rollback",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

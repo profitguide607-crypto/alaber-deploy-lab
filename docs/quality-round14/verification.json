@@ -1,0 +1,137 @@
+{
+  "phase": "R14",
+  "date": "2026-11-02",
+  "base_commit": "4a392df5783d2aae7bde796adfb7daee7af36d43",
+  "mode": "static_source_only",
+  "static_checks_passed": true,
+  "checks": [
+    {
+      "name": "dart-format",
+      "passed": true,
+      "exit_code": 0,
+      "log": "dart-format.log"
+    },
+    {
+      "name": "flutter-analyze",
+      "passed": true,
+      "exit_code": 0,
+      "log": "flutter-analyze.log"
+    },
+    {
+      "name": "typescript",
+      "passed": true,
+      "exit_code": 0,
+      "log": "typescript.log"
+    },
+    {
+      "name": "clean-source",
+      "passed": true,
+      "exit_code": 0,
+      "log": "clean-source.log"
+    },
+    {
+      "name": "backup-contracts",
+      "passed": true,
+      "exit_code": 0,
+      "log": "backup-contracts.log"
+    },
+    {
+      "name": "company-commerce-contracts",
+      "passed": true,
+      "exit_code": 0,
+      "log": "company-commerce-contracts.log"
+    },
+    {
+      "name": "address-outbox-contracts",
+      "passed": true,
+      "exit_code": 0,
+      "log": "address-outbox-contracts.log"
+    },
+    {
+      "name": "cart-user-guards-contracts",
+      "passed": true,
+      "exit_code": 0,
+      "log": "cart-user-guards-contracts.log"
+    },
+    {
+      "name": "commerce-replay-contracts",
+      "passed": true,
+      "exit_code": 0,
+      "log": "commerce-replay-contracts.log"
+    },
+    {
+      "name": "recovery-feature-contracts",
+      "passed": true,
+      "exit_code": 0,
+      "log": "recovery-feature-contracts.log"
+    },
+    {
+      "name": "cloud-delivery-contracts",
+      "passed": true,
+      "exit_code": 0,
+      "log": "cloud-delivery-contracts.log"
+    },
+    {
+      "name": "aftercare-contracts",
+      "passed": true,
+      "exit_code": 0,
+      "log": "aftercare-contracts.log"
+    },
+    {
+      "name": "new-contract-syntax",
+      "passed": true,
+      "exit_code": 0,
+      "log": "new-contract-syntax.log"
+    },
+    {
+      "name": "line-limits",
+      "passed": true,
+      "exit_code": 0,
+      "log": "line-limits.log"
+    },
+    {
+      "name": "diff-check",
+      "passed": true,
+      "exit_code": 0,
+      "log": "diff-check.log"
+    },
+    {
+      "name": "scope-and-migration-invariants",
+      "exit_code": 0,
+      "passed": true,
+      "log": "scope-invariants.log"
+    }
+  ],
+  "source_contracts_total": 309,
+  "source_contracts_by_suite": {
+    "backup": 40,
+    "company-commerce": 26,
+    "address-outbox": 28,
+    "cart-user-guards": 31,
+    "commerce-replay": 31,
+    "recovery-feature": 45,
+    "cloud-delivery": 56,
+    "aftercare": 52
+  },
+  "new_source_contracts": 52,
+  "line_limit_warnings": 13,
+  "existing_migrations_unchanged": true,
+  "existing_migration_count": 64,
+  "new_migration_prepared": "065_aftercare_settlement",
+  "opened_database": false,
+  "business_transactions_executed": false,
+  "business_tests_executed": false,
+  "ui_acceptance_executed": false,
+  "migrations_executed": false,
+  "builds_executed": false,
+  "deployed": false,
+  "sqlite_data_backup_created": false,
+  "restore_review_cleared": false,
+  "historical_reconciliation_complete": false,
+  "whole_plan_completed": false,
+  "production_ready": false,
+  "all_repository_guards_complete": false,
+  "external_provider_transfer_initiated": false,
+  "external_refund_provider_integration_complete": false,
+  "runtime_aftercare_accepted": false
+}

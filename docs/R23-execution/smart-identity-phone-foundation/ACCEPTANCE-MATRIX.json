@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "criterion": "الحسابات السابقة دون تغيير",
+    "status": "PARTIAL_TARGETED_AUTH_TESTS_PASSED",
+    "evidence": "Legacy scrypt/Argon2 HTTP tests, old email registration, original IDs/hashes retained; not every historic account or deployment."
+  },
+  {
+    "id": 2,
+    "criterion": "تصفح الزائر والسلة والطلب دون إجبار",
+    "status": "UNCHANGED_NOT_UI_REVALIDATED",
+    "evidence": "No storefront/guest/router/cart source changed. No new UI acceptance claim."
+  },
+  {
+    "id": 3,
+    "criterion": "تحويل الزائر إلى عميل دون فقد",
+    "status": "NOT_IMPLEMENTED_OR_ACCEPTED_IN_THIS_ROUND"
+  },
+  {
+    "id": 4,
+    "criterion": "تفعيل البصمة على جهاز مدعوم",
+    "status": "NOT_IMPLEMENTED_PHYSICAL_TEST_NOT_AVAILABLE"
+  },
+  {
+    "id": 5,
+    "criterion": "فشل البصمة لا يفقد الحساب",
+    "status": "NOT_IMPLEMENTED_NOT_TESTED"
+  },
+  {
+    "id": 6,
+    "criterion": "منع استخدام مفتاح جهاز ملغى",
+    "status": "NOT_IMPLEMENTED_FOR_BIOMETRIC_KEYS"
+  },
+  {
+    "id": 7,
+    "criterion": "عزل الجلسات بين الأجهزة",
+    "status": "PARTIAL_EXISTING_SESSION_FAMILY_REVOCATION_AND_OFFLINE_ALIAS_TESTS_PASSED",
+    "evidence": "Separate token families and independent account identities tested; not multi-device biometric UI acceptance."
+  },
+  {
+    "id": 8,
+    "criterion": "المحلي والمزامنة وفق السياسة",
+    "status": "PARTIAL_OFFLINE_PASSWORD_ALIAS_PASSED_IDENTITY_SYNC_OPEN"
+  },
+  {
+    "id": 9,
+    "criterion": "البصمة لا تتجاوز الدفع أو الإدارة",
+    "status": "EXISTING_403_PERMISSION_BOUNDARY_PASSED_BIOMETRIC_PATH_NOT_IMPLEMENTED"
+  },
+  {
+    "id": 10,
+    "criterion": "لا ازدواجية غير مبررة",
+    "status": "SCOPED_DIFF_VERIFIED",
+    "evidence": "No added runtime service/table/dependency/auth framework or duplicate account/session engine. Existing helpers/models/controllers used."
+  },
+  {
+    "id": 11,
+    "criterion": "لا تراجع وظيفي",
+    "status": "TARGETED_ONLY_17_TESTS_PASSED",
+    "evidence": "9 Node tests and 8 Flutter tests, clean Dart/TypeScript analysis; no global business-cycle or physical-device claim."
+  }
+]

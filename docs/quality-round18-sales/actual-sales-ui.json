@@ -1,0 +1,53 @@
+{
+  "source_commits": {
+    "order_collection_shipment_receipt_return": "995d5d3",
+    "corrected_statement_and_refund_reservation": "1f263b9"
+  },
+  "test_build": "Flutter web O0 nonproduction",
+  "actual_full_application": true,
+  "isolated_profile": true,
+  "business_writes_via_UI_only": true,
+  "order_number": "ORD-0001",
+  "observed_order_id": "local-ord-1793791693665000",
+  "created_orders": 1,
+  "quantity_original": 1,
+  "quantity_after_edit": 2,
+  "unit_price_minor": 100,
+  "delivery_fee_minor": 25,
+  "total_minor": 225,
+  "currency": "YER",
+  "approval_and_preparation_and_shipment_observed": true,
+  "cash_collections_observed": [
+    50,
+    175
+  ],
+  "overpayment_attempt_minor": 176,
+  "overpayment_attempt_rejected": true,
+  "paid_minor_observed": 225,
+  "outstanding_after_collection": 0,
+  "paid_cash_receipt_has_no_undertaking": true,
+  "customer_acknowledgment_delivered": true,
+  "return_quantity": 2,
+  "return_with_delivery_minor": 225,
+  "warehouse_return_posted": true,
+  "statement_after_return": {
+    "opening": 0,
+    "debit": 450,
+    "credit": 675,
+    "closing": -225
+  },
+  "refund_reservation": {
+    "amount_minor": 225,
+    "available": 0,
+    "reserved": 225,
+    "payout_posted": false
+  },
+  "independent_reviewer_created_via_UI": true,
+  "reviewer_login_acceptance": false,
+  "reviewer_login_evidence": "reviewer-login-run.txt and reviewer-resume-run.txt; verification failed then harness timeout/EPIPE; no refund event posted",
+  "financial_ledger_and_stock_full_reconciliation": false,
+  "new_journal_count_verified": null,
+  "new_gate_accepted": false,
+  "real_funds_transferred": false,
+  "production_runtime_accepted": false
+}

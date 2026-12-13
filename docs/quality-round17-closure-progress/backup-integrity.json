@@ -1,0 +1,105 @@
+{
+  "encrypted_file_sha256": "647ad5c0c5069263ffc29a923b23a605a87f01ec7d21e6ae60e0dc52036ae55f",
+  "encrypted_file_bytes": 5930763,
+  "AES_GCM_authenticated": true,
+  "Argon2id_parameters": {
+    "memoryKiB": 19456,
+    "iterations": 2,
+    "parallelism": 1
+  },
+  "zip_crc_verified": true,
+  "database_sha256": "3b7cee692dfb98b55f373865a4a724665b0c44236da70a2ec16119620d735615",
+  "SQLite_header_verified": true,
+  "SQLite_integrity_check": "ok",
+  "images_count": 1,
+  "external_images_count": 0,
+  "image_digests_verified": true,
+  "file_password_saved_separately": true,
+  "password_in_logs_or_source": false,
+  "manifest": {
+    "format": "alaber-sqlite-media-backup",
+    "version": 1,
+    "createdAt": "2026-11-03T19:26:06.626Z",
+    "localSchemaVersion": 2,
+    "sourceDeviceHash": "4ee55548516bdd5f0e22bbc37c1bd26dae125274604895ea4a261ee69e9767fa",
+    "database": {
+      "name": "business.sqlite",
+      "bytes": 3358720,
+      "sha256": "3b7cee692dfb98b55f373865a4a724665b0c44236da70a2ec16119620d735615"
+    },
+    "images": [
+      {
+        "name": "images/f8f1d1c1a6c252a4c38abe6ec8d3742d5c6e2bc3f302fea0dd3d65a5a8c4e9d1.png",
+        "sha256": "f8f1d1c1a6c252a4c38abe6ec8d3742d5c6e2bc3f302fea0dd3d65a5a8c4e9d1",
+        "bytes": 1088136
+      }
+    ],
+    "externalMediaCount": 0,
+    "syncReplayRequiresReview": true
+  },
+  "schema": {
+    "local_schema_meta": [
+      "key",
+      "value",
+      "updated_at_ms"
+    ],
+    "local_entity_registry": [
+      "entity_type",
+      "can_read",
+      "can_create",
+      "can_update",
+      "can_delete",
+      "sync_enabled",
+      "notes"
+    ],
+    "cache_entries": [
+      "cache_key",
+      "payload_json",
+      "fetched_at_ms",
+      "expires_at_ms"
+    ],
+    "sync_metadata": [
+      "key",
+      "value"
+    ],
+    "app_settings": [
+      "key",
+      "value",
+      "updated_at_ms"
+    ],
+    "sync_operations": [
+      "operation_id",
+      "entity_type",
+      "entity_id",
+      "operation",
+      "payload_json",
+      "request_hash",
+      "status",
+      "attempts",
+      "last_error",
+      "failure_class",
+      "lease_until_ms",
+      "next_attempt_at_ms",
+      "created_at_ms",
+      "updated_at_ms"
+    ],
+    "sync_conflicts": [
+      "conflict_id",
+      "operation_id",
+      "entity_type",
+      "entity_id",
+      "local_json",
+      "remote_json",
+      "reason",
+      "resolved_at_ms"
+    ],
+    "entity_records": [
+      "entity_type",
+      "entity_id",
+      "version",
+      "payload_json",
+      "deleted",
+      "updated_at_ms"
+    ]
+  }
+}

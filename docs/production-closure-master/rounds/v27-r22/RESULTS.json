@@ -1,0 +1,175 @@
+{
+  "round": "v27-r22",
+  "date": "2026-11-22",
+  "classification": "PARTIAL_ACCEPTANCE_EVIDENCE",
+  "purchase": {
+    "attempts": [
+      {
+        "company": 1,
+        "attempt": 1,
+        "posted": true,
+        "at": "posting",
+        "error": null
+      },
+      {
+        "company": 1,
+        "attempt": 2,
+        "posted": true,
+        "at": "posting",
+        "error": null
+      },
+      {
+        "company": 2,
+        "attempt": 1,
+        "posted": false,
+        "at": "supplier",
+        "error": "locator.waitFor: Timeout 4500ms exceeded."
+      },
+      {
+        "company": 2,
+        "attempt": 2,
+        "posted": false,
+        "at": "supplier",
+        "error": "locator.waitFor: Timeout 4500ms exceeded."
+      },
+      {
+        "company": 3,
+        "attempt": 1,
+        "posted": false,
+        "at": "supplier",
+        "error": "locator.waitFor: Timeout 4500ms exceeded."
+      },
+      {
+        "company": 3,
+        "attempt": 2,
+        "posted": false,
+        "at": "supplier",
+        "error": "locator.waitFor: Timeout 4500ms exceeded."
+      },
+      {
+        "company": 4,
+        "attempt": 1,
+        "posted": false,
+        "at": "supplier",
+        "error": "locator.waitFor: Timeout 4500ms exceeded."
+      },
+      {
+        "company": 4,
+        "attempt": 2,
+        "posted": false,
+        "at": "supplier",
+        "error": "locator.waitFor: Timeout 4500ms exceeded."
+      }
+    ],
+    "inputVerified": true,
+    "missingSupplierDiagnosis": [
+      {
+        "name": "الشركة 1",
+        "count": 1
+      },
+      {
+        "name": "شركة فحص العزل R28",
+        "count": 0
+      },
+      {
+        "name": "شركة فحص العزل الثالثة",
+        "count": 0
+      },
+      {
+        "name": "شركة فحص العزل الرابعة",
+        "count": 0
+      }
+    ]
+  },
+  "archive": {
+    "file": "ALABER-TRIAL-r22.alabersqlite",
+    "sha256": "071d61c301d5994148a7c88e8319ca840fea36ad08d27ce1dc7150ef49e7d1fc",
+    "encrypted": true,
+    "originalUnchanged": true,
+    "cleanRestoreVerified": true,
+    "reconciliation": {
+      "counts": {
+        "entity_records": 488,
+        "cache_entries": 0,
+        "sync_operations": 0,
+        "sync_conflicts": 0
+      },
+      "images": 51,
+      "review": true,
+      "suppliersByCompany": [
+        {
+          "name": "الشركة 1",
+          "count": 1
+        },
+        {
+          "name": "شركة فحص العزل R28",
+          "count": 0
+        },
+        {
+          "name": "شركة فحص العزل الثالثة",
+          "count": 0
+        },
+        {
+          "name": "شركة فحص العزل الرابعة",
+          "count": 0
+        }
+      ],
+      "operations": [
+        {
+          "id": "PI-1795318943462000",
+          "journal": "purchase:local-admin-company:PI-1795318943462000",
+          "debitMinor": 250,
+          "creditMinor": 250,
+          "currency": "YER",
+          "stock": [
+            {
+              "qty": 2,
+              "costMinor": 250
+            }
+          ]
+        },
+        {
+          "id": "PI-1795318950390000",
+          "journal": "purchase:local-admin-company:PI-1795318950390000",
+          "debitMinor": 250,
+          "creditMinor": 250,
+          "currency": "YER",
+          "stock": [
+            {
+              "qty": 2,
+              "costMinor": 250
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "tests": {
+    "focusedFlutter": {
+      "pass": 33,
+      "fail": 0
+    },
+    "flutterAnalyze": "PASS"
+  },
+  "notVerified": [
+    "purchase_company_2_3_4",
+    "returns",
+    "sales",
+    "collections",
+    "trial_balance_and_financial_report_reconciliation",
+    "two_device_product_ui_sync_after_server_restart"
+  ],
+  "taskEvidence": {
+    "LEGACY-P0-PRODUCTION": "partial: encrypted trial archive restored cleanly; no final acceptance",
+    "LEGACY-R23-13": "not covered: local procurement is not customer online checkout or product sync"
+  },
+  "gate": {
+    "productionAccepted": 12,
+    "taskCount": 61,
+    "softwareOpen": 41,
+    "errorCount": 95,
+    "passed": false
+  },
+  "androidBiometricReopened": false,
+  "finalBuildOrPublication": false
+}

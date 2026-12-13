@@ -1,0 +1,16 @@
+{
+  "version": "customer-intake-v1",
+  "window_hours": 24,
+  "source": "docs/R23-execution/SOURCE-GATE.json",
+  "client_receipt_source": "app/lib/features/orders/customer_receipt_service.dart",
+  "server_receipt_source": "server/src/commerce/customer-receipt.service.ts",
+  "starts_at": "successful authorized customer receipt; local recorded receipt now or authoritative server persisted created_at",
+  "boundary": "inclusive at start and deadline in UTC; earlier/later denied",
+  "exceptions": "historical receipt lacking snapshot may enter intake for manual policy review only, not retrospective denial; malformed or invalid version fails closed",
+  "not_covered": [
+    "financial return",
+    "refund",
+    "staff UI commercial cycle"
+  ],
+  "policy_changed": false
+}

@@ -1,0 +1,16 @@
+{
+  "base_source": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+  "preview_source": "dddf1b46d70cc24df5670fa5aa24fe748aeb2c14",
+  "main_workflow_registration_commit": "b30004bede81d78b75f747d4a50a96dbdd63a11c",
+  "run_id": 44009511924,
+  "run_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/44009511924",
+  "workflow_id": 420851033,
+  "draft_release_id": 448028516,
+  "test_key_certificate_sha256": "db258f646ef092e4c4f3677aea7e6e31989644c59b2f6837d7bc1dc747606418",
+  "production_ready": false,
+  "sdk_setup_fix": "setup-android default requested removed legacy tools package. Explicit platform-tools only; no app code changed.",
+  "sdk_platform_fix": "Actual package is platforms;android-37.0, not platforms;android-37. Verified API-level 37 alias on existing runner only; app compileSdk unchanged.",
+  "sdk_reference": "https://github.com/actions/runner-images/issues/13859",
+  "android_first_basic_compile_failure": "java.lang.OutOfMemoryError: Metaspace, proven in daemon log with project MaxMetaspaceSize=320m",
+  "memory_fix": "Runner-only user-home Gradle override heap3072m/meta1024m. App Gradle source unchanged. Stop if another basic compile failure."
+}

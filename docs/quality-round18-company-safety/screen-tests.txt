@@ -1,0 +1,65 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/company/r18_category_screen_readonly_test.dart
+00:00 +0: initial read does not become stale just because providers load
+00:00 +1: cloud projection offers no local editing or deletion
+00:00 +2: company switch hides previously displayed category rows
+00:00 +3: session replacement hides previously displayed rows
+00:01 +4: workspace replacement hides previous results without opening SQLite
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextContainingWidgetFinder:<Found 0 widgets with text containing تغيرت مساحة العمل: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/company/r18_category_screen_readonly_test.dart:128:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/company/r18_category_screen_readonly_test.dart line 128
+The test description was:
+  workspace replacement hides previous results without opening SQLite
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +4 -1: workspace replacement hides previous results without opening SQLite [E]
+  Test failed. See exception logs above.
+  The test description was: workspace replacement hides previous results without opening SQLite
+  
+00:01 +4 -1: late old-company result never replaces current company
+00:01 +5 -1: detached snapshot cannot authorize persistence in another context
+00:01 +5 -2: detached snapshot cannot authorize persistence in another context [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<void>'>
+     Which: threw NoSuchMethodError:<NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+                  Receiver: Instance of '_NoDatabase'
+                  Tried calling: _closed>
+            stack test/features/company/r18_category_screen_readonly_test.dart 14:7    _NoDatabase._closed
+                  package:app/core/database/local_database_write_guard.dart 26:9       LocalDatabaseWriteGuard._assertWriteAllowed
+                  package:app/core/database/local_database_write_guard.dart 83:5       LocalDatabaseWriteGuard.guardDeferredWrites
+                  package:app/core/database/repository_write_scope.dart 32:33          runRepositoryWork
+                  ===== asynchronous gap ===========================
+                  package:matcher                                                      expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+                  test/features/company/r18_category_screen_readonly_test.dart 161:11  main.<fn>
+                  ===== asynchronous gap ===========================
+                  dart:async                                                           _CustomZone.registerUnaryCallback
+                  test/features/company/r18_category_screen_readonly_test.dart 158:5   main.<fn>
+                  
+            which is not an instance of 'StateError'
+  
+  package:matcher                                                      expectLater
+  package:flutter_test/src/widget_tester.dart 507:8                    expectLater
+  test/features/company/r18_category_screen_readonly_test.dart 161:11  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                           _CustomZone.registerUnaryCallback
+  test/features/company/r18_category_screen_readonly_test.dart 158:5   main.<fn>
+  
+00:01 +5 -2: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/company/r18_category_screen_readonly_test.dart: detached snapshot cannot authorize persistence in another context
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/company/r18_category_screen_readonly_test.dart: workspace replacement hides previous results without opening SQLite

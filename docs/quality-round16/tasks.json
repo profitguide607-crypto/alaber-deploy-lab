@@ -1,0 +1,73 @@
+{
+  "phase": "R16",
+  "inherits": "docs/quality-round15/tasks.json",
+  "historical_task_count": 281,
+  "historical_statuses_retained": true,
+  "tasks": [
+    {
+      "id": "R16-01",
+      "status": "accepted_isolated_schema",
+      "title": "تشغيل خادم مترجم وتطبيق 66 ترحيلاً على قاعدة جديدة مع تطابق البصمات وسلامة SQLite والمفاتيح الخارجية؛ ليس اختبار ترقية قاعدة تاريخية."
+    },
+    {
+      "id": "R16-02",
+      "status": "accepted_selected_web_ui",
+      "title": "تشغيل Web O0 ومعالجة تعطل بدء التشغيل وإثبات تسجيل الدخول وتغيير كلمة المرور الإلزامي وعودة الجلسة من الواجهة."
+    },
+    {
+      "id": "R16-03",
+      "status": "implemented_and_ui_opened",
+      "title": "قائمة تسليم المالك داخل إعدادات الشبكة القائمة، بلا شاشة مكررة أو أسرار أو تفعيل تلقائي."
+    },
+    {
+      "id": "R16-04",
+      "status": "accepted_neutral_backup",
+      "title": "تصدير حزمة SQLite فعلية مشفرة من الواجهة، حفظها وإعادة اختيارها والتحقق المستقل من التشفير وتوقيع SQLite وسلامته؛ بلا معاملات أو صور أعمال فعلية."
+    },
+    {
+      "id": "R16-05",
+      "status": "accepted_neutral_restore_quarantine",
+      "title": "استعادة النسخة نفسها من الواجهة بعبارة RESTORE وإثبات ظهور حظر المزامنة، دون إزالة restore_review_required."
+    },
+    {
+      "id": "R16-06",
+      "status": "static_verified_limited_runtime",
+      "title": "حفظ MIT وبصمات نسخة Riverpod المحلية؛ قبول تعديل الملف محدود بما اختبر، وليس اعتماد جميع التبعيات أو المنصات."
+    },
+    {
+      "id": "R16-07",
+      "status": "accepted_static",
+      "title": "إعادة بوابات الفحص الساكن والعقود الموروثة دون اختبارات أعمال من سكربت أو API."
+    },
+    {
+      "id": "R16-08",
+      "status": "owner_deferred_nonblocking_for_handoff",
+      "title": "اختيار المزود وعقوده وأسراره الخادمية وأرقام المالك وهوية الشركات والإعدادات النظامية؛ لا تمنع تسليم المصدر وتعليق المرحلة، وتمنع تفعيل التكامل المعتمد عليها."
+    },
+    {
+      "id": "R16-09",
+      "status": "owner_deferred_nonblocking_for_handoff",
+      "title": "توفير بيانات تاريخية حقيقية وكشوف وتسويات وأدلة مستقلة؛ لا توجد بيانات قدمها المالك، ولم تعتبر القاعدة الفارغة مصالحة مكتملة."
+    },
+    {
+      "id": "R16-10",
+      "status": "blocked_production_acceptance",
+      "title": "دورة المبيعات والمخزون والضريبة والتوصيل وفشله والاسترداد وإعادة التشغيل والتعارضات/المزامنة بأحداث فعلية من التطبيق لم تعتمد."
+    },
+    {
+      "id": "R16-11",
+      "status": "blocked_production_acceptance",
+      "title": "تحويل/استرداد مزود حقيقي وربط الأحداث بالسندات والدفتر وتحرير محاولات الدفع بأدلة مستقلة لم ينفذ ولا يبرره إشعار أو رجوع التطبيق."
+    },
+    {
+      "id": "R16-12",
+      "status": "blocked_production_acceptance",
+      "title": "ترقية قاعدة قائمة ذات بيانات تاريخية، أقفال Native، Android/iOS، البناء المحسن والأداء والإتاحة والاختبارات الأمنية وبقية بوابات الحوكمة والتراخيص لم تعتمد كاملة."
+    }
+  ],
+  "latest_amendment": "../quality-round16-commercial/tasks.json",
+  "commercial_closure_review": "R16-10/R16-11/R16-12 remain blocked; source completion and selected configuration UI acceptance do not close mandatory production criteria",
+  "latest_development_checkpoint": "../quality-round16-operation-version/continuity.json",
+  "latest_development_tasks": "../quality-round16-operation-version/tasks.json",
+  "latest_checkpoint_is_final_closure": false
+}

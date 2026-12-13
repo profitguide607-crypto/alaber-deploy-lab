@@ -1,0 +1,139 @@
+open_existing_isolated_profile
+startup_ready
+existing_reviewer_values_verified_without_logging
+existing_busy_state_observed_no_duplicate_submit
+{
+  "source_commit": "3a2f8e947ebff71aec990a7211c9fbdcd5a632f6",
+  "test": "keyboard-submit diagnostic after click actionability timeout; no financial actions",
+  "new_preview_build": true,
+  "independent_reviewer_authenticated": false,
+  "gate_acceptance": false,
+  "financial_actions_executed": 0,
+  "refund_225_YER_changed": false,
+  "credentials_logged": false,
+  "steps": [
+    "open_existing_isolated_profile",
+    "startup_ready",
+    "existing_reviewer_values_verified_without_logging",
+    "existing_busy_state_observed_no_duplicate_submit"
+  ],
+  "observations": [
+    {
+      "seconds": 5.3,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 12.2,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 19.2,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 26.1,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 32.8,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 39.6,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 46.4,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 53.2,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 60.1,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 66.9,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 73.9,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 80.5,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 87.3,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 94.0,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 100.8,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 107.7,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 114.5,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 121.6,
+      "form_present": true,
+      "progress_indicators": 0,
+      "hash": "#/sign-in"
+    }
+  ],
+  "initial_form_present": true,
+  "typed_values_match": true,
+  "signin_button_count_before_submit": 0,
+  "busy_before_submit": 0,
+  "known_error_markers": [],
+  "form_detached_after_signin": false,
+  "elapsed_seconds": 123.25,
+  "page_errors": [],
+  "original_source_indexeddb_unchanged": true
+}

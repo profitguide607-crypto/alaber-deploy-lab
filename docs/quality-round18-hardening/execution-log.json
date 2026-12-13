@@ -1,0 +1,113 @@
+[
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-04T19:59:15.098111+00:00",
+    "branch": "main",
+    "preceding_commit": "8c63eadb6bd9e76a423b5333a487d72c1f1a55ce",
+    "accepted_gates": 15,
+    "total_gates": 38,
+    "new_gate_acceptance": false,
+    "release_allowed": false,
+    "production_database_writes": false,
+    "g5_2_repeated": false,
+    "stage": "G1/G3 stock carrying reconciliation before fiscal close",
+    "state": "programmatically_implemented_readonly_tests_passed",
+    "files": [
+      "app/lib/features/accounting/fiscal_stock_evidence.dart",
+      "app/lib/features/accounting/local_fiscal_review.dart",
+      "app/test/features/orders/r18_fiscal_stock_readonly_test.dart"
+    ],
+    "changes": [
+      "Reconcile period-end stock carrying cost to inventory-role ledger balances",
+      "Block duplicate movements, inconsistent signed quantities, negative per-product/warehouse totals, unknown adjustments, unsupported currency and unsafe arithmetic",
+      "Include stock evidence in reviewed source fingerprint so movement changes invalidate fiscal review"
+    ],
+    "tests": {
+      "new_readonly_cases_passed": 9,
+      "flutter_analyze": "passed",
+      "source_line_limit": "passed"
+    },
+    "deferred": [
+      {
+        "test": "Actual annual close/open through full application",
+        "reason": "No ended reconciled fiscal period independently accepted; no financial writes authorized outside UI",
+        "owner": "developer and authorized accounting reviewer"
+      }
+    ]
+  },
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-04T19:59:18.629175+00:00",
+    "branch": "main",
+    "preceding_commit": "23ae8801c29b591d347f02da7fe6f1bc1db45eb5",
+    "accepted_gates": 15,
+    "total_gates": 38,
+    "new_gate_acceptance": false,
+    "release_allowed": false,
+    "production_database_writes": false,
+    "g5_2_repeated": false,
+    "stage": "G3 proof independence and G5 upload context fencing",
+    "state": "programmatically_implemented_readonly_tests_passed",
+    "files": [
+      "app/lib/features/payments/payment_proof_input.dart",
+      "app/lib/features/payments/local_payment_checkout.dart",
+      "app/lib/features/payments/local_payment_service.dart",
+      "app/lib/features/payments/local_payment_verification.dart",
+      "app/lib/features/catalog/catalog_upload_transport.dart",
+      "app/test/features/orders/r18_proof_independence_readonly_test.dart",
+      "app/test/features/orders/r18_proof_fields_widget_test.dart"
+    ],
+    "changes": [
+      "Reject self-review for rejection as well as acceptance; missing submitter identity fails closed",
+      "Unify payment-reference bounds and control-character rejection for checkout, submission and actual receipt verification",
+      "Require active selected company and live database to match upload scope",
+      "Preserve previously executed form-only widget tests in version control; not rerun or counted as new cases"
+    ],
+    "tests": {
+      "new_readonly_cases_passed": 6,
+      "flutter_analyze": "passed",
+      "source_line_limit": "passed",
+      "diff_whitespace": "passed"
+    },
+    "deferred": [
+      {
+        "test": "Independent reviewer and reserved refund execution",
+        "reason": "Last bounded UI diagnostic timed out; authentication root cause unresolved, no retry this batch",
+        "owner": "developer"
+      },
+      {
+        "test": "Cross-company upload cancellation runtime",
+        "reason": "Approved HTTPS storage endpoint and runtime integration not available",
+        "owner": "developer and storage administrator"
+      }
+    ]
+  },
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-04T20:02:50.732372+00:00",
+    "stage": "Local full-app preview compilation and startup-only check",
+    "source_commit": "ede7b270125bd887efdadf53fbeece815e58b79c",
+    "state": "preview_compiled_startup_verified_not_business_acceptance",
+    "tests": {
+      "build": "passed, O0 preview using loopback API configuration",
+      "startup": "passed, no JS page errors; fresh ephemeral browser; all external network destinations blocked",
+      "new_readonly_tests_this_continuation": 15,
+      "previous_component_tests_preserved_not_rerun": {
+        "contracts": 10,
+        "fiscal_plan": 5,
+        "proof_widget": 2
+      }
+    },
+    "gates_accepted": 15,
+    "total_gates": 38,
+    "production_build_acceptance": false,
+    "new_gate_acceptance": false,
+    "existing_profile_used": false,
+    "financial_actions_executed": 0,
+    "reserved_refund_YER": 225,
+    "reserved_refund_changed": false,
+    "proof": "startup-only/result.json",
+    "deferred": "remaining-work.json",
+    "commit_binding": "source_commit above identifies tested source; following evidence commit adds no runtime source changes"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "id": "R18-regression-load-blocker",
+  "status": "closed_for_retained_component_suite_on_verified_source",
+  "original_attempts": [
+    {
+      "timeout_seconds": 120,
+      "counter": 343
+    },
+    {
+      "timeout_seconds": 590,
+      "counter": 343
+    }
+  ],
+  "original_attempts_still_incomplete": true,
+  "original_evidence_preserved": "docs/quality-round18-inventory-review",
+  "diagnostic_log": "category-isolated-verbose.txt",
+  "diagnostic_lines": [
+    191,
+    192,
+    193
+  ],
+  "confirmed_diagnostic_error": "FileSystemException / OS Error 28: No space left on device copying output.dill to listener.dart.dill",
+  "diagnostic_wrapper_exit_code_not_treated_as_test_success": true,
+  "causal_limit": "ENOSPC was directly confirmed in the isolated diagnostic; this does not prove it was the sole cause of both earlier uninstrumented timeouts.",
+  "reclaimed_inactive_generated_compiler_bytes": 358244437,
+  "deleted_user_data_source_evidence_lockfiles_or_deliveries": false,
+  "recovery_evidence": [
+    "category-after-reclaim.txt",
+    "combined-final-source.txt",
+    "combined-followups-final-source.txt"
+  ],
+  "category_isolated_completed_cases": 10,
+  "recovered_previous_source_cases": 702,
+  "final_source_cases": 757,
+  "no_test_disabled_or_timeout_bypass": true,
+  "not_sum_of_attempt_counters": true
+}

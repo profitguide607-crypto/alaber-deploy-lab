@@ -1,0 +1,267 @@
+{
+  "phase": "R15",
+  "mode": "static_source_text_only",
+  "passed": true,
+  "opened_database": false,
+  "executed_business_transactions": false,
+  "ui_acceptance_executed": false,
+  "built_or_deployed": false,
+  "checks": [
+    {
+      "name": "Migration 066 registered without applying or rewriting historic schema",
+      "passed": true
+    },
+    {
+      "name": "Decision identity binds company actor family resource action key",
+      "passed": true
+    },
+    {
+      "name": "Decision protocol and request hash fixed and bounded",
+      "passed": true
+    },
+    {
+      "name": "Accepted result must commit effect and store result without error",
+      "passed": true
+    },
+    {
+      "name": "Rejected result must contain no effect or result and explicit allowed client error",
+      "passed": true
+    },
+    {
+      "name": "Terminal receipts cannot be edited or deleted",
+      "passed": true
+    },
+    {
+      "name": "Rejected command cannot later enter legacy idempotency path",
+      "passed": true
+    },
+    {
+      "name": "Legacy committed receipt cannot be converted into negative evidence",
+      "passed": true
+    },
+    {
+      "name": "Canonical hash sorts object keys preserves arrays and only safe integer numbers",
+      "passed": true
+    },
+    {
+      "name": "Client hash independently uses UTF8 SHA256 sorted keys safe integer and preserved arrays",
+      "passed": true
+    },
+    {
+      "name": "No business work starts outside one immediate outer accounting transaction",
+      "passed": true
+    },
+    {
+      "name": "Legacy and prior terminal decisions checked before savepoint effects",
+      "passed": true
+    },
+    {
+      "name": "Applied receipt replays result rather than re-executing work",
+      "passed": true
+    },
+    {
+      "name": "Changed payload or reusing same family key for another action/resource is refused",
+      "passed": true
+    },
+    {
+      "name": "Rejection remains terminal on replay with original negative proof",
+      "passed": true
+    },
+    {
+      "name": "Failed effect is rolled back and savepoint released before writing decision",
+      "passed": true
+    },
+    {
+      "name": "Only explicit 400 404 409 domain errors yield no-effect receipts",
+      "passed": true
+    },
+    {
+      "name": "Unknown errors authentication failures legacy conflicts and storage failure never manufacture rejection",
+      "passed": true
+    },
+    {
+      "name": "Rejection is thrown after the outer commit returns not inside rollback scope",
+      "passed": true
+    },
+    {
+      "name": "Shipping mutation replaces outer transaction but preserves legacy hash replay revision checks",
+      "passed": true
+    },
+    {
+      "name": "Failure closure refreshes warehouse authorization before terminal replay",
+      "passed": true
+    },
+    {
+      "name": "Refund reserve and refund events carry separate canonical actions with original legacy scopes",
+      "passed": true
+    },
+    {
+      "name": "Current authorization protects read-only receipt endpoints",
+      "passed": true
+    },
+    {
+      "name": "Receipt lookup never lets caller substitute original actor",
+      "passed": true
+    },
+    {
+      "name": "Missing receipt never states no effect and does not write any decision",
+      "passed": true
+    },
+    {
+      "name": "New receipt endpoint registered in existing commerce module",
+      "passed": true
+    },
+    {
+      "name": "Client receipt fetch is read-only with redirects disabled",
+      "passed": true
+    },
+    {
+      "name": "Client validates complete receipt identity plus exact wire-body hash",
+      "passed": true
+    },
+    {
+      "name": "Client recognizes rejection only from explicit valid no-effect decision",
+      "passed": true
+    },
+    {
+      "name": "Client requires accepted decision to contain committed mapped result",
+      "passed": true
+    },
+    {
+      "name": "Local receipt persistence is atomic and compares captured intent against latest state",
+      "passed": true
+    },
+    {
+      "name": "Local proof and intent cannot silently skip writes protected by outbox",
+      "passed": true
+    },
+    {
+      "name": "Local proof is append-only and original request remains embedded in terminal intent",
+      "passed": true
+    },
+    {
+      "name": "Aftercare review uses scoped work and refuses local-only or restore-quarantined network",
+      "passed": true
+    },
+    {
+      "name": "Both review paths pin API destination before and after async receipt fetch",
+      "passed": true
+    },
+    {
+      "name": "Applied aftercare receipt rechecks result company/order before persistence",
+      "passed": true
+    },
+    {
+      "name": "Applied shipping receipt rechecks full original category mutation acknowledgement",
+      "passed": true
+    },
+    {
+      "name": "Decision histories are filtered by company order and original actor",
+      "passed": true
+    },
+    {
+      "name": "Existing aftercare UI exposes independent receipt read and preserves history",
+      "passed": true
+    },
+    {
+      "name": "Existing shipping UI exposes independent receipt read and scope-guards response message",
+      "passed": true
+    },
+    {
+      "name": "Existing aftercare legacy uncertainty gate remains not silently cleared",
+      "passed": true
+    },
+    {
+      "name": "Provider event duplicate check hash insert status changes and notification share one transaction",
+      "passed": true
+    },
+    {
+      "name": "Provider event id is not accepted for changed intent or changed payload",
+      "passed": true
+    },
+    {
+      "name": "New provider evidence uses cryptographic digest and legacy base64 is read-only compatibility",
+      "passed": true
+    },
+    {
+      "name": "Provider evidence cannot be edited or deleted by migration",
+      "passed": true
+    },
+    {
+      "name": "Successful provider notice requires exact amount currency and external reference",
+      "passed": true
+    },
+    {
+      "name": "Provider route binds configured identity rejects unsigned or ambiguous delimiters",
+      "passed": true
+    },
+    {
+      "name": "Signature compares fixed-sized decoded hex not variable UTF8 strings",
+      "passed": true
+    },
+    {
+      "name": "Provider success cannot be downgraded and must not assert accounting receipt",
+      "passed": true
+    },
+    {
+      "name": "Active intent replay uses its actual method amount currency",
+      "passed": true
+    },
+    {
+      "name": "Any prior terminal provider history blocks replacement intents pending independent reconciliation",
+      "passed": true
+    },
+    {
+      "name": "Attempt identity is reused only for same active package; no new relaunch after return",
+      "passed": true
+    },
+    {
+      "name": "Provider create attempt returned and webhook each have immediate outer transaction",
+      "passed": true
+    },
+    {
+      "name": "Receipt replay rechecks current warehouse cost-center scope before returning old receipt",
+      "passed": true
+    },
+    {
+      "name": "Webhook amount DTO enforces positive bounded safe minor units",
+      "passed": true
+    },
+    {
+      "name": "Source suite neither opens a database nor executes business/domain code",
+      "passed": true
+    },
+    {
+      "name": "Payment intent repository pins current session selected company database quarantine and API origin",
+      "passed": true
+    },
+    {
+      "name": "Payment responses validate invoice method amount currency and attempt identity without zero fallbacks",
+      "passed": true
+    },
+    {
+      "name": "Durable local launch hold is committed before network attempt and checked for dirty rows",
+      "passed": true
+    },
+    {
+      "name": "Returning from app never deletes or releases the durable launch hold",
+      "passed": true
+    },
+    {
+      "name": "External launch rechecks account database generation invoice currency and exact server amount after awaits",
+      "passed": true
+    },
+    {
+      "name": "App return matches active scheme host path intent nonce and original scope before server update",
+      "passed": true
+    },
+    {
+      "name": "External return URI includes correctly encoded intent and nonce",
+      "passed": true
+    },
+    {
+      "name": "Existing payment proof screen exposes launch evidence and disables replacement launches",
+      "passed": true
+    }
+  ]
+}

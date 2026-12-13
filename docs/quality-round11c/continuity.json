@@ -1,0 +1,38 @@
+{
+  "phase": "R11-C",
+  "date": "2026-11-02",
+  "base_commit": "156ab96b58e5740cad528f5e521b939612a35505",
+  "status": "source-only, static-verified, NOT behaviorally accepted",
+  "next_steps": [
+    "Review the exact R11-C diff first; no build, deployment, business fixtures or tool-opened SQLite.",
+    "Prioritize R11C-08: design reconciliation for controlled reconnect; retain quarantine until a reviewed authoritative flow exists.",
+    "Review R11C-11 deferred local writes and native multi-process behavior; a cooperative web lock is NOT a universal database lock.",
+    "R11C-09 remains UI-only and deferred until the overall plan is finished. Web Locks support and HTTPS are now required; no silent fallback.",
+    "Before future deployment close every old non-cooperating tab on the same origin; retain one current tab.",
+    "Then inspect and close existing R10 failed-delivery/refund and secondary-login presentation obligations; reuse modules rather than duplicate.",
+    "Proceed with dedicated dynamic ledger and multi-currency round, then the inherited delivery/payments/catalog/notifications/reports/WhatsApp tasks.",
+    "At approved release only: one synthetic UI experiment, verify the saved SQLite/media archive, then restore it for subsequent UI tests."
+  ],
+  "do_not": [
+    "Do not clear restore_review_required, force/steal browser locks, open an alternate IndexedDB name or introduce shadow DBs.",
+    "Do not treat 17 source contracts as runtime tests, human UAT, encryption roundtrip or proof of SQLite/WASM compatibility.",
+    "Do not generate transactions, seed test databases or run legacy business tests from tools.",
+    "Do not sum currencies, alter historical invoices, include synthetic fixtures/images in runtime assets or delete user data automatically."
+  ],
+  "read_first": [
+    "AGENTS.md",
+    "docs/quality-round11c/tasks.json",
+    "docs/quality-round11c/ui-acceptance-plan.json",
+    "app/lib/core/database/web_workspace_lock.dart",
+    "app/lib/core/networking/maintenance_network_gate.dart",
+    "app/lib/core/networking/auth_interceptor.dart",
+    "app/lib/core/database/local_database_factory_web.dart"
+  ],
+  "reconnect_approval_implemented": false,
+  "browser_lock_behavior_verified": false,
+  "native_multi_process_lock_implemented": false,
+  "behavioral_tests_executed": false,
+  "sqlite_data_backup_created": false,
+  "builds_executed": false,
+  "deployment_changed": false
+}

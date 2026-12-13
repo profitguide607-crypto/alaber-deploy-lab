@@ -1,0 +1,11 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_sales_reservation_readonly_test.dart
+00:00 +0: open order states reserve once without stock or journal writes
+00:00 +1: shipment cancellation rejection and completed orders release reservation
+00:00 +2: shipping excludes its own reservation but not other orders
+00:00 +3: warehouse and company reservations never leak across scope
+00:00 +4: ambiguous duplicate order and invalid quantity fail closed
+00:00 +5: current authoritative price scope stock and publication allow checkout
+00:00 +6: changed price or currency cannot silently reuse stale cart
+00:00 +7: unpublished disabled or foreign warehouse cannot be purchased
+00:00 +8: reservations reduce purchase capacity without allowing overbooking
+00:00 +9: All tests passed!

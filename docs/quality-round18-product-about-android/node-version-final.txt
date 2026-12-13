@@ -1,0 +1,232 @@
+TAP version 13
+# Subtest: production URL validator accepts only canonical HTTPS API paths
+ok 1 - production URL validator accepts only canonical HTTPS API paths
+  ---
+  duration_ms: 5.740364
+  type: 'test'
+  ...
+# Subtest: production release requires explicit environment enablement, exact URL approval and signing inputs
+ok 2 - production release requires explicit environment enablement, exact URL approval and signing inputs
+  ---
+  duration_ms: 1.367059
+  type: 'test'
+  ...
+# Subtest: release validator exports the canonical approved URL for the subsequent build steps
+ok 3 - release validator exports the canonical approved URL for the subsequent build steps
+  ---
+  duration_ms: 69.439926
+  type: 'test'
+  ...
+# Subtest: Android release manifest grants INTERNET in the main variant, not only debug
+ok 4 - Android release manifest grants INTERNET in the main variant, not only debug
+  ---
+  duration_ms: 0.855915
+  type: 'test'
+  ...
+# Subtest: workflow builds one unified Web and Android app with protected production gates
+ok 5 - workflow builds one unified Web and Android app with protected production gates
+  ---
+  duration_ms: 2.16484
+  type: 'test'
+  ...
+# Subtest: Gradle selects protected signing in production mode and debug signing only for preview mode
+ok 6 - Gradle selects protected signing in production mode and debug signing only for preview mode
+  ---
+  duration_ms: 0.430715
+  type: 'test'
+  ...
+# Subtest: offline review shares the unified package id and cannot be a production release
+ok 7 - offline review shares the unified package id and cannot be a production release
+  ---
+  duration_ms: 0.277078
+  type: 'test'
+  ...
+# Subtest: local offline v7a workflow uses loopback, locks Dio, and packages only armeabi-v7a
+ok 8 - local offline v7a workflow uses loopback, locks Dio, and packages only armeabi-v7a
+  ---
+  duration_ms: 0.837187
+  type: 'test'
+  ...
+# Subtest: legacy release entry delegates to the canonical protected workflow without deleting APK outputs
+ok 9 - legacy release entry delegates to the canonical protected workflow without deleting APK outputs
+  ---
+  duration_ms: 1.211475
+  type: 'test'
+  ...
+# Subtest: review package preserves compiled bytes and identifies v24 not production
+ok 10 - review package preserves compiled bytes and identifies v24 not production
+  ---
+  duration_ms: 4.657111
+  type: 'test'
+  ...
+# Subtest: compiled loader uses same-origin CanvasKit without active service worker
+ok 11 - compiled loader uses same-origin CanvasKit without active service worker
+  ---
+  duration_ms: 1.766444
+  type: 'test'
+  ...
+# Subtest: customer UI has no build overlay or version title; SPA fallback matches
+ok 12 - customer UI has no build overlay or version title; SPA fallback matches
+  ---
+  duration_ms: 3.92477
+  type: 'test'
+  ...
+# Subtest: incomplete source commit rejected before packaging
+ok 13 - incomplete source commit rejected before packaging
+  ---
+  duration_ms: 0.666222
+  type: 'test'
+  ...
+# Subtest: uncompiled loader template rejected without changing output
+ok 14 - uncompiled loader template rejected without changing output
+  ---
+  duration_ms: 0.594918
+  type: 'test'
+  ...
+# Subtest: retirement code preserves private storage
+ok 15 - retirement code preserves private storage
+  ---
+  duration_ms: 1.163859
+  type: 'test'
+  ...
+# Subtest: compiled product version can match 3.1 without changing the site identity or production gates
+ok 16 - compiled product version can match 3.1 without changing the site identity or production gates
+  ---
+  duration_ms: 1.055564
+  type: 'test'
+  ...
+# Subtest: invalid compiled version is rejected without changing output
+ok 17 - invalid compiled version is rejected without changing output
+  ---
+  duration_ms: 1.08726
+  type: 'test'
+  ...
+# Subtest: public settings roundtrip has presentation only
+ok 18 - public settings roundtrip has presentation only
+  ---
+  duration_ms: 1.953319
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects array
+ok 19 - pure server validator rejects array
+  ---
+  duration_ms: 0.478022
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects unknown
+ok 20 - pure server validator rejects unknown
+  ---
+  duration_ms: 0.196588
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects title
+ok 21 - pure server validator rejects title
+  ---
+  duration_ms: 0.109052
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects color
+ok 22 - pure server validator rejects color
+  ---
+  duration_ms: 0.106554
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects motion
+ok 23 - pure server validator rejects motion
+  ---
+  duration_ms: 0.10319
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects duplicate
+ok 24 - pure server validator rejects duplicate
+  ---
+  duration_ms: 0.157872
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects emptyTitle
+ok 25 - pure server validator rejects emptyTitle
+  ---
+  duration_ms: 0.133452
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects badID
+ok 26 - pure server validator rejects badID
+  ---
+  duration_ms: 0.271992
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects query
+ok 27 - pure server validator rejects query
+  ---
+  duration_ms: 0.426457
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects http
+ok 28 - pure server validator rejects http
+  ---
+  duration_ms: 0.207758
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects credentials
+ok 29 - pure server validator rejects credentials
+  ---
+  duration_ms: 0.107219
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects base64
+ok 30 - pure server validator rejects base64
+  ---
+  duration_ms: 0.084045
+  type: 'test'
+  ...
+# Subtest: pure server validator rejects tooMany
+ok 31 - pure server validator rejects tooMany
+  ---
+  duration_ms: 0.064692
+  type: 'test'
+  ...
+# Subtest: controller is company-bound public projection and guarded write with revision CAS
+ok 32 - controller is company-bound public projection and guarded write with revision CAS
+  ---
+  duration_ms: 1.613866
+  type: 'test'
+  ...
+# Subtest: local presentation descriptor cannot generic-sync or replay
+ok 33 - local presentation descriptor cannot generic-sync or replay
+  ---
+  duration_ms: 0.186535
+  type: 'test'
+  ...
+# Subtest: new migration is additive and does not alter legacy tables or permissions
+ok 34 - new migration is additive and does not alter legacy tables or permissions
+  ---
+  duration_ms: 0.687033
+  type: 'test'
+  ...
+# Subtest: header never reads runtime or shows a sync lamp
+ok 35 - header never reads runtime or shows a sync lamp
+  ---
+  duration_ms: 0.193766
+  type: 'test'
+  ...
+# Subtest: static packaging changes loader only and never the compiled application
+ok 36 - static packaging changes loader only and never the compiled application
+  ---
+  duration_ms: 36.962271
+  type: 'test'
+  ...
+# Subtest: startup retires only Flutter asset caches and preserves private storage
+ok 37 - startup retires only Flutter asset caches and preserves private storage
+  ---
+  duration_ms: 1.43237
+  type: 'test'
+  ...
+1..37
+# tests 37
+# suites 0
+# pass 37
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1174.621128

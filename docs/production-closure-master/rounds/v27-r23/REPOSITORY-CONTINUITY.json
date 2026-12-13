@@ -1,0 +1,82 @@
+{
+  "task": "LEGACY-REPOSITORY-CONTINUITY",
+  "date": "2026-11-22",
+  "scope": "remote Git refs and historical ancestry; no runtime, deployment or signing approval",
+  "remote": "https://github.com/yemenfasterb/Yemenfast11.11.2026",
+  "reviewRef": "9ed4440f2262644b7a6ba1e1a2942652bb5aa76f",
+  "checks": [
+    {
+      "kind": "tag",
+      "name": "alaber-review-b59-df49ff3a37c6",
+      "expected": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+      "actual": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+      "method": "exact_match",
+      "passed": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-review-b59-056c2f15eaa2",
+      "expected": "056c2f15eaa2d6a8243d0feec7e91c32a58d469c",
+      "actual": "056c2f15eaa2d6a8243d0feec7e91c32a58d469c",
+      "method": "exact_match",
+      "passed": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-r23-b56",
+      "expected": "c8379a634f26941a0dda6cc07bc1aadde73ecff9",
+      "actual": "c8379a634f26941a0dda6cc07bc1aadde73ecff9",
+      "method": "exact_match",
+      "passed": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-chat-b54",
+      "expected": "75a70a536acc28f37c25b348a69992a6c396f70a",
+      "actual": "75a70a536acc28f37c25b348a69992a6c396f70a",
+      "method": "exact_match",
+      "passed": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-build-b59-df49ff3a37c6",
+      "expected": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+      "actual": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+      "method": "exact_match",
+      "passed": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-build-b59-056c2f15eaa2",
+      "expected": "056c2f15eaa2d6a8243d0feec7e91c32a58d469c",
+      "actual": "056c2f15eaa2d6a8243d0feec7e91c32a58d469c",
+      "method": "exact_match",
+      "passed": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-3.1.0-r20-owner-candidate-b32",
+      "expected": "debf5d5e6a8c20f84f3e27e221852ecfd6dafab4",
+      "actual": "debf5d5e6a8c20f84f3e27e221852ecfd6dafab4",
+      "method": "exact_match",
+      "passed": true
+    },
+    {
+      "kind": "branch",
+      "name": "main",
+      "expected": "7b7bd5e5b7ce506993833484ac7167fff926cf65",
+      "actual": "8e13e801f115c9f50a5693224000b30d6408c6a9",
+      "method": "baseline_is_ancestor",
+      "passed": true
+    },
+    {
+      "kind": "branch",
+      "name": "v19-cycles",
+      "expected": "934f3183f3998b1c315c6f73c6825388ca2dd1df",
+      "actual": "2ced605d0b249b1aa25306071cc3dc99cfc9fad0",
+      "method": "baseline_is_ancestor",
+      "passed": true
+    }
+  ],
+  "protectedRefWrites": false
+}

@@ -1,0 +1,201 @@
+{
+  "phase": "R16-S06-purchase-posting",
+  "date": "2026-11-03",
+  "baseline_commit": "f6fa31926b6edd3a2e25587d766c871e4d61d87b",
+  "checks": [
+    {
+      "name": "dart-format",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "flutter-analyze",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "typescript",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "backup-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "company-commerce-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "address-outbox-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cart-user-guards-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "commerce-replay-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "recovery-feature-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cloud-delivery-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "aftercare-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "command-decisions-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "commercial-settings-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "local-sales-tax-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-tax-report-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "sync-delivery-safety-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "operation-version-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "stock-valuation-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "purchase-posting-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "clean-product-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "line-limits",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "diff-check",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "prior-server-migrations-unchanged",
+      "category": "static",
+      "count": 67,
+      "passed": true
+    },
+    {
+      "name": "snapshot-schema-copy-validation-unchanged",
+      "category": "static",
+      "paths": [
+        "app/lib/core/database/local_database_snapshot.dart",
+        "app/lib/core/database/local_database_snapshot_validation.dart",
+        "app/lib/core/database/local_database_backup.dart",
+        "app/lib/core/database/snapshot_memory_file.dart"
+      ],
+      "passed": true
+    },
+    {
+      "name": "dependencies-unchanged",
+      "category": "static",
+      "paths": [
+        "app/pubspec.yaml",
+        "app/pubspec.lock",
+        "server/package.json",
+        "server/package-lock.json"
+      ],
+      "passed": true
+    }
+  ],
+  "static_gate_count": 25,
+  "source_contract_count": 583,
+  "new_purchase_source_contract_count": 48,
+  "all_executed_checks_passed": true,
+  "previous_technical_tests_retained_not_rerun": 33,
+  "previous_technical_evidence": "../quality-round16-stock-valuation/verification.json",
+  "technical_runtime_tests_executed_this_stage": 0,
+  "financial_runtime_tests_executed": 0,
+  "business_transactions_executed": false,
+  "historical_business_database_modified": false,
+  "business_cycle_accepted": false,
+  "purchase_financial_ui_accepted": false,
+  "purchase_duplicate_inventory_posting_source_fixed": true,
+  "fictional_BASE_journal_removed_for_new_documents": true,
+  "historical_BASE_or_duplicate_journals_deleted": false,
+  "net_discounted_stock_and_input_tax_separated": true,
+  "foreign_rate_snapshot_source_implemented": true,
+  "inventory_cost_variance_completed": false,
+  "catalog_adjustment_valuation_completed": false,
+  "realized_unrealized_fx_completed": false,
+  "historical_migration_accepted": false,
+  "device_sync_accepted": false,
+  "external_provider_accepted": false,
+  "local_schema_version": 2,
+  "schema_migration_added": false,
+  "backup_schema_validation_relaxed": false,
+  "application_release_build_performed": false,
+  "surge_v24_deployed": false,
+  "frontend_backup_restore_accepted": false,
+  "user_business_backup_created": false,
+  "backup_password_issued": false,
+  "final_delivery_completed": false,
+  "production_ready": false,
+  "release_allowed": false
+}

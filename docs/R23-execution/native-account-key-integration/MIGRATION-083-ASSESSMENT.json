@@ -1,0 +1,34 @@
+{
+  "read_only_assessment": true,
+  "migration_083_executed": false,
+  "migration_083_changed_or_approved": false,
+  "necessary_for_account_key_binding": false,
+  "proof": "192 Flutter and 118 server selected checks; new actual owner-dialog/HTTP key flow and initial definition import operate on schema <=082.",
+  "current_full_native_bootstrap_would_run_registered_083": true,
+  "bootstrap_source": "server/src/database.service.ts MIGRATIONS registry and migration iteration",
+  "existing_definition_reconciliation_queries_083_tables": true,
+  "sources": [
+    "server/src/auth/native-definition-reconcile-storage.ts",
+    "server/src/auth/native-definition-reconciliation.ts"
+  ],
+  "unavoidable_necessity_proven": false,
+  "alternatives_inspected": [
+    {
+      "option": "Reuse existing immutable native_definition_chunks with distinct reconciliation transfer namespace and idempotency_records/audit_log",
+      "basis": [
+        "server/src/migrations/079_native_definition_import.ts",
+        "server/src/migrations/003_commerce.ts"
+      ],
+      "status": "Potential no-new-schema alternative only, NOT implemented or proven equivalent. Needs bounded storage/security/compatibility analysis; existing receipts/import rows must not be changed."
+    },
+    {
+      "option": "Keep current 083-specific definition storage and seek explicit owner approval for 083",
+      "status": "Not chosen or authorized; current bootstrap dependency is not proof of unavoidable necessity."
+    },
+    {
+      "option": "Run native host on a copied/parallel database or silently filter registry in production",
+      "status": "Rejected; fixture <=082 is test evidence only, not a real workspace fallback or production migration policy."
+    }
+  ],
+  "decision": "No new migration, no 083 execution, no removal or fingerprint modification; keep remaining full native/definition gate open."
+}

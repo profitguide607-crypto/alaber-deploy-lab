@@ -1,0 +1,37 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":23264,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2042}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":15,"line":null,"column":null,"url":null},"type":"group","time":2044}
+{"test":{"id":3,"name":"explicit company/inventory mapping projects original IDs, currencies and raw role metadata without local writes","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":19,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":2044}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2512}
+{"test":{"id":4,"name":"code cannot be silently invented or guessed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":2513}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2687}
+{"test":{"id":5,"name":"inventory cannot be silently invented or guessed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":2688}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2852}
+{"test":{"id":6,"name":"wrong-company cannot be silently invented or guessed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":2853}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3013}
+{"test":{"id":7,"name":"changed company invalidates pending approval before sending any chunk","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":82,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":3013}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3186}
+{"test":{"id":8,"name":"changed ledger_account invalidates pending approval before sending any chunk","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":82,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":3187}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3349}
+{"test":{"id":9,"name":"changed warehouse invalidates pending approval before sending any chunk","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":82,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":3350}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3508}
+{"test":{"id":10,"name":"lost chunk acknowledgment resumes from server indices with identical hash and no resent chunk","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":102,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":3509}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3829}
+{"test":{"id":11,"name":"discarded commit reply is recovered by same transfer and commit without duplicate staging","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":126,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":3829}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4148}
+{"test":{"id":12,"name":"malformed chunk manifest_hash prevents canonical commit","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":161,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":4149}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4310}
+{"test":{"id":13,"name":"malformed chunk chunk_index prevents canonical commit","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":161,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":4311}
+{"testID":13,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4471}
+{"test":{"id":14,"name":"malformed chunk chunk_hash prevents canonical commit","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":161,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":4471}
+{"testID":14,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4632}
+{"test":{"id":15,"name":"malformed chunk canonical_committed prevents canonical commit","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":161,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":4633}
+{"testID":15,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4793}
+{"test":{"id":16,"name":"warehouse context changes during status await cannot send a chunk","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":184,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":4794}
+{"testID":16,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4947}
+{"test":{"id":17,"name":"large local chart is split into bounded payloads with no dropped account or invented balance","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":206,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart"},"type":"testStart","time":4948}
+{"testID":17,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8492}
+{"success":true,"type":"done","time":8516}

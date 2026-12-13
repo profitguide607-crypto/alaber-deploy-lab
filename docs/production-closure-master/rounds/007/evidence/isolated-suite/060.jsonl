@@ -1,0 +1,13 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":24690,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r30_assistant_chat_widget_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r30_assistant_chat_widget_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":11,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":9371}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":null,"column":null,"url":null},"type":"group","time":9373}
+{"test":{"id":3,"name":"chat answers with sources and explicit clear removes local memory","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":87,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r30_assistant_chat_widget_readonly_test.dart"},"type":"testStart","time":9374}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":10965}
+{"test":{"id":4,"name":"permission change blanks retained chat and disables query","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":105,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r30_assistant_chat_widget_readonly_test.dart"},"type":"testStart","time":10969}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11424}
+{"test":{"id":5,"name":"five minute memory expires, no disk persistence","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":117,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r30_assistant_chat_widget_readonly_test.dart"},"type":"testStart","time":11425}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11788}
+{"success":true,"type":"done","time":11829}

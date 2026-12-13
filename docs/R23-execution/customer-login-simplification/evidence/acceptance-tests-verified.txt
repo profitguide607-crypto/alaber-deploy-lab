@@ -1,0 +1,132 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: (setUpAll)
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: phone formatting and email case resolve local key without signing in or remote requests
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: shared contact returns choices, never first-account authentication
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: unknown contact cannot create an identity or trigger biometric prompt
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: temporary session clears previous bearer and selection but keeps customer profile
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: remember choice occurs after valid proof and stores account reference only
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: dismissed session choice does not sign in or overwrite previous session marker
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: revocation during persistence dialog prevents session commit
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: cancelled biometric never opens persistence chooser or creates a session
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: switching accounts requires sign-out and fresh proof; profiles remain independent
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: local stores grant only customer ceiling; remote company membership is never inferred
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: even forged owner flags and staff scopes cannot promote a device customer
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: owner can reduce device-customer permissions but cannot add staff rights or password fallback
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: staged customer login phone -> fingerprint -> temporary session width=360.0
+00:02 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: staged customer login phone -> fingerprint -> temporary session width=1024.0
+00:04 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: (tearDownAll)
+00:04 +14: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart
+00:05 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: real P-256 verifier accepts DER and rejects changed payload/key/signature
+00:05 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: name and contact enrollment persists identity, audit and independent pin without roles or session
+00:05 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: ""
+00:05 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: "12"
+00:05 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: "abc"
+00:05 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: "+012345678"
+00:05 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: "1\n2345678"
+00:05 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: no country guessed for contacts; 00 prefix canonicalized
+00:05 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: duplicate contact requires explicit consent and never merges accounts
+00:05 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: no hardware or cancelled biometric creates no account
+00:05 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: secure trust write failure never publishes an account
+00:05 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: enrollment audit failure rolls identity writes back atomically
+00:05 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: changed context during biometric wait rejects enrollment
+00:05 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: changed restore during biometric wait rejects enrollment
+00:05 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: changed maintenance during biometric wait rejects enrollment
+00:05 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: changed expiry during biometric wait rejects enrollment
+00:05 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: fresh nonce on every login and old proof cannot be replayed
+00:05 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: full SQLite record rollback cannot overwrite an independent trust pin
+00:05 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: missing pin is never re-created or rebound on login
+00:05 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: local privilege or company-role injection rejected before signature
+00:05 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: revocation stops the old device key without deleting account data
+00:05 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: recovery rotates key and one-use recovery code without granting roles
+00:05 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: wrong recovery code performs no native operation
+00:05 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: lost trust write acknowledgment resumes committed recovery without old-code replay
+00:06 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: failure before trust advance aborts pending recovery and preserves prior usable key
+00:06 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: forced stop after pin advance and before final SQLite commit is recoverable
+00:06 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: concurrent identity work across service instances fails closed
+00:06 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: recovery code can be renewed using the current biometric key without exposing an old secret
+00:06 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: lost rotation response is recoverable with the active key and another signed rotation
+00:06 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: revoked key cannot renew recovery credentials
+00:06 +44: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart
+00:07 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: real notifier enrolls and signs in with device key without remote request or inherited visitor roles
+00:07 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: real notifier refuses enrollment while an existing account owns the session
+00:07 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: actual company switch while native signer awaits prevents registration writes
+00:07 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: password login cannot bypass a device-bound account, even with the credential flag tampered
+00:07 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: device account cannot create a password fallback through the existing change-password entry
+00:07 +49: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: name/phone-only form creates persistent account and one-time recovery card width=360.0
+00:08 +50: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: name/phone-only form creates persistent account and one-time recovery card width=1024.0
+00:09 +51: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_screen_test.dart
+00:09 +51: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_screen_test.dart: successful sign-in navigates to the registered catalog route
+00:11 +52: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_screen_test.dart: portal offers guest entry and explicit device-bound account registration
+00:11 +53: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart
+00:12 +53: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: (setUpAll)
+00:12 +53: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: anonymous sign-in never reads the company directory
+00:13 +54: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: customer never sees managed company selection even if directory provider has other companies
+00:13 +55: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: verified manager sees only authorized IDs and equal names do not collapse distinct companies
+00:13 +56: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: narrow sign-in is readable in ar without horizontal overflow
+00:14 +57: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: narrow sign-in is readable in en without horizontal overflow
+00:14 +58: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: (tearDownAll)
+00:14 +58: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart
+00:15 +58: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart: administrative route matrix is evaluated inside the requested company
+00:15 +59: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart: same-company requirements do not combine permissions across companies
+00:15 +60: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart: device routes require the local-only administrator contract
+00:15 +61: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart: local administrator store, cart, and banks remain company-scoped
+00:15 +62: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart: unregistered administrative routes fail closed
+00:15 +63: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart: legacy account permission screen is restricted to authorized admins
+00:15 +64: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart: store, cart and order screens require the matching company permission
+00:15 +65: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart: screen permissions are not borrowed across company scopes
+00:15 +66: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart: deep-link and missing-company resolution never selects an arbitrary scope
+00:15 +67: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart
+00:15 +67: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: guest restore requires exact principal match true
+00:16 +68: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: guest restore requires exact principal match false
+00:16 +69: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: stale cloud tokens never select the first cached local admin implicitly
+00:16 +70: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: new installations default to offline with the configured API URL
+00:16 +71: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: restores and authenticates a saved user entirely offline
+00:17 +72: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/offline_session_test.dart: local admin password change remains offline and device-scoped
+00:17 +73: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart
+00:18 +73: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart: model preserves unique login phone separately from shared contact
+00:18 +74: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart: offline phone alias uses only the bound existing credential and never the shared contact
+00:19 +75: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart
+00:20 +75: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: exact scheme, host, port and API-path boundary, never arbitrary absolute URL
+00:20 +76: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: unbound legacy online tokens are retained but never transmitted
+00:20 +77: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: another issuer cannot receive access token or trigger refresh
+00:20 +78: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: absolute URL override cannot bypass base URL authority
+00:20 +79: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: matching authority attaches one bearer and disables redirects
+00:20 +80: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: login never forwards a former bearer or follows redirects
+00:20 +81: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: delayed response from former authority is rejected without erasing tokens
+00:20 +82: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: logout body with former refresh token cannot cross authority
+00:20 +83: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: secure storage writes issuer and token pair as one versioned record
+00:20 +84: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: legacy storage is not guessed, silently rebound or erased
+00:20 +85: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: ephemeral session retains issuer but persists no online credentials
+00:20 +86: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/permissions_cloud_admin_test.dart
+00:21 +86: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/permissions_cloud_admin_test.dart: viewer with company and screen manage but no users manage has no cloud write controls
+00:22 +87: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/permissions_cloud_admin_test.dart: entitled manager sees role/member controls but admin stays read-only
+00:22 +88: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/permissions_cloud_admin_test.dart: write permission is never combined across company scopes
+00:22 +89: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/permissions_cloud_admin_test.dart: membership grant waits for success then fetches users again
+00:23 +90: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/permissions_cloud_admin_test.dart: mutation failure is localized and does not reveal exception: network
+00:23 +91: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/permissions_cloud_admin_test.dart: mutation failure is localized and does not reveal exception: 403
+00:23 +92: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/permissions_cloud_admin_test.dart: mutation failure is localized and does not reveal exception: 409
+00:23 +93: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/permissions_screen_test.dart
+00:24 +93: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/permissions_screen_test.dart: requires explicit company selection and renders real fake API members read-only
+00:25 +94: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/permissions_screen_test.dart: shows cloud read failure and retry control without a fake current user
+00:26 +95: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_user_editor_readonly_test.dart
+00:26 +95: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_user_editor_readonly_test.dart: existing user editor closes only after the repository callback completes
+00:28 +96: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_user_editor_readonly_test.dart: failure keeps form values without exposing raw credential-bearing errors
+00:28 +97: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_user_editor_readonly_test.dart: validation prevents the callback for invalid input
+00:29 +98: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_user_editor_readonly_test.dart: editing display name does not silently add a role or permission
+00:29 +99: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_user_editor_readonly_test.dart: phone-only device-customer editor hides staff templates and password fallback
+00:29 +100: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart
+00:30 +100: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart: atomic secure-store refresh loses to a queued logout
+00:30 +101: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart: atomic secure-store refresh cannot replace another signed-in account
+00:30 +102: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart: logout queued after refresh still clears the final credential record
+00:30 +103: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart: late former-user refresh cannot overwrite cleared session
+00:30 +104: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart: late former-user refresh cannot overwrite another customer
+00:30 +105: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart: delayed former-account response is not delivered into new customer context
+00:30 +106: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart: delayed anonymous response is not delivered into new customer context
+00:30 +107: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart
+00:30 +107: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: parallel unauthorized requests share one refresh rotation and replay with new access token
+00:30 +108: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: authenticated auth endpoints retain the bearer token
+00:30 +109: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: expired refresh clears tokens and notifies the session exactly once
+00:30 +110: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/remembered_customer_restore_readonly_test.dart
+00:31 +110: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/remembered_customer_restore_readonly_test.dart: reopening remembered customer session never bypasses a new device proof
+00:32 +111: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/remembered_customer_restore_readonly_test.dart: reopening temporary customer session never bypasses a new device proof
+00:32 +112: All tests passed!

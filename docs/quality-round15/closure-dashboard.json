@@ -1,0 +1,114 @@
+{
+  "phase": "R15",
+  "historical_tasks": 255,
+  "new_tasks": 26,
+  "implemented_source_only": 18,
+  "current_pending_tasks": 8,
+  "historical_followup": {
+    "R14-17": {
+      "original_status_retained": true,
+      "source_followup": "terminal_no_effect_receipts_and_read_only_resolution_for_current_cloud_commands",
+      "historical_operations_reconciled": false,
+      "legacy_absence_is_negative_proof": false,
+      "local_failure_resolution_complete": false
+    },
+    "R14-18": {
+      "original_status_retained": true,
+      "source_followup": "atomic_event_hash_identity_and_non_replacement_guards",
+      "provider_to_ledger_link_complete": false
+    },
+    "R14-19": {
+      "original_status_retained": true,
+      "source_followup": "configured_provider_signature_hardening_no_transfer",
+      "actual_external_payout_complete": false
+    },
+    "R14-16": {
+      "original_status_retained": true,
+      "status": "still_pending_064_065_066_UI_schema_acceptance"
+    },
+    "R14-20": {
+      "original_status_retained": true,
+      "status": "still_pending_valuation_edge_contract"
+    },
+    "R14-21": {
+      "original_status_retained": true,
+      "status": "restore_sync_SQLite_UI_acceptance_still_pending"
+    },
+    "R14-22": {
+      "original_status_retained": true,
+      "status": "all_other_domains_still_require_evidence"
+    },
+    "R14-23": {
+      "original_status_retained": true,
+      "status": "build_and_release_gate_still_blocked"
+    }
+  },
+  "release_blockers": [
+    {
+      "id": "R15-19",
+      "status": "pending_schema_and_runtime_acceptance",
+      "priority": "P0",
+      "title": "قبول 064/065/066 وقرارات الرفض والنجاح تحت أعطال حقيقية ومن الواجهة؛ فحص المصدر لا ينفذ SQL ولا يثبت التراجع أو توازن القيود تشغيلًا."
+    },
+    {
+      "id": "R15-20",
+      "status": "pending_historical_reconciliation",
+      "priority": "P0",
+      "title": "مصالحة التاريخ والعمليات القديمة/المحلية المرفوضة أو غير المؤكدة التي لا تملك إيصال قرار نهائي. لا ترحيل جماعي إلى rejected، ولا تحويل تعارض بصمة قديم إلى دليل عدم تنفيذ."
+    },
+    {
+      "id": "R15-21",
+      "status": "pending_provider_ledger_linking",
+      "priority": "P0",
+      "title": "ربط نوايا وأحداث المزود بسندات ودفتر محاسبي وقرارات مستقلة. يبقى حظر المتابعة عند أي تاريخ payment_intents قائماً؛ لم يزل تحصين webhook هذا الحظر."
+    },
+    {
+      "id": "R15-22",
+      "status": "pending_launch_hold_resolution",
+      "priority": "P0",
+      "title": "إتمام عقد تحرير سياج payment_app_launch بأدلة مستقلة عن العودة وحالة التطبيق، وقبول إغلاق العملية/تعدد الأجهزة/فقد الرد. عدم فتح التطبيق لا يبرر حذف المحاولة آلياً."
+    },
+    {
+      "id": "R15-23",
+      "status": "pending_external_provider_acceptance",
+      "priority": "P0",
+      "title": "اعتماد المزود الفعلي وإعداد PAYMENT_WEBHOOK_PROVIDER وسر خادمي ومطابقة توقيعه وموافقاته وبيئة اختبار معتمدة، والتكامل الحقيقي للتحويل والاسترداد. لا تحويل خارجي في هذه الجولة."
+    },
+    {
+      "id": "R15-24",
+      "status": "pending_inventory_and_all_domain_closures",
+      "priority": "P1",
+      "title": "قبول تقييم مخزون صفري/غير قابل للاستعادة الدقيقة وبقية الحسابات والعملات والكتالوج والبحث والتقارير وواتساب وإجراءات الحفظ. الأعمال التاريخية محفوظة دون إغلاق عام."
+    },
+    {
+      "id": "R15-25",
+      "status": "pending_restore_sync_and_quality_acceptance",
+      "priority": "P0",
+      "title": "قبول التعافي والاستعادة والأقفال والتزامن من التطبيق ثم تصدير SQLite حقيقي مع الصور بعد اكتمال الخطة، واستكمال أدلة الأمان والخصوصية والتراخيص والحوكمة والإتاحة والأداء."
+    },
+    {
+      "id": "R15-26",
+      "status": "blocked_final_release",
+      "priority": "P0",
+      "title": "اعتماد مالك المشروع لبيئة قبول جاهزة ثم بوابة إصدار منفصلة تطابق مخطط وخادم وعميل؛ لا بناء أو نشر ويب/تطبيق/محلي أثناء التطوير ولا ادعاء جاهزية نهائية."
+    }
+  ],
+  "opened_database": false,
+  "business_transactions_executed": false,
+  "business_tests_executed": false,
+  "ui_acceptance_executed": false,
+  "migrations_executed": false,
+  "builds_executed": false,
+  "deployed": false,
+  "sqlite_data_backup_created": false,
+  "restore_review_cleared": false,
+  "historical_reconciliation_complete": false,
+  "whole_plan_completed": false,
+  "production_ready": false,
+  "all_repository_guards_complete": false,
+  "external_provider_transfer_initiated": false,
+  "external_refund_provider_integration_complete": false,
+  "runtime_command_decisions_accepted": false,
+  "provider_intent_ledger_linking_complete": false,
+  "payment_launch_hold_release_contract_complete": false
+}

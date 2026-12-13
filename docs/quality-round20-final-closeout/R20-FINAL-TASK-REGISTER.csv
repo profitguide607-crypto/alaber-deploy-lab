@@ -1,0 +1,29 @@
+id,priority,owner_role,status,classification,title_ar
+R20-01,P0,Release engineer,source_verified,documentation,تثبيت المرشح وبصمات المصدر والحزم
+R20-02,P0,CI maintainer,completed_cloud_884_components_46_node,release_gate,Dart وTypeScript والمكونات وسياسات المصدر
+R20-03,P0,Owner + accountant,not_executed_current_UI,production_blocker,R16 المرتجعات والمدفوعات الجزئية والكاملة
+R20-04,P0,Owner + accountant,not_executed_current_UI,production_blocker,العملات والتقييم والإقفال السنوي والعكس
+R20-05,P0,Owner + QA,component_only_runtime_open,production_blocker,دوام حجز المخزون ومنع التكرار
+R20-06,P0,Owner + developer,not_implemented_full_flow,production_blocker,المصالحة المفوضة وفك الحظر
+R20-07,P0,Backend QA,not_executed,production_blocker,قراءة الدفع وتوافق الخادم
+R20-08,P0,Security QA,component_only,production_blocker,عزل الشركات والجلسات والكتابة المؤجلة
+R20-09,P0,Developer + owner,not_accepted,production_blocker,تكافؤ النشر المحلي والخادم
+R20-10,P0,Catalog QA,pure_validation_only,production_blocker,استيراد جماعي واستئناف الرد المفقود
+R20-11,P0,Owner + QA,not_executed,production_blocker,SQLite حقيقي مع الصور واستعادة
+R20-12,P0,Platform QA,not_accepted_real_devices,production_blocker,قفل متصفح/جهاز وصيانة
+R20-13,P0,Backend owner,not_deployed,cloud_production_blocker,نشر الخادم والترحيل 069
+R20-14,P0,Licensing owner + QA,signed_local_source_verified_UI_open,subscription_release_gate,تفعيل وتجديد الاشتراك من واجهة المالك
+R20-15,P0,Product owner + developer,not_implemented_full_enforcement,subscription_claim_blocker,سياسة الانتهاء وخادم تراخيص وساعة موثوقة
+R20-16,P1,Release engineer,built_and_signature_verified,candidate_delivery,بناء Android وتحقق توقيع المالك
+R20-17,P0,Device QA,not_executed,production_blocker,تثبيت Android وترقية بنفس المفتاح
+R20-18,P1,Release engineer,built_and_signature_verified_self_signed,candidate_delivery,بناء Windows وتوقيع مالك ذاتي
+R20-19,P0,Windows QA,not_executed,production_blocker,تثبيت Windows وترقية ورجوع آمن
+R20-20,P1,Owner,not_provisioned,public_distribution_gate,شهادة Windows عامة والتوقيت
+R20-21,P0,Operations + security,not_accepted,production_blocker,TLS ومزود الصور والخدمات الخارجية
+R20-22,P1,UX QA,guest_mobile_desktop_reviewed,release_gate,قابلية الوصول واللغتان والشبكة الضعيفة
+R20-23,P1,Documentation,completed,documentation,دليل عربي وإنجليزي وصور
+R20-24,P0,Owner + release engineer,encrypted_owner_vault_verified_ready_for_private_delivery,owner_handoff_gate,تسليم مفاتيح المالك وتجديد الاشتراك
+R20-25,P0,Owner + developer,content_license_supported_no_self_updater,no_rebuild_executable_claim_blocker,تحديث الكود والمحتوى
+R20-26,P1,Release engineer,completed,operations,تنظيف المساحة وSurge
+R20-27,P0,Security + legal reviewer,inventory_prepared,release_gate,الأسرار وتراخيص المكونات والتبعيات
+R20-28,P0,Owner + independent QA,blocked_pending_evidence,production_blocker,قرار الإنتاج والنشر العام

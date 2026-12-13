@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: manual offline owner candidate passes its narrow policy
+ok 1 - manual offline owner candidate passes its narrow policy
+  ---
+  duration_ms: 3.08067
+  type: 'test'
+  ...
+# Subtest: rejects push trigger
+ok 2 - rejects push trigger
+  ---
+  duration_ms: 0.361568
+  type: 'test'
+  ...
+# Subtest: rejects missing approval
+ok 3 - rejects missing approval
+  ---
+  duration_ms: 0.221075
+  type: 'test'
+  ...
+# Subtest: rejects production escalation
+ok 4 - rejects production escalation
+  ---
+  duration_ms: 0.239043
+  type: 'test'
+  ...
+# Subtest: rejects business tests
+ok 5 - rejects business tests
+  ---
+  duration_ms: 0.146292
+  type: 'test'
+  ...
+# Subtest: rejects business server
+ok 6 - rejects business server
+  ---
+  duration_ms: 0.123305
+  type: 'test'
+  ...
+# Subtest: rejects missing offline
+ok 7 - rejects missing offline
+  ---
+  duration_ms: 0.185726
+  type: 'test'
+  ...
+# Subtest: rejects unapproved flutter suite
+ok 8 - rejects unapproved flutter suite
+  ---
+  duration_ms: 0.229115
+  type: 'test'
+  ...
+# Subtest: rejects unknown node suite
+ok 9 - rejects unknown node suite
+  ---
+  duration_ms: 0.32315
+  type: 'test'
+  ...
+# Subtest: v25 manual signed candidate preserves separate production authority
+ok 10 - v25 manual signed candidate preserves separate production authority
+  ---
+  duration_ms: 0.507049
+  type: 'test'
+  ...
+# Subtest: v25 rejects missing approval
+ok 11 - v25 rejects missing approval
+  ---
+  duration_ms: 0.202094
+  type: 'test'
+  ...
+# Subtest: v25 rejects push trigger
+ok 12 - v25 rejects push trigger
+  ---
+  duration_ms: 0.120638
+  type: 'test'
+  ...
+# Subtest: v25 rejects commercial test
+ok 13 - v25 rejects commercial test
+  ---
+  duration_ms: 0.093563
+  type: 'test'
+  ...
+# Subtest: v25 rejects production escalation
+ok 14 - v25 rejects production escalation
+  ---
+  duration_ms: 0.077535
+  type: 'test'
+  ...
+# Subtest: v25 rejects wrong signature
+ok 15 - v25 rejects wrong signature
+  ---
+  duration_ms: 0.095948
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 93.071762

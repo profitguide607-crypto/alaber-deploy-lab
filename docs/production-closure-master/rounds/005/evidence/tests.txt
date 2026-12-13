@@ -1,0 +1,164 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: drag moves the icon diagonally and keeps the free position
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: down-right drag is kept too, with no forced corner
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: a control beside the icon still receives its tap
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: a nudge under the threshold is not persisted as a move
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: long press offers hiding the icon for the session
+00:01 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: each persona maps to its own commerce glyph
+00:01 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_floating_icon_readonly_test.dart: every glyph label exists in both languages
+00:01 +7: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/goldens/assistant_glyph_capture_test.dart
+00:02 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/goldens/assistant_glyph_capture_test.dart: (setUpAll)
+00:02 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/goldens/assistant_glyph_capture_test.dart: commerce glyph sheet at small sizes
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly 12 matching candidates
+  Actual: _TypeWidgetFinder:<Found 16 widgets with type "AssistantGlyph": [
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+            AssistantGlyph,
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/goldens/assistant_glyph_capture_test.dart:125:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/goldens/assistant_glyph_capture_test.dart line 125
+The test description was:
+  commerce glyph sheet at small sizes
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +7 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/goldens/assistant_glyph_capture_test.dart: commerce glyph sheet at small sizes [E]
+  Test failed. See exception logs above.
+  The test description was: commerce glyph sheet at small sizes
+  
+00:02 +7 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/goldens/assistant_glyph_capture_test.dart: floating icon over store content, before and after drag
+00:03 +8 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/goldens/assistant_glyph_capture_test.dart: (tearDownAll)
+00:03 +8 -1: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart
+00:04 +8 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: UI setting round-trip sales has only presentation data
+00:04 +9 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: UI setting round-trip customerService has only presentation data
+00:04 +10 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: UI setting round-trip personal has only presentation data
+00:04 +11 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: UI setting round-trip merchant has only presentation data
+00:04 +12 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 7:40742220
+00:04 +13 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 2:663241962
+00:04 +14 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 2:840662271
+00:04 +15 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 12:675917166
+00:04 +16 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 513:956048104
+00:04 +17 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 64:1031835670
+00:04 +18 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 63:495843783
+00:04 +19 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 59:531439851
+00:04 +20 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: corrupt preference falls back without interpreting privileges 61:956940274
+00:04 +21 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter same user/device reload retains choice with zero outbox or business writes
+00:04 +22 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter user switch rejects late save and never shares prior preferences
+00:04 +23 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter company switch rejects late save and never shares prior preferences
+00:04 +24 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter authority switch rejects late save and never shares prior preferences
+00:04 +25 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter device switch rejects late save and never shares prior preferences
+00:04 +26 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter maintenance rejects preference save without deleting old record
+00:04 +27 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter restore rejects preference save without deleting old record
+00:04 +28 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter inactive rejects preference save without deleting old record
+00:04 +29 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter password rejects preference save without deleting old record
+00:04 +30 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter logout rejects preference save without deleting old record
+00:04 +31 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter closed rejects preference save without deleting old record
+00:04 +32 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter temporary local session saves appearance without persisting login
+00:04 +33 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter local account missing is revalidated against existing session metadata
+00:04 +34 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter local account inactive is revalidated against existing session metadata
+00:04 +35 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter local account permissions is revalidated against existing session metadata
+00:04 +36 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter local account session is revalidated against existing session metadata
+00:04 +37 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter reject invalid programmatic coordinate NaN
+00:04 +38 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter reject invalid programmatic coordinate Infinity
+00:04 +39 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter reject invalid programmatic coordinate -0.1
+00:04 +40 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter reject invalid programmatic coordinate 1.1
+00:04 +41 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter snapshot never transfers device UI setting to another workspace
+00:04 +42 -1: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_assistant_temporary_session_readonly_test.dart
+00:05 +42 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_assistant_temporary_session_readonly_test.dart: temporary owner can open assistant and move dock without remembering login
+00:05 +43 -1: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart
+00:06 +43 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 320.0 TextDirection.rtl drag clamps to safe bands and never opens chat
+00:07 +44 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 390.0 TextDirection.rtl drag clamps to safe bands and never opens chat
+00:07 +45 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 900.0 TextDirection.rtl drag clamps to safe bands and never opens chat
+00:07 +46 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 1300.0 TextDirection.rtl drag clamps to safe bands and never opens chat
+00:07 +47 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 320.0 TextDirection.ltr drag clamps to safe bands and never opens chat
+00:07 +48 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 390.0 TextDirection.ltr drag clamps to safe bands and never opens chat
+00:07 +49 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 900.0 TextDirection.ltr drag clamps to safe bands and never opens chat
+00:07 +50 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: 1300.0 TextDirection.ltr drag clamps to safe bands and never opens chat
+00:07 +51 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: keyboard and cutouts constrain the target without rewriting stored fractions
+00:07 +52 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: too-short keyboard viewport hides only the dock not application content
+00:07 +53 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: long-press options minimize with a 48px touch target and reset
+00:08 +54 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: failed persistence returns to original position without claiming saved
+00:08 +55 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar sales:idle respects reduced motion
+00:08 +56 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar sales:speaking respects reduced motion
+00:08 +57 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar sales:thinking respects reduced motion
+00:08 +58 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar sales:alert respects reduced motion
+00:08 +59 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar sales:success respects reduced motion
+00:08 +60 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar customerService:idle respects reduced motion
+00:08 +61 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar customerService:speaking respects reduced motion
+00:08 +62 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar customerService:thinking respects reduced motion
+00:08 +63 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar customerService:alert respects reduced motion
+00:08 +64 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar customerService:success respects reduced motion
+00:08 +65 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar personal:idle respects reduced motion
+00:08 +66 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar personal:speaking respects reduced motion
+00:08 +67 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar personal:thinking respects reduced motion
+00:08 +68 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar personal:alert respects reduced motion
+00:08 +69 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar personal:success respects reduced motion
+00:08 +70 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar merchant:idle respects reduced motion
+00:08 +71 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar merchant:speaking respects reduced motion
+00:08 +72 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar merchant:thinking respects reduced motion
+00:08 +73 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar merchant:alert respects reduced motion
+00:08 +74 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_floating_dock_readonly_test.dart: bundled avatar merchant:success respects reduced motion
+00:08 +75 -1: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart
+00:10 +75 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: (setUpAll)
+00:10 +75 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: merchant is selected from four real options and persisted without granting reports permission
+00:11 +76 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: header persona resets for another account without sharing previous local choice
+00:11 +77 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: local overlay uses one shared floating entry and preserves floating-disabled gate
+00:11 +78 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: source read changes expression without claiming business operation success
+00:12 +79 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: actual four-persona bundled widget evidence at 390px has no overflow
+00:12 +80 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: (tearDownAll)
+00:12 +80 -1: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart
+00:13 +80 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: explicit online send is a single request and does not retain conversation on disk
+00:13 +81 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 401 never creates a delayed conversation retry
+00:13 +82 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 403 never creates a delayed conversation retry
+00:13 +83 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 408 never creates a delayed conversation retry
+00:13 +84 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 409 never creates a delayed conversation retry
+00:13 +85 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 429 never creates a delayed conversation retry
+00:13 +86 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 500 never creates a delayed conversation retry
+00:13 +87 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 502 never creates a delayed conversation retry
+00:13 +88 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: HTTP 503 never creates a delayed conversation retry
+00:13 +89 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: transport DioExceptionType.connectionError does not save or queue chat text
+00:13 +90 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: transport DioExceptionType.connectionTimeout does not save or queue chat text
+00:13 +91 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: transport DioExceptionType.receiveTimeout does not save or queue chat text
+00:13 +92 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: transport DioExceptionType.cancel does not save or queue chat text
+00:13 +93 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: offline cannot submit an explicit remote question
+00:13 +94 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: restore cannot submit an explicit remote question
+00:13 +95 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: maintenance cannot submit an explicit remote question
+00:13 +96 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: local_account cannot submit an explicit remote question
+00:13 +97 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: wrong_customer cannot submit an explicit remote question
+00:13 +98 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: wrong_company cannot submit an explicit remote question
+00:13 +99 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: delayed response after account does not publish an answer or persist text
+00:13 +100 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: delayed response after company does not publish an answer or persist text
+00:13 +101 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: delayed response after warehouse does not publish an answer or persist text
+00:13 +102 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: delayed response after authority does not publish an answer or persist text
+00:13 +103 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: delayed response after maintenance does not publish an answer or persist text
+00:13 +104 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: legacy queued chat is preserved byte-for-byte and never pushed even by a standalone engine
+00:13 +105 -1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: a full legacy chat backlog cannot starve unrelated metadata sync
+00:13 +106 -1: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/goldens/assistant_glyph_capture_test.dart: commerce glyph sheet at small sizes

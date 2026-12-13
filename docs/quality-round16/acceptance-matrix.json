@@ -1,0 +1,301 @@
+{
+  "schema": {
+    "scope": "fresh_isolated_acceptance_database_only",
+    "schema_applied_by": "normal_compiled_server_startup",
+    "migration_count": 66,
+    "migrations": [
+      {
+        "id": "001_identity",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "002_catalog",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "003_commerce",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "004_sessions",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "005_order_read_permission",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "006_login_throttling",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "007_refresh_families",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "008_single_default_price_list",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "009_companies_accounts",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "010_warehouse_inventory",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "011_double_entry",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "012_sales_invoices",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "013_guest_sessions",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "014_inventory_ledger",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "015_inventory_period_returns",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "016_company_product_prices",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "017_multi_currency",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "018_cost_centers",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "019_catalog_images",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "020_marketplace_sourcing",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "021_marketplace_offer_engine",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "022_order_offer_application",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "023_commission_engine",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "024_purchase_receipts_lots",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "025_purchase_order_approvals",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "026_purchase_receipt_variances",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "027_purchase_returns",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "028_supplier_payments",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "029_external_connectors",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "030_bank_accounts",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "031_alaber_connect",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "032_alaber_connect_schema",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "033_company_scoped_roles",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "034_manual_shipments",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "035_sync_transport",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "036_sync_company_scope",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "037_program_devices",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "038_company_profile",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "039_catalog_identifiers",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "040_manual_sales_source",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "041_yer_currency",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "042_clear_catalog_prices",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "043_tax_policy_engine",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "044_tax_posting_documents",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "045_security_hardening",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "046_tax_policy_versions",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "047_sync_entity_locks",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "048_generic_company_labels",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "049_company_scoped_customer_accounts",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "050_customer_payments",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "051_notifications",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "052_wallet_accounts",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "053_payment_intents",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "054_multi_currency_accounts",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "055_notification_outbox",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "056_invoice_tax_reconciliation",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "057_invoice_settlement_method",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "058_screen_permissions",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "059_catalog_album_and_types",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "060_customer_whatsapp_registration",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "061_delivery_and_shipments",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "062_customer_receipts",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "063_account_contact_aliases",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "064_delivery_checkout_contract",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "065_aftercare_settlement",
+        "checksum_matches_current_source": true
+      },
+      {
+        "id": "066_command_decisions",
+        "checksum_matches_current_source": true
+      }
+    ],
+    "integrity_check": "ok",
+    "foreign_key_check": [],
+    "business_row_counts": {
+      "orders": 0,
+      "sales_invoices": 0,
+      "payment_receipts": 0,
+      "journal_entries": 0,
+      "payment_intents": 0,
+      "payment_provider_events": 0,
+      "command_decisions": 0,
+      "customer_refund_requests": 0,
+      "failed_delivery_closures": 0
+    },
+    "schema_view_queries": {
+      "invoice_aftercare_balances": "query_compiled_without_rows"
+    },
+    "script_writes_performed": false,
+    "historical_data_available": false,
+    "historical_reconciliation_executed": false,
+    "financial_behaviour_accepted": false,
+    "fresh_schema_acceptance_passed": true
+  },
+  "ui_login_and_password_change": true,
+  "ui_backup_verified": true,
+  "actual_sqlite_integrity": "ok",
+  "restored_and_quarantined": true,
+  "accepted_scope": "neutral isolated local workspace only",
+  "financial_operations_accepted": false,
+  "upstream_vendor_regressions_accepted": false
+}

@@ -1,0 +1,61 @@
+{
+  "scope": "ITEM_1_ONLY_DIAGNOSTIC_NOT_INDEPENDENT_REVIEW",
+  "production_ready": false,
+  "candidate_is_inactive": true,
+  "migration_083_executed": false,
+  "business_transactions_generated": false,
+  "independent_reviews_completed": 0,
+  "provenance_finding": {
+    "id": "AK-SELF-01",
+    "severity": "HIGH_BEFORE_INTEGRATION",
+    "reproduced": true,
+    "expected_for_unproven_original_null_key": "reject mixed plan or require separately approved provenance evidence",
+    "observed": "Client expected.sourceKey equal to requested key bypassed approvedAccountKey check for manually keyed account; a mixed plan committed a different null-key account and recorded both accounts; approvedAccountKey now returns the formerly unproven manual key.",
+    "original_manifest_system_key": null,
+    "manual_key_was_audited": false,
+    "before_approved_key": null,
+    "after_approved_key": "assets",
+    "canonical_changes": 1,
+    "receipt_binding_count": 2,
+    "receipt_includes_preexisting_unproven_key": true,
+    "review2_target_hash_verified": true,
+    "not_observed_in_live_runtime": true
+  },
+  "executed_migration_count": 82,
+  "unapproved_083_table_absent": true,
+  "business_tables": {
+    "orders": 0,
+    "sales_invoices": 0,
+    "journal_entries": 0,
+    "payment_receipts": 0,
+    "inventory_movements": 0
+  },
+  "foreign_key_check_clean": true,
+  "inventory_contract_finding": {
+    "id": "AK-SELF-02",
+    "type": "STATIC_CROSS_FILE_CONFLICT_NOT_BUSINESS_TEST",
+    "candidate_inventory_posting": 0,
+    "warehouse_inventory_is_posting": true,
+    "failed_delivery_requires_credit_line_key_inventory": true,
+    "source_refs": [
+      {
+        "file": "server/src/accounting/native-account-key-review.ts",
+        "line": 10
+      },
+      {
+        "file": "server/src/accounting/failed-delivery.service.ts",
+        "line": 37
+      }
+    ],
+    "interpretation": "The candidate inventory key is a non-posting group, while an existing failed-delivery guard expects inventory on a posted credit line. This is not evidence that a live failed-delivery scenario ran. Do not remap a warehouse posting account to the non-posting inventory key to force this guard."
+  },
+  "definition_overlay_finding": {
+    "id": "AK-SELF-03",
+    "type": "STATIC_INTEGRATION_BLOCKER",
+    "reference": "server/src/auth/native-definition-reconcile-state.ts",
+    "line": 36,
+    "observation": "Existing definition reconciliation compares all old mapped fields, including system_key, against canonical rows. The candidate binds a formerly null system_key without updating the immutable source definition snapshot; integration compatibility is not implemented. No change to v2 or migration 083 made."
+  }
+}
+(node:24073) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

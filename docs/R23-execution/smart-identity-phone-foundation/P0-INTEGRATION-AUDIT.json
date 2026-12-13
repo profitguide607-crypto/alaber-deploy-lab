@@ -1,0 +1,36 @@
+{
+  "account_bridge": [
+    "server/src/auth/auth.service.ts",
+    "server/src/auth/contact-registration.ts",
+    "app/lib/features/auth/auth_repository.dart"
+  ],
+  "existing_session_storage": [
+    "server/src/migrations/004_sessions.ts",
+    "app/lib/core/session/session_providers.dart",
+    "app/lib/core/session/session_storage.dart"
+  ],
+  "guest_and_customer": [
+    "server/src/migrations/013_guest_sessions.ts",
+    "app/lib/core/authorization/visitor_identity.dart",
+    "app/lib/features/customers/customer_membership_repository.dart"
+  ],
+  "phone_contacts": [
+    "server/src/migrations/063_account_contact_aliases.ts",
+    "app/lib/features/customers/contact_identity.dart"
+  ],
+  "device_pairing": [
+    "server/src/migrations/076_device_pairing.ts",
+    "app/lib/core/networking/device_pairing.dart"
+  ],
+  "current_guest_chat_bridge": "app/lib/modules/assistant/chat_engine/presentation/chat_guest_link.dart",
+  "unresolved_risks": [
+    "CustomerRegistration.start generates a deterministic local OTP and the legacy screen can display it; no phone ownership proof. Route /register remains redirected. Do not activate this flow as real SMS/WhatsApp verification.",
+    "Contact phone may be deliberately shared. Never use it as a login alias for the second account, a merge grant, an ownership proof or an admin permission.",
+    "National/international country inference is ambiguous. New auth formatting does not guess a country or rewrite old rows.",
+    "New accounts remain password-authenticated. A name and an unverified phone alone cannot recover an existing account.",
+    "Existing device pairing bearer tokens are not biometric public-key credentials. Keep existing authority quarantine.",
+    "No SMS transport is configured. GitHub credentials are not a telecom delivery provider. No SMS sent or payment service introduced.",
+    "Secure OS key creation, unique expiring challenges, revocation, signed consent and WebAuthn remain software work; absence of hardware is not used to claim this code exists.",
+    "Prior full-domain reconciliation/LAN TLS/business UI/SQLite+images backup/restore acceptance remain open. No production approval or store publication."
+  ]
+}

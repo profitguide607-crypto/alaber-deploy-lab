@@ -1,0 +1,109 @@
+[
+  {
+    "round": "R18 continuation, not a new product",
+    "time_utc": "2026-11-04T14:53:20.382648+00:00",
+    "baseline": "607cfd7e30c2f9494728525f48594b303eb151ca",
+    "branch": "main",
+    "stage": "P0 G3 local service areas, proof details and partial proof amounts",
+    "state": "component_verified_not_full_application_acceptance",
+    "files": [
+      "app/lib/features/cart/cart_checkout_panel.dart",
+      "app/lib/features/cart/cart_checkout_review.dart",
+      "app/lib/features/cart/checkout_payment_fields.dart",
+      "app/lib/features/cart/commerce_cart_operations.dart",
+      "app/lib/features/cart/commerce_local_checkout.dart",
+      "app/lib/features/cart/commerce_repository.dart",
+      "app/lib/features/payments/customer_payment_proof_section.dart",
+      "app/lib/features/payments/local_payment_checkout.dart",
+      "app/lib/features/payments/local_payment_scope.dart",
+      "app/lib/features/payments/local_payment_service.dart",
+      "app/lib/features/payments/local_payment_verification.dart",
+      "app/lib/features/payments/payment_destination_profile.dart",
+      "app/lib/features/payments/payment_destination_profile_dialog.dart",
+      "app/lib/features/payments/payment_destination_profile_repository.dart",
+      "app/lib/features/payments/payment_proof_review_panel.dart",
+      "app/lib/features/payments/payment_proofs_repository.dart",
+      "app/lib/features/shipping/delivery_categories.dart",
+      "app/lib/features/shipping/delivery_categories_screen.dart",
+      "app/lib/features/payments/customer_payment_proof_actions.dart",
+      "app/lib/features/payments/payment_proof_details_fields.dart",
+      "app/lib/features/payments/payment_proof_input.dart",
+      "app/lib/features/shipping/delivery_service_area.dart",
+      "app/test/features/orders/r18_service_area_proof_contracts_readonly_test.dart"
+    ],
+    "changes": [
+      "Admin-owned structured zones with legacy unrestricted policy preserved; require compatible zone/address/currency on local checkout",
+      "Reusable sender/account image/QR display fields in existing Flutter checkout and invoice proof UI",
+      "Local proof input requirements from current destination display profile; image actual decoder before submit and checkout",
+      "Partial proof amount accepted only within outstanding; independent collection approval still required; rejected proof does not create paid balance",
+      "Cloud extensions fail closed instead of silently dropping amount or metadata"
+    ],
+    "tests": {
+      "flutter_analyze": "passed",
+      "new_readonly_contract_tests": 10,
+      "file_line_limit": "passed, below500",
+      "g5_2_rerun": false
+    },
+    "deferred": [
+      {
+        "test": "new full application acceptance",
+        "reason": "test build and controlled UI execution pending"
+      },
+      {
+        "test": "cloud proof and service-area contract",
+        "reason": "not implemented in server API; client extensions blocked, no false cloud acceptance"
+      },
+      {
+        "test": "refund payout",
+        "reason": "existing reviewer authentication not verified;225 remains reserved; no independent payout evidence"
+      }
+    ],
+    "accepted_gates": 15,
+    "total_gates": 38,
+    "release_allowed": false,
+    "code_commit": "d47f96a5c7c2e6f25b71469955be59c66978e9b8",
+    "remaining_owner": "developer for cloud integration, actual runtime proof and remaining G1-G6; external approved resources separately tracked",
+    "push_verified": true
+  },
+  {
+    "round": "R18 continuation",
+    "time_utc": "2026-11-04T15:03:59.261730+00:00",
+    "stage": "G1 conservative actual local close/open and linked reporting",
+    "state": "source_implemented_plan_component_verified_actual_close_not_executed",
+    "files": [
+      "app/lib/core/database/local_entity_registry.dart",
+      "app/lib/core/database/local_entity_store.dart",
+      "app/lib/features/account/local_fiscal_review_panel.dart",
+      "app/lib/features/payments/local_payment_service.dart",
+      "app/lib/features/payments/local_payment_verification.dart",
+      "app/lib/features/reports/local_financial_reports.dart",
+      "app/lib/features/accounting/fiscal_close_plan.dart",
+      "app/lib/features/accounting/local_fiscal_close.dart",
+      "app/test/features/orders/r18_fiscal_close_plan_readonly_test.dart"
+    ],
+    "changes": [
+      "Atomic close journal, immutable close receipt and immutable next-year opening snapshot",
+      "Opening balances are not reposted into continuous journal, preventing duplicate carry",
+      "Ended period, chronology, reviewer fingerprints, retained earnings account/currency, FX evidence and authorization gates",
+      "Next fiscal period opens in same transaction; duplicate execution returns same recorded receipt",
+      "Profit-and-loss ignores a closing journal only when linked to an actual close receipt",
+      "Current sender/attachment company requirements rechecked before independent proof approval"
+    ],
+    "tests": {
+      "flutter_analyze": "passed",
+      "new_arithmetic_only_tests": 5,
+      "line_limit": "passed"
+    },
+    "not_executed": [
+      "No annual close/open transaction on actual data or synthetic database",
+      "No FX rollforward/reversal implementation or acceptance added",
+      "No G5.2 rerun",
+      "No refund payout;225 preserved"
+    ],
+    "deferred_reason": "Valid ended fiscal year and correct source evidence are absent; FX guards remain fail-closed. Actual transaction acceptance and full multicurrency rollforward still require developer work/evidence.",
+    "accepted_gates": 15,
+    "total_gates": 38,
+    "release_allowed": false,
+    "code_commit": "recorded by following evidence checkpoint"
+  }
+]

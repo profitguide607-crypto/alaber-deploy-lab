@@ -1,0 +1,13 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":22064,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_entity_store_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_entity_store_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2190}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":null,"column":null,"url":null},"type":"group","time":2192}
+{"test":{"id":3,"name":"local entity store keeps records and emits delete operations","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":7,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_entity_store_test.dart"},"type":"testStart","time":2193}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2261}
+{"test":{"id":4,"name":"rejects operation id reuse and preserves pending local data","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":27,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_entity_store_test.dart"},"type":"testStart","time":2261}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2273}
+{"test":{"id":5,"name":"scoped keys isolate records and migrate legacy rows without deleting them","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":56,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_entity_store_test.dart"},"type":"testStart","time":2273}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2282}
+{"success":true,"type":"done","time":2303}

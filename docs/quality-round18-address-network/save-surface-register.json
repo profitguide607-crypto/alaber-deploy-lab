@@ -1,0 +1,119 @@
+{
+  "implemented": [
+    {
+      "surface": "قائمة المستخدم: الأعلى والأسفل",
+      "path": "app/lib/features/orders/account_screen.dart",
+      "behavior": "زرّان يستخدمان مسار جلسة واحداً، مع قفل العملية المتزامنة وبدون صلاحيات إدارة",
+      "verification": "shared_widget_and_controller_tests"
+    },
+    {
+      "surface": "محرر الكتالوج متعدد السجلات",
+      "path": "app/lib/features/catalog/catalog_hub_editor_dialog.dart",
+      "behavior": "يبقى مفتوحاً، يحمي التعديلات عند السابق/التالي/الإغلاق، ويمنع التفاعل أثناء الحفظ؛ الصور المتأخرة لا تنتقل لسجل آخر",
+      "verification": "static_integration_only_shared_feedback_component_tested"
+    },
+    {
+      "surface": "ملف الشركة",
+      "path": "app/lib/features/account/company_profile_screen.dart",
+      "behavior": "يبقى مفتوحاً، رسالة الحفظ تفصل المحلي والمعلق وتأكيد الخادم؛ لا اعتماد لتعديل وصل بعد بدء الحفظ أو سياق تغير",
+      "verification": "static_integration_only_shared_feedback_component_tested"
+    },
+    {
+      "surface": "السياسة المالية وحسابات فروق التكلفة",
+      "path": "app/lib/features/account/company_policy_panel.dart",
+      "behavior": "يبقى مفتوحاً؛ لا يتغير عقد الاعتماد أو ربط الحسابات أو بداية السنة؛ لا أخضر عند فشل إعادة القراءة",
+      "verification": "static_integration_only_shared_feedback_component_tested"
+    },
+    {
+      "surface": "فئة التوصيل المحلية أحادية العملية",
+      "path": "app/lib/features/shipping/delivery_categories_screen.dart",
+      "behavior": "تنفذ الكتابة المصرح بها قبل الإغلاق؛ تبقى النافذة وقيمها عند الفشل",
+      "verification": "static_only_not_business_acceptance"
+    },
+    {
+      "surface": "العملة الوظيفية والمعدلات",
+      "path": "app/lib/features/account/currency_settings_screen.dart",
+      "behavior": "حفظ مستقل لكل معدل، لا تكرار دون تعديل، لا تداخل بين الشركات، تنسيق ضيق، لا تأكيد خادم لحفظ محلي",
+      "verification": "6 new presentation tests; actual reviewer route redirected; authorized save runtime pending"
+    },
+    {
+      "surface": "فئة التوصيل السحابية",
+      "path": "app/lib/features/shipping/delivery_category_cloud_editor.dart",
+      "behavior": "انتظار إقرار العقد القائم قبل الإغلاق؛ عند النتيجة غير المؤكدة تبقى المدخلات ويحظر إرسال مفتاح جديد",
+      "verification": "3 presentation tests with fake callback; no actual server or database"
+    },
+    {
+      "surface": "محرر المستخدم المحلي المشترك",
+      "path": "app/lib/features/account/local_user_editor.dart",
+      "behavior": "إعادة استخدام من الشاشتين؛ إغلاق بعد نجاح المستودع المحمي نفسه، إبقاء المدخلات عند الفشل دون عرض أسرار",
+      "verification": "4 presentation tests with callbacks; no actual role write/grant"
+    },
+    {
+      "surface": "قراءة المعدلات التاريخية",
+      "path": "app/lib/features/account/currency_rate_scope.dart",
+      "behavior": "تستبعد من العرض/التسعير المعدلات بلا أساس موثق مطابق أو ذات نطاق متناقض؛ الأصل محفوظ ولا يُفترض سعر",
+      "verification": "8 pure read-only cases; no accepted historical case changed"
+    },
+    {
+      "surface": "عنوان العميل من صفحة الحساب",
+      "path": "app/lib/features/orders/account_address_editor.dart",
+      "behavior": "منع التكرار والإغلاق أثناء الحفظ؛ حفظ محلي/معلق صريح؛ سياق جلسة وشركة وقاعدة ثابت؛ لا إعادة إرسال جديدة بعد نتيجة غير مؤكدة",
+      "verification": "8 component cases, zero actual addresses, runtime pending"
+    },
+    {
+      "surface": "إعدادات الشبكة على الجهاز",
+      "path": "app/lib/features/account/network_settings_screen.dart",
+      "behavior": "مسودة وحفظ صريح، لا تطبيق قبل كتابة ذرية متحققة، وحماية سياق وتزامن وأخطاء وعنوان غير صالح؛ لا نجاح اتصال مدّعى",
+      "verification": "9 controller and9 screen cases using fake read/write boundaries; no SQLite, actual sync or network enablement"
+    }
+  ],
+  "shared_contract": {
+    "dirty": "red_with_save_label",
+    "saving": "neutral_white_disabled_with_progress_no_success_claim",
+    "persisted": "green_with_saved_text_for_two_seconds",
+    "clean": "white_disabled_until_actual_edit",
+    "failed": "red_retry_keep_draft",
+    "late_edit": "remains_dirty_not_falsely_acknowledged",
+    "unchanged": "no_duplicate_save",
+    "color_is_not_only_status_signal": true
+  },
+  "coverage_complete": false,
+  "pending_surfaces": [
+    {
+      "path": "app/lib/features/account/local_data_management_screen.dart",
+      "status": "deferred_per_user_order; import_export_horizontal_labels_and_confirmed_completion_dialog_not_implemented"
+    },
+    {
+      "path": "app/lib/features/company/company_categories_screen.dart",
+      "status": "open_internal_high_priority_next",
+      "review_id": "FR08.1"
+    },
+    {
+      "path": "app/lib/features/account/company_admin_screen.dart",
+      "status": "open_internal_after_FR08_1",
+      "review_id": "FR08.2"
+    },
+    {
+      "path": "app/lib/features/reports/cost_center_admin_dialogs.dart",
+      "status": "open_internal_financial_metadata_review",
+      "review_id": "FR08.3"
+    },
+    {
+      "path": "app/lib/features/account/sales_tax_rule_dialog.dart",
+      "status": "open_internal_preserve_separate_approval",
+      "review_id": "FR08.4"
+    }
+  ],
+  "rest_of_app": "Not exhaustively classified; shared component is not a claim of app-wide migration.",
+  "runtime_source_commit": "12281b0e949d1de359a23434e48e33c2019071cf",
+  "actual_runtime_limits": {
+    "account_logout_rendered": true,
+    "existing_order_return_read": true,
+    "catalog_company_profile_currency_reports_redirected": true,
+    "save_runtime_accepted": false
+  },
+  "lexical_candidate_files": 68,
+  "lexical_inventory_is_not_semantic_completion": true,
+  "source_for_this_component_checkpoint": "3a4bb77f3c02e8060000db302a64cabe5930d3f5",
+  "runtime_on_this_source": false
+}

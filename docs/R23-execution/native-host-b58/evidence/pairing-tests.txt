@@ -1,0 +1,42 @@
+TAP version 13
+# (node:2393) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: single-use pairing binds current user/company/device without granting permissions
+ok 1 - single-use pairing binds current user/company/device without granting permissions
+  ---
+  duration_ms: 229.073951
+  type: 'test'
+  ...
+# Subtest: expired ticket and main-server role cannot be claimed; revoked issuer is rechecked
+ok 2 - expired ticket and main-server role cannot be claimed; revoked issuer is rechecked
+  ---
+  duration_ms: 205.260702
+  type: 'test'
+  ...
+# Subtest: device ID collision rolls back ticket and never overwrites main/server role
+ok 3 - device ID collision rolls back ticket and never overwrites main/server role
+  ---
+  duration_ms: 203.85555
+  type: 'test'
+  ...
+# Subtest: pairing transport rejects unencrypted LAN and spoofed forwarded TLS
+ok 4 - pairing transport rejects unencrypted LAN and spoofed forwarded TLS
+  ---
+  duration_ms: 0.646394
+  type: 'test'
+  ...
+# Subtest: paired sync guard rejects downgrade, missing proof and body/header device mismatch
+ok 5 - paired sync guard rejects downgrade, missing proof and body/header device mismatch
+  ---
+  duration_ms: 0.443362
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1555.909083

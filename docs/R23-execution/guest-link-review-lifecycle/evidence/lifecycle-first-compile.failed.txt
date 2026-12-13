@@ -1,0 +1,48 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart
+test/core/guest_link_review_lifecycle_readonly_test.dart:86:19: Error: The method 'syncOperation' isn't defined for the type 'LocalDatabase'.
+ - 'LocalDatabase' is from 'package:app/core/database/local_database.dart' ('lib/core/database/local_database.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'syncOperation'.
+      expect(f.db.syncOperation(operation)!['status'], 'pending');
+                  ^^^^^^^^^^^^^
+test/core/guest_link_review_lifecycle_readonly_test.dart:132:53: Error: The method 'syncOperation' isn't defined for the type 'LocalDatabase'.
+ - 'LocalDatabase' is from 'package:app/core/database/local_database.dart' ('lib/core/database/local_database.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'syncOperation'.
+    final original = Map<String, Object?>.from(f.db.syncOperation(operation)!);
+                                                    ^^^^^^^^^^^^^
+test/core/guest_link_review_lifecycle_readonly_test.dart:137:17: Error: The method 'syncOperation' isn't defined for the type 'LocalDatabase'.
+ - 'LocalDatabase' is from 'package:app/core/database/local_database.dart' ('lib/core/database/local_database.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'syncOperation'.
+    expect(f.db.syncOperation(operation), original);
+                ^^^^^^^^^^^^^
+test/core/guest_link_review_lifecycle_readonly_test.dart:143:26: Error: The method 'syncOperation' isn't defined for the type 'LocalDatabase'.
+ - 'LocalDatabase' is from 'package:app/core/database/local_database.dart' ('lib/core/database/local_database.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'syncOperation'.
+    final applied = f.db.syncOperation(operation)!;
+                         ^^^^^^^^^^^^^
+00:00 +0 -1: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart [E]
+  Failed to load "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart":
+  Compilation failed for testPath=/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart: test/core/guest_link_review_lifecycle_readonly_test.dart:86:19: Error: The method 'syncOperation' isn't defined for the type 'LocalDatabase'.
+   - 'LocalDatabase' is from 'package:app/core/database/local_database.dart' ('lib/core/database/local_database.dart').
+  Try correcting the name to the name of an existing method, or defining a method named 'syncOperation'.
+        expect(f.db.syncOperation(operation)!['status'], 'pending');
+                    ^^^^^^^^^^^^^
+  test/core/guest_link_review_lifecycle_readonly_test.dart:132:53: Error: The method 'syncOperation' isn't defined for the type 'LocalDatabase'.
+   - 'LocalDatabase' is from 'package:app/core/database/local_database.dart' ('lib/core/database/local_database.dart').
+  Try correcting the name to the name of an existing method, or defining a method named 'syncOperation'.
+      final original = Map<String, Object?>.from(f.db.syncOperation(operation)!);
+                                                      ^^^^^^^^^^^^^
+  test/core/guest_link_review_lifecycle_readonly_test.dart:137:17: Error: The method 'syncOperation' isn't defined for the type 'LocalDatabase'.
+   - 'LocalDatabase' is from 'package:app/core/database/local_database.dart' ('lib/core/database/local_database.dart').
+  Try correcting the name to the name of an existing method, or defining a method named 'syncOperation'.
+      expect(f.db.syncOperation(operation), original);
+                  ^^^^^^^^^^^^^
+  test/core/guest_link_review_lifecycle_readonly_test.dart:143:26: Error: The method 'syncOperation' isn't defined for the type 'LocalDatabase'.
+   - 'LocalDatabase' is from 'package:app/core/database/local_database.dart' ('lib/core/database/local_database.dart').
+  Try correcting the name to the name of an existing method, or defining a method named 'syncOperation'.
+      final applied = f.db.syncOperation(operation)!;
+                           ^^^^^^^^^^^^^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_link_review_lifecycle_readonly_test.dart

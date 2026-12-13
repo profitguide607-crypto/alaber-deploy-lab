@@ -1,0 +1,209 @@
+[
+  {
+    "id": "D01",
+    "area": "G3/الشحن",
+    "owner": "المطور",
+    "work": "تمكين إعادة تفعيل الفئة المحلية المؤرشفة مع الإبقاء على المعرف والسعر المصدر من الإدارة وإبطال قائمة السلة",
+    "status": "source_implemented_component_checked",
+    "evidence": "source + binding-tests.txt",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D02",
+    "area": "G3/الدفع",
+    "owner": "المطور",
+    "work": "تحديث عرض الوجهة في السلة وقسم إثبات الدفع من سجلها الحالي مع عنوان عرض يضم اسم الوجهة؛ قبول الإدارة والحفظ والعرض الفعلي لم ينفذ.",
+    "status": "source_implemented_component_checked",
+    "evidence": "source + display-tests.txt + binding-tests.txt",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false,
+    "source_commit": "2bd83047d89bbef510019b3dcabef173d58b5fb2"
+  },
+  {
+    "id": "D03",
+    "area": "الملفات",
+    "owner": "المطور",
+    "work": "اختيار الصور المحلية مستمر، وأضيف شعار الشركة وعقد رفع سحابي لملفات الوجهات القائمة والشعار عبر النقل المحروس ذاته؛ لا رفع سحابي فعلي.",
+    "status": "source_implemented_component_checked",
+    "evidence": "display-tests.txt",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false,
+    "source_commit": "2bd83047d89bbef510019b3dcabef173d58b5fb2"
+  },
+  {
+    "id": "D04",
+    "area": "الإرشادات",
+    "owner": "المطور",
+    "work": "إبقاء placeholder مرئياً عند التركيز ثم اختفائه بالكتابة؛ إزالة مساعدة العملة الروتينية مع الاحتفاظ بتحذيرات التحصيل",
+    "status": "source_implemented_component_checked",
+    "evidence": "display-tests.txt",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D05",
+    "area": "تنظيم التنفيذ",
+    "owner": "المطور",
+    "work": "تصنيف كل البوابات المفتوحة وإسناد المتطلبات الخارجية وحفظ الأدلة دون تغيير القبول",
+    "status": "documented",
+    "evidence": "gate-workstreams.json + external-requirements.json",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D06",
+    "area": "G3/القبول",
+    "owner": "المطور",
+    "work": "في نسخة متصفح منفصلة ومصرح بها: إضافة البنك والمحفظة وربطهما بالأستاذ 1110 و1130، تعديل الاسم والحساب المنشور والحقول والأيقونة، إنشاء طريقتي دفع وظهورهما بالسلة؛ تعطيل البنك يحجب الطريقة. إضافة التوصيل وأرشفته وإعادة تفعيله وتغيير عملته يحكم ظهوره، وتعديل رسمه 25 يرفع إجمالي100 إلى125 مرة واحدة. لا جمع أموال أو إنشاء طلب. قبول القسم اللاحق للفاتورة/التحصيل غير منفذ.",
+    "status": "local_configuration_cycle_verified_in_full_app_not_sales_acceptance",
+    "evidence": "الفحوص الحالية لا تستدعي مستودع الإدارة أو تحفظ إعدادات في قاعدة أعمال.",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false,
+    "source_commit": "e50757bde8f578ce90a4bcbc0773cd94ae66faa9"
+  },
+  {
+    "id": "D07",
+    "area": "G3/الإعدادات",
+    "owner": "المطور",
+    "work": "اسم الجهة/نشر الحساب واسم صاحبه/التعليمات/الأيقونة/روابط التطبيق/عنوان المرجع قابلة للتهيئة. المرجع إلزامي دائماً. حقول حساب العميل ومرفق الإشعار وQR وخيارات إلزامها ليست مكتملة.",
+    "status": "source_implemented_partial",
+    "evidence": "",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false,
+    "source_commit": "2bd83047d89bbef510019b3dcabef173d58b5fb2"
+  },
+  {
+    "id": "D08",
+    "area": "G3/تحرير الوجهات",
+    "owner": "المطور",
+    "work": "تحقق الربط المحلي الحقيقي عبر الإدارة والحفظ والعرض وإعادة فتح التطبيق. أُصلح عرض رمز الأستاذ (1110/1130) بدلاً من رمز إعداد الوجهة؛ لم يتغير الربط المالي أو السداد. لم يختبر HTTP تعديل ملف الوجهة على خادم معتمد.",
+    "status": "local_persist_edit_publish_to_checkout_verified_cloud_pending",
+    "evidence": "",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false,
+    "source_commit": "e50757bde8f578ce90a4bcbc0773cd94ae66faa9"
+  },
+  {
+    "id": "D09",
+    "area": "الملفات/أيقونة التطبيق",
+    "owner": "المطور",
+    "work": "أصول أيقونة التطبيق أصبحت34: السابقة25 وسبعةmacOS وLinux PNG وWindows ICO حقيقي يحويPNG256. تحققت البصمات والأبعاد وفكPNG وترويسةICO باختبارات متأثرة. مشروع التطبيق الحالي لا يحتوي هياكل سطح مكتب؛ لا تشغيل أو تثبيت أو توقيع أو استهلاك فعلي لتلك الأصول، ولا يساوي ذلك استكمال كل حقول اختيار الملفات.",
+    "status": "source_assets_expanded_34_runtime_desktop_pending",
+    "evidence": "لا يوجد ادعاء بأن أيقونة التطبيق أو كل الحقول قد أُنجزت.",
+    "external_dependencies": [],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false,
+    "source_commit": "e50757bde8f578ce90a4bcbc0773cd94ae66faa9"
+  },
+  {
+    "id": "D10",
+    "area": "G4",
+    "owner": "المطور",
+    "work": "تبين من المصدر والواجهة أن زر إعادة المحاولة السابق كان أيقونة بحث معنونة خطأ، لا دليلاً على فشل تحميل. أُصلح الاسم، ورسالة الخطأ الفعلية تميّزها loadError، وأُصلح إبطال provider الفعلي عند اعتماد الشركة الافتراضية. الواجهة الحالية تعرض لا يوجد عملاء مطابقون؛ لا قبول كشف حي أو أعمار أو تقارير مبيعات أو ميزانية.",
+    "status": "full_app_search_label_fixed_no_live_report_acceptance",
+    "evidence": "",
+    "external_dependencies": [
+      "E04"
+    ],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false,
+    "source_commit": "e50757bde8f578ce90a4bcbc0773cd94ae66faa9"
+  },
+  {
+    "id": "D11",
+    "area": "G1",
+    "owner": "المطور",
+    "work": "استكمال عقد الإقفال والافتتاح واللقطات والانتقال والعكس وضمان ثبات التاريخ ومنع الترحيل للفترة المغلقة؛ إبقاء شرط السنة المنتهية",
+    "status": "pending_developer_work",
+    "evidence": "",
+    "external_dependencies": [
+      "E07"
+    ],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false,
+    "this_batch_note": "لم يبدأ تنفيذ جديد لهذا المسار في هذه الدفعة؛ يبقى عملاً برمجياً مفتوحاً، ولا يُنسب كله للبيئة."
+  },
+  {
+    "id": "D12",
+    "area": "G2",
+    "owner": "المطور",
+    "work": "بحث مقيد في السجلات المتاحة عن حالة فرق تاريخي غير معالج، دون إعادة الحالات المقبولة أو كتابة تصحيح بلا حالة",
+    "status": "pending_developer_work",
+    "evidence": "",
+    "external_dependencies": [
+      "E07"
+    ],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false,
+    "this_batch_note": "لم يبدأ تنفيذ جديد لهذا المسار في هذه الدفعة؛ يبقى عملاً برمجياً مفتوحاً، ولا يُنسب كله للبيئة."
+  },
+  {
+    "id": "D13",
+    "area": "G5",
+    "owner": "المطور",
+    "work": "رفع صور الشركة يعيد استخدام النقل المحروس بالأصل والصلاحيات والسياق والصيانة؛ لا تعديل لقفل G5.2 أو حجر الاستعادة، ولا اختبار Push/Pull جديد.",
+    "status": "partial_transport_reuse_no_sync_acceptance",
+    "evidence": "",
+    "external_dependencies": [
+      "E04",
+      "E06"
+    ],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false,
+    "source_commit": "2bd83047d89bbef510019b3dcabef173d58b5fb2"
+  },
+  {
+    "id": "D14",
+    "area": "G6",
+    "owner": "المطور",
+    "work": "إضافة إعداد وتصدير أصول أيقونة التطبيق من ملف مالك الجهاز. تطبيق الأصول في إصدار معتمد والبناء والتوقيع والنشر لم تنفذ.",
+    "status": "source_release_asset_export_only",
+    "evidence": "",
+    "external_dependencies": [
+      "E05"
+    ],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false,
+    "source_commit": "2bd83047d89bbef510019b3dcabef173d58b5fb2"
+  },
+  {
+    "id": "D15",
+    "area": "G3/دورة الأعمال",
+    "owner": "المطور",
+    "work": "طلب وحجز وتعديل وإلغاء وتسليم وتحصيل ومرتجع واسترداد؛ مصالحة المخزون والعملاء والقيود ومنع التكرار في التطبيق الكامل",
+    "status": "pending_developer_work",
+    "evidence": "",
+    "external_dependencies": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "external_dependency_not_developer_closure_block": true,
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D16",
+    "owner": "المطور",
+    "area": "رفع صور الشركات",
+    "work": "استكمال lifecycle اعتماد الكائن المرفوع وربطه بالمستند، وحذف الأصول اليتيمة/انتهاء المسودات، ومراجعة التحقق العميق من محتوى الصورة. عقد جلسة الرفع والنقل وحدهما لا يغلقان ذلك.",
+    "status": "pending_developer_work",
+    "gate_acceptance_changed": false
+  },
+  {
+    "id": "D17",
+    "owner": "المطور",
+    "area": "ترحيل068",
+    "status": "isolated_compatible_upgrade_and_backup_restore_verified_not_production_approval",
+    "work": "أُخذت نسختان متسقتان بواجهةSQLite backup للقراءة فقط من خادم الاختبار عند066. تطبيقService الفعلي على نسخ أخرى شمل067 ثم068؛ حفظ أعمدة وبيانات الجداول125 الأصلية وبصمات الترحيلات السابقة، ونجح integrity وforeign_keys وإعادة migrate دون تكرار. استعادة نسخة ما قبل الترحيل مطابقة منطقياً. تراجعDDL العام علىنسخة منفصلة، وليس down migration068. لم تمس قاعدةالخادم الأصلية وظلت عند066.",
+    "gate_acceptance_changed": false
+  }
+]

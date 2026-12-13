@@ -1,0 +1,27 @@
+[
+  {
+    "criterion": "expected_owner_mandatory_before_mutation",
+    "status": "VERIFIED_DIRECT_DOMAIN_AND_REAL_HTTP",
+    "detail": "Proxy DB and cart callback never touched on invalid/mismatched owner"
+  },
+  {
+    "criterion": "capability_negotiation_no_unsafe_fallback",
+    "status": "VERIFIED_8_CLIENT_CASES",
+    "detail": "GET without guest bearer; no POST on unsupported or malformed server"
+  },
+  {
+    "criterion": "cached_actor_vs_server_token",
+    "status": "VERIFIED_MOCK_AND_REAL_LOOPBACK",
+    "detail": "Token swap before/after capability cannot adopt under wrong account"
+  },
+  {
+    "criterion": "old_queue_and_receipt_replay",
+    "status": "VERIFIED",
+    "detail": "same frozen payload/key/hash, correct account, post-commit ack discard and expired proof"
+  },
+  {
+    "criterion": "local_business_authority_full_conversion_biometric",
+    "status": "OPEN_NOT_IMPLEMENTED_IN_THIS_BATCH",
+    "detail": "no production-readiness claim"
+  }
+]

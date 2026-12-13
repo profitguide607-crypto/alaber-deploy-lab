@@ -1,0 +1,3773 @@
+{
+  "base_commit": "9724699577e7832b79f5afcb49c2e61936b10058",
+  "scope": "ALL_TRACKED_AND_NONIGNORED_UNTRACKED_DART_FILES_EXCEPT_UNCHANGED_ANALYSIS_OPTIONS_EXCLUSIONS",
+  "analysis_options_sha256": "2ebe514a67dde73d96ffc75171c35a7c985314a23455f9e0f2ee0c17f7270662",
+  "analysis_options_exclusions": [
+    "build/**",
+    "android/**",
+    "ios/**",
+    "web/**",
+    "third_party/**",
+    "windows/**",
+    "macos/**",
+    "linux/**"
+  ],
+  "source_files": [
+    {
+      "path": "lib/app/app.dart",
+      "sha256": "9e0bb43cb12ce79bc5fe5449405b168e39f1d0a19855a0afb5c7b5d45c678833"
+    },
+    {
+      "path": "lib/app/app_initial_location.dart",
+      "sha256": "96f86b7506a20877f8192299a1ea153a9018b02ff9d0a6bb56acc5bd2619f57c"
+    },
+    {
+      "path": "lib/app/app_root.dart",
+      "sha256": "68209464106dcc1be9ac6beab4583d47e3552ce24d396ab061a6aecc98462cc2"
+    },
+    {
+      "path": "lib/core/authorization/access_registry.dart",
+      "sha256": "a51e5745803350ded5ca24233e8cc0e8d80c3cd3bfb3ecaaeb0f612e9b32ffd6"
+    },
+    {
+      "path": "lib/core/authorization/bulk_permissions.dart",
+      "sha256": "7198128db589a74a4c20cc71437f40472d1abf1415d0b3a2bb40f624ac3466c7"
+    },
+    {
+      "path": "lib/core/authorization/bulk_permissions_bar.dart",
+      "sha256": "bf95370c8426323b8034f7a37566d824cec2a1b628c27c3b829148d63bbf9724"
+    },
+    {
+      "path": "lib/core/authorization/native_imported_role.dart",
+      "sha256": "3ee96e8cb5ad43ad25fdfd9a5285f940212203790c13424380faf0cfb17dff4e"
+    },
+    {
+      "path": "lib/core/authorization/permission_policy.dart",
+      "sha256": "af353fad5032397ba25af70c79174a3ae29b4e4ba2fa75a8a2531ff9cdad2ad3"
+    },
+    {
+      "path": "lib/core/authorization/store_scope_guard.dart",
+      "sha256": "a8eb99b24abc607989ff9084cae5d9e4fefbe6a3e2ef1f53a89fe117f8066647"
+    },
+    {
+      "path": "lib/core/authorization/visitor_identity.dart",
+      "sha256": "bcf051e99b2a13c90f7d3d5138f3438a77b66ef627988d1c8d9a5a0817f20e32"
+    },
+    {
+      "path": "lib/core/database/bounded_resource_open.dart",
+      "sha256": "003a50575161902319e223dc42032584ba0a57a7afbdc9ca0f41dcea612235bc"
+    },
+    {
+      "path": "lib/core/database/command_decision_store.dart",
+      "sha256": "96fccfa33c4aa2127ada9c6c9d6481daa2bef1aab053c8240fdb5567d26fa32a"
+    },
+    {
+      "path": "lib/core/database/indexeddb_vfs/batched_indexeddb.dart",
+      "sha256": "8a58b4e2aadf21f63cbc3e73b3502719257fe11cca8e60e8e308e2806da77ef2"
+    },
+    {
+      "path": "lib/core/database/indexeddb_vfs/indexeddb_files.dart",
+      "sha256": "9faa8a23021bc2a8d62691bf7377f82f618013bf6df435d67c911a0f067f5102"
+    },
+    {
+      "path": "lib/core/database/indexeddb_vfs/indexeddb_storage.dart",
+      "sha256": "e87e7869d60eb23f48fdd1767abf4b2bb7795119eba85d8a8808192514ff4439"
+    },
+    {
+      "path": "lib/core/database/indexeddb_vfs/indexeddb_work.dart",
+      "sha256": "64b32b7a89f757a786a801bd8ebe17577f658b43b37f52bf988784d88dea44e6"
+    },
+    {
+      "path": "lib/core/database/local_database.dart",
+      "sha256": "912b3a2252d03084067d661343ecaec9f657b9e333b1c804a7f094718d192df0"
+    },
+    {
+      "path": "lib/core/database/local_database_address_outbox.dart",
+      "sha256": "baef9019dd54f03b47b07058975f36794dab167c058975f5af192ab19a3ec797"
+    },
+    {
+      "path": "lib/core/database/local_database_backup.dart",
+      "sha256": "40b259cf0b19243d8bd338ebb0ec0c834e89456710de6bdac0dda4a008a263d3"
+    },
+    {
+      "path": "lib/core/database/local_database_cache.dart",
+      "sha256": "5c1ce835707d8c9f79470ba0560515e1190f72fb28384c2a0c3a69f796c6a546"
+    },
+    {
+      "path": "lib/core/database/local_database_commerce_outbox.dart",
+      "sha256": "2126c6092e28752be33f5ff34078e15f72eea1cf4dc6be261ecb8c94d1c0a9df"
+    },
+    {
+      "path": "lib/core/database/local_database_factory.dart",
+      "sha256": "7ef81ee7da41224492e118c5548a96efe71ef85154a2dc8324200ecc1f014a5e"
+    },
+    {
+      "path": "lib/core/database/local_database_factory_native.dart",
+      "sha256": "ad7af073bb9e5da22daa41b7ae410442fab40237fb7488477b1fbfd3b8f9e37e"
+    },
+    {
+      "path": "lib/core/database/local_database_factory_stub.dart",
+      "sha256": "9d0bd23e7573ff05c24f27cfb50ac59510fe768a6ae0208e563106a6aa9529a1"
+    },
+    {
+      "path": "lib/core/database/local_database_factory_web.dart",
+      "sha256": "d5783ac77e4e7ae519228ded196c93081954c0ee19ee157bb509699df00e7e83"
+    },
+    {
+      "path": "lib/core/database/local_database_inventory_review.dart",
+      "sha256": "c7465337be75e30f032987bb7928b9c1b4a6dc6ccadfa3940c059bb63a327562"
+    },
+    {
+      "path": "lib/core/database/local_database_lifecycle.dart",
+      "sha256": "202ac7beae70f49d0a6df87550fbbae03777f5d903503da4bf1c878d4ab658d6"
+    },
+    {
+      "path": "lib/core/database/local_database_maintenance.dart",
+      "sha256": "bba94b884be0657c63691ebd53fe250a9827d2e56b4e2ecddd19981b11a66804"
+    },
+    {
+      "path": "lib/core/database/local_database_operation_evidence.dart",
+      "sha256": "be9203f853b1c84cd0a6d7df8aee51efade2fcaeec32efa8b35b36b33ad77e06"
+    },
+    {
+      "path": "lib/core/database/local_database_provenance.dart",
+      "sha256": "0123fe42c1fc7ca5091515c537b2b6e3246363b95ba1839c7ed3677d6971570f"
+    },
+    {
+      "path": "lib/core/database/local_database_reconciliation.dart",
+      "sha256": "2153980f00eb04ab6cdd85ce9efd9645dbaaee71b53f458d9e26efc05fcf8051"
+    },
+    {
+      "path": "lib/core/database/local_database_restore_review.dart",
+      "sha256": "9ebbdfe7ef124ba73becae30b02bb39201414f2f972f2ecdb41653f6bcc16c6d"
+    },
+    {
+      "path": "lib/core/database/local_database_schema.dart",
+      "sha256": "98d07655a3f47d52234e5e11c979fd227a79ed6daea90dec6b2c34a69a04ed30"
+    },
+    {
+      "path": "lib/core/database/local_database_snapshot.dart",
+      "sha256": "c33cf4ad3e2bb4ed821c504873b9ea388e8c37d6b8145ece3c329ece9a5d2514"
+    },
+    {
+      "path": "lib/core/database/local_database_snapshot_validation.dart",
+      "sha256": "c54bbe6c5eae727ad0bf8e87c9e71b269600fd60670279f3463877862d03cff7"
+    },
+    {
+      "path": "lib/core/database/local_database_sync_state.dart",
+      "sha256": "03c35e8bea50b5a4cd22b33a85a1adc6f55f0709a65afb65e8564b98500e26ba"
+    },
+    {
+      "path": "lib/core/database/local_database_transaction.dart",
+      "sha256": "b2b77a4af854766711ff9fb18e2908ed18c4181277328bcf73c33dbeb4d0e062"
+    },
+    {
+      "path": "lib/core/database/local_database_write_guard.dart",
+      "sha256": "44d3705795087916afd6286d9786b574a12e1f3f59570677ad56fa423d06679c"
+    },
+    {
+      "path": "lib/core/database/local_entity_registry.dart",
+      "sha256": "45c42d0d3394569c7a905d9df3fd1eff71c653d8d1df628f34d82d2eb01af783"
+    },
+    {
+      "path": "lib/core/database/local_entity_store.dart",
+      "sha256": "cc9f0a9ba9fd2f48b8724551a011e437988d6c741970cb16518d218c51047eb2"
+    },
+    {
+      "path": "lib/core/database/local_journal_period.dart",
+      "sha256": "b1c8b812c525e2942389e946ad31a9a1c912c2ac93e343b86c461f10ac386130"
+    },
+    {
+      "path": "lib/core/database/offline_repository_support.dart",
+      "sha256": "ebaa4cf74b069d71d595aff2eaa10dee6264a5c472f8a4977939d045997ae16d"
+    },
+    {
+      "path": "lib/core/database/repository_write_scope.dart",
+      "sha256": "109a8cd19bb39b11f0e9aa07b063b94f639086131aa91116b1024e018bf9f1a1"
+    },
+    {
+      "path": "lib/core/database/snapshot_memory_file.dart",
+      "sha256": "0729271c48529c585b6371e67b32ce581cd1a4c9c085aae19068daa6eb5b47a9"
+    },
+    {
+      "path": "lib/core/database/web_workspace_lock.dart",
+      "sha256": "542bd9a9aceb4f461479b4f0a42d512b2bb3bd838afec4b7dd42fdf7458670ad"
+    },
+    {
+      "path": "lib/core/database/workspace_access_error.dart",
+      "sha256": "3df64a597512900b547ef37e6cc286ddc25635a1035f8f9c72664fcb0e8aee68"
+    },
+    {
+      "path": "lib/core/formatting/financial_numbers.dart",
+      "sha256": "0d5f4876ca3d8b3cf02b7bec0650d6f9f008cd4abccc185b00338a36c5e7ffd9"
+    },
+    {
+      "path": "lib/core/local_first/canonical_json.dart",
+      "sha256": "e9f5c84717ef42e1b3fb6a31c2c1ef1683fdec761ec68f52441d4d07b68b31aa"
+    },
+    {
+      "path": "lib/core/local_first/conflict_resolver.dart",
+      "sha256": "fb723c16dc6e5c614ffb451d65d3e30e4921991a941deb9f24083fb23a3f5edb"
+    },
+    {
+      "path": "lib/core/local_first/ledger_guard.dart",
+      "sha256": "f1b9ae13c177ae006a99c5fa343130da0dd7e735abd46614646d60e9b9f54b4a"
+    },
+    {
+      "path": "lib/core/local_first/lf_schema.dart",
+      "sha256": "ff0662819f5a9e3a1d9c813df1cec3de50ae4a19bf88829a23ccfa172b5872cf"
+    },
+    {
+      "path": "lib/core/local_first/migration_runner.dart",
+      "sha256": "2507af963e8bf13d2b23f51d5cfc9c40a46a5cb6afe289a80f6416ac3666f230"
+    },
+    {
+      "path": "lib/core/local_first/outbox_store.dart",
+      "sha256": "a2d051709411ffbabf2e1f2eabc3b99628e1b8012d30766241aa2c1f7eb8734e"
+    },
+    {
+      "path": "lib/core/local_first/outbox_worker.dart",
+      "sha256": "913b4eb56346c8023f76bb3188ae8b15d2d025770e0b4d45a92fb7aae8286f15"
+    },
+    {
+      "path": "lib/core/local_offline/local_first_contract.dart",
+      "sha256": "2b2558ee96aa378cd7374259c9c330ff68aed0bd7801ad6c51bbaf748168e268"
+    },
+    {
+      "path": "lib/core/local_offline/local_offline_config.dart",
+      "sha256": "46fb52574eecc3580c6b3d7c29840261a7abcf4c2bb2ebdc8a9c55d0f27caaeb"
+    },
+    {
+      "path": "lib/core/local_offline/local_offline_seed.dart",
+      "sha256": "31c08732d6a91269a3084025c31c5a68591ae98163a7b0afbb1e96731a5d7b03"
+    },
+    {
+      "path": "lib/core/local_offline/local_workspace_importer.dart",
+      "sha256": "34d5258251a67ad7acacff3bfe0ad8af5aa132d8ec8cccf78fc9df234315e2f8"
+    },
+    {
+      "path": "lib/core/local_offline/neutral_company_currency.dart",
+      "sha256": "eeaeae32a02885c3063cdf6ca6ffc010c4d956724a028750222e3c6d5b1b7bcb"
+    },
+    {
+      "path": "lib/core/local_offline/neutral_company_defaults.dart",
+      "sha256": "81f7eb46bc4cc9157bc09c8a6ef2beea9771c70955d386f97d81b501c17fcb03"
+    },
+    {
+      "path": "lib/core/local_offline/offline_mutation_contract.dart",
+      "sha256": "2aeb0d67e2628c32e32aff0ad79f180bfbd8f79339c914f075aa92842ea86577"
+    },
+    {
+      "path": "lib/core/localization/app_strings.dart",
+      "sha256": "ce88836c3360bf365bc9f2e8262e20545378baef92672926c7a59544dd8ce081"
+    },
+    {
+      "path": "lib/core/localization/marketplace_strings.dart",
+      "sha256": "aab68e20b6c80c39761041320b036b761670bd9c816bc67657f67d7b7a35f9be"
+    },
+    {
+      "path": "lib/core/localization/permission_strings.dart",
+      "sha256": "f6ed646dc6609a367a46df49125aaec98bb48271e18405fd1a8c6b7bd4ac1a9a"
+    },
+    {
+      "path": "lib/core/networking/api_client.dart",
+      "sha256": "9e79dde4070e37cbd2b46f6b0bd0751ba6447675f2894ee5e9cba431720d40d8"
+    },
+    {
+      "path": "lib/core/networking/auth_interceptor.dart",
+      "sha256": "dd041f7514dafc692d3890f1fce6211bdb41d638dab19e84470b2fb7efb8baf0"
+    },
+    {
+      "path": "lib/core/networking/command_decision.dart",
+      "sha256": "d8a33b61455bc19beaca890e75f7c79aac8a6792fbcf02d5c000ace6d9977038"
+    },
+    {
+      "path": "lib/core/networking/device_pairing.dart",
+      "sha256": "e87d7f832bc240efb9e3ea413139c4031782212ac82f2c18cc4dd870f6df577b"
+    },
+    {
+      "path": "lib/core/networking/local_server_package.dart",
+      "sha256": "ba4c373b48b35f5b091e5fc1d911a1e2437850d16885493c68fe9f236276cbc7"
+    },
+    {
+      "path": "lib/core/networking/maintenance_network_gate.dart",
+      "sha256": "867233a9a285a85e7440af9368736183a471b9d4e1a1641229db48841d914d55"
+    },
+    {
+      "path": "lib/core/networking/native_host_android.dart",
+      "sha256": "7b96e8ae81ed44f650079d43c76741f09ecbb00265fd1aae434475d35f5d038d"
+    },
+    {
+      "path": "lib/core/networking/native_host_build_pin.dart",
+      "sha256": "1805d915566fbe4f260a404749df5860e038904c268d06c76f9f3cd7d8f6f6f2"
+    },
+    {
+      "path": "lib/core/networking/native_host_build_pin_io.dart",
+      "sha256": "32e22ea95e11cad11785c3b52507324d0d089d46df90fcb6d89446af2e73e94c"
+    },
+    {
+      "path": "lib/core/networking/native_host_build_pin_stub.dart",
+      "sha256": "3f2504afb5f706c63d1dcded149527045961e8c782a077ee64b9ff0fde82f4f5"
+    },
+    {
+      "path": "lib/core/networking/native_host_paths.dart",
+      "sha256": "41aa9a1b8f18593c1783c7d3e20ddf057d40f803465c1360a49e5f37fb05bab3"
+    },
+    {
+      "path": "lib/core/networking/native_host_paths_io.dart",
+      "sha256": "ea7a5a31b84219be9e035327236183b6b97577bd0ce926de21c9b05a2ca71b4f"
+    },
+    {
+      "path": "lib/core/networking/native_host_paths_stub.dart",
+      "sha256": "e880e2fb5a30b93828526c6ac42fbfc66ad8b172ccc075d598c090a45725bbec"
+    },
+    {
+      "path": "lib/core/networking/native_host_process.dart",
+      "sha256": "faeec6f07bf870f722918fc9f71b0fa30871759612a4ff8467e197bd15fcfcef"
+    },
+    {
+      "path": "lib/core/networking/native_host_process_io.dart",
+      "sha256": "bdacf6775c5e05c8cc4866a95c1b75eae0f594729ab2323405218e1f0d8d2038"
+    },
+    {
+      "path": "lib/core/networking/native_host_process_stub.dart",
+      "sha256": "b2f66b80c7f173fa4a8dc9db2e9296128b6779b4eeef241ac35c8cdf54d8b1d4"
+    },
+    {
+      "path": "lib/core/networking/native_host_provider.dart",
+      "sha256": "85745aedcdbfaff6c5f01ba18e975a9a6d9e0192166c6fa5c26947dca0529c70"
+    },
+    {
+      "path": "lib/core/networking/native_host_status.dart",
+      "sha256": "9b9406fd69bf270a841cd5048c1480b86e1b4a8a5a09ce5a2de4f811127aafe9"
+    },
+    {
+      "path": "lib/core/networking/native_identity_crypto.dart",
+      "sha256": "6ec4e86a3dc81b01a9f21f276ff89e934ac0403af6318e30689ca2aee44ae0c1"
+    },
+    {
+      "path": "lib/core/networking/native_identity_transport.dart",
+      "sha256": "49a8584dece37c16f0ba4f69e7ec0ee94c311d465f889907a92d03a96187be89"
+    },
+    {
+      "path": "lib/core/networking/native_identity_transport_io.dart",
+      "sha256": "467688d1b447caf819dfe0b7caf542668b09114030a8d8bfae69d068ad6f76b8"
+    },
+    {
+      "path": "lib/core/networking/native_identity_transport_stub.dart",
+      "sha256": "83dc598c1038022b556ee2f6559d9d6d4a71a9ebe763e30735aabc51872b156f"
+    },
+    {
+      "path": "lib/core/networking/session_authority.dart",
+      "sha256": "99f19337edfb024a2815700d1d004a807c9fab145c8d8d6be1a4342a0dd2c7e6"
+    },
+    {
+      "path": "lib/core/printing/document_actions_panel.dart",
+      "sha256": "35be50d82a9177f95e64c8b4998b8f2c0b8c472a78343f96aa1b139f093309b0"
+    },
+    {
+      "path": "lib/core/printing/document_output.dart",
+      "sha256": "5b2bc9c30c6b0be04ce6e0c7de7f881d0c9804b61148e59744beced4fd916f2d"
+    },
+    {
+      "path": "lib/core/printing/document_output_port.dart",
+      "sha256": "ddfaddda467a56b861814c660ca49dc92e4079625f11c58c45bdcd36cddbca1e"
+    },
+    {
+      "path": "lib/core/printing/document_preview_page.dart",
+      "sha256": "caf9e14dab3f4f61c3969ea7885c11654c432a553d438f79d9a70d0d12a41f29"
+    },
+    {
+      "path": "lib/core/printing/document_snapshot.dart",
+      "sha256": "0f432e2630b8ceb326e01ad48bbc3fa2c7294382d7f997d25211c1d872192d90"
+    },
+    {
+      "path": "lib/core/printing/guarded_document_preview.dart",
+      "sha256": "b5df908f5ff6dffd77990aa0fdb5c0ca018ff6de3f4e641abb5b6d70158cccf3"
+    },
+    {
+      "path": "lib/core/printing/record_print_projection.dart",
+      "sha256": "c929f2bf3ff6a8d1d4c356058d8e4804ff9d55571baf534a0d4c5ac485ee285c"
+    },
+    {
+      "path": "lib/core/printing/reference_print_style.dart",
+      "sha256": "e571caef9e058dc4c0f4ebb611f772e9a7ff5dec342d46e1c89be693383b9a20"
+    },
+    {
+      "path": "lib/core/printing/snapshot_document_action.dart",
+      "sha256": "d929196d196ac9a10320b0d75d4fb606dd8dd9172b9abba5db3d5c1ddff01f4c"
+    },
+    {
+      "path": "lib/core/routing/app_preferences.dart",
+      "sha256": "27137afa8a93c255d283f2acaa57e5d6197ee83813d4ad014f8e1a4d69c6f9b2"
+    },
+    {
+      "path": "lib/core/routing/network_settings_controller.dart",
+      "sha256": "348da6af86f623c928372297eff780e1585619a6a620c7be76ec372154387d9f"
+    },
+    {
+      "path": "lib/core/routing/responsive_shell.dart",
+      "sha256": "a100f69907ff8328717cdc81ba7b1a394ac827921864e902a00e1f943c6cba4d"
+    },
+    {
+      "path": "lib/core/routing/unsaved_changes_guard.dart",
+      "sha256": "f73b8f1c239c7a844d901492edb7efbd712f53ddb8b2da76037e5aca1fc407e9"
+    },
+    {
+      "path": "lib/core/session/guest_authority_binding.dart",
+      "sha256": "6385456141a05e64df418e7e6c4950ce7f169880368e1c8ca90c7c0f17cc1c64"
+    },
+    {
+      "path": "lib/core/session/local_auth_service.dart",
+      "sha256": "1796d558479b36e3635bd2f8c0e4fab30878ce9e3f78750c19004f89ffd6cbf6"
+    },
+    {
+      "path": "lib/core/session/session_providers.dart",
+      "sha256": "45ceb37f7ab37059cb1e4def12d4de009738156025cb7b13b164a0c5bfe3af4f"
+    },
+    {
+      "path": "lib/core/session/session_startup_progress.dart",
+      "sha256": "c5848a8307b4d1a2946450b67e2af6174d64e2cfc9ddeac078b11b53a65eecd7"
+    },
+    {
+      "path": "lib/core/session/session_storage.dart",
+      "sha256": "fea78ff714e3c0455eec5e7974a5600df14093951135857575d30a897ef07641"
+    },
+    {
+      "path": "lib/core/session/sign_out_action.dart",
+      "sha256": "007bfeb44fa7e2fb39e46dcecc0383b2afa8263728311163f6c6dacda004e824"
+    },
+    {
+      "path": "lib/core/sync/address_outbox_protocol.dart",
+      "sha256": "e83f755e7293e820883f4f1e4842c222ac3a00f5e3e47d3d367de19ace8f3ac1"
+    },
+    {
+      "path": "lib/core/sync/address_sync_transport.dart",
+      "sha256": "9efd1f6902b52c434d7cf4a67106f1f587d1178be2d59fee4d7c337563b1fd22"
+    },
+    {
+      "path": "lib/core/sync/catalog_image_uploader.dart",
+      "sha256": "40b0e26c5e46cc2869b80a4809f3196ec4c942e7f19ffb53c75fb5e44950cafd"
+    },
+    {
+      "path": "lib/core/sync/commerce_outbox_protocol.dart",
+      "sha256": "1d9b9c6f9280abd1d10b271f1852f1b762f6fcd1d0d73f8eff13e58db48b5dd6"
+    },
+    {
+      "path": "lib/core/sync/commerce_sync_transport.dart",
+      "sha256": "6a37c8604e77d1071bd7a9ef1f507d1a9b4baa20e480f884460f08a3088c7d0e"
+    },
+    {
+      "path": "lib/core/sync/dio_sync_transport.dart",
+      "sha256": "cd19ae1693e9c78929b405d1cb9870acf8a3c10f348166d7e6208f2985d4bf32"
+    },
+    {
+      "path": "lib/core/sync/dio_sync_transport_validation.dart",
+      "sha256": "ff35d5da5f06daa2309429805e7cd9209410d73c6685d2f5d8de509e5ef1bc35"
+    },
+    {
+      "path": "lib/core/sync/guest_link_protocol.dart",
+      "sha256": "29f1c9b7f310a6cf49bf2fd217894ab953ba90acc1f21fdec2ff4a0f6b7d03d1"
+    },
+    {
+      "path": "lib/core/sync/guest_link_sync_transport.dart",
+      "sha256": "584ac0dddbbe6ee8ae6e22dc8d501df1f03bace1a4e193d12170323c75d0105f"
+    },
+    {
+      "path": "lib/core/sync/manual_sales_invoice_sync_transport.dart",
+      "sha256": "0c43b7246d3df667e4abafad59c9dacf329b4acc592d6eb141571193bb33cb56"
+    },
+    {
+      "path": "lib/core/sync/sync_change_watch.dart",
+      "sha256": "ab0ac28e8e2a7ea4a93c15c510c48b3f38bb02ce032fe3d3d0fcf32c21474950"
+    },
+    {
+      "path": "lib/core/sync/sync_change_watch_provider.dart",
+      "sha256": "3f0e7d43f0c5e717c0881a39ab4932c81d728f4eb2074838a45f476d7b226bfc"
+    },
+    {
+      "path": "lib/core/sync/sync_cursor_scope.dart",
+      "sha256": "3e5428b03dff89bc140c8d5eec39e6bd0fe708df824ad48a3eb129bb56fb0025"
+    },
+    {
+      "path": "lib/core/sync/sync_engine.dart",
+      "sha256": "f81d5acd7fe63fcd8b73bf71a93bd31f0820bfb65ebd258bb53afa61de45c894"
+    },
+    {
+      "path": "lib/core/sync/sync_models.dart",
+      "sha256": "2b2aaa42d03248dad9330f26a855ef8d26cfabcb914e2cef0475dc98a6836790"
+    },
+    {
+      "path": "lib/core/sync/sync_providers.dart",
+      "sha256": "10dbfc4b9dd8031b1d849986da2fcf7704fbff371bfd92df0c613d45b3480249"
+    },
+    {
+      "path": "lib/core/theme/app_theme.dart",
+      "sha256": "4be536e795a0427c1c380354781db18987ecb964e7462a0c23d7d764fde36fb4"
+    },
+    {
+      "path": "lib/core/theme/brand_components.dart",
+      "sha256": "5fc9e6fe7352a4ecb31eba7217203e4bd2a2845534fb55a4f318b3458fe4212b"
+    },
+    {
+      "path": "lib/core/theme/font_licenses.dart",
+      "sha256": "efb1afc6cffa70ce6e0582cf9c28f2905e160a395d7bad40b49c7e9a06d75e45"
+    },
+    {
+      "path": "lib/core/theme/responsive_form.dart",
+      "sha256": "0e48c306474ac089850be3e7644b2c67cd36fb1a4f4ac3b8f6cb8fc26444d64d"
+    },
+    {
+      "path": "lib/core/theme/theme_controls.dart",
+      "sha256": "d64d2d46d1ebd52a4f5afeb36dca03e64b06cfef56de7f2adef3dc41312660ee"
+    },
+    {
+      "path": "lib/core/theme/theme_preferences.dart",
+      "sha256": "5999157359e4cd24c0a5438f27a9eb49d57688aac1531d1a55f5dbd94167d23a"
+    },
+    {
+      "path": "lib/core/widgets/accessible_payment_text.dart",
+      "sha256": "619604d3c23b862679a459b48e36573ba90152b4437360757c6bb12ce34eb6cd"
+    },
+    {
+      "path": "lib/core/widgets/account_sign_out_button.dart",
+      "sha256": "4a60c36adee72e287db64895e6d50a3ac2e6f9162d8a57b2d6d0c3b61abc0928"
+    },
+    {
+      "path": "lib/core/widgets/awaited_metadata_dialog.dart",
+      "sha256": "747b7a1bca2bfc832ac8fc56e9d6027b9d0a40240b7848b572d0dc48d7df135d"
+    },
+    {
+      "path": "lib/core/widgets/cart_feedback_notice.dart",
+      "sha256": "67e524fbcec45d9eace90f923ce9edbc3233f912fc011711c7e1fd3a39b9c6f5"
+    },
+    {
+      "path": "lib/core/widgets/company_scope_picker.dart",
+      "sha256": "4b71ee1d99c459cd358528da028869a28adb5f8ead755c8a2bb74a1775e29eba"
+    },
+    {
+      "path": "lib/core/widgets/currency_selector.dart",
+      "sha256": "4b4baa20c7c77f9d092b64cebb1ff65014e1a89bedda6fb0d18ff87318b5e70f"
+    },
+    {
+      "path": "lib/core/widgets/guided_text_field.dart",
+      "sha256": "08d9fa5d6303416d791689445d63da9454bd5f4db7063f6773ffe7bcfc89d2ca"
+    },
+    {
+      "path": "lib/core/widgets/header_tools.dart",
+      "sha256": "f0fc6ac3426760ff92640f92fad8b93695339ee7b4a2a316d8b824908610acd8"
+    },
+    {
+      "path": "lib/core/widgets/image_reference_field.dart",
+      "sha256": "15e56c0f6e6fcc168bb1982a62c05b895f4af4d96d2b53477f4d87628c7b4bc7"
+    },
+    {
+      "path": "lib/core/widgets/metadata_context.dart",
+      "sha256": "65b95615c53981302028675b2d07cdb7f767fb1ce9ee1b735411646ff606a72e"
+    },
+    {
+      "path": "lib/core/widgets/save_feedback.dart",
+      "sha256": "e71febad75dc378a8c0f686d7f3e96be6daaa483fcb0fb552c1cd7b7f93b0bc6"
+    },
+    {
+      "path": "lib/features/account/backup_action_buttons.dart",
+      "sha256": "7054778c84f26fe61837f257ecf028d041770a03b3d307ae03427f1c0944c93c"
+    },
+    {
+      "path": "lib/features/account/commercial_settings_repository.dart",
+      "sha256": "8a52b136ad94107f4196a8ae29d5e2a36a2a7d4f9ca7f6b7cd1b09d3aa45ae74"
+    },
+    {
+      "path": "lib/features/account/company_admin_repository.dart",
+      "sha256": "76eb4f0ac76bda9046931820b435206ca531764bb8262a9afb5d7d86e9fc0890"
+    },
+    {
+      "path": "lib/features/account/company_admin_screen.dart",
+      "sha256": "cbd8675611cc4bd75a22358adfa10b5b47a68d9936bdf6e0b7b977abe93d767f"
+    },
+    {
+      "path": "lib/features/account/company_create_dialog.dart",
+      "sha256": "4839f4f2b7393d23cb19a2bd3f2b0acd657eb89222fbbe7abbb4a4fac44556ef"
+    },
+    {
+      "path": "lib/features/account/company_policy_panel.dart",
+      "sha256": "093d3d208a661f9398017ac78aae24711d2fd806dea5cf7adffee270689b12a3"
+    },
+    {
+      "path": "lib/features/account/company_profile_repository.dart",
+      "sha256": "48b38c4cae766aab182bfa2c841259988192b78b5dbd4da8bf02457db5b7caa0"
+    },
+    {
+      "path": "lib/features/account/company_profile_screen.dart",
+      "sha256": "44bc34e08983410731d06d7c779c0ae88385f842b8bde9c1554b201844aa5a3b"
+    },
+    {
+      "path": "lib/features/account/currency_catalog_panel.dart",
+      "sha256": "837acac93af5782f1ead70341d264f353a4ae3405318b96db3aa9c3c721bd457"
+    },
+    {
+      "path": "lib/features/account/currency_catalog_repository.dart",
+      "sha256": "42cf0faaf53938036f833af743fc5e031e4ca4ce0cee0627b38ec439ac63e3a1"
+    },
+    {
+      "path": "lib/features/account/currency_rate_scope.dart",
+      "sha256": "7804116f7aedb75b764f7fbd603e15225baf705ead3be1cfc70294138236bad9"
+    },
+    {
+      "path": "lib/features/account/currency_settings_editor_actions.dart",
+      "sha256": "6b1ae812f957277d8061312e798c17e47b88d0b8c05b8b262420742600a96310"
+    },
+    {
+      "path": "lib/features/account/currency_settings_guard.dart",
+      "sha256": "46ebab56bb89d2d34caacc0e39dc741cf4a25fbc76f63a3680976e6ef20c1631"
+    },
+    {
+      "path": "lib/features/account/currency_settings_models.dart",
+      "sha256": "dfd841ff3fa350727aeb01e0809709461ae098dd317a6b87709392414c8c7e1b"
+    },
+    {
+      "path": "lib/features/account/currency_settings_repository.dart",
+      "sha256": "3970c0847a28e0c6b36103a794830a462e5b1097f5fa21029d5a6486009bbc3c"
+    },
+    {
+      "path": "lib/features/account/currency_settings_screen.dart",
+      "sha256": "514a66da2a7c4aafbd11e324e33011d6a084c15ebf7d798f2926d74ad6804b87"
+    },
+    {
+      "path": "lib/features/account/desktop_launcher_icons.dart",
+      "sha256": "36f2cdf31c81389d9a1d4d376f39528302809cc8c5962a604ff1a8f31a71c637"
+    },
+    {
+      "path": "lib/features/account/developer_contact_panel.dart",
+      "sha256": "07cfccccd1e6d33a909f44899b53ce62f13f2818debde66b1075eb746d15edf7"
+    },
+    {
+      "path": "lib/features/account/device_pairing_panel.dart",
+      "sha256": "7824b03ab57d6727e413dcbf767462b8969d532c2778e3e19f6df2d4c9cf870b"
+    },
+    {
+      "path": "lib/features/account/foreign_cash_panel.dart",
+      "sha256": "5948ce14985e59ae8942307205e00be7f3575c661e90a4744b464dcadc433e14"
+    },
+    {
+      "path": "lib/features/account/local_data_backup_service.dart",
+      "sha256": "c3be68633aee2f574d37517b1b36f148acf010d8148cb923358957653fe857da"
+    },
+    {
+      "path": "lib/features/account/local_data_management_actions.dart",
+      "sha256": "92d57e1ee2603e0c12758c6ce2320d5bcc6a60358ba1bbb388e2fbeb05988d43"
+    },
+    {
+      "path": "lib/features/account/local_data_management_screen.dart",
+      "sha256": "ff659d2ef247bd74fdf509dd6af2df22d875808d0a99bb893d2a55acf14ebd9b"
+    },
+    {
+      "path": "lib/features/account/local_data_management_widgets.dart",
+      "sha256": "3b53a494b39f7d807bedecf633e3b5dd143eb4f0a9193942fd1798c0e0b8a340"
+    },
+    {
+      "path": "lib/features/account/local_data_restore_review_actions.dart",
+      "sha256": "f4d7da6ce9e8a39e4f236e416358f0061b961a6aa665d9dd40ceeea1c2dd4dbe"
+    },
+    {
+      "path": "lib/features/account/local_fiscal_review_panel.dart",
+      "sha256": "682946571197da3cded27b05bbc56217688a7644b62e03d699d2d0f00619ad1c"
+    },
+    {
+      "path": "lib/features/account/local_operation_review_actions.dart",
+      "sha256": "800349e504a8be384123c1c2b721d9bb1a3c1aa3b19f05d13dcea6b55f2aaec7"
+    },
+    {
+      "path": "lib/features/account/local_operation_review_service.dart",
+      "sha256": "ed8df89a103baba93dd9c961a87dc37824eeb18117b525a9b9da3fe9d18be23d"
+    },
+    {
+      "path": "lib/features/account/local_server_package_panel.dart",
+      "sha256": "bda282f3ca1d8d9c81e6d645a2c8a47db6fa05a514c583b2945e101dc7e0f1e0"
+    },
+    {
+      "path": "lib/features/account/local_user_admin_repository.dart",
+      "sha256": "8544e1f0437783f8b0831eb139b3d1fdf94fc556331f4403da6cc0bce2da8d8e"
+    },
+    {
+      "path": "lib/features/account/local_user_admin_scope.dart",
+      "sha256": "a8daaf88e809697e4efc64ddefecee3e7e2eed972dc3bbd23890ab45b8267763"
+    },
+    {
+      "path": "lib/features/account/local_user_editor.dart",
+      "sha256": "020695bc7f2e8d60e4912adb3c08b0dabcf7660e196ee1b9cc914e27033933d5"
+    },
+    {
+      "path": "lib/features/account/local_user_management_screen.dart",
+      "sha256": "48927485eac9e9d3050d8d2d9ce3db14709d7c7c9d31aa3aa728bf819961742f"
+    },
+    {
+      "path": "lib/features/account/native_cost_center_definitions.dart",
+      "sha256": "82d93626e1dc20e904a07d71cfb3dfd5679bc73f038f84292aae7c77a72a56a3"
+    },
+    {
+      "path": "lib/features/account/native_definition_commands.dart",
+      "sha256": "cc28b40725934b7868e25bdae68b1c76276b4b77966493f73b9dacd63d71a981"
+    },
+    {
+      "path": "lib/features/account/native_definition_manifest.dart",
+      "sha256": "fec49fe59b1c76b57599334db04b521f215d7d961cd45765ac59f9a4534dd717"
+    },
+    {
+      "path": "lib/features/account/native_definition_mapping_fields.dart",
+      "sha256": "4e473891f2f16d0ab28489fe25e86f0702e0b97c8c86d60802db26d832a489ca"
+    },
+    {
+      "path": "lib/features/account/native_identity_import_action.dart",
+      "sha256": "37818a694a527397380477c964d36776ac8849a0fd44a659aeeee04aa000d039"
+    },
+    {
+      "path": "lib/features/account/native_identity_import_service.dart",
+      "sha256": "4571d97ea5645f49dabb572a33a789f903ed7b77685b747bd4f4dbe3bde2ddf2"
+    },
+    {
+      "path": "lib/features/account/native_permission_commands.dart",
+      "sha256": "3cbeadd854d955e4286d3135ff130bebd112fcac781c34bb837931d2e8a0da50"
+    },
+    {
+      "path": "lib/features/account/native_permission_plan.dart",
+      "sha256": "5706b4bbe02b533900e0a221c0e358905089f03ea00ce9ac6844ae12bc65aa8f"
+    },
+    {
+      "path": "lib/features/account/native_permission_reconcile_dialog.dart",
+      "sha256": "1dda2ac3473a2de62dd3b9cefdc1fb1d1277db9c35f78652c5dbb2ccfef08a9d"
+    },
+    {
+      "path": "lib/features/account/native_permission_reconciliation.dart",
+      "sha256": "ce72df8658f64a784cf4555c5b6c60e5a0fa22e4542a1ed4662d5355236a9735"
+    },
+    {
+      "path": "lib/features/account/native_permission_review_details.dart",
+      "sha256": "0cff54532d8a5d9b97184058c2427db1be3d7b6035fac95d3dffce2ba1613a91"
+    },
+    {
+      "path": "lib/features/account/network_settings_editor_actions.dart",
+      "sha256": "01e90e720567edf6edcb53abb90fbd1fd1b2d0001ff23127f876a9b5febde6a6"
+    },
+    {
+      "path": "lib/features/account/network_settings_screen.dart",
+      "sha256": "6422fc50fa64cc8d49f6db17b1b4a9d3c738fe80909346d192addba0ff969090"
+    },
+    {
+      "path": "lib/features/account/owner_handoff_panel.dart",
+      "sha256": "eb1e954bae98e8f38a93b8dc7c48ecc6d58389d7c6d43ae53bb9adb6702eef74"
+    },
+    {
+      "path": "lib/features/account/permissions_cloud_mutations.dart",
+      "sha256": "8253ee5bc49d01291ba63da3b99cf52413263d8602a87dcf53314937251a9393"
+    },
+    {
+      "path": "lib/features/account/permissions_screen.dart",
+      "sha256": "4a41d4ce14ac783b6b31c2115e131b64feba385e9d047b55a6d9d9313b6039c9"
+    },
+    {
+      "path": "lib/features/account/permissions_users_panel.dart",
+      "sha256": "bbf75bb60053b5f0f813bdf51eddefe445550f4c1de691e4afd1691bdb91df9e"
+    },
+    {
+      "path": "lib/features/account/product_about_screen.dart",
+      "sha256": "7e2363a729bd8d73966081eb97eafe0d8f0d5623a388c5375664c58410d1adff"
+    },
+    {
+      "path": "lib/features/account/product_license.dart",
+      "sha256": "010b26fe802aa74ba0afc5c78449dec42e62bac18cb36f4c4f914acca90363a2"
+    },
+    {
+      "path": "lib/features/account/product_license_screen.dart",
+      "sha256": "fbbad9f721a680c21d44c307d4e3362b1e4cc00ca7bcfd6870c958c098f12dca"
+    },
+    {
+      "path": "lib/features/account/product_license_store.dart",
+      "sha256": "3ce1a90eb144ad1b1de9f803205a5991b33e4c5678a9a9b2d9c6660a706504f7"
+    },
+    {
+      "path": "lib/features/account/release_icon_bundle.dart",
+      "sha256": "f51fb2bf1af7f7239d0b14f69cf859983819a69fcce82df0299f4098b43ba3d5"
+    },
+    {
+      "path": "lib/features/account/release_icon_panel.dart",
+      "sha256": "b4606fbc1c7f34de9dac3a08e4ed082acc9e0142712c9e8062a5956fef9c16ff"
+    },
+    {
+      "path": "lib/features/account/release_icon_png.dart",
+      "sha256": "203401ef20140fbb8a800d492f9cf5c8c51146f7f15c13a43115329f02c7b4bc"
+    },
+    {
+      "path": "lib/features/account/sales_tax_draft_acknowledgement.dart",
+      "sha256": "633d63aef61482cb5e1b2251c7daad7b6b15d3392d701d9792bbd5079b161617"
+    },
+    {
+      "path": "lib/features/account/sales_tax_rule_dialog.dart",
+      "sha256": "7322991368c81a0e606c22320ab34aeb7699457c8dc81eb9465f06b9a75ef044"
+    },
+    {
+      "path": "lib/features/account/sqlite_backup_bundle.dart",
+      "sha256": "41937d96249fdadb149c7bf85c88937710dea38da16c0c25f7757f987765d000"
+    },
+    {
+      "path": "lib/features/account/sqlite_backup_zip.dart",
+      "sha256": "9521aa4cafa075d4f2ea7ff9fbf0f44dfa2c4fda994f7e28eb9934f1ad3dbcda"
+    },
+    {
+      "path": "lib/features/account/tax_policy_actions.dart",
+      "sha256": "71471bcf060a39e43efc17ae0c14064993e1244726f949ffe9fd58e2ba3862a8"
+    },
+    {
+      "path": "lib/features/account/tax_policy_screen.dart",
+      "sha256": "54c44943344c294abebe70ee3988d6225af009ab019eb95e4ddc0a46cd009b68"
+    },
+    {
+      "path": "lib/features/account/workspace_scope_review.dart",
+      "sha256": "1f8f6241a276570e7878cb46b0d66c1f67124ad8abd800928adff786fffb6638"
+    },
+    {
+      "path": "lib/features/account/workspace_scope_review_model.dart",
+      "sha256": "01ddf31d14430a73ed1f0d5d55618a380aaca9ea883c549674d9197169f6825f"
+    },
+    {
+      "path": "lib/features/account/workspace_scope_review_panel.dart",
+      "sha256": "73a7a46c42aedc586cf8b62e5fe8ba70fcc0f4c9c0fc3f279d54e7a4d40ed2fb"
+    },
+    {
+      "path": "lib/features/accounting/account_currencies_repository.dart",
+      "sha256": "6bb1ce99bd7e76a578a96564a179b210493aa55c4b7bedd8bd8eba37433727de"
+    },
+    {
+      "path": "lib/features/accounting/account_currency_dialog.dart",
+      "sha256": "73728102f68274790d6162357b45b94a17013b07b44765841ed53210f9e0e72b"
+    },
+    {
+      "path": "lib/features/accounting/bank_accounts_dialogs.dart",
+      "sha256": "a80e7b65ae310ae41a5d429a0c3ae08e438f7f20588d7e500e2f89df6ad3653b"
+    },
+    {
+      "path": "lib/features/accounting/bank_accounts_methods.dart",
+      "sha256": "bd9a9b45128529edf630f75df04860e137a99fabb70961cae1efe59f192f1cb7"
+    },
+    {
+      "path": "lib/features/accounting/bank_accounts_profile.dart",
+      "sha256": "0c76f889f999e4c02cdce091580f111ad2f01e13ffadca2a74f839422ef3e984"
+    },
+    {
+      "path": "lib/features/accounting/bank_accounts_repository.dart",
+      "sha256": "80bad4361f996ed7e8998dd80e1e3596e7fbe8cb1cb974c3305ee80b33f347a6"
+    },
+    {
+      "path": "lib/features/accounting/bank_accounts_screen.dart",
+      "sha256": "a37105f3844d3208254b7a0cf03db3abceaae87f13598f03b631560e3f77d8d4"
+    },
+    {
+      "path": "lib/features/accounting/bank_accounts_strings.dart",
+      "sha256": "da78f9ff3b59e55f8e9e241a33e5e85610bf8c242329013e22f662a3d75ebfa7"
+    },
+    {
+      "path": "lib/features/accounting/chart_currency_support.dart",
+      "sha256": "5c1732a73573792ea81ddbfe468e51025b49d54e89774afa9e77abbf09721479"
+    },
+    {
+      "path": "lib/features/accounting/chart_of_accounts_dialog.dart",
+      "sha256": "2018496a63d644780acfd89f401933c6ff7039e092e94be9b98c89f43984ac17"
+    },
+    {
+      "path": "lib/features/accounting/chart_of_accounts_edit_dialog.dart",
+      "sha256": "89ebc8cd25ffe5bd34255e5edf17fd3b405f5f7338674880ed70519ba4caa19e"
+    },
+    {
+      "path": "lib/features/accounting/chart_of_accounts_repository.dart",
+      "sha256": "cdb374cf262d366e3bc4e08a24337b44b04be9b2cf60442bf71da74e0e1b56bd"
+    },
+    {
+      "path": "lib/features/accounting/chart_of_accounts_screen.dart",
+      "sha256": "55a5157e86fb982911378296f6b576c1a8c8c105fdd80f8a19325624924ad803"
+    },
+    {
+      "path": "lib/features/accounting/chart_report.dart",
+      "sha256": "04a9a860a4215ccb191c7575bb48638bb1b65db7a188e3017ba861f947983e73"
+    },
+    {
+      "path": "lib/features/accounting/collection_agents.dart",
+      "sha256": "d171eb9c115f6a3cee1423bad976a9d70303dab412af645b479dc7c2571399c0"
+    },
+    {
+      "path": "lib/features/accounting/collection_receipt_dialog.dart",
+      "sha256": "c396668c691c7198cc28b05232ce5a116439ca73572f07c10d91ba350069b0b2"
+    },
+    {
+      "path": "lib/features/accounting/customer_collections_repository.dart",
+      "sha256": "550111f366a836bc4920d890ae797b4f384fd74656092b66c900c60ff8e38465"
+    },
+    {
+      "path": "lib/features/accounting/customer_collections_screen.dart",
+      "sha256": "4aca714905078e915b603b7c8de5daf1f97172cbb67d0c9d16733657501204ca"
+    },
+    {
+      "path": "lib/features/accounting/customer_collections_strings.dart",
+      "sha256": "e198faab123217f6c791e5b57044801ceb457f2299bd13bcf8c6fe5fc29e60d6"
+    },
+    {
+      "path": "lib/features/accounting/default_chart_assets.dart",
+      "sha256": "f399ab7155a92cd916c4087cdae33473d9ae4206e9c73c047497c561bce53d39"
+    },
+    {
+      "path": "lib/features/accounting/default_chart_of_accounts.dart",
+      "sha256": "40f54e2a0474730121f18a98821e0965d9a9dd5cb0ca1e5a3e6251f81be90240"
+    },
+    {
+      "path": "lib/features/accounting/default_chart_other.dart",
+      "sha256": "1f50ef0a16147df0aec31a7d92eb83a49e78ab506e82ef53f1c687663da6b51c"
+    },
+    {
+      "path": "lib/features/accounting/fiscal_balance_evidence.dart",
+      "sha256": "ae7c209efcb7c0d4780ddff1fb8dbd0bbbe007dfb5599dd6c036a887da101868"
+    },
+    {
+      "path": "lib/features/accounting/fiscal_close_plan.dart",
+      "sha256": "8cc79c8ab358c407e19264ce9acdd38a7e8a02bc9012d0767fe279468ee012e8"
+    },
+    {
+      "path": "lib/features/accounting/fiscal_stock_evidence.dart",
+      "sha256": "28b3319901a852e3a55fac93759f5c70c7f0b8fc0e2171c02a8a21b4e93be146"
+    },
+    {
+      "path": "lib/features/accounting/journal_entries_screen.dart",
+      "sha256": "193b83abce1762d49a71e3a3616905b3237395f942716f6861f612bd6a2fb9e9"
+    },
+    {
+      "path": "lib/features/accounting/local_cost_policy.dart",
+      "sha256": "a3cf566da43725e5d4c4a485390f75bb3f8b802b4cd3de1ca64d496a84d07a52"
+    },
+    {
+      "path": "lib/features/accounting/local_fiscal_close.dart",
+      "sha256": "fcaac811f389b0d296fb8d273e5888cde7c2bd8ff468272a8756d2d00c172a8a"
+    },
+    {
+      "path": "lib/features/accounting/local_fiscal_review.dart",
+      "sha256": "82980de963768eedaec11710d6771586baa0009e7222c0d1b5c753377fd1035d"
+    },
+    {
+      "path": "lib/features/accounting/local_journal.dart",
+      "sha256": "d512b376279d479828ac8d98f0e0a96ed9a533c0d545846a77412a7a2ecdf9e6"
+    },
+    {
+      "path": "lib/features/accounting/local_return_inspection.dart",
+      "sha256": "3838b3889062a1b1f6a5f46609e0ea5238b2346468d47678e0fcff3bac0519a1"
+    },
+    {
+      "path": "lib/features/accounting/local_sales_accounting.dart",
+      "sha256": "182b746d995d9868c80e22a80c3b74984cbafd5f364922a3f1ed18b8a6c3e0ff"
+    },
+    {
+      "path": "lib/features/accounting/local_sales_invoice_issue.dart",
+      "sha256": "ea991fbb70c2919bfd777ec6d69dc97b5eb270a9f343f6e6e30fcb537d53eaaa"
+    },
+    {
+      "path": "lib/features/accounting/local_sales_tax.dart",
+      "sha256": "21f32329ef2331e21345a7acb8d72b5ac8a0623ba0db5f6dc07b7cdb75bee176"
+    },
+    {
+      "path": "lib/features/accounting/local_sales_tax_policy.dart",
+      "sha256": "33192c4b243bc7f067b2f7446d12a1b3f79577fa965b5272a522f88dd27c3c68"
+    },
+    {
+      "path": "lib/features/accounting/manual_sales_invoice_contract.dart",
+      "sha256": "4ef1bc91820b5bd564dc187c075974960b6499a97e48a85f281c3bda37c63ef2"
+    },
+    {
+      "path": "lib/features/accounting/manual_sales_invoice_report_section.dart",
+      "sha256": "93e04cf1ec898a0822f36f38dbd8ad8f5b6fbbe45026dd1caebdaa79a03b849e"
+    },
+    {
+      "path": "lib/features/accounting/manual_sales_payment_selector.dart",
+      "sha256": "eab69ef5cc8b9459825e437f335d37da1c1e10c4716cd57bd7c7533bf48b0bbf"
+    },
+    {
+      "path": "lib/features/accounting/manual_sales_repository.dart",
+      "sha256": "bedef69f16d6a10c099377201b823cba0daebec01021d4987915f0d0595d501d"
+    },
+    {
+      "path": "lib/features/accounting/manual_sales_screen.dart",
+      "sha256": "880d579915a6e053d6768ccef096387d11ae6817365d75e11875bdd7b3d93cd9"
+    },
+    {
+      "path": "lib/features/accounting/payment_account_dialog.dart",
+      "sha256": "2fc2cd3c8a3d5524e794c588319828da5b109f2e11cd154d163c3d841019e46e"
+    },
+    {
+      "path": "lib/features/accounting/payment_destination_store.dart",
+      "sha256": "cb5f62dc830e6642a1399b94e4428f48689cd90f9dce4191c8a38c9242cf16c2"
+    },
+    {
+      "path": "lib/features/accounting/receipt_register.dart",
+      "sha256": "26f1a579cd6b412ba0860520c4eba7d661bd85e686ae4d6e2967c1f314e9758b"
+    },
+    {
+      "path": "lib/features/accounting/receipt_voucher.dart",
+      "sha256": "5abe9fbb0e696c0292c6fc29b2d021f9d1834c1e33d84c303990fa978c705419"
+    },
+    {
+      "path": "lib/features/accounting/receipt_voucher_dialog.dart",
+      "sha256": "fcd35e956f8de3d48b3a183ed4fd332b92b6d965a1e1d6f99ee22353f42187ff"
+    },
+    {
+      "path": "lib/features/accounting/receipt_voucher_screen.dart",
+      "sha256": "b6202d6cad76338c38580656418e5f8725e7a036648b10397df21f1631187d93"
+    },
+    {
+      "path": "lib/features/accounting/sales_aftercare_posting.dart",
+      "sha256": "381efe7d961a65707e2a70744e78d19e380148325049078bf2870c5c07fbe200"
+    },
+    {
+      "path": "lib/features/accounting/sales_aftercare_refunds.dart",
+      "sha256": "ca0b521dcbbebc11ecfd168beebf5d9f2b52dea09d214483b28567ab7625213c"
+    },
+    {
+      "path": "lib/features/accounting/sales_failed_delivery.dart",
+      "sha256": "08c87232ce341ffbcb5d57ea558d2fa88c1211595687afe1898e9f320c7f56de"
+    },
+    {
+      "path": "lib/features/accounting/sales_receipt_posting.dart",
+      "sha256": "e7f4d85e822548232ff13f3d2833f8f4b12a0da6212d6335c17cd45e6a10f693"
+    },
+    {
+      "path": "lib/features/accounting/sales_refund_settlement.dart",
+      "sha256": "582bd15d26212e2711772835ea9e956181798f288e5b2aafa77adc603191ee0f"
+    },
+    {
+      "path": "lib/features/accounting/sales_return_inspection.dart",
+      "sha256": "7707d787405df737760e00ab694f2ed34d4248bb82d7c5c3d7b57eb5fbf9f8ef"
+    },
+    {
+      "path": "lib/features/accounting/wallet_accounts_repository.dart",
+      "sha256": "f42c9028dee81ddfe54cc485a0081545fb9d2e0ef935ed083ff488527fe3862b"
+    },
+    {
+      "path": "lib/features/auth/auth_repository.dart",
+      "sha256": "7751b428e28440ac2be9f32216866490c5a3b629da196407590fe93e0888455c"
+    },
+    {
+      "path": "lib/features/auth/change_password_screen.dart",
+      "sha256": "d6ee3e5187de3021fe1e60216fb8835906502415e5368441bf167517c96cacc4"
+    },
+    {
+      "path": "lib/features/auth/login_backdrop.dart",
+      "sha256": "0d2fc52d4d971b99b5663fc77947d01067c4b0ad25b8620a4072cc77b3e26f6e"
+    },
+    {
+      "path": "lib/features/auth/login_hero_icons.dart",
+      "sha256": "e92924725d2f780008a6e1ba44b3798e67f9f0ad55eed1a572e7f0429ec8407b"
+    },
+    {
+      "path": "lib/features/auth/session_startup_panel.dart",
+      "sha256": "ae5ead84fe2b1d06b472099e7abe11bdd3da21fee2e63ebad43a90bbbf612924"
+    },
+    {
+      "path": "lib/features/auth/sessions_screen.dart",
+      "sha256": "1d57c384f21c7f857b4128d1d89482d1187738f79200899fd2ada334b2ab3fbc"
+    },
+    {
+      "path": "lib/features/auth/sign_in_portal_widgets.dart",
+      "sha256": "63f97731f23232828a362b88b8dd0931a23903633a766270b7336884c613750b"
+    },
+    {
+      "path": "lib/features/auth/sign_in_screen.dart",
+      "sha256": "4c11be73a3844cf73855082cdced813ec548470b9258698e1950a4a55d6a629e"
+    },
+    {
+      "path": "lib/features/cart/cart_calculations.dart",
+      "sha256": "c048c834ed75e4f91a0a577ded1b7b2849e44b7c0b63e2e755beb3d32bad2f43"
+    },
+    {
+      "path": "lib/features/cart/cart_checkout_panel.dart",
+      "sha256": "c6810113fea046e357ce8a315db6762654bdd349ff782bc22264419d47f7017d"
+    },
+    {
+      "path": "lib/features/cart/cart_checkout_review.dart",
+      "sha256": "7ebee5f5dcc7d7e8d43e234f05dd69a485a522949da17666098f1393cf0ec0ca"
+    },
+    {
+      "path": "lib/features/cart/cart_line_card.dart",
+      "sha256": "40dad4344ff1bc50a872f3565122fd55b61d5186f8ab2bdc7c0e1481deecaff3"
+    },
+    {
+      "path": "lib/features/cart/cart_local_tax_review.dart",
+      "sha256": "7024b55928772362e9365d128bd04c5d4efedfd9ad1ea24eed81086df59a0ea5"
+    },
+    {
+      "path": "lib/features/cart/cart_screen.dart",
+      "sha256": "557da65dbf69c12a7d833bd96ee388e5e0e7941605abced3d1082514442cfafb"
+    },
+    {
+      "path": "lib/features/cart/checkout_delivery_picker.dart",
+      "sha256": "f7efa0424f8e4a39095619ca46dcf77b00354a4e3bdd48e451f9ca4a024eef7a"
+    },
+    {
+      "path": "lib/features/cart/checkout_identity_fields.dart",
+      "sha256": "49e355022405e9b944a844bcfae8905fdf4d1b7f8c8790745083ffcaf0382d78"
+    },
+    {
+      "path": "lib/features/cart/checkout_payment_fields.dart",
+      "sha256": "b4e5ba5c3e3abf69ca45b6daf12779229b1a4c833e8179a0dae854769e27e3d0"
+    },
+    {
+      "path": "lib/features/cart/checkout_saved_address_picker.dart",
+      "sha256": "bf11f1ecc6d222cc26434f3f7285822f97db7fe29e481bb0622b13042783d6e3"
+    },
+    {
+      "path": "lib/features/cart/commerce_address_commands.dart",
+      "sha256": "bfd813c1fd3885aadc2277f18494d52e01704776da9fe425e88eca405ad90308"
+    },
+    {
+      "path": "lib/features/cart/commerce_addresses_orders.dart",
+      "sha256": "0b9159aaa9c8251ff0c91fdbf105e22562a6ecc06f80ea82db9d8140939e3350"
+    },
+    {
+      "path": "lib/features/cart/commerce_cart_commands.dart",
+      "sha256": "265f2e26ead31918f70e98b9e45e0ad22dd00d7efdbbbde10f6616b0b04d10de"
+    },
+    {
+      "path": "lib/features/cart/commerce_cart_operations.dart",
+      "sha256": "cb2af8cce697b16450244423a237095dc8ab7753a3a66613c8b66651106f5562"
+    },
+    {
+      "path": "lib/features/cart/commerce_cart_scope.dart",
+      "sha256": "93ca6b9fde7eca219366658a264ac4a56ad19f79e09c8b8c9272db4dd9131465"
+    },
+    {
+      "path": "lib/features/cart/commerce_checkout_quote.dart",
+      "sha256": "a347175d2b2ffe439cd38ba430db29319fe6f8d46298b67cb59b04fdc39f3f9b"
+    },
+    {
+      "path": "lib/features/cart/commerce_checkout_remote.dart",
+      "sha256": "c1297f6fd63e0508521430198a567641c7145c620d77cf2d2c26992cbbea9fd9"
+    },
+    {
+      "path": "lib/features/cart/commerce_local_checkout.dart",
+      "sha256": "890416feacd7c06f76a282ea3767a8168c07bdc51f32f466da94298da164524b"
+    },
+    {
+      "path": "lib/features/cart/commerce_repository.dart",
+      "sha256": "1871d7747ec1b7dd81f7a6ec33deac28738e416dc7d6e91aaccd0641844b0cb6"
+    },
+    {
+      "path": "lib/features/cart/commerce_repository_helpers.dart",
+      "sha256": "96c9ee99a14923d995b8546297920a93d09768162e7b80a6ae938aa1e490e5c8"
+    },
+    {
+      "path": "lib/features/cart/commerce_scoped_operations.dart",
+      "sha256": "ac50a3eed829d10b69d508470fa2526dfac764f4473a2c49bfa150a2c0a4ccab"
+    },
+    {
+      "path": "lib/features/cart/delivery_policy.dart",
+      "sha256": "609297e156bf2f78bd4a594fb93be8d1e0db21e27c5c759b7f40313a463ed415"
+    },
+    {
+      "path": "lib/features/cart/guest_authority_bridge.dart",
+      "sha256": "e4e63d274a94e1ddec09f17e1f050e088243f73ae137294d0650e184bd3f6b8f"
+    },
+    {
+      "path": "lib/features/cart/guest_authority_link_commands.dart",
+      "sha256": "b85969e412a20962bfce594a6c6da6005d7627efc81cd2932e4cdb96dffb047f"
+    },
+    {
+      "path": "lib/features/cart/local_address_book_view.dart",
+      "sha256": "a04df880307aecdefc309669daa98a1fc3f31dbb2dab17dd05d72242030443e5"
+    },
+    {
+      "path": "lib/features/cart/local_checkout_product_guard.dart",
+      "sha256": "4b993334005518b15a930a00db4063a05772bc9b3bd72b95127a31791736499a"
+    },
+    {
+      "path": "lib/features/catalog/amazon/catalog_editor_screen.dart",
+      "sha256": "825faca76805e5568bc0366357708737b268ba6ebd8a249f64636bf13ed6b108"
+    },
+    {
+      "path": "lib/features/catalog/amazon/catalog_models.dart",
+      "sha256": "a7009c217f93f1cb4ecec16601c3aebde14f9ed22ebada9eeeb7fc55570889f8"
+    },
+    {
+      "path": "lib/features/catalog/amazon/product_album_gallery.dart",
+      "sha256": "09531ffd19f34f0d0039e08cbe1d69e94f1004828bfb5b518ce16c904a364132"
+    },
+    {
+      "path": "lib/features/catalog/amazon/product_type_browser.dart",
+      "sha256": "f052f2379961f876d355d82e4a1062ae89819d70234067d5d7d1ea14f9870216"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_actions.dart",
+      "sha256": "28aa2b170c2c6c4479c7704bd5a6ebef86f65bc8e351d0b093c3566dead9ffa8"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_core.dart",
+      "sha256": "f9ccea95abf8ab7841a8caad960ebaa4faf9247fd5f2b37168f7a0a8abab5285"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_currency.dart",
+      "sha256": "9a77da4983a332f4086e7b9ba0ffe784adc0f0d90f14a44b5265789010e382df"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_forms.dart",
+      "sha256": "93e5cb3e30d93d114e40c04c67c6a5d732274b2daeef762e27368656ae63c7ed"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_image_projection.dart",
+      "sha256": "cce7a6e036bda02fb60cf27af3e214f3eca0427b0b467d98c7e51da07ba618f9"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_lists.dart",
+      "sha256": "ef5188d8455e390bbfed60a99a57cf4e9c7645e7cfb905855333f0c16a08eaa8"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_media.dart",
+      "sha256": "bb94bef6a98176e8834865fcca4f4f1af71a811e6588155140f6bc96a9e94a28"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_operations.dart",
+      "sha256": "a57c786c992eb6926d67c652c21256cdc9f3622f8d480ce22be57c286e69dd73"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_pricing.dart",
+      "sha256": "665ec4fa1ed75202e9ffea632a8093ddea9817a313c1248504584adde197a2a3"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_products.dart",
+      "sha256": "cb799c1b03ebe00758da97764c0c798f35bbd399129ced46c80025e29293f319"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_repository.dart",
+      "sha256": "01d0a40c6c6240cfcaec8cd047ae286a62b57112ea853447921490a242a7beee"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_screen.dart",
+      "sha256": "65db7dade9bd1c0abd3f81f03f0a47340148524bdebbe5c4badb32b3e82cb064"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_screen_price.dart",
+      "sha256": "1a4bf2d413e9782b2f4f5232062cba1f05f23103bf0b27ff3c42e23ce86b23ed"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_screen_view.dart",
+      "sha256": "b8fa0bf203dbf2c17fb77d47858d7092621ffa9cec38eeaf2dfeb79053fe376d"
+    },
+    {
+      "path": "lib/features/catalog/catalog_admin_strings.dart",
+      "sha256": "92df9dec7a09df5109b78f81e276789f7cb1cb01c220b879dcdc36d354a679b4"
+    },
+    {
+      "path": "lib/features/catalog/catalog_archive_guard.dart",
+      "sha256": "14d87fea77904a3f51d43554249ae82345b657b70dc772bea9c1ae3d0d254abd"
+    },
+    {
+      "path": "lib/features/catalog/catalog_batch_import.dart",
+      "sha256": "607cfbea8292a969dbf69357cdffbd1935bb4bfede61c0857dfa33a385739cb8"
+    },
+    {
+      "path": "lib/features/catalog/catalog_categories_screen.dart",
+      "sha256": "b7b4ea6164c3444404a656a82b992cf981e715c00a75e538cd8166fb4430b6ad"
+    },
+    {
+      "path": "lib/features/catalog/catalog_category_acknowledgement.dart",
+      "sha256": "046be91162291352c28b60c1715c4d7d24cec1373ef931ebb4519a14cc8a5fcf"
+    },
+    {
+      "path": "lib/features/catalog/catalog_category_dialog.dart",
+      "sha256": "55803482d17a5e8a91a7c8907ee9125babfb1d79bf9d045ebb0a91f07a25bb10"
+    },
+    {
+      "path": "lib/features/catalog/catalog_category_operations.dart",
+      "sha256": "1b1caa5a93fcbb4b168f223bb4c52b4b9c39cdc402b842ad214fd3c8285359a9"
+    },
+    {
+      "path": "lib/features/catalog/catalog_command_attempt.dart",
+      "sha256": "6eecbb145f5c0a9ae5a463f976cd7130032ada1d53a68b400012555d667e56a9"
+    },
+    {
+      "path": "lib/features/catalog/catalog_company_read_access.dart",
+      "sha256": "b5362664f339be103c43249d06b28019e0d1680487229d6e8659a6cd985acc83"
+    },
+    {
+      "path": "lib/features/catalog/catalog_hub_editor_actions.dart",
+      "sha256": "d7c92515e2d3f720c10a04cd816ff1bf56374df843fa4b2b236a886352afc2df"
+    },
+    {
+      "path": "lib/features/catalog/catalog_hub_editor_dialog.dart",
+      "sha256": "245170eed396144b4e99f4256aa11af82efd9ab37259d40e6462391d1b0ca133"
+    },
+    {
+      "path": "lib/features/catalog/catalog_hub_import_actions.dart",
+      "sha256": "aa3d9a63a3c9e147c18f6bf18cd0f0a9ad0d693c98e6ecd6e74c65dc26ad2828"
+    },
+    {
+      "path": "lib/features/catalog/catalog_hub_reports.dart",
+      "sha256": "eeaee1e200f8b9d555c4646e7ea8d47b7f879c3e5b05c167af96c2bc42042658"
+    },
+    {
+      "path": "lib/features/catalog/catalog_hub_screen.dart",
+      "sha256": "4061fa7aa62268ac3e696e63dc204bcfabbb691fb10133cdf87a4cc3175ae1f5"
+    },
+    {
+      "path": "lib/features/catalog/catalog_image_content.dart",
+      "sha256": "19baa9f38bf42282a37475aac14602fe0a2738469d8212317cb3ada8254d4596"
+    },
+    {
+      "path": "lib/features/catalog/catalog_image_header.dart",
+      "sha256": "bebb638d099abad08c668253a6e7e7cf8c4e6d8c5971485cbb7aa713d609a88d"
+    },
+    {
+      "path": "lib/features/catalog/catalog_image_panel.dart",
+      "sha256": "d180670621f2b542ec355bbc54e6877149e10bb110162334b25a3d440d105ee8"
+    },
+    {
+      "path": "lib/features/catalog/catalog_image_view.dart",
+      "sha256": "535809ff69f67afc86af0619684aff070a065e4885ed4598cc4d64c39478b93e"
+    },
+    {
+      "path": "lib/features/catalog/catalog_import_export.dart",
+      "sha256": "997e6f1dafec21bfd8119a1206f161644374107b011c6284950fc0a81f8ad92a"
+    },
+    {
+      "path": "lib/features/catalog/catalog_import_export_panel.dart",
+      "sha256": "99a0b491017c3966d6e311da6687f0e8ce1663b112800f89ca973b1c0eab809c"
+    },
+    {
+      "path": "lib/features/catalog/catalog_local_identity_guard.dart",
+      "sha256": "0e9514cd411807d6d988d7c39846487cf23ef667dce2063b715b219c79042a13"
+    },
+    {
+      "path": "lib/features/catalog/catalog_media.dart",
+      "sha256": "0274094c631b5915b3ba9a31286c1ec8eb6e33b65b0d417d64ee5c0a9d5a0c13"
+    },
+    {
+      "path": "lib/features/catalog/catalog_models.dart",
+      "sha256": "9e8fa5f5da28b698b0925f6ad418e6ae7ea46c555267bfb72dc429b75a715ec3"
+    },
+    {
+      "path": "lib/features/catalog/catalog_money.dart",
+      "sha256": "d403914c13f8c0c8318dea77d02e98bfa34d6688464864fd2d6f9a279309532b"
+    },
+    {
+      "path": "lib/features/catalog/catalog_price_dialog.dart",
+      "sha256": "27d74e99bec25049ca69e32d9698403df64b8db22e2cce84b8388a3596a1f02a"
+    },
+    {
+      "path": "lib/features/catalog/catalog_product_acknowledgement.dart",
+      "sha256": "253241c3987d128056c74819443f0e6d0474d932d94e2087fdb327d6fbbf69c1"
+    },
+    {
+      "path": "lib/features/catalog/catalog_product_commands.dart",
+      "sha256": "a4d4e05f516ec0a3cebdc52ee5d75debf558a208817f4bf5aa3ca7dd70953571"
+    },
+    {
+      "path": "lib/features/catalog/catalog_product_media.dart",
+      "sha256": "2a5195be98be2c276fdc72c21e45b98c34eeb1ca6638593f0b6f6e8d519d441a"
+    },
+    {
+      "path": "lib/features/catalog/catalog_product_request.dart",
+      "sha256": "522ab439d6974462a0ced201993c3fde6e3757677fa23d55b64b0c2daa98942c"
+    },
+    {
+      "path": "lib/features/catalog/catalog_product_variants.dart",
+      "sha256": "d5186238d0860cae9f6bede86d9f7990afc249f8094d4fa8ed99a4ecdd070724"
+    },
+    {
+      "path": "lib/features/catalog/catalog_providers.dart",
+      "sha256": "0eb422f18c66ac856fc4ec4153c2ab11e1eae514717efee0a60e518577a1f1a5"
+    },
+    {
+      "path": "lib/features/catalog/catalog_read_cache.dart",
+      "sha256": "38d6cb3a3268f2e9580024e3ba8cc13f40b37dd9490e3d8fa1207459aaf45b31"
+    },
+    {
+      "path": "lib/features/catalog/catalog_repository.dart",
+      "sha256": "dfcf7fe4aea1e97e5c6b239736479f0a5af6011b4e2811b26ba8e17233f07526"
+    },
+    {
+      "path": "lib/features/catalog/catalog_repository_helpers.dart",
+      "sha256": "537fcf26fc44215dd5d864aae714aa06fe624cd5f95021dd68c44e066c8357fc"
+    },
+    {
+      "path": "lib/features/catalog/catalog_repository_implementation.dart",
+      "sha256": "0c5eb5de866321524fc3a36597ee1f8b56dc0c7a966e905bd62c39b82ff1bc14"
+    },
+    {
+      "path": "lib/features/catalog/catalog_upload_session.dart",
+      "sha256": "7f1228113538385a47199f3fa806bef06873640b25b9174f0015544aa368a21a"
+    },
+    {
+      "path": "lib/features/catalog/catalog_upload_transport.dart",
+      "sha256": "8706642c9ff4e15c99b0d1616159d2a0857cdfa85e98eaa265e51f8a045f010f"
+    },
+    {
+      "path": "lib/features/catalog/catalog_write_repository.dart",
+      "sha256": "21428a50b213c9271847611d7996cf984b2ab6a92c9b73ce1f7202be1df3fdd9"
+    },
+    {
+      "path": "lib/features/catalog/engine/catalog_engine_models.dart",
+      "sha256": "d8a533d861f9ef9a73b254d5dae75c6026bb296522546f1fa8488e99c678f583"
+    },
+    {
+      "path": "lib/features/catalog/engine/catalog_engine_repository.dart",
+      "sha256": "eb2737b5d32d0e3d8bfd9b4fdde6c015bc4ee695d67e9e7d5161c52f7147875e"
+    },
+    {
+      "path": "lib/features/catalog/engine/catalog_image_files.dart",
+      "sha256": "5bc3fb6f28f1e15d45f38e0387dc79158829b74dbcba1ce8c6f310887ff6ffa3"
+    },
+    {
+      "path": "lib/features/catalog/engine/catalog_pricing.dart",
+      "sha256": "62e1b070d2face8b15425689400abecb4dcdf2f822bcd02d379f6c23f5246610"
+    },
+    {
+      "path": "lib/features/catalog/engine/catalog_stock.dart",
+      "sha256": "f862636f9f1b031a488f31f751d1a8cecab15795abeeb57ce1e38264a3076f9b"
+    },
+    {
+      "path": "lib/features/catalog/engine/catalog_stock_adjustment.dart",
+      "sha256": "88a428367208e131e45a170fa7f9f2c3b08527cc292c11c325f01c2598ea1de4"
+    },
+    {
+      "path": "lib/features/catalog/engine/catalog_stock_valuation.dart",
+      "sha256": "4a00946e61e27004043f2250a12ab91af093f88aeb14529d425865e51f3b16fb"
+    },
+    {
+      "path": "lib/features/catalog/inventory_admin_repository.dart",
+      "sha256": "e80df5fef5c0266edbf4acc7523cd0cc7ed6d5e6c24e3a5534ada6eae1bcd5c7"
+    },
+    {
+      "path": "lib/features/catalog/inventory_admin_screen.dart",
+      "sha256": "1caa2184c54eaf29e174a16a59a34ffb1f82cd026777af7e9c295784cc4c94d1"
+    },
+    {
+      "path": "lib/features/catalog/inventory_amount_parser.dart",
+      "sha256": "60533c31cda0e764665cb91d3ad1cc0edc6358d3d6396b2f42d393b7797460e3"
+    },
+    {
+      "path": "lib/features/catalog/inventory_attempt_barrier.dart",
+      "sha256": "89d61eb00ebab0d4c453135e46dcc4eea1c64036478c153bfe3ea60d07b08945"
+    },
+    {
+      "path": "lib/features/catalog/inventory_attempt_persistence.dart",
+      "sha256": "844728d9be1360ba60b440c2bb81de3b55211bedfd2c577271e6427d2aa6382a"
+    },
+    {
+      "path": "lib/features/catalog/inventory_attempt_review.dart",
+      "sha256": "050b36b49d61622f71a202bd8b4daf010b32ed725a9b2dc2bd2acb7cd80a40f7"
+    },
+    {
+      "path": "lib/features/catalog/inventory_command_attempt.dart",
+      "sha256": "3e3ae9d24c98eac6e205ab34728dce4657e33f8e364915e934231c55c5dbc375"
+    },
+    {
+      "path": "lib/features/catalog/inventory_command_scope.dart",
+      "sha256": "6ad600b66087e76fcf6d99a7138c5eb993101d0b8bfa0166554bf77395af0290"
+    },
+    {
+      "path": "lib/features/catalog/inventory_history_panels.dart",
+      "sha256": "3b8663f66b97ff44203c51fa0b8f103f26cc3b6748697d0f9e14006aa16095d7"
+    },
+    {
+      "path": "lib/features/catalog/inventory_local_projection.dart",
+      "sha256": "387ca263f3b738f9680a1359744cbaf94a822c8b49a567dc0f30fa12983d6913"
+    },
+    {
+      "path": "lib/features/catalog/inventory_movement_dialog.dart",
+      "sha256": "20e448c777faed90aa2b9b69cc39a95d0827ebe84269716dd8786dd74feb7e0e"
+    },
+    {
+      "path": "lib/features/catalog/inventory_movement_models.dart",
+      "sha256": "a6eec06c4674650290edff7d9706fd8ac8d820fdd15c3dc971e7668b9742461b"
+    },
+    {
+      "path": "lib/features/catalog/inventory_operations_panel.dart",
+      "sha256": "575704f90ff67197e4dba18f2610058800b68448d991921a2a9599404552cdc3"
+    },
+    {
+      "path": "lib/features/catalog/inventory_receipt_lines.dart",
+      "sha256": "b1e87bdb682008765c7d62b4de2288545550b2438056b1f9dd085dfff6223670"
+    },
+    {
+      "path": "lib/features/catalog/inventory_repository_reads.dart",
+      "sha256": "f16635152cec7839cbddd3bd454518a6e0221e8ee4e7f8850fd6744ebfd43078"
+    },
+    {
+      "path": "lib/features/catalog/inventory_review_dialog.dart",
+      "sha256": "b18c501ce6f6aa73b9782fb894e2e241f841c9880a3fec3fa6126df278027a14"
+    },
+    {
+      "path": "lib/features/catalog/inventory_review_snapshot.dart",
+      "sha256": "389dd9eb5b9f79dd0c4387a97f6a357562ba3065c01df69f333c52fe9659e6cf"
+    },
+    {
+      "path": "lib/features/catalog/inventory_variant_search.dart",
+      "sha256": "78ab2356c576c2d5a7c2ad0419cab2a6c8da86c789407ebb150644126775ce7c"
+    },
+    {
+      "path": "lib/features/catalog/local_catalog_export.dart",
+      "sha256": "55820da97adae2255ec3136ea969bca99f4c31f81537feac25e0e6b5504cf9a3"
+    },
+    {
+      "path": "lib/features/catalog/local_catalog_import_dialog.dart",
+      "sha256": "81da9922b5e92c656be8bb2f095c71f8740206ac232f7163b07f3bd08cbc48bb"
+    },
+    {
+      "path": "lib/features/catalog/local_catalog_import_plan.dart",
+      "sha256": "a4ccf015e10887102e835dd47260faea206781905fbf2c0f15ab9fbd628bf5c2"
+    },
+    {
+      "path": "lib/features/catalog/local_storefront_projection.dart",
+      "sha256": "8a321316efcdb7ebeec56109b9d3951ec9692cec3abc7f31f11f0560113881c5"
+    },
+    {
+      "path": "lib/features/catalog/order_stock_reservations.dart",
+      "sha256": "ea4756982d77f62a3ac68c92b9abd3d3f7d008137e5eeb38e1dd4c35933c0290"
+    },
+    {
+      "path": "lib/features/catalog/product_detail_screen.dart",
+      "sha256": "04c26c9bff6575191897b49e909960919a4e1d44ef3b8f1906c0e4bef0cf0f12"
+    },
+    {
+      "path": "lib/features/catalog/product_purchase_controls.dart",
+      "sha256": "1249c442270bc8c8a73cc030d43dfa4c02c48ef946adca0148f8b6b91f106560"
+    },
+    {
+      "path": "lib/features/catalog/product_purchase_selection.dart",
+      "sha256": "b8fe0c08ffcaaea352ee597ee1a9cf818fbedf04a4f0417c1c2906e43f7f41aa"
+    },
+    {
+      "path": "lib/features/catalog/store_browse_widgets.dart",
+      "sha256": "34071cdbbff69b4468761db796baca1d68b428ed00f05d9388beb589daa6f414"
+    },
+    {
+      "path": "lib/features/catalog/store_components.dart",
+      "sha256": "e172483e2c72674d6ef047daf19413e27eeb28bcb6d6647a8ace58aaa48e0aad"
+    },
+    {
+      "path": "lib/features/catalog/store_filter_sheet.dart",
+      "sha256": "497baa147d6a2d095541ccc96e7f4282387d427e0b2fcd3ef1bb8b56c3dea642"
+    },
+    {
+      "path": "lib/features/catalog/store_header_menu.dart",
+      "sha256": "b5ca3196a38256290dddae4ac6dc442da9450d392912c3795ed9f93db21e35d0"
+    },
+    {
+      "path": "lib/features/catalog/store_screen.dart",
+      "sha256": "5e4df7dadf172256931ad5f904f4d9a42de88faf04915b55ddafbc754ef4dc94"
+    },
+    {
+      "path": "lib/features/catalog/storefront_admin_screen.dart",
+      "sha256": "030cd2d4153c4c551d5383af729922f14df70a96897024df4c9885be58bef84b"
+    },
+    {
+      "path": "lib/features/catalog/storefront_card_editor.dart",
+      "sha256": "038d0fceca466e96b79f626d75a5f06296f6adf87d8807c6c55e6b65601288e2"
+    },
+    {
+      "path": "lib/features/catalog/storefront_cards.dart",
+      "sha256": "5af4c673cdc254a673dc21c5ac6b0e1102375131448420834764412e039e6ed6"
+    },
+    {
+      "path": "lib/features/catalog/storefront_query.dart",
+      "sha256": "235be39991db6d4902d9849939b78d38a835682b86800f038a59494608bd34ab"
+    },
+    {
+      "path": "lib/features/catalog/storefront_refresh.dart",
+      "sha256": "7bc637f99711eddea392db306ddf0678cb7a257093391e5da9ad4b2831cc1a51"
+    },
+    {
+      "path": "lib/features/catalog/storefront_repository.dart",
+      "sha256": "d8fbae84273a3bd06d8fd6483dc57a7262c23bad385f01e6995ab210079c0871"
+    },
+    {
+      "path": "lib/features/catalog/storefront_settings.dart",
+      "sha256": "6c541d5a4654548a982e5a2fd095ef712dd3d6d2928771c8102a5e997c712219"
+    },
+    {
+      "path": "lib/features/catalog/workspace/catalog_workspace_logic.dart",
+      "sha256": "783de4049e0f66291ec60073b5696651f3a085ac236590d9c4277cf4f1b5b649"
+    },
+    {
+      "path": "lib/features/company/category_editor_dialog.dart",
+      "sha256": "3b5c9653b35d34a4ac3372907d652f78a5abb8d3eea6523cd9b064e98d55d43f"
+    },
+    {
+      "path": "lib/features/company/category_tree_policy.dart",
+      "sha256": "e0f493020ea9bf2d1b17c121b765fe2ea29d491242659609f479fef05abdc7b1"
+    },
+    {
+      "path": "lib/features/company/company_categories_repository.dart",
+      "sha256": "04cd88380c71e81ffdd5492f37ee14da4d788b3274f1f0dd022deecbf2206ea1"
+    },
+    {
+      "path": "lib/features/company/company_categories_screen.dart",
+      "sha256": "68d4eec27d29f578d4e7ad1e4c95f1507dd09cefa282a638ac016dc4cc97552d"
+    },
+    {
+      "path": "lib/features/connect/connect_assistant.dart",
+      "sha256": "86ed90158b4c85b67a8c394f744be341966c14271662c5b333169c5c2d39f249"
+    },
+    {
+      "path": "lib/features/connect/connect_chat_sheet.dart",
+      "sha256": "9203342bd6454a15c4145e672b44352969c2881d8dd41904c2f4fda687038998"
+    },
+    {
+      "path": "lib/features/connect/connect_connection_banner.dart",
+      "sha256": "db93a4248a46cc923b042f9ab0d6c1aaf3c95b16c7e0921e4ffe6d80b73adc7c"
+    },
+    {
+      "path": "lib/features/connect/connect_header_button.dart",
+      "sha256": "c02a3c7a36342f723f70715208a99ecf7a336f9ffeb6c12a0fbb4b4433563fd4"
+    },
+    {
+      "path": "lib/features/connect/connect_models.dart",
+      "sha256": "080a8a78eff72ba7e60a5b2698f85988a04efa8e2bc26bfe3c28cf29f2d6d489"
+    },
+    {
+      "path": "lib/features/connect/connect_optional_knowledge_fields.dart",
+      "sha256": "543f33ba0c514d14b49d6aea559195cd56eecf0167404a5d12704b984a31415f"
+    },
+    {
+      "path": "lib/features/connect/connect_repository.dart",
+      "sha256": "da85f32e437ecd29b2b4fe094df2337bcc830307f02e1021e3fba7e454a487ff"
+    },
+    {
+      "path": "lib/features/connect/connect_settings_screen.dart",
+      "sha256": "5c1e0ec899bdf68be4697b048a40e64b127858a568d16d97b32fb1479561a070"
+    },
+    {
+      "path": "lib/features/connect/connect_settings_steps.dart",
+      "sha256": "71ffb66761c0a194ae50a9771125a0aec53e0060b202e55d07e466540fe6c559"
+    },
+    {
+      "path": "lib/features/connect/connect_strings.dart",
+      "sha256": "7f2ae0a7e7dc1aa0305178fa0201245febd3d93167c7d7badca406d7fb1be6d5"
+    },
+    {
+      "path": "lib/features/connect/whatsapp_autoreply.dart",
+      "sha256": "97485c82f86afcc2aa70c82c14df5b0ba15d222ace2b1786916499bef4db42b2"
+    },
+    {
+      "path": "lib/features/connect/whatsapp_cloud.dart",
+      "sha256": "9f5d5659251e46deec75ed3d5f810359791c1bb2b94812670a7a5a83b01685ad"
+    },
+    {
+      "path": "lib/features/customers/account_membership_card.dart",
+      "sha256": "b066795a2a9034c1aca4dacf1057a3c1d8ac8edf6bfe0a3ec873bd5bef6d0afd"
+    },
+    {
+      "path": "lib/features/customers/collection_membership_prompt.dart",
+      "sha256": "ed51248d4638cca9ab59754a77d283e075abecdde6a31afdf6f11c4128402cf8"
+    },
+    {
+      "path": "lib/features/customers/contact_identity.dart",
+      "sha256": "da548627895c2e46afd58a8fc51dffafb83c62d1f125d54f2ec1bfff748b5637"
+    },
+    {
+      "path": "lib/features/customers/customer_directory_panel.dart",
+      "sha256": "50afc3b73ae99817075dcdf60f8d7e045c35c8eddaf127e1ebd73662c16ad47f"
+    },
+    {
+      "path": "lib/features/customers/customer_membership_offer.dart",
+      "sha256": "92091be2cf3a199bc0cdc0466ff950a6beb79b272563817444f6af2587bf824f"
+    },
+    {
+      "path": "lib/features/customers/customer_membership_repository.dart",
+      "sha256": "22353df49079f03aaae6bbad225bf31b14a357138574adb1d631149e031e60eb"
+    },
+    {
+      "path": "lib/features/customers/customer_profile_sheet.dart",
+      "sha256": "baed2542ba12ad019c6b90ab8574551da9cc31aab438aa510dc73338c774ccee"
+    },
+    {
+      "path": "lib/features/customers/customer_registration.dart",
+      "sha256": "9ed45a81fe138d2c1157888ea2ccc670bbaf24ac52b0f19714fa0ff82f810aad"
+    },
+    {
+      "path": "lib/features/customers/customer_registration_screen.dart",
+      "sha256": "d2c644a8772b62115ade177436c73475c88a363e38b521c2c7bf6589f0d09b5b"
+    },
+    {
+      "path": "lib/features/customers/customer_registry_local.dart",
+      "sha256": "fc18e0323b90e9ec51c9478f746704444db4ba20b21c4526e35c7e6f9a95630a"
+    },
+    {
+      "path": "lib/features/customers/duplicate_contact_prompt.dart",
+      "sha256": "48432e515802fe1412056f43d138825098b61e8f1353ddf2e4f2f1d4e42a912a"
+    },
+    {
+      "path": "lib/features/marketplace/marketplace_explorer_screen.dart",
+      "sha256": "f252df87fca1258d050f44a483f60f6ea9c337df2ada8c1a4bf59fe02b49ccfb"
+    },
+    {
+      "path": "lib/features/marketplace/marketplace_labels.dart",
+      "sha256": "fc8da9ad8d13f2c648f3f29d512ccc82793cc8f09cb54c6a00ec5a698b6ed0d9"
+    },
+    {
+      "path": "lib/features/marketplace/marketplace_repository.dart",
+      "sha256": "b83140a38c22fd48a0e6d1041dc33a8b09d0e12e1612006a7c6d2cc907303127"
+    },
+    {
+      "path": "lib/features/navigation/navigation_catalog.dart",
+      "sha256": "c1ae5f3833931c23f2bd7f5b62c66f52174a70f25d1ab7b044716fb3a66a10db"
+    },
+    {
+      "path": "lib/features/navigation/quick_access.dart",
+      "sha256": "a96da76c6205f6bfbb4480f6d4ebdc0149aec1a8078e730428fc585fff75b4aa"
+    },
+    {
+      "path": "lib/features/notifications/notification_model.dart",
+      "sha256": "09ad3b17618e7a487746e6d7a35a0aa556deae60eb677d99fd1ad19ee39ac173"
+    },
+    {
+      "path": "lib/features/notifications/notifications_repository.dart",
+      "sha256": "063f1992333805b6651b99b49a4ffe83cce356a9513d3ca56217bf4f69e969b8"
+    },
+    {
+      "path": "lib/features/notifications/notifications_screen.dart",
+      "sha256": "8d23056956fab6c9f9fe94f454e79ff1197b7df861bba391889ced1c280647fe"
+    },
+    {
+      "path": "lib/features/orders/account_address_editor.dart",
+      "sha256": "a3a776ef6a5ea110b828c88f358018f388374fe1584862b2e14c4757de8a48c3"
+    },
+    {
+      "path": "lib/features/orders/account_admin_menu.dart",
+      "sha256": "2ba88322e59f16337ae498895923fa5772eb645c9a6f9e8b11c3094ae6fb2390"
+    },
+    {
+      "path": "lib/features/orders/account_application_menu.dart",
+      "sha256": "e4f7842ba312963e2b90754e6cd213158cd794335be138008bdbf8e50208474f"
+    },
+    {
+      "path": "lib/features/orders/account_screen.dart",
+      "sha256": "af44cc79420da7a6dba721d8bdafd9410fb91d19294c1e2c7783a69db64a5ae5"
+    },
+    {
+      "path": "lib/features/orders/aftercare_decision_review.dart",
+      "sha256": "837762c10039c02a0ce3e4e58485677bbd9aca41b558a993a63910449a473cb2"
+    },
+    {
+      "path": "lib/features/orders/aftercare_settlement_repository.dart",
+      "sha256": "affaac9edd9785f398e5ba29b1bb482f2184cc245952b7a16d9157860bb62255"
+    },
+    {
+      "path": "lib/features/orders/customer_receipt_context.dart",
+      "sha256": "97e4ade04a40615b0c39a923c8aa1b51b7b8135a66dd5bf8fbabad1f234d2326"
+    },
+    {
+      "path": "lib/features/orders/customer_receipt_payment_state.dart",
+      "sha256": "541459ec3a35f6b0cc09ea37993b36fec66f3faae7cd0dd195ed5da91661db11"
+    },
+    {
+      "path": "lib/features/orders/customer_receipt_remote.dart",
+      "sha256": "d3dee92485f5491a9e58f28c4b387f1ebc450cdc699a9a9c4e7bde7716d902ff"
+    },
+    {
+      "path": "lib/features/orders/customer_receipt_screen.dart",
+      "sha256": "2335ba430625938963633723ec2ceedbb9dd8de418a21d5d11a1ff269e9ef780"
+    },
+    {
+      "path": "lib/features/orders/customer_receipt_service.dart",
+      "sha256": "e4b775b074319df1970f761f78ca908c91b85ccf33aecd0f3fbcbe7c0fddbcd2"
+    },
+    {
+      "path": "lib/features/orders/customer_return_policy.dart",
+      "sha256": "59581160d70292bbc9bb79ae6240010dbd6760de8b0dad6788b2dd2cd2ae6cc9"
+    },
+    {
+      "path": "lib/features/orders/customer_return_repository.dart",
+      "sha256": "6a75522f5135d59de5a4878c9fbd265f599eee1d385d0d3a173eb134067418e7"
+    },
+    {
+      "path": "lib/features/orders/customer_return_request.dart",
+      "sha256": "21d8a2b23927791df7e5e8a1ad745f62d2fdca27543343f8811767bdc35c0c5d"
+    },
+    {
+      "path": "lib/features/orders/customer_return_review.dart",
+      "sha256": "513e3132cb51370f03134bf5a5cc8f7652262fd1b53fb1a70e2693b04b3a759a"
+    },
+    {
+      "path": "lib/features/orders/customer_statement_repository.dart",
+      "sha256": "aa922c06fd784e95a468c1f009a5e56b1c93c707b93e4727d4604b008a7b1b1d"
+    },
+    {
+      "path": "lib/features/orders/customer_statement_screen.dart",
+      "sha256": "ca9393839093a880847921c0fe594ccf84d751fb763639353e79ae36859eccee"
+    },
+    {
+      "path": "lib/features/orders/customer_statement_strings.dart",
+      "sha256": "027228d4033dcd3fb8dc5e93bfb6820f8c13a58513dedca7b07a9d7ac38a8993"
+    },
+    {
+      "path": "lib/features/orders/guest_authority_card.dart",
+      "sha256": "6c1fce72a3cf50033a49fc7d55601d4d22225d7b0fb1db1c4062a7aa88c008e1"
+    },
+    {
+      "path": "lib/features/orders/guest_link_status_label.dart",
+      "sha256": "b8a1ffb5169aa4078a4a9ffe8c84239f1751c789012458de098be5f7f49449fc"
+    },
+    {
+      "path": "lib/features/orders/invoice_download_actions.dart",
+      "sha256": "f3cd4bffc6cacc4e37017bf208f928307cf7f6a47deae8972d0ae8e9bc69c986"
+    },
+    {
+      "path": "lib/features/orders/invoice_file_saver.dart",
+      "sha256": "78c0fba5cad96f43930a75d43fa9f25509757aa1468d2e5562b97af1fed69da7"
+    },
+    {
+      "path": "lib/features/orders/local_order_discount.dart",
+      "sha256": "63f7936e936da77fb6a3baa3e4698f83548201a647717f5d30eed33fa86aa9f3"
+    },
+    {
+      "path": "lib/features/orders/local_order_receipt.dart",
+      "sha256": "d44ec57f300d2891638d12d72d530b32b73ac41173b44f5330501e1d579166a3"
+    },
+    {
+      "path": "lib/features/orders/local_order_receipt_actions.dart",
+      "sha256": "41f45fb3735c697b0e45432a40fda81f588d5a58fbfcc72161fdca7a48bf1779"
+    },
+    {
+      "path": "lib/features/orders/local_order_receipt_print.dart",
+      "sha256": "e1b465ce6ecf5b91bcb35420b9c22404bba705e7e32a3ba1f005e403181e0f83"
+    },
+    {
+      "path": "lib/features/orders/local_order_receipt_tax.dart",
+      "sha256": "3e246caccf85411099ce326ef170cdc29ff019c500dc7ebe8cdfe3c8928ad345"
+    },
+    {
+      "path": "lib/features/orders/local_order_workflow.dart",
+      "sha256": "ad27ab918d19a0cac8471576b2c21167e263559af6f226a6df61186f107f1a5a"
+    },
+    {
+      "path": "lib/features/orders/local_order_workflow_scope.dart",
+      "sha256": "6a092d672e9700fc190520f81012ca97791b9a65d08e78221733e13076aa0faa"
+    },
+    {
+      "path": "lib/features/orders/order_desk_collection.dart",
+      "sha256": "a3321310382ddf39ee7546f21e426f24a0bd956b669f936dbe29c6b9b4f30f74"
+    },
+    {
+      "path": "lib/features/orders/order_desk_routing.dart",
+      "sha256": "b63bb9383092daac6e99e2724a38b1104249c62bf6034e898f4dd7906103e2b1"
+    },
+    {
+      "path": "lib/features/orders/order_desk_screens.dart",
+      "sha256": "f9ba7500304146c8fb3ffadcca63bf43e956d86bd669bec846290d0cb8faf604"
+    },
+    {
+      "path": "lib/features/orders/order_desk_tax.dart",
+      "sha256": "7ade89343986e3bfd5cc0bd14878c453739b895acc0a4620d8dd30beadf9e212"
+    },
+    {
+      "path": "lib/features/orders/order_local_persistence.dart",
+      "sha256": "7eb69493497ce44489dd0474a153d30023fb5f14a344ea2c3d746f7909d30ae7"
+    },
+    {
+      "path": "lib/features/orders/order_routing.dart",
+      "sha256": "be8a2e04221c3518bd2a663290e5d2346e2813ff61ad93dee2887e2ed7ad8719"
+    },
+    {
+      "path": "lib/features/orders/order_tracking_screen.dart",
+      "sha256": "06909a7fef00626ed36c58af2b98f89f224be229781a0049cb241f0150ef51ff"
+    },
+    {
+      "path": "lib/features/orders/orders_screen.dart",
+      "sha256": "fac63d3c4d315f7e96d202ddaa48e771b2cd27b903122369d0d3140fe9d353bb"
+    },
+    {
+      "path": "lib/features/orders/sales_aftercare.dart",
+      "sha256": "b7060f6e6d2b133fbb19889c43098bc7686f51680025e0e63003f8ae200b8b38"
+    },
+    {
+      "path": "lib/features/orders/sales_aftercare_panel.dart",
+      "sha256": "6ba6b5a2ce8ab977e351c476180cbeb70b03b81940973396ac04e35ec391fa42"
+    },
+    {
+      "path": "lib/features/orders/sales_aftercare_scope.dart",
+      "sha256": "13348dec822648ce16961f9f1e075a04f0442f7be24cf878d4d6819197d0d9b8"
+    },
+    {
+      "path": "lib/features/orders/sales_aftercare_settlement_ui.dart",
+      "sha256": "55ef8f8dce5d80141ef2e415ebdbed3bf0fea017530adfc65bdfedec4017a441"
+    },
+    {
+      "path": "lib/features/orders/sales_return_inspection_ui.dart",
+      "sha256": "9bbf8fdd9857f1b90bf2665f15f8933c4dd047fb1c528fc7f973cf70f7b25d61"
+    },
+    {
+      "path": "lib/features/payments/admin_payment_methods_repository.dart",
+      "sha256": "0259a3b785390966aacb6a39af53bde4e3bedc9c898901144b079f60476808aa"
+    },
+    {
+      "path": "lib/features/payments/app_launch_connector.dart",
+      "sha256": "13eeb01144de09ce3de3102415980ba33cac7d09e4c7024b6d4e2cdc4b7969f0"
+    },
+    {
+      "path": "lib/features/payments/company_media_upload.dart",
+      "sha256": "bcf72efb4987887119288f42f1501332bca98ab41405b4c17951993341118b78"
+    },
+    {
+      "path": "lib/features/payments/customer_payment_app_launch.dart",
+      "sha256": "a5787b817a30e247796b535b47ce8f96c67f5ebbc53125be7f6ee346e2577243"
+    },
+    {
+      "path": "lib/features/payments/customer_payment_proof_actions.dart",
+      "sha256": "6c465f692f765b539eab0e6ea61320d62f47bf11ab46be3ba239ea8d1d967366"
+    },
+    {
+      "path": "lib/features/payments/customer_payment_proof_section.dart",
+      "sha256": "384afb1150b92b83bb36939ad03226adcead85f8d222ebaf87c22f7dc3f3491d"
+    },
+    {
+      "path": "lib/features/payments/local_payment_checkout.dart",
+      "sha256": "3620e0a91bc6f5993901a0416dbdf4991fc6d6352e9c2d7ac495a49e1ee9049f"
+    },
+    {
+      "path": "lib/features/payments/local_payment_scope.dart",
+      "sha256": "531d058dd7b3bd7ee0cf281d91a7296947857cfb4c86fb0a1c6a3dba77853114"
+    },
+    {
+      "path": "lib/features/payments/local_payment_service.dart",
+      "sha256": "35914def134f4bcb33d544002258969d4fc1ce22f48355b30625c69e0d178a70"
+    },
+    {
+      "path": "lib/features/payments/local_payment_verification.dart",
+      "sha256": "5e73ff0c142d5f61f02b5ba0a024efede0565dfb94c64e0f8726292e71a32364"
+    },
+    {
+      "path": "lib/features/payments/local_transfer_guard.dart",
+      "sha256": "bb75fa613770fd6be597ace99fb31aec10f0b0b1635f1e401140dbc84440e016"
+    },
+    {
+      "path": "lib/features/payments/payment_destination_profile.dart",
+      "sha256": "f41b4561c66ae69ad9416325b5c56cfc41a1b5ecc5f43269f50180dc78ae7bdd"
+    },
+    {
+      "path": "lib/features/payments/payment_destination_profile_dialog.dart",
+      "sha256": "013f11c0ccc306f2620cd11c3837170b6ed21f42ab21609eb6f2bee039d840cb"
+    },
+    {
+      "path": "lib/features/payments/payment_destination_profile_repository.dart",
+      "sha256": "3c931a8888ef1639c82cf978315ae6ee164713e36f61ab6d9fbc03e3e0911119"
+    },
+    {
+      "path": "lib/features/payments/payment_destination_projection.dart",
+      "sha256": "f2ed0b9314a7b65d7bfd182856b85e3c1331198aebb16d9f4b9a5d362a75c756"
+    },
+    {
+      "path": "lib/features/payments/payment_intents_repository.dart",
+      "sha256": "f5a814b5b96eb657494abb9c4e85191828fcc97a3209ca2e94b68496a861c4ae"
+    },
+    {
+      "path": "lib/features/payments/payment_proof_details_fields.dart",
+      "sha256": "ecd65bf190a2b243acf4d6402d897b00ca7bd5f02de767d23eaaa95d00d9b7bf"
+    },
+    {
+      "path": "lib/features/payments/payment_proof_input.dart",
+      "sha256": "1795e7a451acb7d450d2df4e3e0b0dfcef09691ad9464a75d49029171ada8d31"
+    },
+    {
+      "path": "lib/features/payments/payment_proof_readback.dart",
+      "sha256": "f8abd52cd3fa194697277a926aa22fd0721383f6c16db7de966153b9e6de5aea"
+    },
+    {
+      "path": "lib/features/payments/payment_proof_review_panel.dart",
+      "sha256": "fe981c7ee1c6cfb88d01a67becdce13ffac53881fc9beb7bbcc1618dcab257f9"
+    },
+    {
+      "path": "lib/features/payments/payment_proofs_repository.dart",
+      "sha256": "01ec833ad20fc33a3e1d1b1a7a405aefc90124c5b356887b230ea2ee87ec19d0"
+    },
+    {
+      "path": "lib/features/payments/payment_rejection_dialog.dart",
+      "sha256": "7892666f57537f65b96c6473b42fa74deca944d7373bff5f1a3339fdee1cabbc"
+    },
+    {
+      "path": "lib/features/payments/payment_review_acknowledgement.dart",
+      "sha256": "fd70d55bf6faf90c9359638139ab59c1110c06bdadce9e5a321eacf49119fe32"
+    },
+    {
+      "path": "lib/features/payments/payment_review_work.dart",
+      "sha256": "3541aa52c89b35cd9811d2141747b1145c6c798b1f527c1a4fac54b0c23ca924"
+    },
+    {
+      "path": "lib/features/payments/transfer_arrival_dialog.dart",
+      "sha256": "c5971268bfa63dee74c6257a1cdbf00bdc2006bcd0453cad3cf151ae787c99e6"
+    },
+    {
+      "path": "lib/features/payments/verified_transfer_evidence.dart",
+      "sha256": "bf1feea1069eecb94dc2b9db0285193f77dccc88a2bac1bac136404ae6f79f15"
+    },
+    {
+      "path": "lib/features/purchasing/foreign_cash_diagnostics.dart",
+      "sha256": "f157c4d088f2f7fe1f35b454f74575da540339564df85edc7875d5bd6c06ed5c"
+    },
+    {
+      "path": "lib/features/purchasing/foreign_cash_plan.dart",
+      "sha256": "e3fe495f3e1b6ffc4b3ddc2ee4eb47550d04021a738cee2bb5054b93e7c9c2f3"
+    },
+    {
+      "path": "lib/features/purchasing/foreign_cash_position.dart",
+      "sha256": "ba16cb3202245741322fd8007d087f48c33359252ac0992cf3ac3bfdbe6b6b72"
+    },
+    {
+      "path": "lib/features/purchasing/foreign_cash_posting.dart",
+      "sha256": "4fc1add38a0d456f5b5788842110b5a1e0164ad1021ee63aa484fca154dec1e9"
+    },
+    {
+      "path": "lib/features/purchasing/foreign_cash_reversal.dart",
+      "sha256": "e0b9d42b60ee591708b75174c3f4aa51db26a8fbff903abf42c6609db054a07d"
+    },
+    {
+      "path": "lib/features/purchasing/local_purchase_posting_repository.dart",
+      "sha256": "e0b54020c1371d4d58d05cc6346e81d154cad6d03b865dba719aa46ce5cd9f3a"
+    },
+    {
+      "path": "lib/features/purchasing/local_purchasing_projection.dart",
+      "sha256": "5897459a168b3891aec79e6e19587093dff60b4dd05f14a7315d6b657e7989d8"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_cost_adjustments.dart",
+      "sha256": "66777f4d928a5b755ce85f53709e9cb7664efbfa9c08a27ab65a19fdf3583e63"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_cost_evidence.dart",
+      "sha256": "6654e24c1abadac6016784757aecaadfe33654959ae015717892063cff2f37bb"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_currency_selection.dart",
+      "sha256": "1acd94bffb2fe76d0fe524a7f538aa91c5af7c167a5e393e8e3a307ddc564809"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_foreign_cash.dart",
+      "sha256": "0bf001a617f07d18d40c44b3627eef07fd516ee4cd2186b065f32737872905e7"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_invoice_detail_screen.dart",
+      "sha256": "a8fc6aabeb3101ef0f68cc89162f5e798770e079008108ad5dac21864cf0a6bf"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_invoice_fields.dart",
+      "sha256": "7ec370d20e654e6f3ceb964e136128040b733018a4022ef6262373e95b33f6d6"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_invoice_lifecycle.dart",
+      "sha256": "fdd6bc9075dd727ed6583a70589cc04cfb3808cd79f9ca06e80bb41a174fb635"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_invoice_screen.dart",
+      "sha256": "b699639e94b4c128dd822337ec766adfdaae8a016c64b1b345c1e6c4d2ba1a8d"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_invoice_supplier.dart",
+      "sha256": "f2e3045b8af4557b0f84d2ffa4945ceb8fcdbf6ab7ea47fa29a808b9d7726820"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_invoice_totals.dart",
+      "sha256": "7c6f1b3cf9e75d19a301107fe7449ac8d4070694b3df94048a30df7ee9862608"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_monetary_panel.dart",
+      "sha256": "09c9f367fc657b04b2f57797f9fca364d6e56840ff026c494d4d2c97ac3ca543"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_monetary_plan.dart",
+      "sha256": "865f7a84eefc48058ffe1d60208e77e46037b2590bc9fd9d8e68515a97ee791f"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_monetary_position.dart",
+      "sha256": "62f3663141f41b844b7e654cf91da6062bfa9715c99073a8bd9dc04ef38709b7"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_monetary_posting.dart",
+      "sha256": "c43d7fd834c31d9960facaced3e7d982db2dc32465532178fa22dc1e9ffa2a9c"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_order_dialog.dart",
+      "sha256": "ec267022f484de057ff256918ce6fd495f50adc7f099844acb2ebbb879fec6c9"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_posting.dart",
+      "sha256": "845c95d75982a5f328ce650db88a92ba2d79a19ee1520889ce382e8295937b44"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_posting_invoice.dart",
+      "sha256": "8ae2f8d4dcf1a04dfa7965f01210cade913bf183d2120bfaef3cd622a7dd803c"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_posting_models.dart",
+      "sha256": "41065adb7309a6b19e9d5dbe4027c0a9b6c1cc435b2b659bcbf98fb27034e558"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_posting_return.dart",
+      "sha256": "87efdf1d73051e17a41c8c1d0d6456e1c9190b5b32faf8bcff8b22e01e915c85"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_posting_validation.dart",
+      "sha256": "94be793bf318e4278cc342618200abaf2be38b22b32e2ccf91e16c0fed9c9227"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_return_finance.dart",
+      "sha256": "6aff1d0bc1b8ef816bcb26939935da83f6432958fd85458539e478152637943f"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_return_finance_evidence.dart",
+      "sha256": "2cfa77556dae646d6aa57440c0c9eca85c10ab5c342f9deded0a44b82c31ea33"
+    },
+    {
+      "path": "lib/features/purchasing/purchase_return_reclassification.dart",
+      "sha256": "7af96b263bc2a57da0b05d78a3ae327be6547ad7359944e8fc9f3c3c7b178284"
+    },
+    {
+      "path": "lib/features/purchasing/purchasing_operation_dialog.dart",
+      "sha256": "412ef1ff0ebc66a765b3a0ff65582405d4eb5c944a64814dc5af1a5a7e0d62fe"
+    },
+    {
+      "path": "lib/features/purchasing/purchasing_repository.dart",
+      "sha256": "667f98f830683f2a10412d6b9891f51e9d1db00882f7eb23eea11b05949f2413"
+    },
+    {
+      "path": "lib/features/purchasing/purchasing_screen.dart",
+      "sha256": "fbc4f80008fa0910f75064f9afb473da75c0eb639552f9ec5ee7c634f137a851"
+    },
+    {
+      "path": "lib/features/purchasing/purchasing_statement.dart",
+      "sha256": "7dfff8d2bfef294afb79572ff96a936f99ceac7cb12e99fc5a84c76380f37a6c"
+    },
+    {
+      "path": "lib/features/purchasing/supplier_foreign_cash.dart",
+      "sha256": "f0782c27188419028f2be80df6d0c4a28597f9adfe0234646595cd911428fdb2"
+    },
+    {
+      "path": "lib/features/purchasing/supplier_fx_correction_controls.dart",
+      "sha256": "3d49c8ed061bf49b5d156ea94bcb2125529e7b01b975b3633596f016dbab208f"
+    },
+    {
+      "path": "lib/features/purchasing/supplier_fx_history.dart",
+      "sha256": "c442318d1900ce597946dce6a124acb39a4f7578de1dd93edddd25c908b5fb68"
+    },
+    {
+      "path": "lib/features/purchasing/supplier_fx_reclassification.dart",
+      "sha256": "43714c2c0065864649700286796626486c4dc6853303ed11a8439817d71a662d"
+    },
+    {
+      "path": "lib/features/reports/cost_center_admin_dialogs.dart",
+      "sha256": "c0a71884a370b73c33d556556a470d25055de59b42aa0024783286c3c088f1b1"
+    },
+    {
+      "path": "lib/features/reports/cost_center_admin_repository.dart",
+      "sha256": "656a9815298c626efc737a6d14b855a63343e0bd3938eed1e2a41ee019261fe3"
+    },
+    {
+      "path": "lib/features/reports/cost_center_admin_screen.dart",
+      "sha256": "ae9bdbc5de15a683743cdefeb0d777a79f580e00db8f21580c35c5ead45c0c66"
+    },
+    {
+      "path": "lib/features/reports/cost_center_result.dart",
+      "sha256": "7a1851502447ce9f4eff319018f65c971bd61d8f405e729b36d2e5b8068b73bd"
+    },
+    {
+      "path": "lib/features/reports/customer_aging_evidence.dart",
+      "sha256": "672d5302eca3252fb6fae797673cf64df52ba145bfe768d8ee209209df88a386"
+    },
+    {
+      "path": "lib/features/reports/customer_aging_results.dart",
+      "sha256": "6c3e439f9001c6a5ce80c15b0ee37de4ad670800f6833936b4e942ca6ae5a3d4"
+    },
+    {
+      "path": "lib/features/reports/customer_statement_evidence.dart",
+      "sha256": "4a0c7bac5157dd8523fa1cf504184906e68705f68ba55e95ea3389c915640c66"
+    },
+    {
+      "path": "lib/features/reports/customer_statement_response.dart",
+      "sha256": "e022c07b72b52851b1e80381db9c1cd05e18620bd0870564a07db3582c4ab201"
+    },
+    {
+      "path": "lib/features/reports/financial_report_export.dart",
+      "sha256": "a983e98f2668f755f57bfbfbdd4deab5f08ddd4a8cf4c1b5af6f097e629eda8b"
+    },
+    {
+      "path": "lib/features/reports/financial_report_print.dart",
+      "sha256": "754fc5e7853a2959c37a435fd227f5cfd58b6f15bbd2f959d04604ca423f18a0"
+    },
+    {
+      "path": "lib/features/reports/financial_report_results.dart",
+      "sha256": "dc4a04a91d0010e3da47ce000552a8babd07db0b8459b805133e9bffe0f00f14"
+    },
+    {
+      "path": "lib/features/reports/financial_report_type_picker.dart",
+      "sha256": "4f53892250ef4cf71838b32f7243b47e5c454f10b0bc9b30076daed144d72336"
+    },
+    {
+      "path": "lib/features/reports/financial_reports_repository.dart",
+      "sha256": "04e5b3ecde29864e9cc9276e3d98f4c4d7cf579518af0d5abd69de5ed7192a0f"
+    },
+    {
+      "path": "lib/features/reports/financial_reports_scope.dart",
+      "sha256": "e97e15cfe2bf39ee3228a4b848052bdbeabb105ebff7042baf869cf886b1ef14"
+    },
+    {
+      "path": "lib/features/reports/financial_reports_screen.dart",
+      "sha256": "35f3ac6684d855152c2ec0c0dd13326c64697e0bfdea79073e936c890c077ea4"
+    },
+    {
+      "path": "lib/features/reports/financial_reports_screen_export.dart",
+      "sha256": "4f8b057884104b4705bd621859f3229c0e74a0459e639c94ecfbd84e7f19b9a9"
+    },
+    {
+      "path": "lib/features/reports/local_customer_aging.dart",
+      "sha256": "6816734aead173ebbc88ceafdb529b0b76882c694961421cc53067971348571e"
+    },
+    {
+      "path": "lib/features/reports/local_financial_reports.dart",
+      "sha256": "adb9960ab295c9bb2838dec922185095c30baf02d3806e10d6411c23a0ffe975"
+    },
+    {
+      "path": "lib/features/reports/local_sales_tax_report.dart",
+      "sha256": "2c0e3932f181315f4cbbbf9b758814042349e772f109b2e2a2e6892e7b31f067"
+    },
+    {
+      "path": "lib/features/reports/report_catalog.dart",
+      "sha256": "f88877dd336cdf69820e96274be73643ee96841c4001f9e31627980e8a8e63a0"
+    },
+    {
+      "path": "lib/features/reports/report_csv_exporter.dart",
+      "sha256": "cb03bbaa1bab096e88e6f42e6723581bdc855eac42e7e48656648e8364c1bb2c"
+    },
+    {
+      "path": "lib/features/reports/report_dataset.dart",
+      "sha256": "0d799490088e4529e05af7cb60b99433a387e3db4ffd72f06b5aae1372a6b9b6"
+    },
+    {
+      "path": "lib/features/reports/report_filter_sheet.dart",
+      "sha256": "7b175ad6c0b0435af3daf381bbc4f01ca2e69dbebf1ba930231d5bf1513c0ddd"
+    },
+    {
+      "path": "lib/features/reports/report_record_reader.dart",
+      "sha256": "85bc02161a37878b8f0f5eeac5437426be0ee2eb74074964f5c182e80ef6278f"
+    },
+    {
+      "path": "lib/features/reports/report_strings.dart",
+      "sha256": "8008ac3bcfc4f79b02e8516a4fceeb2810c129660a8df6195b088a11b9698094"
+    },
+    {
+      "path": "lib/features/reports/report_table_export.dart",
+      "sha256": "9c04604790e5180e67d0840c5c083ebd49febdb41086722db448d0523a42f603"
+    },
+    {
+      "path": "lib/features/reports/reports_hub_actions.dart",
+      "sha256": "413b91d138d7e48377a3809f3360803fb821e13ffb1a3b594112350e27eb5125"
+    },
+    {
+      "path": "lib/features/reports/reports_hub_screen.dart",
+      "sha256": "de6186722b8c1dbf32c8cab29f3d37d8411d6fd5027a2c7cc9d41dc91fc522c8"
+    },
+    {
+      "path": "lib/features/search/local_search_service.dart",
+      "sha256": "71241c97c8ab4ec98b33a8097bae46ae46b39b1fb693cede8e4bb43093ecfba1"
+    },
+    {
+      "path": "lib/features/search/search.dart",
+      "sha256": "91ab735f929ca6a8bdaeb5e6ae442364a2f95584da916e23d74ebca45a8a2129"
+    },
+    {
+      "path": "lib/features/search/search_details.dart",
+      "sha256": "439e44faab040dd15179e47d70c26df4e47c020f6f6fc943bbd96d791fa679cd"
+    },
+    {
+      "path": "lib/features/search/search_field.dart",
+      "sha256": "d3cb1e8dc88fd4520eb0b5b12d1cc65dcf4311720a0d11321270c7befee675fd"
+    },
+    {
+      "path": "lib/features/search/search_models.dart",
+      "sha256": "0b872f038d6bfd1063a7b7ee98a42498be410069c55706de2fbb7b42f4af9d3f"
+    },
+    {
+      "path": "lib/features/search/search_providers.dart",
+      "sha256": "4ec4305c4bc2e995cb914191db0c8901d242832b6a3f6c320eda8bfd2176b4f2"
+    },
+    {
+      "path": "lib/features/search/search_registry.dart",
+      "sha256": "24425b96b09785f43c4a8a1ef8b2d1d9fd6d458a7593cf36f6fa2f3439d0ff0d"
+    },
+    {
+      "path": "lib/features/search/search_remote.dart",
+      "sha256": "bc77026d8f889a697416dd071f95f085779ae66ac8a2dc21175858b982521ce2"
+    },
+    {
+      "path": "lib/features/search/search_screen.dart",
+      "sha256": "6781be4f89ae4393d0c2583e04116af763fcc8b5af8e98d8b2d78186cb00bd96"
+    },
+    {
+      "path": "lib/features/search/search_select.dart",
+      "sha256": "e1d78a669c724826c62409b8edd4b60402b3d195f2a912222c02cda88f468e28"
+    },
+    {
+      "path": "lib/features/shipping/carrier_assignment_action.dart",
+      "sha256": "18618f8c3a5f3007c46bf89f741ffeed43ce649bc4cbec23ec82e3fd52b2cad8"
+    },
+    {
+      "path": "lib/features/shipping/carrier_commission.dart",
+      "sha256": "dace4152a0b3de37db3407fef09e8d36463f68607b15186229bb072f9cf16d8a"
+    },
+    {
+      "path": "lib/features/shipping/delivery_categories.dart",
+      "sha256": "1f8e12f142c3ab6ece13477b6205842320d872b8a9b24cc9d1bb6fd6fdbcf448"
+    },
+    {
+      "path": "lib/features/shipping/delivery_categories_cloud.dart",
+      "sha256": "7a54b74e5e529fad05364d16a713c52515d0a8cc6aca4988d8a3adc61f1e8842"
+    },
+    {
+      "path": "lib/features/shipping/delivery_categories_repository.dart",
+      "sha256": "89cd889bb76147a3c30720ba350bb3bab565a1da27bb8a63db0857c9cf42e0aa"
+    },
+    {
+      "path": "lib/features/shipping/delivery_categories_screen.dart",
+      "sha256": "432cae4a5763f2350e6ada691a1cff82603a2a9f2b92f6614528355c5d0474be"
+    },
+    {
+      "path": "lib/features/shipping/delivery_category_cloud_editor.dart",
+      "sha256": "07640d0f7c7b422d84b3b8156c13d007cf87c65b9a581721fd98824b595699b4"
+    },
+    {
+      "path": "lib/features/shipping/delivery_category_decision_review.dart",
+      "sha256": "d48e604e17dda555ba613b7122c68aabb5410df0a42a57117ba61fa3ced21010"
+    },
+    {
+      "path": "lib/features/shipping/delivery_service_area.dart",
+      "sha256": "0ebe7fdd363d17154c9d2ddec36e7a49d4f09cef51ab3fcc4db3d41c10b508e4"
+    },
+    {
+      "path": "lib/features/shipping/local_partner_editor.dart",
+      "sha256": "e0c01bb00ff448c779c347df91199dc39556606bd33425e4db09c6dad84fdca5"
+    },
+    {
+      "path": "lib/features/shipping/local_partner_routes.dart",
+      "sha256": "745e9550dc7a494488d5e0982bc87fe6957ae657fdc798608245c160fa82435e"
+    },
+    {
+      "path": "lib/features/shipping/local_partner_service.dart",
+      "sha256": "1755022a06611a54ef64753b1b33c667a4ef3f8cdac7983a1b0be2918b371131"
+    },
+    {
+      "path": "lib/features/shipping/local_partners_screen.dart",
+      "sha256": "899f0b5821653b4923cc6788b435b273dd27e528249f4d571c2392743018046c"
+    },
+    {
+      "path": "lib/features/shipping/shipment_tracking_screen.dart",
+      "sha256": "ed93115129af242abd081c975faaf5e82ae06e837ab47adc65ec8555364daeec"
+    },
+    {
+      "path": "lib/features/shipping/shipping.dart",
+      "sha256": "4d9daf985e93a99d5347b1cfc6dc5f9cb6006e9393db7617fd4ca328615b0bd2"
+    },
+    {
+      "path": "lib/features/store_engine/catalog_gallery.dart",
+      "sha256": "3a2ef56e73cdc607b355a63dcffb4f9d5894d8d2d202257680c0ab49f83d2c8e"
+    },
+    {
+      "path": "lib/features/store_engine/customer_profile_store.dart",
+      "sha256": "19a5ace37e1133b7e91875b4cf89bc9be75c1e80ee200f63b69663fe4783b8ea"
+    },
+    {
+      "path": "lib/features/store_engine/payment_accounts.dart",
+      "sha256": "a0e7dbf86b8c8c88904f6c2bc1584b85cb4e20fc04a42cb562b61e0677c8493b"
+    },
+    {
+      "path": "lib/features/store_engine/store_analytics.dart",
+      "sha256": "7a7d9c1b2eafc29bf48c4e02a87de2bfce5cca0ddb53897e4be89694a1b1382a"
+    },
+    {
+      "path": "lib/features/store_engine/store_assistant.dart",
+      "sha256": "e5b2b979f4fe2c1fbb6ca2719aa2849460d3c364da071e49bbbefb0ba7c64af6"
+    },
+    {
+      "path": "lib/features/store_engine/store_engine.dart",
+      "sha256": "73009fdbb935987050be3cc85c19bd9d920ac6e694b98801d653a5d701c25f5d"
+    },
+    {
+      "path": "lib/features/store_engine/store_reports_screen.dart",
+      "sha256": "acc39e93179fc6e36c7a9ebec8029cb6bdea1e817c4447d344f464047fdedbad"
+    },
+    {
+      "path": "lib/features/store_engine/store_view_engine.dart",
+      "sha256": "412dea425792b63ad70626e906a0fbd64cca14c88d8029a4a69ecfade5e88a2a"
+    },
+    {
+      "path": "lib/main.dart",
+      "sha256": "77322f68b03be30ed697110f2d398539724f2a3d942a1fd54bb12926e44f988d"
+    },
+    {
+      "path": "lib/modules/assistant/application/local_assistant_engine.dart",
+      "sha256": "036e50cebb10d94a5d07597af5e06f7ba6a07ea5629f973f09d7c7886b75208b"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/application/chat_engine_controller.dart",
+      "sha256": "3f8bab5ff7d3642886431480c41f1fd9ddefc5cd546099efc832da053f6c8aca"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/domain/chat_engine_contract.dart",
+      "sha256": "49778f99db41f7d7566e053bc236d00d74836f0168bc3cca83bace2ec4d229c0"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/domain/local_store_knowledge.dart",
+      "sha256": "6016487f12a9cb9d6d8dba54daa1077de92b869f1c3ecccef0b2b4323e0b4eed"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/infrastructure/chat_local_notifications.dart",
+      "sha256": "c5ba9faf5444f876a7d295973875655e41aaba88bff75c6445c2ec035f8ff62b"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/infrastructure/chat_media_upload.dart",
+      "sha256": "185f7aa00541f5b2b0a547a0fdc1f2945430265b5559ab4004d954ee1a5f1a84"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/infrastructure/device_downloads.dart",
+      "sha256": "692da886ca8cf468be907c25c83266b7304ef6930149baf6f85bc00778e23206"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/infrastructure/device_downloads_native.dart",
+      "sha256": "f1c134427828bbc212ffb25f61c5bd1ea52246e8f7b136af52770c40786896ed"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/infrastructure/device_downloads_web.dart",
+      "sha256": "48c7d7b41f31122b934b315d711de0acf3a2cff152393b7f889c52a3a1c0df13"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/infrastructure/local_engine_mixin.dart",
+      "sha256": "f294f37c42abd288cb6e22003ed55f09d2a2186ad8d0b4985e34591a5e126464"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/infrastructure/local_group_operations.dart",
+      "sha256": "b2f93f2bb4f5e2d25db8f4f1556476dbcc11081031ac9f4ab6581a6a69d8e046"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/infrastructure/remote_engine_mixin.dart",
+      "sha256": "8363559b7e498d8b4147c73f8a02862b630ccbc9510bd5bc601e71e0a738062f"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/presentation/chat_engine_bubble.dart",
+      "sha256": "da27f72e1c8ee28804f6efc4add20c40e395c42f31ec561d77acecde0e4cbf28"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/presentation/chat_engine_settings.dart",
+      "sha256": "ff8cccac77b651ccb23b61051d916136da4c6c775b06d83eb7e14913d3f46939"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/presentation/chat_engine_view.dart",
+      "sha256": "0bde759df291b404f7e22cc6a2ca701fd32d6cf8ed9558c7f449cbcfceaf8460"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/presentation/chat_group_controls.dart",
+      "sha256": "86b108ca8a73dfb14208243dde95a4db7a39639e456cb9ac559eb10eaa399599"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/presentation/chat_guest_gate.dart",
+      "sha256": "60f2b3de728d41e727d68303968cb7133f8fc9f2308808e664fbd75fa0a2d640"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/presentation/chat_guest_link.dart",
+      "sha256": "67665ed24e74f36f7709d7ec323d79ac45638d70d306333b3a4587e3f46a53d2"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/presentation/chat_local_actions.dart",
+      "sha256": "1f981f341f47b55fdfeef4e5e099ada1b9494df03b1fac350e5addaac53a2c6c"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/presentation/chat_product_card.dart",
+      "sha256": "cf8b81e134f80f854845002799fcefff07d5c87a574775f3ec2c7facad0cdaa0"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/presentation/chat_voice.dart",
+      "sha256": "5edb0c194e555751dbe3d3f30388b89443989e3f54479c93033b11679cc8a3ec"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/presentation/product_chat_share.dart",
+      "sha256": "6db743ef17757c03482fbcee751eca16566a91b1470c54cc73ecec536619a084"
+    },
+    {
+      "path": "lib/modules/assistant/chat_engine/presentation/store_knowledge_editor.dart",
+      "sha256": "78ade987305edf4de831047a801cd41ee8ad9251779cae7916b753bb85e11bb6"
+    },
+    {
+      "path": "lib/modules/assistant/domain/assistant_appearance.dart",
+      "sha256": "519eb5f421c24ab50b4e0c76f6f055af2e11c3c725fadc051ef8a0e8e4044218"
+    },
+    {
+      "path": "lib/modules/assistant/domain/assistant_context.dart",
+      "sha256": "f5384c54371e03d876a0347adf77b4d40fbd1752471dadc2e56b69b46a5c3dbf"
+    },
+    {
+      "path": "lib/modules/assistant/domain/assistant_contracts.dart",
+      "sha256": "b002c003d4ed2eebe7d9dfb6bd92f76760a850a32e934fa3066ea99e8efdc887"
+    },
+    {
+      "path": "lib/modules/assistant/domain/assistant_follow_up.dart",
+      "sha256": "ad72c493605d7d4153878049dce36ec0722019669b187051fe99fced9df92629"
+    },
+    {
+      "path": "lib/modules/assistant/domain/assistant_intent.dart",
+      "sha256": "4640c3241cbaa86b2a55b4ca13876aa37f99ea66ad3906a383b1b8efc673552e"
+    },
+    {
+      "path": "lib/modules/assistant/domain/assistant_operational_knowledge.dart",
+      "sha256": "f8ad5da7e7e5a640cb4c9ecd1bad5b38ee8889c2772ce2d31f903a72cd972d4c"
+    },
+    {
+      "path": "lib/modules/assistant/domain/assistant_order_guidance.dart",
+      "sha256": "76fa680653dfecabb4e02b5b38aa14863010b4daf0212dcf2fc8f03d8dfeead4"
+    },
+    {
+      "path": "lib/modules/assistant/domain/assistant_settings.dart",
+      "sha256": "d6aa700580956942763c8f815d3c3e9216df0013ff6f180ed62f1f4c5dc6210b"
+    },
+    {
+      "path": "lib/modules/assistant/domain/assistant_workflow_knowledge.dart",
+      "sha256": "f6ff4d7031280136bb6dfccdd21532b8510fda2847027adb979ac014c651ede4"
+    },
+    {
+      "path": "lib/modules/assistant/infrastructure/assistant_appearance_store.dart",
+      "sha256": "3a0d16798ad3c82d415c1778f99b8bc12b3d669a7d90caa3cdb0960f190b3ea3"
+    },
+    {
+      "path": "lib/modules/assistant/infrastructure/assistant_commerce_knowledge.dart",
+      "sha256": "5d8f11e616b3bf0f905de43c4aee17a9cf1152928ac2f56873b05bf78d92efef"
+    },
+    {
+      "path": "lib/modules/assistant/infrastructure/assistant_personal_statement.dart",
+      "sha256": "39634afb1346fb3cbba4837f2996f2e3ceb64f7306897081e13e84401912ac05"
+    },
+    {
+      "path": "lib/modules/assistant/infrastructure/assistant_product_knowledge.dart",
+      "sha256": "ec24964762333666f707eee8ab3e309331daad9948cfeb69527c67ba2ae01063"
+    },
+    {
+      "path": "lib/modules/assistant/infrastructure/local_assistant_service.dart",
+      "sha256": "e45fdbdf695f9ee943a61f9c198cd1f696f27825e148f51d5025c674b7a8cdfa"
+    },
+    {
+      "path": "lib/modules/assistant/presentation/assistant_avatar.dart",
+      "sha256": "9a58feca87a57ceaa264deb306a42ac1591534d2e647959d4f9e143013e54573"
+    },
+    {
+      "path": "lib/modules/assistant/presentation/assistant_chat_widgets.dart",
+      "sha256": "c1fbb425dae74833f100e700f589699875543ad3cf508afbec29a5a99842dce5"
+    },
+    {
+      "path": "lib/modules/assistant/presentation/assistant_floating_dock.dart",
+      "sha256": "cadb6db637498f7365b49586324fcdfc41bcb3ef3bed399bf451a3b70ddc751a"
+    },
+    {
+      "path": "lib/modules/assistant/presentation/assistant_persona_selector.dart",
+      "sha256": "27e6aaabffc9a94c5da8af15189628570b4ce55b8d52fff8e0043643f306c3d3"
+    },
+    {
+      "path": "lib/modules/assistant/presentation/assistant_preferences_dialog.dart",
+      "sha256": "8552cc350b7f481fbb639123d4a98ba5ec5053de9cf45f5d26a7a3568e177a8f"
+    },
+    {
+      "path": "lib/modules/assistant/presentation/local_assistant_admin.dart",
+      "sha256": "d32d5cb146edae6cb2f02bdf6264cb058f1d55f58e86f3d3d071f8cf9c9d6a03"
+    },
+    {
+      "path": "lib/modules/assistant/presentation/local_assistant_chat.dart",
+      "sha256": "8fab6664863d8fff15df21e7199dcb3bbcb1e38fda74b033bd89e8f077fd6144"
+    },
+    {
+      "path": "lib/modules/assistant/presentation/local_assistant_entry.dart",
+      "sha256": "e7b9f225e419fc563541cd7c57bf14395b98e1428b7137ac8923854f291444ef"
+    },
+    {
+      "path": "lib/modules/assistant/presentation/order_assistant_guidance.dart",
+      "sha256": "7321b4d056fa1a3699eb5bf5458831b1b1c1205345a13683d1b64d71f135c277"
+    },
+    {
+      "path": "lib/modules/messaging/domain/messaging_models.dart",
+      "sha256": "2d7c914259897426cdf1e6783e122066109476cee83c8030243b49c0f66a288b"
+    },
+    {
+      "path": "lib/modules/messaging/infrastructure/local_messaging.dart",
+      "sha256": "2a74862f179a7398bda2a9d2fbc3ac69cc4be7e4ccacf1d32ba4532e2553b9c5"
+    },
+    {
+      "path": "lib/modules/messaging/infrastructure/messaging_provider.dart",
+      "sha256": "0caf07867ff8e5dce68b0cd78a582c9a873b5fb46b38f9e50ab36d643fb6e217"
+    },
+    {
+      "path": "lib/modules/messaging/presentation/chat_style.dart",
+      "sha256": "01bb6780eebd0c0333373d8ea1f732795f4a63c94c2a71432390f1912bfa5f4a"
+    },
+    {
+      "path": "lib/modules/messaging/presentation/conversation_view.dart",
+      "sha256": "2e059d9aaec5a615b12b012da426f4c5afee0c87b196bbdec9a4cd134aaa243d"
+    },
+    {
+      "path": "lib/modules/messaging/presentation/messaging_dialogs.dart",
+      "sha256": "b0d88c1709b01aea70c7e48407d90c36e4e39991752330c84492c9bfafc220ec"
+    },
+    {
+      "path": "lib/modules/messaging/presentation/messaging_screen.dart",
+      "sha256": "ef24598e3d77ade4cb73ff8f07265b47f68e6095c8a4c6fe572bf251fbcd1e88"
+    },
+    {
+      "path": "test/app_theme_test.dart",
+      "sha256": "f6bc7c69cf2a4fcb48c8d704f57ac3ecce973f4047850c637a4a69a63393f6c3"
+    },
+    {
+      "path": "test/bulk_permissions_test.dart",
+      "sha256": "334a53b80d6e0def6643509c1856eb17342d74276ef8780dc69a6952af54df09"
+    },
+    {
+      "path": "test/business_flows_test.dart",
+      "sha256": "b9d077ce73d019c8ecb7f9a764badcf32ff5715823523b65644b49d902c5132d"
+    },
+    {
+      "path": "test/cart_bridge_test.dart",
+      "sha256": "980d24aa46528c14c442f3384d29d8559f732bfb1a04f4254f9685b556bc89af"
+    },
+    {
+      "path": "test/catalog_engine_test.dart",
+      "sha256": "eab6ea7b6f12d543f11c45f4d2e70cf22fff0f888dcf029b0991425ada26a2d1"
+    },
+    {
+      "path": "test/catalog_money_test.dart",
+      "sha256": "109010824e02fa036f4e0974a055b008907807435166d58f9965d6a39761c302"
+    },
+    {
+      "path": "test/chart_report_test.dart",
+      "sha256": "ed5685f1116af17b5a71313058e72733846c501426203aa45cdcabce99622c59"
+    },
+    {
+      "path": "test/core/app_strings_test.dart",
+      "sha256": "9428377483fa443061815de5d9b64544d34bc1a80d0aa280aa9d8448d1994d9d"
+    },
+    {
+      "path": "test/core/assistant_appearance_readonly_test.dart",
+      "sha256": "8fb98574fc69fb163d7576423373eda79e72d104f8329ca1a8130cc976b40db3"
+    },
+    {
+      "path": "test/core/assistant_explicit_send_readonly_test.dart",
+      "sha256": "620a78a54b3c6ac1448459cfcadb2c7077a3e3f2d4ed53363f8a852082edbaf3"
+    },
+    {
+      "path": "test/core/auth_interceptor_test.dart",
+      "sha256": "c26c435d224dd32e80308dc05b43b56eaff7cd8f4b0c2b845f1b68f893f4c85e"
+    },
+    {
+      "path": "test/core/guest_authority_bridge_readonly_test.dart",
+      "sha256": "2a83e8e0f612abf6ad73b28caac3534823b2c7814085f6155c964baa4ae7f636"
+    },
+    {
+      "path": "test/core/guest_authority_live_http_readonly_test.dart",
+      "sha256": "dd4ac83c31b7a745f2bd0e2fd81dc750d7f52c99c8b271a17c13869c36461f83"
+    },
+    {
+      "path": "test/core/guest_authority_recovery_readonly_test.dart",
+      "sha256": "ebc9a06bedc39a73708353efedeb840adc32da766c65bfc20db0900247ebe313"
+    },
+    {
+      "path": "test/core/guest_authority_test_support.dart",
+      "sha256": "279866d46c532bcdaea3947cc52b2e3389cdf8b8a9dd90180a255729d2fd7410"
+    },
+    {
+      "path": "test/core/guest_link_owner_contract_readonly_test.dart",
+      "sha256": "6297e4e496f552376456b78f17f3e2beed447be983ff1e613798111dcf6aa146"
+    },
+    {
+      "path": "test/core/guest_link_queue_readonly_test.dart",
+      "sha256": "92bb1c2e29c56b26578662d5443e453a48668395195afbe6927af7d78a2645e8"
+    },
+    {
+      "path": "test/core/guest_link_review_lifecycle_readonly_test.dart",
+      "sha256": "f56e752e68b36397b8bbf347be7685dc62304eb19aebb0ed176dd04d5818c584"
+    },
+    {
+      "path": "test/core/local_auth_interop_readonly_test.dart",
+      "sha256": "ea371fda3953ffe04a02c635bcdbfbc2fcbec817e5327eed58f42c4d65f48a56"
+    },
+    {
+      "path": "test/core/local_auth_service_test.dart",
+      "sha256": "4b8f9e648ddeff26baecc4974d5191031492cb02c9d4597b4018a321a456a9c2"
+    },
+    {
+      "path": "test/core/local_database_test.dart",
+      "sha256": "08a6da66a5829a9ddb68f06264e21283d802511b8028dbba42fb967f7d1c6646"
+    },
+    {
+      "path": "test/core/local_entity_store_test.dart",
+      "sha256": "15d3e695ea2b8150098753ba03b68e40c7e88b4fa1cdfa2763f097aad001d0f6"
+    },
+    {
+      "path": "test/core/local_first/local_first_engine_groups.dart",
+      "sha256": "aab206c33b584da3e4e67c9905d2908b7c39d8d49fc8cb9fdfded396e2bddbb2"
+    },
+    {
+      "path": "test/core/local_first/local_first_engine_test.dart",
+      "sha256": "c44e502f74a5a38d99f542be85544f5233703df6695ee97bc574a154e1e9c58c"
+    },
+    {
+      "path": "test/core/local_first_contract_test.dart",
+      "sha256": "11ffced63ed4c58435239dd9f2bf87a80f0fcb2731aafaa9ccf2e23b67604c43"
+    },
+    {
+      "path": "test/core/local_offline_review_network_test.dart",
+      "sha256": "ba782f89e5bcb24e4c94398fcc0b58706e199176d0ba1fd7c6a4c0f3a20cb1ee"
+    },
+    {
+      "path": "test/core/local_server_package_readonly_test.dart",
+      "sha256": "31ce8b6bf74444b868cfc5aaf58619c81608c6a7958241369e2f0ccd3bde3be3"
+    },
+    {
+      "path": "test/core/native_changed_permission_policy_readonly_test.dart",
+      "sha256": "63398f03a5b5458604265b4f8e75195b57324f356b2108605f052e18694fedae"
+    },
+    {
+      "path": "test/core/native_changed_permission_test_support.dart",
+      "sha256": "5371f76b9f9d6a3c13d19ff3f9510a116352511fff75c609cb739f1afe258c28"
+    },
+    {
+      "path": "test/core/native_cost_center_definition_readonly_test.dart",
+      "sha256": "e7ccac33940f094a22b36cbe9835a831081cda61c59dae766330f26077700c03"
+    },
+    {
+      "path": "test/core/native_cost_center_test_support.dart",
+      "sha256": "804e589990614094e357ce34f3a73e7c28ba466f988ed0bea7bb649eaddcaeda"
+    },
+    {
+      "path": "test/core/native_definition_import_readonly_test.dart",
+      "sha256": "ced70a90cf3623004df86ef679f8d1d122b7f5a1e0ca69cdfbb3b76c6bb74994"
+    },
+    {
+      "path": "test/core/native_definition_test_support.dart",
+      "sha256": "aa2f501bf1f5406406b523c9367c18b851679854ab92674193d267fd9ebe3ce5"
+    },
+    {
+      "path": "test/core/native_host_android_readonly_test.dart",
+      "sha256": "e6b96c3ee806c82b2dc40c3e1977f5a33bd4e6b55523595ce7ea425f89551b1e"
+    },
+    {
+      "path": "test/core/native_host_build_pin_readonly_test.dart",
+      "sha256": "4221f0de56059d461626fb56692d060a096fddd7d3b8aa3e637c40c48e30614a"
+    },
+    {
+      "path": "test/core/native_host_process_readonly_test.dart",
+      "sha256": "9e60e2995115b5b994354a9db6e9f3dd4ddeeeb8cf54a9198db69422e1d29541"
+    },
+    {
+      "path": "test/core/native_identity_import_readonly_test.dart",
+      "sha256": "d12e09e0af62f9bd3dae484c856b5b8bae56906dac16fd983733ac99ffcb0ce3"
+    },
+    {
+      "path": "test/core/native_identity_live_http_readonly_test.dart",
+      "sha256": "46b961b252f7fb800afaeeee9eaf97817eb2e2870964630ba86d58db3e36e05b"
+    },
+    {
+      "path": "test/core/native_identity_test_support.dart",
+      "sha256": "797df8c8c1eec040d0158fe30c2de469f1dc1db83eaa7f8a2f939dfeac77807b"
+    },
+    {
+      "path": "test/core/native_permission_import_readonly_test.dart",
+      "sha256": "10d712397b4f7607d491516e943147044794c24410275301130cfd2181ff9801"
+    },
+    {
+      "path": "test/core/native_permission_reconcile_live_readonly_test.dart",
+      "sha256": "9fbb6c1cecf2271aba607704194f05b4470601daa6d4781e79e3b9f4a0ab72a0"
+    },
+    {
+      "path": "test/core/native_permission_reconcile_readonly_test.dart",
+      "sha256": "dc822256b8b0145d51f31c4d80f321af0501148818b51a8fe435e44f0f67c29e"
+    },
+    {
+      "path": "test/core/native_permission_reconcile_test_support.dart",
+      "sha256": "e1140f0f61dfe7049e5333b088fa4efe3c702351b737b3bbd18834ffc07de1bb"
+    },
+    {
+      "path": "test/core/native_permission_test_support.dart",
+      "sha256": "6dfae9a9a40523af3a0bade021e684d0d65424907a7c828fdc21f6ba016fce64"
+    },
+    {
+      "path": "test/core/native_role_revocation_readonly_test.dart",
+      "sha256": "2ead7e272247221cb98d91415bee838df0dc09fb779a276c0a71edea8d61d7fc"
+    },
+    {
+      "path": "test/core/network_defaults_test.dart",
+      "sha256": "df878dfe692858f2a0eb55eff8c0b7b0b9116044064a1880f0b06d8db81e50b6"
+    },
+    {
+      "path": "test/core/offline_mutation_contract_test.dart",
+      "sha256": "8db69eb62ed23f26f817ae2e52ba826118b0a98ad80639b8f0629bed9e73b75f"
+    },
+    {
+      "path": "test/core/offline_session_test.dart",
+      "sha256": "f6fc2c0b6bf7519d99c7eb92e56000c5c7679d563969c43a04f9762b5301cb81"
+    },
+    {
+      "path": "test/core/permission_policy_test.dart",
+      "sha256": "7e588962ed7430133a2919c7880d098e6f2be3331dc50e53f30c1562a343d0ab"
+    },
+    {
+      "path": "test/core/phone_identity_session_readonly_test.dart",
+      "sha256": "b43aaba8c8c85f2f8d69a6c431038325ee99c16110166773b2cf70624ce09e8e"
+    },
+    {
+      "path": "test/core/printing/document_coverage_readonly_test.dart",
+      "sha256": "bdc96317edb3a93f01d858b2b0316a0016faea6c1a97516a7366a8364fd9ac45"
+    },
+    {
+      "path": "test/core/printing/document_preview_actions_test.dart",
+      "sha256": "de38e54c18578f2ddee15b06c7fdb80b818b4705a0d2cfb75ae8dd2e9976ed4a"
+    },
+    {
+      "path": "test/core/printing/document_printer_boundary_test.dart",
+      "sha256": "29cfd2772dfb35a0c8043d478f5b64b083466a63bbdb45e9fdc6074515f7e0f9"
+    },
+    {
+      "path": "test/core/printing/pre_r23_current_phase_test.dart",
+      "sha256": "0227cf79fceda73dc61628a3121fbc1829f5295eb3ea06a636e2b85662774d33"
+    },
+    {
+      "path": "test/core/printing/r23_return_policy_readonly_test.dart",
+      "sha256": "5d5a184edde5f79a6c46b55d16fb53e6366afd131d2a53d7c9a724ac71366ac7"
+    },
+    {
+      "path": "test/core/printing/r28_assistant_readonly_test.dart",
+      "sha256": "619c30d61e89dcf1a45581a4ce2f20c2eb7bd23521831ae2fe3acb438ddfb3fe"
+    },
+    {
+      "path": "test/core/printing/r28_developer_contact_readonly_test.dart",
+      "sha256": "33279a590447fe42c24e309bb5ae5648e77776a166abcb694d051088b6227886"
+    },
+    {
+      "path": "test/core/printing/r28_new_company_currency_readonly_test.dart",
+      "sha256": "1cd4ec055a15a92961d3139c1ef7b418be229e819b02d8734ca0fffb08d3b09c"
+    },
+    {
+      "path": "test/core/printing/r30_assistant_chat_widget_readonly_test.dart",
+      "sha256": "83873422f1a379acf5a78d5410570047b4110fd215cc30c3ba1f7870ee5be24c"
+    },
+    {
+      "path": "test/core/printing/r30_assistant_module_readonly_test.dart",
+      "sha256": "1fa33fcbb69ecfa2fa62cb52c70abe885d68c598c32b14544c94c233477c09e7"
+    },
+    {
+      "path": "test/core/printing/r31_assistant_intent_readonly_test.dart",
+      "sha256": "293ff7e41993aea401b56e5f0de2258a2b7edb1fbc78bc3f7970051c01b0107b"
+    },
+    {
+      "path": "test/core/printing/r32_assistant_chat_widget_readonly_test.dart",
+      "sha256": "7383b56f51ab9bd76c138028ed0672c86b16e881a1ee29f8f65e58ae27bde58c"
+    },
+    {
+      "path": "test/core/printing/r32_assistant_context_readonly_test.dart",
+      "sha256": "83c64b2cbdc720cc9fb00d120bf43b9759dcf91a457765fd3b13fbae41577e17"
+    },
+    {
+      "path": "test/core/printing/r33_native_messaging_test.dart",
+      "sha256": "939ce1c8819dbe17d7e53a18a38c797db07716d050f01519edc1fe0787e80d37"
+    },
+    {
+      "path": "test/core/printing/r34_chat_engine_widget_test.dart",
+      "sha256": "7dd49a8902b22b6e0e0ec00ecf2de06662b4de34507a1e85deb251c7a032dd04"
+    },
+    {
+      "path": "test/core/printing/r35_smart_local_chat_test.dart",
+      "sha256": "51914e8d6f406d260039d53c3e3184c851b2e51829480a206cc153bdfd013528"
+    },
+    {
+      "path": "test/core/printing/r36_inbox_assistant_route_test.dart",
+      "sha256": "daab51a13ebb600a6e1f7641b798df87ce3a4508b13de979e4683b8fdb30d8c8"
+    },
+    {
+      "path": "test/core/printing/v25_usability_readonly_test.dart",
+      "sha256": "70ba20d416c996cfc4f7de99866bfc7d7ba368e3812912dcb1a35f1cdd89eec0"
+    },
+    {
+      "path": "test/core/printing/v26_address_book_readonly_test.dart",
+      "sha256": "ce03782478f158d2949b5d6e3525c08adf35b4c916817720c8ecdb311a331c81"
+    },
+    {
+      "path": "test/core/r18_account_sign_out_readonly_test.dart",
+      "sha256": "1ee6a6f6f5c50c27f72c1a7b114a4bbc15f898603b5d57f5f936ee475ec0e08f"
+    },
+    {
+      "path": "test/core/r18_awaited_metadata_readonly_test.dart",
+      "sha256": "31b5bfba1931604b81e1f591d2e7a93ae2517c5177196ff31b4f345b3481274e"
+    },
+    {
+      "path": "test/core/r18_batched_vfs_browser_test.dart",
+      "sha256": "4816d46ef536b0b643736047fcc9d0e00681dc716911e95569aaba74e7eb19a0"
+    },
+    {
+      "path": "test/core/r18_heading_typography_readonly_test.dart",
+      "sha256": "dc7ec6b9f75dc1ae0c2ea835ec3419aad5e36d730dd2cf989f6ca34537df3d20"
+    },
+    {
+      "path": "test/core/r18_network_commit_readonly_test.dart",
+      "sha256": "51eddb286e8635bcd6aeef8d26e02be11583013fafd35fa5cc44500270aad9f2"
+    },
+    {
+      "path": "test/core/r18_refund_reviewer_role_readonly_test.dart",
+      "sha256": "565fa840e385ad31525f0534bf2fac0c7054226a59922c7457bb0065ccbe8c04"
+    },
+    {
+      "path": "test/core/r18_save_feedback_readonly_test.dart",
+      "sha256": "23c15a2333f59a31835f9a8be5ceec301792b34fe8d2017f1e3754a67ce5b133"
+    },
+    {
+      "path": "test/core/r18_typography_preview_readonly_test.dart",
+      "sha256": "54f4bbad504e92f71e5dcd7ee883d0589524621b7177b77483b2a17b638d71ec"
+    },
+    {
+      "path": "test/core/responsive_shell_test.dart",
+      "sha256": "b4805cac1faf95cb8bf610d32d5b678f925243e75b4ae10e696928802927850c"
+    },
+    {
+      "path": "test/core/session_authority_readonly_test.dart",
+      "sha256": "f45921b79045d9a01dbb4e769fc224ee93fbaacbd8f707ebddf51ccd34499a68"
+    },
+    {
+      "path": "test/core/sync_change_watch_readonly_test.dart",
+      "sha256": "7216be18006aa669f45cb620064d27e8891af0d92c09bde22f07e30fa7eed549"
+    },
+    {
+      "path": "test/core/sync_cursor_scope_readonly_test.dart",
+      "sha256": "a8c9a461a4ba2d9d3c20802d7b50bbf17ef126f3ecc3af3d0d1ba1cf9340abc3"
+    },
+    {
+      "path": "test/core/sync_delivery_safety_test.dart",
+      "sha256": "20ee9f1fa5d87dfdcdf15dd6e18312ed5ef7eca3c1fe44350bd9fc9b86cc17de"
+    },
+    {
+      "path": "test/core/sync_engine_test.dart",
+      "sha256": "527ae863c0fd84a4573fcffb81a087552827ff1dc260bd737eccc5a010a1bd18"
+    },
+    {
+      "path": "test/core/sync_operation_version_test.dart",
+      "sha256": "438b0688ea23e28d61a32d1ec1651e2cc2174d3c30d6b0210142f15c3287dd91"
+    },
+    {
+      "path": "test/core/sync_runtime_test.dart",
+      "sha256": "2960bd077ef0dad7bb663b9aafc7044354791985055d7af7398d253a639c86e3"
+    },
+    {
+      "path": "test/core/sync_runtime_wakeup_readonly_test.dart",
+      "sha256": "aa5358de462ce85d2f6cebba24e34f6cebb19058f0c5d12f8488f6d3d80df1ae"
+    },
+    {
+      "path": "test/core/visitor_identity_metadata_readonly_test.dart",
+      "sha256": "70fe64513d61dc4ee16ed5cd749fc9751c38f2101c79f39e447d247073e5d274"
+    },
+    {
+      "path": "test/core/workspace_scope_review_readonly_test.dart",
+      "sha256": "635bf3534f9b0f1ad6b6074dd242f232e5363d1943be8f77c0c9270ef08dcdaa"
+    },
+    {
+      "path": "test/core/workspace_scope_test_support.dart",
+      "sha256": "88853b84f4d45276785393e75a0d1ae197cfdd2b277abceac665e3e552f5fe3c"
+    },
+    {
+      "path": "test/customer_registry_test.dart",
+      "sha256": "a1feb777c4ced57c792f655540643f367956b3de65dce1994d8f3a2a7192e9f3"
+    },
+    {
+      "path": "test/default_chart_test.dart",
+      "sha256": "0149172cb0249554f291f1e5862933a6251563c2b9d0ff5ab886b4eb98acc259"
+    },
+    {
+      "path": "test/delivery_policy_test.dart",
+      "sha256": "eae6b3bd7c51ccdbad048c219996060b8f8f72dfd2b75d0d7a34ffc9a0ef79fe"
+    },
+    {
+      "path": "test/features/account/company_profile_repository_test.dart",
+      "sha256": "3c9fc904a1510db6ec2000a2f5bb2d2d5fa7dd70a703a7e665efab4457336f23"
+    },
+    {
+      "path": "test/features/account/currency_catalog_metadata_test.dart",
+      "sha256": "eaecd12b21cd2e8f064297feae83b8d9429a051e0f08b61c4a4cebb8abcfaa75"
+    },
+    {
+      "path": "test/features/account/currency_settings_repository_test.dart",
+      "sha256": "7814e36663bcaf1df8e2865112f949eebb5cc195dbc0d3553aee7d262256ca7a"
+    },
+    {
+      "path": "test/features/account/permissions_cloud_admin_test.dart",
+      "sha256": "79781b4061a93124098cdd884da2feb2e10d7a05d5d3d24d137ff181552bce2b"
+    },
+    {
+      "path": "test/features/account/permissions_screen_test.dart",
+      "sha256": "b6cb9bfd9180bd56f1367a8a81268895fe8c2b38788bafa7839620b863584c12"
+    },
+    {
+      "path": "test/features/account/r18_backup_presentation_readonly_test.dart",
+      "sha256": "89b8f4dad3b4313fc7a8fe16be448e6b8a9e22b3261cd538ea16f69bbcc87651"
+    },
+    {
+      "path": "test/features/account/r18_company_create_readonly_test.dart",
+      "sha256": "eae266421edf60e07f75a7bf057d935475994912fa569190c5448352ef9b9688"
+    },
+    {
+      "path": "test/features/account/r18_currency_editor_readonly_test.dart",
+      "sha256": "899809783b86e8db6966f07ddc14047db3da02e1c5708c461acb0c54276b6778"
+    },
+    {
+      "path": "test/features/account/r18_currency_rate_scope_readonly_test.dart",
+      "sha256": "b998385e0d042963ad1e23fc0452d343b5a88b965a53dad5d4aa84e6b0217185"
+    },
+    {
+      "path": "test/features/account/r18_metadata_drafts_readonly_test.dart",
+      "sha256": "06295d9c1ed690b2c4b0be7f515cb5a66b6bec89f00a84c0669191b18d60393b"
+    },
+    {
+      "path": "test/features/account/r18_network_editor_readonly_test.dart",
+      "sha256": "cf02d22bc15ee8174fe3e1cef29e5e7029668a2349d15c05957b49dc52821caf"
+    },
+    {
+      "path": "test/features/account/r18_product_about_readonly_test.dart",
+      "sha256": "c3c4bda41e261344a08a2aa93724ad8dc193997e4721399c9f0657d823a31888"
+    },
+    {
+      "path": "test/features/account/r18_tax_draft_ack_readonly_test.dart",
+      "sha256": "a30354a680685dc92ae1431a7195d8c25fe5e979691678ed26f39580edd0b36f"
+    },
+    {
+      "path": "test/features/account/r18_user_editor_readonly_test.dart",
+      "sha256": "cc36f6f50fd734d4cef85ed5b373bd6bf0ad6a92526031836c681f828b6e1a44"
+    },
+    {
+      "path": "test/features/account/r20_product_license_readonly_test.dart",
+      "sha256": "23aab75327f80961e06961cf2630cfbf6883864970a06f0f5c9193cf480a9b12"
+    },
+    {
+      "path": "test/features/accounting/customer_collections_projection_test.dart",
+      "sha256": "0c3f24ddef42515b68be7e71743e9639f8f971788910fdf41b62c508e7f5fa75"
+    },
+    {
+      "path": "test/features/accounting/customer_collections_repository_test.dart",
+      "sha256": "02a3fb98846f62caadb4020d78a900460cec2f3307ca2f5d5cac3a2bb1df6c98"
+    },
+    {
+      "path": "test/features/amazon_catalog_test.dart",
+      "sha256": "371de6da0612cebbb81d043a832a7f4218b4401a9f2e242118c725fd10ee2950"
+    },
+    {
+      "path": "test/features/auth/assistant_connected_scope_readonly_test.dart",
+      "sha256": "72ab45dd954a56fdbdd8e644fc815bb2c925efb03fed14ff0c49f7d7fcfa7253"
+    },
+    {
+      "path": "test/features/auth/assistant_floating_dock_readonly_test.dart",
+      "sha256": "f750638178c076635c920cfb56eb768e75416cf10c5a4108b5de42c750bc67c5"
+    },
+    {
+      "path": "test/features/auth/assistant_presentation_integration_readonly_test.dart",
+      "sha256": "3f863354e6098d784a8637066be9cef341015c04822bdf7ba56a2981b1a09b88"
+    },
+    {
+      "path": "test/features/auth/auth_repository_test.dart",
+      "sha256": "cd6bbd21468de4354d6b7901ca37b67b8bb7682c557b60eb0ae7f48a2763b24e"
+    },
+    {
+      "path": "test/features/auth/guest_authority_card_readonly_test.dart",
+      "sha256": "bafd198224b589e83b7100e89694bccbf09df234a43c636f9079023895bdb114"
+    },
+    {
+      "path": "test/features/auth/native_changed_permission_policy_ui_readonly_test.dart",
+      "sha256": "a4dad35f3d0047dbd83f4c3d03f90afa113850ce26ad9381e7bf74444e5535c9"
+    },
+    {
+      "path": "test/features/auth/native_cost_center_action_readonly_test.dart",
+      "sha256": "f9c03381490f1b9a6154213a164bb7314ffbb8ba8d9fb3ffcb784cafdceef345"
+    },
+    {
+      "path": "test/features/auth/native_definition_action_readonly_test.dart",
+      "sha256": "127c7ef369304c7e045653da4e287fa62766674224d1ee65fcd2b713f6645525"
+    },
+    {
+      "path": "test/features/auth/native_definition_widget_support.dart",
+      "sha256": "d83ec20c7c298809f725a44959b24988bcbadba4ba1dbf8b1d813e09cf62a8ed"
+    },
+    {
+      "path": "test/features/auth/native_identity_import_action_readonly_test.dart",
+      "sha256": "0ef5dffbe89f41a351b833533632adaeb69345cf318de0c5723f3456005857d6"
+    },
+    {
+      "path": "test/features/auth/native_permission_action_readonly_test.dart",
+      "sha256": "f58b11c888738062ff49bcb7901c90c66bdefc9b8e9cdb9d9823c0e76b63cae5"
+    },
+    {
+      "path": "test/features/auth/native_permission_reconcile_ui_readonly_test.dart",
+      "sha256": "12b752e217668b83bb57b3cbea78e83eb21aab1edb905a0c074a103fffd446e7"
+    },
+    {
+      "path": "test/features/auth/native_role_revocation_ui_readonly_test.dart",
+      "sha256": "050fa63c0e888bb687616567e881093fb15bf19306432c5c4c4135a3cba676aa"
+    },
+    {
+      "path": "test/features/auth/r23_product_copy_readonly_test.dart",
+      "sha256": "35c189665b30e7143a321bae6e2f209ac949f19f9337436e598dcb98fe091052"
+    },
+    {
+      "path": "test/features/auth/sessions_screen_test.dart",
+      "sha256": "3bcd2393c8e4f695861e0239105a0805030d1645430892fccc8e9430b9203e16"
+    },
+    {
+      "path": "test/features/auth/sign_in_company_privacy_test.dart",
+      "sha256": "9d30658c175092ce147b8053429a5c41dcfb6315df03686ed4bd9651406678a1"
+    },
+    {
+      "path": "test/features/auth/sign_in_screen_test.dart",
+      "sha256": "ba4683383609c514ed3c5e8a00e108e5b85a19d8bcfd90d65575d6da170e6a53"
+    },
+    {
+      "path": "test/features/auth/workspace_scope_review_panel_readonly_test.dart",
+      "sha256": "c516f8a85ea03f50b8916f090a26c62d4c32d404c5150f9a3002d120c45447c7"
+    },
+    {
+      "path": "test/features/catalog/catalog_admin_forms_test.dart",
+      "sha256": "32ceffab1ab43331f3633bfe1a6471bb59708b822b1e2172275feb2366fa30be"
+    },
+    {
+      "path": "test/features/catalog/catalog_admin_repository_test.dart",
+      "sha256": "0165aef7dd4b82b67570b610a7c3c94d3c1f8aeac9de2e6417953dec1416e6dd"
+    },
+    {
+      "path": "test/features/catalog/r18_batch_identity_readonly_test.dart",
+      "sha256": "1440bb9d48c54a65fc523700804da34e49c2cd4fe61e73dc0d16a7ba4cf08c00"
+    },
+    {
+      "path": "test/features/catalog/r18_category_ack_readonly_test.dart",
+      "sha256": "272871cfd41c8398c43d22d63f80064232b06dbc826a07b4b01af1f3a6d9ebd9"
+    },
+    {
+      "path": "test/features/catalog/r18_category_context_readonly_test.dart",
+      "sha256": "919ed020667c8b05a3064bfd7ed1c3fb41b3848f44dbfaf63ac3d60097f59d4b"
+    },
+    {
+      "path": "test/features/catalog/r18_category_dialog_readonly_test.dart",
+      "sha256": "e134b443fe542cc8ea3a6a554bc2bd74cbcbafa56690fdb71200c1c819881c72"
+    },
+    {
+      "path": "test/features/catalog/r18_final_storefront_readonly_test.dart",
+      "sha256": "544516801a83d3a8e314822bdeea5f3ad968c69143d9a377eeef678cdf3848c0"
+    },
+    {
+      "path": "test/features/catalog/r18_fiscal_evidence_readonly_test.dart",
+      "sha256": "4800179ec74e15ed7a7f0b8cbcfd4596a86b667425835865b04ccc25038d13e7"
+    },
+    {
+      "path": "test/features/catalog/r18_image_content_readonly_test.dart",
+      "sha256": "c19c3fe58da4cd0aadbfb70aa1eb3a67607a717b5e5895714feb5ed51ebf5e66"
+    },
+    {
+      "path": "test/features/catalog/r18_import_exchange_readonly_test.dart",
+      "sha256": "7e23ee0a1e619334906d525e27e49aef986e5d6f82755217b4e19d2c6a323920"
+    },
+    {
+      "path": "test/features/catalog/r18_import_panel_readonly_test.dart",
+      "sha256": "8674b5109fdb5d0cb81cc27e7cd4b1f1592d7174cdc6736d132060e67df37108"
+    },
+    {
+      "path": "test/features/catalog/r18_inventory_attempt_readonly_test.dart",
+      "sha256": "9bcabebd3d0fcf914cf19f019b72d946c268731f5fb36a9319eece58930d533d"
+    },
+    {
+      "path": "test/features/catalog/r18_inventory_barrier_readonly_test.dart",
+      "sha256": "8a21f144ec0f0cc879283bc9052cba2232648c2bfb92b66be4d2f785d85979f9"
+    },
+    {
+      "path": "test/features/catalog/r18_inventory_review_context_readonly_test.dart",
+      "sha256": "91c20d8c41b9ea2afe2e0c7564ec9e31acda630787e7e86bee7d18c06a903b23"
+    },
+    {
+      "path": "test/features/catalog/r18_inventory_review_dialog_readonly_test.dart",
+      "sha256": "99821fafddf87e1e199986400847270419406e934797bd8a3c269806ad533bbc"
+    },
+    {
+      "path": "test/features/catalog/r18_inventory_review_projection_readonly_test.dart",
+      "sha256": "8edf5e94e6e6d4251b363af2c947d97cd2de51f4476842fb5425443a8736d3a9"
+    },
+    {
+      "path": "test/features/catalog/r18_price_dialog_readonly_test.dart",
+      "sha256": "8fd244e3348d830cd9b0ccceeed4c6e939aa8dbae47ddb74640449023c4e5166"
+    },
+    {
+      "path": "test/features/catalog/r18_product_context_readonly_test.dart",
+      "sha256": "112a5e2469d3815789a52ddddc548956bba65bc0be26fcd8c0a86a64918c09be"
+    },
+    {
+      "path": "test/features/catalog/r18_product_contract_readonly_test.dart",
+      "sha256": "6aa84fed439352c9a380695bd208b8d33a5591eca1e1e763022c98252fcac8cb"
+    },
+    {
+      "path": "test/features/catalog/r18_product_edges_readonly_test.dart",
+      "sha256": "e4f13f5c756aabf5b44ae90fbb7af664ee51f4ffdf0b309a3fe585e17a2d23ed"
+    },
+    {
+      "path": "test/features/catalog/r18_product_screen_test.dart",
+      "sha256": "9dd8167a76301cf90adf4aa51db9e15445f06371671a1a7a82b791e2248fbe5d"
+    },
+    {
+      "path": "test/features/catalog/r18_stock_payment_context_readonly_test.dart",
+      "sha256": "56d1a79266b681a3fcf2a3bffb131a920cf775650fc624175243df5fcfd67c35"
+    },
+    {
+      "path": "test/features/catalog/r18_store_screen_test.dart",
+      "sha256": "c472df5cbee39479f4b42db13f052443bc9633d8e7b8d9fa636f38b409a744c8"
+    },
+    {
+      "path": "test/features/catalog/r18_storefront_presentation_test.dart",
+      "sha256": "08659acac57b5cb5e4327833bfd461784e906a7337b1fc9d37046e945ab10cdb"
+    },
+    {
+      "path": "test/features/catalog/r19_catalog_shell_readonly_test.dart",
+      "sha256": "2987817944bfbd8a530cbb76ada50f051a3d66382a686d462d1ebd078c46fe7a"
+    },
+    {
+      "path": "test/features/catalog/r20_storefront_context_readonly_test.dart",
+      "sha256": "20510eb9ebf21e7799c4a846a4c32a00521639ca9a32459f47754ff7036240c7"
+    },
+    {
+      "path": "test/features/catalog/r20_storefront_readonly_test.dart",
+      "sha256": "256708b5ec494e8052e2834013d1eb75ef8913acbe65b2ae6b65eb9ea86e42c0"
+    },
+    {
+      "path": "test/features/catalog/r21_import_safety_readonly_test.dart",
+      "sha256": "0940c2c4972c2a85a041bc1cc139087e011b35699e42e5ece3f3e76c5efd747c"
+    },
+    {
+      "path": "test/features/catalog/r29_company_read_scope_readonly_test.dart",
+      "sha256": "bfdfe91e410fce54946de4eed9104cefa67046ea73ad6b8291e83621df18787d"
+    },
+    {
+      "path": "test/features/catalog/v25_web_image_content_readonly_test.dart",
+      "sha256": "8e796aaf7e28755e8959d7f065072ade392bd57cd2eb3dc1db3a476c9fa89b00"
+    },
+    {
+      "path": "test/features/catalog_image_view_test.dart",
+      "sha256": "17c900ba3b9efddc99f121c8253d5aa2aa7999c197dd3cb155b2fb8a4830e26a"
+    },
+    {
+      "path": "test/features/catalog_import_export_test.dart",
+      "sha256": "7e1b81f81dcd8a1aba23e93efb973fb2fbcb1324b8e623b0e3c1382d55b4149d"
+    },
+    {
+      "path": "test/features/catalog_repository_offline_test.dart",
+      "sha256": "2c391a8ceedb5216d01de0e93d751446e46e8d66165b807cf81b0dbc5108bd7b"
+    },
+    {
+      "path": "test/features/catalog_repository_test.dart",
+      "sha256": "520515f526a33bc5fc8e789988395d0ced889becda10b8435370d95ca8292cb8"
+    },
+    {
+      "path": "test/features/catalog_repository_test_support.dart",
+      "sha256": "d0ddbed107be9b54b4ae2eebc911d96c44bdc39bac6f1a8c660751cf2fe8a079"
+    },
+    {
+      "path": "test/features/commerce_repository_test.dart",
+      "sha256": "1888f0e32753fff6b6d590b822abbeb9c4e44aba68be5799741437125a73ab47"
+    },
+    {
+      "path": "test/features/company/r18_category_editor_readonly_test.dart",
+      "sha256": "857fce5097d9276b524be45b7cb13ca9d1d2dfb4fe00b9d671b8e7b5ab7de02b"
+    },
+    {
+      "path": "test/features/company/r18_category_policy_readonly_test.dart",
+      "sha256": "879540cd560bed84fd81ef7e0efcca67a2b3951e367036951b43ad31b6f7ab50"
+    },
+    {
+      "path": "test/features/company/r18_category_screen_readonly_test.dart",
+      "sha256": "ee286462313e41d60b61442a8f27c44df28ba6e220170c03153029e0b6f5b118"
+    },
+    {
+      "path": "test/features/company_admin_repository_test.dart",
+      "sha256": "3436d9e6cd186aa3f2685462754582e2ca1788dee5596dbfd808cbe9a5504bcf"
+    },
+    {
+      "path": "test/features/connect_models_test.dart",
+      "sha256": "4e4b1a74467c3df5f63d81e022d5c7db25b8cb6dfa94975068ed3444ec724101"
+    },
+    {
+      "path": "test/features/connect_repository_test.dart",
+      "sha256": "d2b5bb8e33a5ed13792a45429ab1b5d32d8e40ea0149a844cb12da2bd2169f82"
+    },
+    {
+      "path": "test/features/cost_center_admin_repository_test.dart",
+      "sha256": "91830aa9572d7b3661125c8d463d2086e424e3d0159fc92b8ba7f97c850bb032"
+    },
+    {
+      "path": "test/features/currency_unit_test.dart",
+      "sha256": "be9966bcac0372db159720f2d81db8dc7cf8473458202d4487d90270822202e2"
+    },
+    {
+      "path": "test/features/customer_registration_test.dart",
+      "sha256": "4efea9687758a3e075f8cab253f844e76cf44297cbbdc44fcd13f5eb0d6a3a6a"
+    },
+    {
+      "path": "test/features/financial_report_results_test.dart",
+      "sha256": "2d3eaf2f86c323dd66ebddf92d4b37f1e03f55d6e63bd3e657e5f0c65ef0af65"
+    },
+    {
+      "path": "test/features/financial_reports_repository_test.dart",
+      "sha256": "efc22a0605e0df55dab1966b28e39e98261d1b91786aba98e603cad709bed614"
+    },
+    {
+      "path": "test/features/inventory_admin_repository_test.dart",
+      "sha256": "3b64bedf129b34ce72a0254a9231026b54197dbcb289fecd325fc60124c4207d"
+    },
+    {
+      "path": "test/features/inventory_amount_parser_test.dart",
+      "sha256": "908048d2679cc7f3bf338306e2845321285ed16eb587061fdd079be98478a6a9"
+    },
+    {
+      "path": "test/features/inventory_movement_models_test.dart",
+      "sha256": "e1d73a5db6d16c74883ce8062eddfaf82319c0dba90e03c8840282bf65586a34"
+    },
+    {
+      "path": "test/features/local_user_admin_repository_test.dart",
+      "sha256": "1562b6f70f4a4690ab28daae5745aa73f9913c95cdd6361e653e727e2f5cc4bf"
+    },
+    {
+      "path": "test/features/manual_sales_payment_selector_test.dart",
+      "sha256": "c438d9e83564398aa19a770f054192ca008c695799c6dbcf9889e36438d55480"
+    },
+    {
+      "path": "test/features/manual_sales_repository_test.dart",
+      "sha256": "a482a2dea447e7d0c498acf90f53f2307049d479cfb5509c53dd8a4581656610"
+    },
+    {
+      "path": "test/features/marketplace/marketplace_labels_readonly_test.dart",
+      "sha256": "ead2723bdbbd0f65f414f8c4cec9535190ac4faa056b796ed2a4a5de5ca8ae7c"
+    },
+    {
+      "path": "test/features/marketplace/r26_receipt_entries_readonly_test.dart",
+      "sha256": "973b027dea9d4d641552d55d479e332c5620dc7da3e1cc5bc3a52c26aaf4fdb6"
+    },
+    {
+      "path": "test/features/marketplace/r26_shipping_readonly_test.dart",
+      "sha256": "12db31c743cc516d10da6fad144b19ded5e4e27a26d6d4809ef30a7a77ccee02"
+    },
+    {
+      "path": "test/features/order_quote_test.dart",
+      "sha256": "2d351f568eeee160c60d1ae8589f49b01a973aa2a1937b74c384bbc9727e9f01"
+    },
+    {
+      "path": "test/features/orders/customer_statement_repository_test.dart",
+      "sha256": "9ca1161db8fb0ed559e6e692cba453b384675f12f816d1b60c1d616e7c37c536"
+    },
+    {
+      "path": "test/features/orders/local_order_receipt_test.dart",
+      "sha256": "037518b3353f70a2990eb32e5cca1be0ce8b16e98a6d69296aba0c047f119235"
+    },
+    {
+      "path": "test/features/orders/r18_address_editor_readonly_test.dart",
+      "sha256": "1fcf666dceee3854c62dec4e9f717866f24a91044df8a46dfdeb6ae0775eaf11"
+    },
+    {
+      "path": "test/features/orders/r18_bounded_open_readonly_test.dart",
+      "sha256": "a687c3398c9baf4240300b72a257169005b78a314af1d9b066ea8de8768a1dda"
+    },
+    {
+      "path": "test/features/orders/r18_failed_workspace_preferences_readonly_test.dart",
+      "sha256": "bd01feb28dc4924e8b2efd5625694044d3089f174ea9c5edac45fcd4f48c9796"
+    },
+    {
+      "path": "test/features/orders/r18_fiscal_close_plan_readonly_test.dart",
+      "sha256": "530b919e6a4485161540760abf8022a244d4dc3016f331097f7851045ac993a4"
+    },
+    {
+      "path": "test/features/orders/r18_fiscal_stock_readonly_test.dart",
+      "sha256": "2f13238bf00d6e175dc2a8ee33a00932005691d8934d563bf3aee1064174e71c"
+    },
+    {
+      "path": "test/features/orders/r18_proof_fields_widget_test.dart",
+      "sha256": "aa611f716c748cf685f6aade4dffb36b74e9edca5f81ddce7a76e7fb72708d72"
+    },
+    {
+      "path": "test/features/orders/r18_proof_independence_readonly_test.dart",
+      "sha256": "53da67378fee0ec3a743e599ce02e56baec31202045a5ae8f2bfaafafba4afe9"
+    },
+    {
+      "path": "test/features/orders/r18_receipt_delivery_controls_test.dart",
+      "sha256": "ab927346aec7c95c1910898109caeec145db2141e6f156534ee7dfaddbeda2f9"
+    },
+    {
+      "path": "test/features/orders/r18_return_inspection_readonly_test.dart",
+      "sha256": "a26cd4bf2181b73639a6935041688d152d24cfd0f61da243e590ac15a8b024fc"
+    },
+    {
+      "path": "test/features/orders/r18_sales_reservation_readonly_test.dart",
+      "sha256": "d97fc076555d7a6172f60e3c173809fd0d15001e05e87f557bd8049b1f18825e"
+    },
+    {
+      "path": "test/features/orders/r18_service_area_proof_contracts_readonly_test.dart",
+      "sha256": "1c35cdd319fb6d370c3bc9f78ea85266b2aeb6d2bceb16de8a6bc32cb974da6f"
+    },
+    {
+      "path": "test/features/orders/r18_startup_progress_readonly_test.dart",
+      "sha256": "35e056c228031332bc12e4fb4c4322c6fa12e9b6b8b1272bd81ef7ba648897dd"
+    },
+    {
+      "path": "test/features/orders/r18_transfer_evidence_readonly_test.dart",
+      "sha256": "2239786de0bed93c763594054db13f42581b721d1600d4b3bd0c33ba462aca92"
+    },
+    {
+      "path": "test/features/payments/payment_proof_widgets_test.dart",
+      "sha256": "4fcb937091dd5160a47c1869f8428e18d72091d74374fe19ebef0bbebb7ecb53"
+    },
+    {
+      "path": "test/features/payments/payment_proofs_repository_test.dart",
+      "sha256": "6788cf85395559e56482bff30b596f2251443806cbd87284f014140d638953cf"
+    },
+    {
+      "path": "test/features/payments/r18_annex_checkout_binding_test.dart",
+      "sha256": "1c1fba88b3a4ec14a008bcadcf485604c25a9301049e8c1292b5a6f2aefdc22b"
+    },
+    {
+      "path": "test/features/payments/r18_annex_display_test.dart",
+      "sha256": "b1e62d1fdc0971f38280e4b6cd97546093054726248d70cc28b558015214c7e7"
+    },
+    {
+      "path": "test/features/payments/r18_destination_profile_test.dart",
+      "sha256": "b1c474323a8241b1a6c7b182ea804c1c37d7aa092cb3860460feb30e4f791aba"
+    },
+    {
+      "path": "test/features/payments/r18_full_app_findings_test.dart",
+      "sha256": "1158b19b4ab6dff100e738e8206dd8a170bc7863bf52a38d7472c7eeeaa0a640"
+    },
+    {
+      "path": "test/features/payments/r18_independent_readback_readonly_test.dart",
+      "sha256": "d034172903d6d3b69b6a48ba43671dc7c7cf1ba58d01b605ac425b1b0bf11062"
+    },
+    {
+      "path": "test/features/payments/r18_payment_ack_readonly_test.dart",
+      "sha256": "4e235b4ff8fa6f4fea890e3637a6a575397e025b745423a10f2c0992d593ebb1"
+    },
+    {
+      "path": "test/features/payments/r18_payment_local_readback_readonly_test.dart",
+      "sha256": "75fd6ab0704e294dc4162cfda4be8535f89f7da5bdfedf312909a3b0d284aeab"
+    },
+    {
+      "path": "test/features/payments/r18_payment_scope_edges_readonly_test.dart",
+      "sha256": "1c785ac203e0089d64416878b73995c22b0852e3f96d152fb95cd07bb67b56ce"
+    },
+    {
+      "path": "test/features/payments/r18_release_media_test.dart",
+      "sha256": "a3371d761a5861acd02a09acbc8b3a8a376bb7d10b6c28dfece8515e50db313c"
+    },
+    {
+      "path": "test/features/payments/r18_review_dialogs_readonly_test.dart",
+      "sha256": "938932c764583a16d922bc739f0f55c76d12817838889c20efea81dd935845ca"
+    },
+    {
+      "path": "test/features/purchasing/purchasing_repository_test.dart",
+      "sha256": "8ccdf4cceaaf992f6480c8db3769c1c6eec9cd5544025daffe589afa72be29b9"
+    },
+    {
+      "path": "test/features/purchasing/purchasing_screen_status_test.dart",
+      "sha256": "28d4da480bcc37c62a88b16ded9e66688d4490411d8358230a90aca53b95b0d8"
+    },
+    {
+      "path": "test/features/purchasing/r18_supplier_fx_history_readonly_test.dart",
+      "sha256": "9d470a3467d5192af2450f57f6d5300ae901ec685f48691ad868378abe160431"
+    },
+    {
+      "path": "test/features/purchasing/r26_purchase_currency_readonly_test.dart",
+      "sha256": "3e30e69dd69ac17b7df03af226b24109e02e92352ae34054053635fed7947f9d"
+    },
+    {
+      "path": "test/features/reports/financial_reports_offline_export_test.dart",
+      "sha256": "44cb97759ec419e1f38808e6b527a086edebfebc4e6cc30016bc6563cea1e986"
+    },
+    {
+      "path": "test/features/reports/r18_cost_ack_readonly_test.dart",
+      "sha256": "37471da63da7e51a898379c43162050a774976812cc7b479af31a17fa91e85d9"
+    },
+    {
+      "path": "test/features/reports/r18_customer_aging_readonly_test.dart",
+      "sha256": "24e4bad36e16551cf22e3f7e9596519e5e49bbf0b20045f64803b17575f5c2fe"
+    },
+    {
+      "path": "test/features/reports/r18_customer_credit_scope_readonly_test.dart",
+      "sha256": "8b1c8ee1fba0161fcf3f0f4c87289b27cf71cee00c64bd09420ddea0f3104255"
+    },
+    {
+      "path": "test/features/reports/r18_customer_statement_readonly_test.dart",
+      "sha256": "6b22d5cf1dab4d988ec68e3b4e1fe0405264b2ade603fcfdcdc3126ebf03a3c8"
+    },
+    {
+      "path": "test/features/reports/r18_report_snapshot_export_readonly_test.dart",
+      "sha256": "702baf61a342a35c2c01a8ac52874d3ab24056f938225dfe9f3abe63e5f7222a"
+    },
+    {
+      "path": "test/features/reports/r18_statement_response_test.dart",
+      "sha256": "37ba944a1ad4c1baa30b56b350c9bd58fc61da56a9f31e9c229ccc000b0b1629"
+    },
+    {
+      "path": "test/features/reports/r21_reference_print_readonly_test.dart",
+      "sha256": "a7c245f46fcc107009344cd6f7566d64949d3f49f93dd0033a8da09bd342bd31"
+    },
+    {
+      "path": "test/features/reports/v25_report_hub_readonly_test.dart",
+      "sha256": "2264b64370c53fc8acc9f24b4f15614cab8a227c876c9ae5c0030e98207c2f54"
+    },
+    {
+      "path": "test/features/shipping/r18_cloud_editor_readonly_test.dart",
+      "sha256": "9b73b6e243c20836f0aa4fcb2d9163b8cf58c7c29cdf54a0a4c3e777680733d4"
+    },
+    {
+      "path": "test/features/shipping_workflow_test.dart",
+      "sha256": "e8879d02ec26287bc7640df2100c1ed7afd1c83c58413d20177cfcd5aa8b73b4"
+    },
+    {
+      "path": "test/features/whatsapp_autoreply_test.dart",
+      "sha256": "926f78b0ee3ea2262ab44a28fc660b01861e8611b39e5b2666bcb343f9b220dd"
+    },
+    {
+      "path": "test/goldens/render_screens_test.dart",
+      "sha256": "ee9f74c1dbaf538110bb442f1167ee9bb847e578552f86963b36f2ff3a89995e"
+    },
+    {
+      "path": "test/identity_acceptance_test.dart",
+      "sha256": "68d1fcca7d61ed040fa725d53778900ed50f7e80d09ae9211bc0e01bbec3e516"
+    },
+    {
+      "path": "test/local_backup_roundtrip_test.dart",
+      "sha256": "4d026b118b8dc74c6e60e2ad9155ea2d5e7ab51ccbe4126a7a08454497b28693"
+    },
+    {
+      "path": "test/local_data_backup_service_test.dart",
+      "sha256": "aadddb8debffc579732728f00a5cac651dbdb980feddfeca3ff4b7a2a687c873"
+    },
+    {
+      "path": "test/local_database_backup_test.dart",
+      "sha256": "43db7a3cae4e46cd846e843a58e97be00caa92a80765614a177c72d644b3b148"
+    },
+    {
+      "path": "test/local_database_maintenance_test.dart",
+      "sha256": "7ccaa8d86f22d3bfabda6c18a673d2f6e8038c3a01183fe08535a57385603124"
+    },
+    {
+      "path": "test/local_journal_test.dart",
+      "sha256": "d3624fc18a1ab1fc7bcd0ecf40035a7122edf234eab1ad5c874a21ae3eea9270"
+    },
+    {
+      "path": "test/local_workspace_importer_test.dart",
+      "sha256": "4ad6a70265e9c9ddc7486fe97131d1794c0c4ca325c9e6864560948306a76f6f"
+    },
+    {
+      "path": "test/phase2_flow_test.dart",
+      "sha256": "65c31c868441f9b0012763cdf3b74aa742ac234d407f5758d4d2e6f7ce29bde0"
+    },
+    {
+      "path": "test/quality_round2_test.dart",
+      "sha256": "33708c65a6502229eef3c2227d4fcbd4efcc461c5cff7d2a172d55bab413faf7"
+    },
+    {
+      "path": "test/quality_round3_interactions_test.dart",
+      "sha256": "8a8468575543f889614ed196e3652942804ccdad7560e3a85b5a3dbf473b681a"
+    },
+    {
+      "path": "test/receipt_visual_regression_test.dart",
+      "sha256": "e075b3627612f5639e70480301e8d1c011ead005caad933a400eee9280cf8c0b"
+    },
+    {
+      "path": "test/report_visual_layout_test.dart",
+      "sha256": "cbc1369f0fe18ebf4f8562aaf94dc7fed2dcdf3aeef792fa7cd84652f4312aec"
+    },
+    {
+      "path": "test/round10_customer_receipt_test.dart",
+      "sha256": "1bddf28974212ba4e2b1c68c09795d5c51f86bccb4615d59438ff2c3d934e0f2"
+    },
+    {
+      "path": "test/round10_receipt_widgets_test.dart",
+      "sha256": "3c62f32d512610cc0f94796c8e3538e87c4f71a97acc0291a1126d6051085c55"
+    },
+    {
+      "path": "test/round4_account_currency_test.dart",
+      "sha256": "e620614f9d034901f8d49e54b2b769eaaef1e3275bd5e366480dc951a9395db2"
+    },
+    {
+      "path": "test/round4_account_dialog_test.dart",
+      "sha256": "2965fe86e712aaafc4f71e3c088a5e9ee233b94c99959d4a95e71b1d0f2a20e5"
+    },
+    {
+      "path": "test/round4_design_system_test.dart",
+      "sha256": "330b80a5f7cf6b6cb808d5d13d293b5f5b5501d3d9524bbd289b9b042a40b3fe"
+    },
+    {
+      "path": "test/round4_fx_quote_test.dart",
+      "sha256": "fb50f9e8a1f696b4628e2b7d48f5049968391501792dbfea84f52e5a82a2e2d2"
+    },
+    {
+      "path": "test/round4_purchase_return_precision_test.dart",
+      "sha256": "0169c6449d68a4346eb18241c05da07c74ad21571565c6cf31933d0ac96b2c5e"
+    },
+    {
+      "path": "test/round5_closing_cycles_test.dart",
+      "sha256": "65a572a44e3ae548a1ab5125e2689a90262e17600ecb32f97e9ed7865b572eb9"
+    },
+    {
+      "path": "test/round5_routing_safety_test.dart",
+      "sha256": "c4a0aa46791b17d7d5f77215a79fc17ed37e881f4e200dad6141d84c0fb38619"
+    },
+    {
+      "path": "test/round5_visual_interactions_test.dart",
+      "sha256": "32faf2a3d6e3a2a3be816b8ad47c6cb46a95b75972cd1c48e36278038bd1b8ec"
+    },
+    {
+      "path": "test/round6_aftercare_panel_test.dart",
+      "sha256": "edd6149177d2a82d515c771821b48a64df677ac27b5f79c7f8687a4b81e2161e"
+    },
+    {
+      "path": "test/round6_aftercare_test.dart",
+      "sha256": "cfe967bc43f054f2fcf87fbc067028f15af84f6982afa2d3662b1b35a68c2a95"
+    },
+    {
+      "path": "test/round6_router_lifetime_test.dart",
+      "sha256": "abb6c8dfe6e56250525f361aa79252a631e3907638c113b4b099d70b4e9a860f"
+    },
+    {
+      "path": "test/round6_sync_race_test.dart",
+      "sha256": "92ce6f8fd96441356ff8d507e76c58e2bba1a40363dbe7421bad53176a6d5c61"
+    },
+    {
+      "path": "test/round7_receipt_register_test.dart",
+      "sha256": "75f59f0cda0054a8623c893543d65d709ee1ac075a7301be96aab79a925d6e29"
+    },
+    {
+      "path": "test/round7_responsive_forms_test.dart",
+      "sha256": "53c8644e27277db2b2f45c0db895c1975e21fc5fdf5e1224436de637a0257260"
+    },
+    {
+      "path": "test/round9_local_search_test.dart",
+      "sha256": "e00b59da3d5ff8e164a57d0357a38ff50e89469959fea37481cd2fa9d31ed3e7"
+    },
+    {
+      "path": "test/round9_search_remote_test.dart",
+      "sha256": "7b5964322cf3da929be648814c755300753f01105b271b925c77de3ca9aa30e4"
+    },
+    {
+      "path": "test/round9_search_widgets_test.dart",
+      "sha256": "123536d605ccf1809cd002bfcabd6aa88b3972c49b62ed343720aba6c45abab2"
+    },
+    {
+      "path": "test/save_and_permissions_test.dart",
+      "sha256": "fa43aa0a3c46c05f676366a1fb893f9db3108c3fc697bbe5d1e15b204f3e1044"
+    },
+    {
+      "path": "test/seed_and_hero_test.dart",
+      "sha256": "1ba85d9ff9f18fbb22a9acf526c4ec4a93147e68d1b8249dc7525a996864d42f"
+    },
+    {
+      "path": "test/store_assistant_test.dart",
+      "sha256": "23a59ddf521fc632efa5e32d7ae1a0c5e651fda2a7f5be8ce4a0eb5557e9d9f6"
+    },
+    {
+      "path": "test/store_engine_test.dart",
+      "sha256": "34355ea69ca18b3a6f2321b8641dec83bcf1e62747185600ebed9a13f2306e5f"
+    },
+    {
+      "path": "test/store_scope_guard_test.dart",
+      "sha256": "fa14c88b7b64f8043fe6a8c9f3bee875ced5aec6f2ad06220d8a3cb8dc93460c"
+    },
+    {
+      "path": "test/v21_checkout_payments_test.dart",
+      "sha256": "d9af41b4ab12ecfbc435dafc7c663eda1b214b9bfd7885789620f87d5314f41f"
+    },
+    {
+      "path": "test/v21_company_profile_restoration_test.dart",
+      "sha256": "29857cd42f5b14f4591d262a9b614be11c59f2001dfa4a76f17168f8af6e606c"
+    },
+    {
+      "path": "test/v21_inventory_projection_test.dart",
+      "sha256": "16b0b9216df19bb6aa96482ff5364f97d91a024e3d4abfb703249fb30d45b2b2"
+    },
+    {
+      "path": "test/v21_sales_accounting_test.dart",
+      "sha256": "cf62b0ab93418a967492675134a861deb14cd26fbec8e10b249a0bf549418d18"
+    },
+    {
+      "path": "test/v22_closure_test.dart",
+      "sha256": "eb0974642694647d567ba0a79de59340d0153adf6cc5df946e4fed60ffc37296"
+    },
+    {
+      "path": "test/v22_purchasing_cycle_test.dart",
+      "sha256": "a3a37f6cdfbcf0e67a029e1d637676bcdfd05ed306946d3aab5e72514769c903"
+    },
+    {
+      "path": "test/v23_purchasing_posting_test.dart",
+      "sha256": "e7a28b8025865c7202911b415e4bbf6968600f24580fc8f08eeacc168339b90d"
+    },
+    {
+      "path": "test/whatsapp_cloud_test.dart",
+      "sha256": "e3fe864956a8e0d89b924846cbb4b32923c68dd6e64fde28dbac609e3f50c976"
+    },
+    {
+      "path": "test/widget_test.dart",
+      "sha256": "ab9ad62fd4c118dcc3336a0553e77668e5cc6e7716e067f93eb80776e9c6cc2a"
+    }
+  ],
+  "excluded_files": [
+    "third_party/riverpod/lib/experimental/mutation.dart",
+    "third_party/riverpod/lib/experimental/persist.dart",
+    "third_party/riverpod/lib/legacy.dart",
+    "third_party/riverpod/lib/misc.dart",
+    "third_party/riverpod/lib/riverpod.dart",
+    "third_party/riverpod/lib/src/_internals.dart",
+    "third_party/riverpod/lib/src/builder.dart",
+    "third_party/riverpod/lib/src/common/env.dart",
+    "third_party/riverpod/lib/src/common/internal_lints.dart",
+    "third_party/riverpod/lib/src/common/listenable.dart",
+    "third_party/riverpod/lib/src/common/pragma.dart",
+    "third_party/riverpod/lib/src/common/result.dart",
+    "third_party/riverpod/lib/src/common/stack_trace.dart",
+    "third_party/riverpod/lib/src/common/string.dart",
+    "third_party/riverpod/lib/src/common/tenable.dart",
+    "third_party/riverpod/lib/src/core/async_value.dart",
+    "third_party/riverpod/lib/src/core/base_ref.dart",
+    "third_party/riverpod/lib/src/core/devtool.dart",
+    "third_party/riverpod/lib/src/core/element.dart",
+    "third_party/riverpod/lib/src/core/family.dart",
+    "third_party/riverpod/lib/src/core/foundation.dart",
+    "third_party/riverpod/lib/src/core/modifiers/future.dart",
+    "third_party/riverpod/lib/src/core/modifiers/listenable.dart",
+    "third_party/riverpod/lib/src/core/modifiers/select.dart",
+    "third_party/riverpod/lib/src/core/modifiers/select_async.dart",
+    "third_party/riverpod/lib/src/core/mutations.dart",
+    "third_party/riverpod/lib/src/core/override.dart",
+    "third_party/riverpod/lib/src/core/override_with_value.dart",
+    "third_party/riverpod/lib/src/core/persist.dart",
+    "third_party/riverpod/lib/src/core/provider/functional_provider.dart",
+    "third_party/riverpod/lib/src/core/provider/notifier_provider.dart",
+    "third_party/riverpod/lib/src/core/provider/provider.dart",
+    "third_party/riverpod/lib/src/core/provider_container.dart",
+    "third_party/riverpod/lib/src/core/provider_listenable_transformer.dart",
+    "third_party/riverpod/lib/src/core/provider_listenable_transformer2.dart",
+    "third_party/riverpod/lib/src/core/provider_subscription.dart",
+    "third_party/riverpod/lib/src/core/proxy_provider_listenable.dart",
+    "third_party/riverpod/lib/src/core/ref.dart",
+    "third_party/riverpod/lib/src/core/scheduler.dart",
+    "third_party/riverpod/lib/src/framework.dart",
+    "third_party/riverpod/lib/src/framework.g.dart",
+    "third_party/riverpod/lib/src/internals.dart",
+    "third_party/riverpod/lib/src/providers/async_notifier.dart",
+    "third_party/riverpod/lib/src/providers/async_notifier/family.dart",
+    "third_party/riverpod/lib/src/providers/async_notifier/orphan.dart",
+    "third_party/riverpod/lib/src/providers/future_provider.dart",
+    "third_party/riverpod/lib/src/providers/legacy/state_controller.dart",
+    "third_party/riverpod/lib/src/providers/legacy/state_notifier_provider.dart",
+    "third_party/riverpod/lib/src/providers/legacy/state_provider.dart",
+    "third_party/riverpod/lib/src/providers/notifier.dart",
+    "third_party/riverpod/lib/src/providers/notifier/family.dart",
+    "third_party/riverpod/lib/src/providers/notifier/orphan.dart",
+    "third_party/riverpod/lib/src/providers/provider.dart",
+    "third_party/riverpod/lib/src/providers/stream_notifier.dart",
+    "third_party/riverpod/lib/src/providers/stream_notifier/family.dart",
+    "third_party/riverpod/lib/src/providers/stream_notifier/orphan.dart",
+    "third_party/riverpod/lib/src/providers/stream_provider.dart"
+  ],
+  "flutter_cli_analyze_passed": false
+}

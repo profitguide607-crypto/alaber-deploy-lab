@@ -1,0 +1,37 @@
+{
+  "phase": "R11-B",
+  "date": "2026-11-02",
+  "base_commit": "691f6216fa389d908844147b4e0d05c9f34f194f",
+  "implementation_status": "source-only implementation; NOT behaviorally accepted",
+  "next_steps": [
+    "Review R11B-08 quarantine approval and R11B-09 cross-tab/in-flight persistence risks before calling backup ready.",
+    "Do not remove restore_review_required or re-enable network to make tests pass; the controlled approval flow is not implemented.",
+    "Do not re-implement existing search, orders, receipts, delivery or payment modules. Inspect current paths before changes.",
+    "Close existing R10 failed-delivery/refund and secondary-login presentation obligations, then run dedicated dynamic ledger/multicurrency round.",
+    "Continue the inherited delivery, payment, catalog, notification, reports and WhatsApp tasks without omitting prior requirements.",
+    "Only after plan completion and explicit release approval: clean ready build, one real UI experiment, verified saved SQLite/media backup, reset/restore via UI for future tests."
+  ],
+  "do_not": [
+    "No Android/Web build or Surge deployment during this development phase.",
+    "No DB opening, business fixture generation, HTTP transaction testing or parallel DB from tools.",
+    "No automatic deletion of real or mixed data; provenance review is informational only.",
+    "Do not call encrypted legacy JSON a SQLite backup; no actual data backup was created in R11-B.",
+    "Do not claim all secrets are excluded for unreviewed future entities; review private entity exclusions when adding connectors."
+  ],
+  "limits": {
+    "sqlite_bytes": 62914560,
+    "bundle_bytes": 73400320,
+    "encrypted_file_bytes": 104857600,
+    "image_bytes": 4194304,
+    "zip_member_count": 2002,
+    "same_schema_only": true,
+    "media_supported": "Embedded PNG/JPEG/WebP/GIF only; external links/paths are marked incomplete, not fetched.",
+    "legacy_json_conversion": false,
+    "sync_reapproval_ui": false,
+    "cross_tab_lock_verified": false
+  },
+  "ui_acceptance_executed": false,
+  "sqlite_data_backup_created": false,
+  "builds_executed": false,
+  "deployment_changed": false
+}

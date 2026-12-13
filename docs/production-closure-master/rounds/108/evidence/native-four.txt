@@ -1,0 +1,239 @@
+00:00 +0: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart
+00:00 +0: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: actual Dart owner flow uses <=082 sealed HTTP, two read-only checks and one final consent; audited receipt and quarantine persist
+00:01 +0 -1: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: actual Dart owner flow uses <=082 sealed HTTP, two read-only checks and one final consent; audited receipt and quarantine persist [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:01 +0 -1: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: explicit selection rejects empty before any key transport
+00:02 +0 -2: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: explicit selection rejects empty before any key transport [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:02 +0 -2: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: explicit selection rejects duplicate-account before any key transport
+00:03 +0 -3: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: explicit selection rejects duplicate-account before any key transport [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:03 +0 -3: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: explicit selection rejects foreign-account before any key transport
+00:04 +0 -4: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: explicit selection rejects foreign-account before any key transport [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:04 +0 -4: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: explicit selection rejects wrong-contract before any key transport
+00:05 +0 -5: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: explicit selection rejects wrong-contract before any key transport [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:05 +0 -5: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: pending real review rejects changed cancel before commit transport
+00:06 +0 -6: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: pending real review rejects changed cancel before commit transport [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:06 +0 -6: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: pending real review rejects changed company before commit transport
+00:07 +0 -7: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: pending real review rejects changed company before commit transport [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:07 +0 -7: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: pending real review rejects changed source-definition before commit transport
+00:08 +0 -8: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: pending real review rejects changed source-definition before commit transport [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:08 +0 -8: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: pending real review rejects changed credential before commit transport
+00:09 +0 -9: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: pending real review rejects changed credential before commit transport [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:09 +0 -9: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses scope in authenticated key-review payload without commit
+00:10 +0 -10: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses scope in authenticated key-review payload without commit [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:10 +0 -10: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses source-hash in authenticated key-review payload without commit
+00:11 +0 -11: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses source-hash in authenticated key-review payload without commit [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:11 +0 -11: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses target-hash in authenticated key-review payload without commit
+00:12 +0 -12: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses target-hash in authenticated key-review payload without commit [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:12 +0 -12: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses deltas in authenticated key-review payload without commit
+00:13 +0 -13: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses deltas in authenticated key-review payload without commit [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:13 +0 -13: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses count in authenticated key-review payload without commit
+00:14 +0 -14: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses count in authenticated key-review payload without commit [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:14 +0 -14: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses expiry in authenticated key-review payload without commit
+00:15 +0 -15: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses expiry in authenticated key-review payload without commit [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:15 +0 -15: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses preflight-consent in authenticated key-review payload without commit
+00:16 +0 -16: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: client refuses preflight-consent in authenticated key-review payload without commit [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:16 +0 -16: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: actual HTTP audit failure rolls all selected keys, receipt and audit back
+00:17 +0 -17: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: actual HTTP audit failure rolls all selected keys, receipt and audit back [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:17 +0 -17: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: owner suspended on server after preflight cannot bind selected keys
+00:18 +0 -18: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: owner suspended on server after preflight cannot bind selected keys [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:18 +0 -18: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: explicit plan wire contract never derives keys from local roles or mutates the selection
+00:19 +0 -19: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: explicit plan wire contract never derives keys from local roles or mutates the selection [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:19 +0 -19: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: sealed accounting endpoint rejects browser origins, missing private frame, tampered MAC and legacy approval without metadata writes
+00:20 +0 -20: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: sealed accounting endpoint rejects browser origins, missing private frame, tampered MAC and legacy approval without metadata writes [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:20 +0 -20: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: paged real review reconstructs full UTF-8 deltas under unchanged 4096/8192 bounds before one-owner consent
+00:21 +0 -21: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: paged real review reconstructs full UTF-8 deltas under unchanged 4096/8192 bounds before one-owner consent [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:21 +0 -21: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: tampered committed bindings receipt is unconfirmed, never automatically retried or treated as server rollback
+00:22 +0 -22: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: tampered committed bindings receipt is unconfirmed, never automatically retried or treated as server rollback [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:22 +0 -22: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: tampered committed approval2_command_hash receipt is unconfirmed, never automatically retried or treated as server rollback
+00:23 +0 -23: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: tampered committed approval2_command_hash receipt is unconfirmed, never automatically retried or treated as server rollback [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:23 +0 -23: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: tampered committed source_hash receipt is unconfirmed, never automatically retried or treated as server rollback
+00:24 +0 -24: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: tampered committed source_hash receipt is unconfirmed, never automatically retried or treated as server rollback [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:24 +0 -24: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: tampered committed target_hash receipt is unconfirmed, never automatically retried or treated as server rollback
+00:25 +0 -25: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: tampered committed target_hash receipt is unconfirmed, never automatically retried or treated as server rollback [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:25 +0 -25: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: tampered committed authority_activated receipt is unconfirmed, never automatically retried or treated as server rollback
+00:26 +0 -26: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: tampered committed authority_activated receipt is unconfirmed, never automatically retried or treated as server rollback [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:26 +0 -26: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: tampered committed owner_approvals_required receipt is unconfirmed, never automatically retried or treated as server rollback
+00:27 +0 -27: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_account_key_live_readonly_test.dart: tampered committed owner_approvals_required receipt is unconfirmed, never automatically retried or treated as server rollback [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:27 +0 -27: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart
+00:28 +0 -27: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: real full AppModule policy transfer performs two checks, bounded complete review, no-write preflight and one owner confirmation
+00:29 +0 -28: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: real full AppModule policy transfer performs two checks, bounded complete review, no-write preflight and one owner confirmation [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:29 +0 -28: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed cancel with no commit send
+00:31 +0 -29: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed cancel with no commit send [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:31 +0 -29: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed company with no commit send
+00:32 +0 -30: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed company with no commit send [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:32 +0 -30: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed warehouse with no commit send
+00:33 +0 -31: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed warehouse with no commit send [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:33 +0 -31: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed credential with no commit send
+00:34 +0 -32: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed credential with no commit send [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:34 +0 -32: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed source-revision with no commit send
+00:35 +0 -33: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed source-revision with no commit send [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:35 +0 -33: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed source-mappings with no commit send
+00:36 +0 -34: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed source-mappings with no commit send [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:36 +0 -34: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect workspace in authenticated policy review before human approval
+00:38 +0 -35: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect workspace in authenticated policy review before human approval [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:38 +0 -35: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect source in authenticated policy review before human approval
+00:39 +0 -36: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect source in authenticated policy review before human approval [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:39 +0 -36: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect target in authenticated policy review before human approval
+00:40 +0 -37: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect target in authenticated policy review before human approval [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:40 +0 -37: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect revision in authenticated policy review before human approval
+00:41 +0 -38: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect revision in authenticated policy review before human approval [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:41 +0 -38: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect page in authenticated policy review before human approval
+00:42 +0 -39: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect page in authenticated policy review before human approval [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:42 +0 -39: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect delta in authenticated policy review before human approval
+00:43 +0 -40: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect delta in authenticated policy review before human approval [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:43 +0 -40: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect preflight in authenticated policy review before human approval
+00:45 +0 -41: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect preflight in authenticated policy review before human approval [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:45 +0 -41: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: real audit failure rolls canonical fiscal policy, immutable seal and receipt back, preserving local policy
+00:46 +0 -42: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: real audit failure rolls canonical fiscal policy, immutable seal and receipt back, preserving local policy [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:46 +0 -42: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: committed receipt tampering is reported unconfirmed; no false rollback or automatic owner replay
+00:47 +0 -43: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: committed receipt tampering is reported unconfirmed; no false rollback or automatic owner replay [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:47 +0 -43: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: higher original source revision is preserved across a later explicit reconciliation, not overwritten by server revision
+00:48 +0 -44: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: higher original source revision is preserved across a later explicit reconciliation, not overwritten by server revision [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:48 +0 -44: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: unknown source policy fields are not silently dropped before transport
+00:49 +0 -45: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: unknown source policy fields are not silently dropped before transport [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:49 +0 -45: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: real UTF-8 review reconstructs every bounded page before policy owner consent
+00:50 +0 -46: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: real UTF-8 review reconstructs every bounded page before policy owner consent [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:50 +0 -46: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: source changing while awaiting a technical check invalidates the whole review before any consent
+00:51 +0 -47: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_policy_live_readonly_test.dart: source changing while awaiting a technical check invalidates the whole review before any consent [E]
+  Bad state: metadata host closed stdout (exit 1)
+  test/core/native_account_key_live_support.dart 135:7  NativeAccountKeyLiveFixture.metadata
+  
+00:51 +0 -47: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/native_company_settings_live_readonly_test.dart
+EXIT=124

@@ -1,0 +1,67 @@
+          payload: {
+            ...value.toJson(),
+            'company_id': scope.company,
+            'updated_by': scope.user,
+            'updated_at': DateTime.now().toUtc().toIso8601String(),
+          },
+        );
+      },
+      isAllowed: () =>
+          contextCurrent(scope) &&
+          scope.permissions.contains('companies:manage'),
+    );
+    ref.invalidate(localAssistantServiceProvider);
+  }
+
+  Future<void> saveDraft(
+    String question,
+    String answer, {
+    List<String> sources = const [],
+  }) async {
+    if (sources.any(
+          'approved': false,
+          'published': false,
+          'revision': 1,
+          'created_by': scope.user,
+          'created_at': DateTime.now().toUtc().toIso8601String(),
+          'sources': List<String>.unmodifiable(sources),
+        },
+      );
+    }, isAllowed: () => canManage);
+    ref.invalidate(localAssistantServiceProvider);
+  }
+
+  Future<void> review(String id, {required bool approve}) async {
+    if (id.length > 256 || id.isEmpty) {
+      throw StateError('assistant_faq_invalid');
+    }
+    await runRepositoryWork(ref, () async {
+      final row = store.getScoped('assistant_faq', scope.company, id);
+      if (row == null || row['company_id'] != scope.company) {
+        throw StateError('assistant_faq_scope');
+      }
+      store.put(
+        type: 'assistant_faq',
+        id: id,
+        scope: scope.company,
+        payload: {
+          ...row,
+          'approved': approve,
+          'published': false,
+          'revision': ((row['revision'] as num?)?.toInt() ?? 0) + 1,
+          'reviewed_by': scope.user,
+          'reviewed_at': DateTime.now().toUtc().toIso8601String(),
+        },
+      );
+    }, isAllowed: () => canManage);
+    ref.invalidate(localAssistantServiceProvider);
+  }
+
+  @override
+  Future<List<AssistantRecord>> search(
+    AssistantScope requested,
+    String query,
+    int limit,
+  ) async {
+    if (!settings.enabled || !current(requested)) return const [];
+    final intent = assistantIntent(query);

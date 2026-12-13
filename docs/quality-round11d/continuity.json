@@ -1,0 +1,28 @@
+{
+  "phase": "R11-D",
+  "date": "2026-11-02",
+  "base_commit": "7a4cd3149d66c8d13b89b0b4aad62d6865396073",
+  "status": "source-only static-verified; NOT behaviorally accepted",
+  "next_steps": [
+    "Read R11-D diff and reconnect-design.json; no application/DB/transaction execution from tools.",
+    "Prioritize R11D-09: inventory and wrap direct async repository persistence before awaiting remote results; catalogue and notifications are explicitly still open.",
+    "Review R11D-11 domain idempotency at apply/record boundary, then implement an authoritative reconciliation design only after review; keep quarantine.",
+    "Inspect existing failed-delivery/pre-recognition return and secondary-login UI, then dedicated dynamic chart-of-accounts/multi-currency round.",
+    "Continue delivery/payments/catalog/notifications/print/WhatsApp tasks from inherited register; do not re-implement existing search.",
+    "Only after overall plan and approval: clean ready build, one UI experiment, export/verify SQLite+images, restore that archive for later experiments."
+  ],
+  "do_not": [
+    "Do not remove quarantine, delete lock files, create alternate databases or run business tests from tools.",
+    "Do not treat static contract checks as behavior tests or proof of cross-platform lock guarantees.",
+    "Do not grant the ordinary background worker a maintenance capability. Only the live owner-controlled lease may write.",
+    "No claim of complete deferred-write coverage: direct repositories outside guardDeferredWrites remain open.",
+    "No Android/Web build, Surge deployment, production migrations, automatic data deletion, reinterpretation of invoices or summing currencies."
+  ],
+  "reconnect_protocol_implemented": false,
+  "native_lock_behavior_verified": false,
+  "all_deferred_repositories_wrapped": false,
+  "behavioral_tests_executed": false,
+  "sqlite_data_backup_created": false,
+  "builds_executed": false,
+  "deployment_changed": false
+}

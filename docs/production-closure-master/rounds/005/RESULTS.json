@@ -1,0 +1,37 @@
+{
+  "round": 5,
+  "baseline_commit": "b946475c8cd0f8900104d206fcc61be31a533bde",
+  "scope": "free 2D floating assistant icon + small commerce glyph set",
+  "software_changes": [
+    "assistant_floating_dock.dart: any-direction drag kept exactly (no forced corner snap), 4px tap/drag threshold, haptic + scale feedback, idle dimming to 62% so content behind stays readable, wake on hover/touch, session-only hide option, 48/56px extents preserved",
+    "assistant_glyph.dart (new): 4 vector commerce glyphs on one 24px grid at 1.8 stroke \u2014 basket (checkout), headset (support), sparkle (discovery), storefront+trend (merchant metrics); persona map + AR/EN labels; AssistantMark disc for the dock",
+    "assistant_avatar.dart untouched: header persona avatar and its read-only tests keep working"
+  ],
+  "verified": {
+    "flutter_analyze": "No issues found",
+    "directed_tests_passed": 9,
+    "regression_suite_passed": 106,
+    "captures": 3,
+    "glyph_sizes_captured": [
+      24,
+      32,
+      42,
+      48
+    ],
+    "drag_tested_directions": [
+      "up-left",
+      "down-right"
+    ],
+    "tap_passthrough_to_control_beside_icon": true,
+    "nudge_below_threshold_not_saved": true,
+    "session_hide_leaves_content_visible": true
+  },
+  "not_verified": [
+    "physical Android drag with real finger + haptics",
+    "compiled-web drag of the new icon (source changed after the round-004 web build)",
+    "owner dock persistence across re-login (blocked by mustChangePassword in the harness)"
+  ],
+  "production_ready": false,
+  "publication": false,
+  "new_android_built": false
+}

@@ -1,0 +1,92 @@
+{
+  "stage": "done",
+  "checks": {
+    "password_changed": true,
+    "dock_visible": true,
+    "diagonal_drag_moves": true,
+    "position_persists_in_session": true,
+    "target_initially_overlapped": true,
+    "target_not_intersecting_dock": true,
+    "uncovered_button_click_navigates": true,
+    "temporary_session_not_restored": true,
+    "no_assistant_without_session": true,
+    "no_page_errors": true,
+    "no_missing_assets": true,
+    "ok": true
+  },
+  "detail": {
+    "after_login": "https://login.acceptance.test/#/change-password",
+    "after_change": "https://login.acceptance.test/#/catalog",
+    "connect_url": "https://login.acceptance.test/#/admin/connect",
+    "switch_count": 3,
+    "save_message": null,
+    "no_reload": true,
+    "before_cart_url": "https://login.acceptance.test/#/admin/connect",
+    "cart_url": "https://login.acceptance.test/#/cart",
+    "count_مساعدك الذكي": 1,
+    "box_initial": {
+      "x": 326,
+      "y": 816,
+      "width": 56,
+      "height": 56
+    },
+    "box_after_drag": {
+      "x": 266,
+      "y": 696,
+      "width": 56,
+      "height": 56
+    },
+    "box_after_nav": {
+      "x": 266,
+      "y": 696,
+      "width": 56,
+      "height": 56
+    },
+    "target_before": {
+      "x": 20,
+      "y": 687,
+      "width": 350,
+      "height": 48
+    },
+    "box_after_uncover": {
+      "x": 116,
+      "y": 526,
+      "width": 56,
+      "height": 56
+    },
+    "target_after": {
+      "x": 20,
+      "y": 687,
+      "width": 350,
+      "height": 48
+    },
+    "intersection_area_after": 0,
+    "target_result_url": "https://login.acceptance.test/#/account",
+    "target_result_heading": "إدارة الطلبات",
+    "after_reload_url": "https://login.acceptance.test/#/sign-in",
+    "assistant_nodes_after_reload": 0
+  },
+  "errors": [],
+  "blocked": [
+    "https://fonts.gstatic.com/s/roboto/v32/KFOmCnqEu92Fr1Me4GZLCzYlKw.woff2",
+    "https://fonts.gstatic.com/s/notosanssymbols2/v24/I_uyMoGduATTei9eI8daxVHDyfisHr71-vrgfE71.woff2",
+    "https://fonts.gstatic.com/s/notosanssymbols2/v24/I_uyMoGduATTei9eI8daxVHDyfisHr71-vrgfE71.woff2",
+    "https://fonts.gstatic.com/s/notosanssymbols2/v24/I_uyMoGduATTei9eI8daxVHDyfisHr71-vrgfE71.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+    "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+    "https://fonts.gstatic.com/s/roboto/v32/KFOmCnqEu92Fr1Me4GZLCzYlKw.woff2",
+    "https://fonts.gstatic.com/s/notosanssymbols2/v24/I_uyMoGduATTei9eI8daxVHDyfisHr71-vrgfE71.woff2"
+  ],
+  "missing": [],
+  "artifact": {
+    "source_commit": "10b39f634f6a744d346ab5782b4bb68404a199c2",
+    "main_js_sha256": "e741712030277e3d7e872ad9b2eee51da66ad5bd539cf18b628d6c69f809ff21"
+  },
+  "limits": {
+    "offline_only": true,
+    "business_transactions_created": false,
+    "physical_android": false,
+    "new_web_build": false
+  }
+}

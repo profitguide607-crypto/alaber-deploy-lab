@@ -1,0 +1,80 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_settings_repository_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_settings_repository_test.dart: parses decimal rates as reduced safe integers without doubles
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_settings_repository_test.dart: rejects invalid precision, signs, zero, and unsafe values
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_settings_repository_test.dart: five fallback currencies remain stable and registered additions are separate
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_settings_repository_test.dart: display uses BigInt arithmetic for very large safe values
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_settings_repository_test.dart: local_only never calls the API and never creates an outbox entry
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_settings_repository_test.dart: sync disabled stores a rate locally without API or outbox
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_settings_repository_test.dart: refreshes from the real currency catalog and quote contracts, then posts a rate
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_settings_repository_test.dart: offline refresh returns local state and offline write remains retryable
+00:00 +8: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_catalog_metadata_test.dart
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_catalog_metadata_test.dart: explicit currency metadata supports three or two decimals without monetary defaults
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_catalog_metadata_test.dart: invalid metadata and control characters are rejected
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_catalog_metadata_test.dart: registered metadata overrides display defaults without rewriting precision
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/currency_catalog_metadata_test.dart: disabled or malformed existing definitions never reappear via fallback
+00:00 +12: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart
+00:01 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: existing values start clean and unchanged save is disabled
+00:02 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: editing one rate marks only that save red; reverting is clean
+00:03 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: switching company cannot retain a previous exchange rate
+00:03 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: invalid input cannot reach repository or report green success
+00:03 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: unsaved rate blocks functional-currency save before any repository call
+00:04 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_editor_readonly_test.dart: rate controls fit a narrow screen without overflow
+00:04 +18: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart
+00:04 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: an explicitly scoped rate remains available for its original base
+00:04 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: changing functional currency cannot relabel a historical rate
+00:04 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: legacy row without a base is excluded rather than guessed
+00:04 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: contradictory base aliases fail closed
+00:04 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: contradictory company aliases fail closed
+00:04 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: all supported explicit base and company aliases agree
+00:04 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: missing company or functional currency cannot establish scope
+00:04 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: read validation cannot modify amount, identity, approval or history
+00:04 +26: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r35_smart_local_chat_test.dart
+00:06 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r35_smart_local_chat_test.dart: FAQ refuses invented availability, discounts, and payment confirmation
+00:06 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r35_smart_local_chat_test.dart: knowledge save is manager-only, shape-validated, and tenant-scoped
+00:06 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r35_smart_local_chat_test.dart: personal assistant room is reused and replies are archived idempotently
+00:06 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r35_smart_local_chat_test.dart: suggestions do not write or send and never leak across a changed session
+00:06 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r35_smart_local_chat_test.dart: fresh store knowledge is used for subsequent assistant answers
+00:06 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r35_smart_local_chat_test.dart: local group member controls preserve history and require consent
+00:06 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r35_smart_local_chat_test.dart: smart reply chip fills composer but does not send
+00:07 +33: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r34_chat_engine_widget_test.dart
+00:08 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r34_chat_engine_widget_test.dart: archive engine real composer at width 320.0 without fabricated delivery
+00:09 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r34_chat_engine_widget_test.dart: archive engine real composer at width 390.0 without fabricated delivery
+00:09 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r34_chat_engine_widget_test.dart: archive engine real composer at width 900.0 without fabricated delivery
+00:09 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r34_chat_engine_widget_test.dart: themes and mute are independent of message archival
+00:10 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r34_chat_engine_widget_test.dart: summary suggestion only inserts a draft, never auto sends
+00:10 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r34_chat_engine_widget_test.dart: scope revocation clears visible history and composer
+00:10 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r34_chat_engine_widget_test.dart: no technical message ids or fabricated online status displayed
+00:10 +40: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r36_inbox_assistant_route_test.dart
+00:11 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r36_inbox_assistant_route_test.dart: real inbox button opens the existing assistant-room contract
+00:12 +41: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart
+00:13 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: administrative catalog shares existing store context
+00:13 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: store
+00:13 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: product
+00:13 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: cart
+00:13 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: orders
+00:13 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: payment
+00:13 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: inventory
+00:13 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: purchasing
+00:13 +49: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: reports
+00:13 +50: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: knowledge
+00:13 +51: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: backup
+00:13 +52: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: account
+00:13 +53: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: messaging
+00:13 +54: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: approvals
+00:13 +55: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: routing
+00:13 +56: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: collections
+00:13 +57: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: bounded unique permission-aware suggestions: customers
+00:13 +58: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: query strings and document identity never become prompts
+00:13 +59: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: disabled account and guest receive no suggestions
+00:13 +60: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: preferences need explicit consent, expire and cannot become grants
+00:13 +61: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: follow-up binds only one current card, never arbitrary instructions
+00:13 +62: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: operational intent ما الفرق بين تعريف الصنف والمخزون؟
+00:13 +63: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: operational intent كيف يتكيف المساعد مع البيانات الجديدة؟
+00:13 +64: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: operational intent هل بياناتي محفوظة؟
+00:13 +65: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: operational intent كيف أقرأ التقرير؟
+00:13 +66: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: operational intent ما مراجعات المشتريات؟
+00:13 +67: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: operational intent عرض منتج
+00:13 +68: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: operating knowledge has evidence, no user-bound records
+00:13 +69: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: fresh read includes new product after first 1000 and updates price/state without cache
+00:13 +70: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r32_assistant_context_readonly_test.dart: foreign/warehouse/unpublished products and changed context fail closed
+00:13 +71: All tests passed!

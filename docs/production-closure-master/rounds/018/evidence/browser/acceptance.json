@@ -1,0 +1,35 @@
+{
+  "stage": "done",
+  "checks": {
+    "authorized_customer_has_answer": true,
+    "other_customer_has_no_prior_exchange": true,
+    "other_customer_composer_empty": true,
+    "assistant_permission_was_granted": true,
+    "assistant_permission_unchecked": true,
+    "assistant_revoked_after_relogin": true,
+    "no_external_requests": true,
+    "no_page_errors": true,
+    "no_missing_assets": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [],
+  "font_assets": [
+    "/assets/assets/fonts/NotoEmoji-Variable.ttf"
+  ],
+  "baseline_commit": "feeca93a6c4916fb2ed6431ce476c20066963aad",
+  "main_js_sha256": "de3f24ac31ccb470d18619438b052cc1d044fc01f3ced97af018ce65f7597e4c",
+  "limits": {
+    "local_only": true,
+    "profile": true,
+    "physical_android": false,
+    "live_sync": false,
+    "fixture_injection": false,
+    "business_transactions_created": false,
+    "actors_created_through_ui": [
+      "عضو قبول 014",
+      "حساب معزول 014"
+    ]
+  },
+  "ok": true
+}

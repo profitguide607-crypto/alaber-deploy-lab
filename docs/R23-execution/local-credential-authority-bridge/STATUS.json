@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-13",
+  "source_commit": "c25e1794078cb7b4e5cbffae6822036904a5232c",
+  "base_commit": "9497b176d951e2a5c26e68e8c5a9f66ccca4c385",
+  "scope": "ADDITIVE_LOCAL_CREDENTIAL_COMPATIBILITY_NOT_AUTHORITY_ACTIVATION",
+  "production_ready": false,
+  "all_project_gaps_closed": false,
+  "local_credentials_compatible_with_server_verifier": true,
+  "dart_context_fenced_verifier_capture_verified": true,
+  "real_http_login_verified": true,
+  "owner_identity_and_role_import_implemented": false,
+  "existing_data_authority_binding_implemented": false,
+  "authority_quarantine_removed": false,
+  "existing_passwords_reset": false,
+  "original_signing_keys_changed": false,
+  "paid_api_or_model_used": false,
+  "new_license": "@noble/hashes 2.4.0 MIT; exact version pinned; existing PDF dependency retains 1.8.0 nested",
+  "server_tests_passed": 57,
+  "new_credential_server_tests": 7,
+  "flutter_tests_passed": 42,
+  "flutter_tests_skipped": 2,
+  "dart_analysis_clean": true,
+  "typescript_analysis_clean": true,
+  "packaging_tests": 13,
+  "workflow_policy_tests": 26,
+  "reported_runtime_dependency_vulnerabilities": 0,
+  "kdf_parallel_limit": 2,
+  "kdf_waiting_limit": 8,
+  "overload_http_status": 503,
+  "overload_changes_failed_login_counter": false,
+  "local_hash_parameters": {
+    "algorithm": "argon2id",
+    "version": 19,
+    "memory_kib": 19456,
+    "iterations": 2,
+    "parallelism": 1,
+    "hash_bytes": 32,
+    "salt_bytes": 16
+  },
+  "packaged_android_runtime_boot_verified": false,
+  "native_probe_previous_source_boot_verified": false,
+  "native_probe_source_matches_latest_source": false,
+  "native_probe": {
+    "repository": "yemenfasterb/Yemenfast11.11.2026",
+    "source_commit": "81c7a2c2715fb8a56e2c3c0681819ab9af0da4fa",
+    "run_id": 43511645014,
+    "run_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/43511645014",
+    "status": "in_progress",
+    "conclusion": null,
+    "probe_scope": "isolated Android x86_64 full runtime boot, existing quarantine and stop; not ARM or business-authority acceptance",
+    "release_build": false,
+    "original_signing_keys_changed": false,
+    "billing_settings_changed": false,
+    "production_ready": false,
+    "jobs": [
+      {
+        "id": 132183122138,
+        "name": "runtime_probe",
+        "status": "in_progress",
+        "conclusion": null,
+        "active_steps": [
+          "Compile isolated JNI host and Android metadata probe"
+        ],
+        "failed_steps": []
+      }
+    ]
+  },
+  "new_owner_signed_or_production_release_build": false,
+  "debug_probe_build_in_workflow": true,
+  "existing_b60_packages_include_this_bridge": false,
+  "last_signed_binary_source": "0b53d8ea0554c6bb8ae9c3c75128826859ad57f9",
+  "next_required_work": [
+    "Bind existing account IDs, login aliases and least-privilege grants to an owner-authorized workspace without role promotion",
+    "Map and atomically reconcile all existing entity records and historical business state, media and outbox before accepting authority",
+    "Secure LAN pairing discovery/TLS and full-domain synchronization/conflict UI acceptance",
+    "Only then remove review-only runtime disablement through accepted release policy, run actual business UI and SQLite backup/restore acceptance",
+    "Build and validate new signed packages from accepted source; no store publication"
+  ]
+}

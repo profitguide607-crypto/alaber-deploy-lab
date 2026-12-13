@@ -1,0 +1,310 @@
+TAP version 13
+# Subtest: production URL validator accepts only canonical HTTPS API paths
+ok 1 - production URL validator accepts only canonical HTTPS API paths
+  ---
+  duration_ms: 6.349325
+  type: 'test'
+  ...
+# Subtest: production release requires explicit environment enablement, exact URL approval and signing inputs
+ok 2 - production release requires explicit environment enablement, exact URL approval and signing inputs
+  ---
+  duration_ms: 1.400919
+  type: 'test'
+  ...
+# Subtest: release validator exports the canonical approved URL for the subsequent build steps
+ok 3 - release validator exports the canonical approved URL for the subsequent build steps
+  ---
+  duration_ms: 36.110473
+  type: 'test'
+  ...
+# Subtest: Android release manifest grants INTERNET in the main variant, not only debug
+ok 4 - Android release manifest grants INTERNET in the main variant, not only debug
+  ---
+  duration_ms: 3.056847
+  type: 'test'
+  ...
+# Subtest: workflow builds one unified Web and Android app with protected production gates
+ok 5 - workflow builds one unified Web and Android app with protected production gates
+  ---
+  duration_ms: 2.114828
+  type: 'test'
+  ...
+# Subtest: Gradle selects owner signing for protected production or explicit offline candidate, debug otherwise
+ok 6 - Gradle selects owner signing for protected production or explicit offline candidate, debug otherwise
+  ---
+  duration_ms: 1.04692
+  type: 'test'
+  ...
+# Subtest: offline review shares the unified package id and cannot be a production release
+not ok 7 - offline review shares the unified package id and cannot be a production release
+  ---
+  duration_ms: 1.29618
+  type: 'test'
+  location: '/home/user/proj/extracted/Alaber-A26.20.206-main/scripts/test-production-release.mjs:109:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input was expected to not match the regular expression /applicationIdSuffix/. Input:
+    
+    'plugins {\n' +
+      '    id("com.android.application")\n' +
+      '    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.\n' +
+      '    id("dev.flutter.flutter-gradle-plugin")\n' +
+      '}\n' +
+      '\n' +
+      'val mobileHostPin = System.getenv("ALABER_MOBILE_HOST_MANIFEST_SHA256") ?: ""\n' +
+      'require(mobileHostPin.isEmpty() || mobileHostPin.matches(Regex("[a-f0-9]{64}"))) { "Invalid mobile host pin" }\n' +
+      '\n' +
+      'val productionRelease = System.getenv("ALABER_PRODUCTION_RELEASE") == "true"\n' +
+      'val offlineReviewBuild = System.getenv("ALABER_OFFLINE_REVIEW") == "true"\n' +
+      'val ownerCandidateSigning = System.getenv("ALABER_OWNER_CANDIDATE_SIGNING") == "true"\n' +
+      'require(!ownerCandidateSigning || (offlineReviewBuild && !productionRelease)) {\n' +
+      '    "Owner candidate signing is for explicit non-production offline candidates only"\n' +
+      '}\n' +
+      'val ownerSigning = productionRelease || ownerCandidateSigning\n' +
+      'require(!(productionRelease && mobileHostPin.isNotEmpty())) {\n' +
+      '    "Mobile host authority is quarantined; production native-host release is not approved"\n' +
+      '}\n' +
+      'require(!(productionRelease && offlineReviewBuild)) {\n' +
+      '    "Offline review builds cannot be production releases"\n' +
+      '}\n' +
+      'fun requiredSigningValue(name: String): String = System.getenv(name)?.takeIf(String::isNotBlank)\n' +
+      '    ?: error("$name is required for production release")\n' +
+      '\n' +
+      'android {\n' +
+      '    namespace = "com.alaber.app"\n' +
+      '    compileSdk = 37 // Required by the locked local-notifications plugin.\n' +
+      '    ndkVersion = flutter.ndkVersion\n' +
+      '\n' +
+      '    compileOptions {\n' +
+      '        isCoreLibraryDesugaringEnabled = true\n' +
+      '        sourceCompatibility = JavaVersion.VERSION_17\n' +
+      '        targetCompatibility = JavaVersion.VERSION_17\n' +
+      '    }\n' +
+      '\n' +
+      '    buildFeatures { buildConfig = true }\n' +
+      '\n' +
+      '    if (mobileHostPin.isNotEmpty()) {\n' +
+      '        externalNativeBuild { cmake { path = file("CMakeLists.txt"); version = "3.22.1" } }\n' +
+      '        packaging { jniLibs { useLegacyPackaging = true; keepDebugSymbols.add("**/libnode.so") } }\n' +
+      '    }\n' +
+      '\n' +
+      '    defaultConfig {\n' +
+      '        buildConfigField("String", "MOBILE_HOST_PIN", "\\"$mobileHostPin\\"")\n' +
+      '        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"\n' +
+      '        if (mobileHostPin.isNotEmpty()) {\n' +
+      '            externalNativeBuild { cmake { arguments += "-DANDROID_STL=c++_shared" } }\n' +
+      '            // Flutter owns split-APK filters; Gradle rejects ndk filters alongside splits.\n' +
+      '            if (project.findProperty("split-per-abi")?.toString() != "true") {\n' +
+      '                ndk {\n' +
+      '                    abiFilters.clear()\n' +
+      '                    abiFilters.addAll(file("libnode/bin").listFiles()?.filter { it.isDirectory && File(it, "libnode.so").isFile }?.map { it.name } ?: emptyList())\n' +
+      '                }\n' +
+      '            }\n' +
+      '        }\n' +
+      '        applicationId = "com.alaber.app"\n' +
+      '        // You can update the following values to match your application needs.\n' +
+      '        // For more information, see: https://flutter.dev/to/review-gradle-config.\n' +
+      '        minSdk = if (mobileHostPin.isNotEmpty()) maxOf(24, flutter.minSdkVersion) else flutter.minSdkVersion\n' +
+      '        targetSdk = flutter.targetSdkVersion\n' +
+      '        // Uses the version code from pubspec.yaml. When using split APKs, 1000 * ABI_VERSION\n' +
+      '        // is added automatically by Flutter. (https://developer.android.com/studio/build/configure-apk-splits#configure-APK-versions)\n' +
+      '        // You can force using the value of versionCode by specifying the `-P force-version-code-ignoring-abi=true`\n' +
+      '        // flag during build.\n' +
+      '        versionCode = flutter.versionCode\n' +
+      '        versionName = flutter.versionName\n' +
+      '    }\n' +
+      '\n' +
+      '    if (ownerSigning) {\n' +
+      '        signingConfigs {\n' +
+      '            create("alaberProduction") {\n' +
+      '                val keystorePath = requiredSigningValue("ALABER_ANDROID_KEYSTORE_FILE")\n' +
+      '                require(file(keystorePath).isFile) { "Production Android keystore file does not exist" }\n' +
+      '                storeFile = file(keystorePath)\n' +
+      '                storePassword = requiredSigningValue("ALABER_ANDROID_KEYSTORE_PASSWORD")\n' +
+      '                keyAlias = requiredSigningValue("ALABER_ANDROID_KEY_ALIAS")\n' +
+      '                keyPassword = requiredSigningValue("ALABER_ANDROID_KEY_PASSWORD")\n' +
+      '            }\n' +
+      '        }\n' +
+      '    }\n' +
+      '\n' +
+      '    buildTypes {\n' +
+      '        debug {\n' +
+      '            if (mobileHostPin.isNotEmpty() && offlineReviewBuild && !productionRelease) {\n' +
+      '                applicationIdSuffix = ".hostprobe"\n' +
+      '            }\n' +
+      '        }\n' +
+      '        release {\n' +
+      '            isMinifyEnabled = false\n' +
+      '            isShrinkResources = false\n' +
+      '            // Debug signing is retained only for local/preview release builds; production mode fails closed.\n' +
+      '            signingConfig = signingConfigs.getByName(if (ownerSigning) "alaberProduction" else "debug")\n' +
+      '        }\n' +
+      '    }\n' +
+      '}\n' +
+      '\n' +
+      'kotlin {\n' +
+      '    compilerOptions {\n' +
+      '        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17\n' +
+      '    }\n' +
+      '}\n' +
+      '\n' +
+      'flutter {\n' +
+      '    source = "../.."\n' +
+      '}\n' +
+      '\n' +
+      'dependencies {\n' +
+      '    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")\n' +
+      '    androidTestImplementation("androidx.test:runner:1.6.2")\n' +
+      '    androidTestImplementation("androidx.test:rules:1.6.1")\n' +
+      '    androidTestImplementation("androidx.test.ext:junit:1.2.1")\n' +
+      '}\n'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: |-
+    plugins {
+        id("com.android.application")
+        // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+        id("dev.flutter.flutter-gradle-plugin")
+    }
+    
+    val mobileHostPin = System.getenv("ALABER_MOBILE_HOST_MANIFEST_SHA256") ?: ""
+    require(mobileHostPin.isEmpty() || mobileHostPin.matches(Regex("[a-f0-9]{64}"))) { "Invalid mobile host pin" }
+    
+    val productionRelease = System.getenv("ALABER_PRODUCTION_RELEASE") == "true"
+    val offlineReviewBuild = System.getenv("ALABER_OFFLINE_REVIEW") == "true"
+    val ownerCandidateSigning = System.getenv("ALABER_OWNER_CANDIDATE_SIGNING") == "true"
+    require(!ownerCandidateSigning || (offlineReviewBuild && !productionRelease)) {
+        "Owner candidate signing is for explicit non-production offline candidates only"
+    }
+    val ownerSigning = productionRelease || ownerCandidateSigning
+    require(!(productionRelease && mobileHostPin.isNotEmpty())) {
+        "Mobile host authority is quarantined; production native-host release is not approved"
+    }
+    require(!(productionRelease && offlineReviewBuild)) {
+        "Offline review builds cannot be production releases"
+    }
+    fun requiredSigningValue(name: String): String = System.getenv(name)?.takeIf(String::isNotBlank)
+        ?: error("$name is required for production release")
+    
+    android {
+        namespace = "com.alaber.app"
+        compileSdk = 37 // Required by the locked local-notifications plugin.
+        ndkVersion = flutter.ndkVersion
+    
+        compileOptions {
+            isCoreLibraryDesugaringEnabled = true
+            sourceCompatibility = JavaVersion.VERSION_17
+            targetCompatibility = JavaVersion.VERSION_17
+        }
+    
+        buildFeatures { buildConfig = true }
+    
+        if (mobileHostPin.isNotEmpty()) {
+            externalNativeBuild { cmake { path = file("CMakeLists.txt"); version = "3.22.1" } }
+            packaging { jniLibs { useLegacyPackaging = true; keepDebugSymbols.add("**/libnode.so") } }
+        }
+    
+        defaultConfig {
+            buildConfigField("String", "MOBILE_HOST_PIN", "\"$mobileHostPin\"")
+            testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+            if (mobileHostPin.isNotEmpty()) {
+                externalNativeBuild { cmake { arguments += "-DANDROID_STL=c++_shared" } }
+                // Flutter owns split-APK filters; Gradle rejects ndk filters alongside splits.
+                if (project.findProperty("split-per-abi")?.toString() != "true") {
+                    ndk {
+                        abiFilters.clear()
+                        abiFilters.addAll(file("libnode/bin").listFiles()?.filter { it.isDirectory && File(it, "libnode.so").isFile }?.map { it.name } ?: emptyList())
+                    }
+                }
+            }
+            applicationId = "com.alaber.app"
+            // You can update the following values to match your application needs.
+            // For more information, see: https://flutter.dev/to/review-gradle-config.
+            minSdk = if (mobileHostPin.isNotEmpty()) maxOf(24, flutter.minSdkVersion) else flutter.minSdkVersion
+            targetSdk = flutter.targetSdkVersion
+            // Uses the version code from pubspec.yaml. When using split APKs, 1000 * ABI_VERSION
+            // is added automatically by Flutter. (https://developer.android.com/studio/build/configure-apk-splits#configure-APK-versions)
+            // You can force using the value of versionCode by specifying the `-P force-version-code-ignoring-abi=true`
+            // flag during build.
+            versionCode = flutter.versionCode
+            versionName = flutter.versionName
+        }
+    
+        if (ownerSigning) {
+            signingConfigs {
+                create("alaberProduction") {
+                    val keystorePath = requiredSigningValue("ALABER_ANDROID_KEYSTORE_FILE")
+                    require(file(keystorePath).isFile) { "Production Android keystore file does not exist" }
+                    storeFile = file(keystorePath)
+                    storePassword = requiredSigningValue("ALABER_ANDROID_KEYSTORE_PASSWORD")
+                    keyAlias = requiredSigningValue("ALABER_ANDROID_KEY_ALIAS")
+                    keyPassword = requiredSigningValue("ALABER_ANDROID_KEY_PASSWORD")
+                }
+            }
+        }
+    
+        buildTypes {
+            debug {
+                if (mobileHostPin.isNotEmpty() && offlineReviewBuild && !productionRelease) {
+                    applicationIdSuffix = ".hostprobe"
+                }
+            }
+            release {
+                isMinifyEnabled = false
+                isShrinkResources = false
+                // Debug signing is retained only for local/preview release builds; production mode fails closed.
+                signingConfig = signingConfigs.getByName(if (ownerSigning) "alaberProduction" else "debug")
+            }
+        }
+    }
+    
+    kotlin {
+        compilerOptions {
+            jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+        }
+    }
+    
+    flutter {
+        source = "../.."
+    }
+    
+    dependencies {
+        coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
+        androidTestImplementation("androidx.test:runner:1.6.2")
+        androidTestImplementation("androidx.test:rules:1.6.1")
+        androidTestImplementation("androidx.test.ext:junit:1.2.1")
+    }
+    
+  operator: 'doesNotMatch'
+  stack: |-
+    TestContext.<anonymous> (file:///home/user/proj/extracted/Alaber-A26.20.206-main/scripts/test-production-release.mjs:115:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: local offline v7a workflow uses loopback, locks Dio, and packages only armeabi-v7a
+ok 8 - local offline v7a workflow uses loopback, locks Dio, and packages only armeabi-v7a
+  ---
+  duration_ms: 2.563507
+  type: 'test'
+  ...
+# Subtest: legacy release entry delegates to the canonical protected workflow without deleting APK outputs
+ok 9 - legacy release entry delegates to the canonical protected workflow without deleting APK outputs
+  ---
+  duration_ms: 0.96726
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 8
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 66.683154

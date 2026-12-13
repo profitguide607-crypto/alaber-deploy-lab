@@ -1,0 +1,19 @@
+{
+  "passes": [
+    {
+      "name": "Source/session/transport review",
+      "result": "PASS_FOR_NARROW_GUARDS",
+      "performed_by": "Assistant; not an independent external auditor",
+      "notes": "Strict source scope, unchanged 4MiB boundary, no credential leakage or raw new PUT client, endpoint identity and maintenance fences."
+    },
+    {
+      "name": "Compatibility/target/provider review",
+      "result": "PRIVATE_STORAGE_GATE_BLOCKED",
+      "performed_by": "Assistant separate pass plus mock signer and regression tests",
+      "notes": "Advertised maxBytes aligned server/client to avoid breaking existing catalog sessions. Found catalog URL concatenation and durable publicUrl-only consumers. Mock signer success is not provider ownership/read-ACL/finalization proof."
+    }
+  ],
+  "independent_external_human_audit_claimed": false,
+  "new_provider_approval_granted_this_round": false,
+  "production_accepted": false
+}

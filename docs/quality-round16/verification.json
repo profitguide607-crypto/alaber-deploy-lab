@@ -1,0 +1,95 @@
+{
+  "phase": "R16",
+  "date": "2026-11-02",
+  "base_commit": "ed2812228ffbcccd55bb3ef922ad48575a5a16da",
+  "static_checks_passed": true,
+  "checks": [
+    {
+      "name": "dart-format",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "flutter-analyze",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "typescript",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "clean-source",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "backup-contracts",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "company-commerce-contracts",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "address-outbox-contracts",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "cart-user-guards-contracts",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "commerce-replay-contracts",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "recovery-feature-contracts",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "cloud-delivery-contracts",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "aftercare-contracts",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "command-decisions-contracts",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "line-limits",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "diff-check",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "dependency-license-and-checksums",
+      "passed": true
+    },
+    {
+      "name": "all-66-existing-migrations-unchanged",
+      "passed": true
+    }
+  ],
+  "source_contracts": 373,
+  "line_limit_warnings": 14,
+  "vendor_exclusion": "only app/third_party/riverpod; upstream source is not subject to application 499-line rule",
+  "production_ready": false
+}

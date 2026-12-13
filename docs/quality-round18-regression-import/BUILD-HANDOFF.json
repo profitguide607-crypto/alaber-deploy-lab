@@ -1,0 +1,20 @@
+{
+  "source_commit": "db06ad480f3c5e51efacd31b13d940decd1809f6",
+  "status": "source_updated_no_web_or_APK_built",
+  "existing_android_wrapper_preserved": true,
+  "existing_canonical_release_workflow": ".github/workflows/release-build.yml",
+  "existing_offline_review_workflow": ".github/workflows/android-local-offline-v7a.yml",
+  "existing_Gradle": "app/android/app/build.gradle.kts",
+  "release_validator": "scripts/validate-production-release.mjs",
+  "CI_Flutter_pin": "3.47.7",
+  "Java_Kotlin_target": "17",
+  "application_id": "com.alaber.app",
+  "post_gate_conditions": [
+    "Accept remaining blocking gates and approve a matching API/server version.",
+    "Use protected existing release workflow with its exact HTTPS allow-list and genuine signing; never flip approval flags or use debug/offline signing as production.",
+    "Web v24 host selection/deployment and Android compilation are NOT performed or claimed here.",
+    "Inspect resulting web/APK hashes, signature and platform behavior after authorized build."
+  ],
+  "deferred_tests_remain_blocking_until_evidenced": true,
+  "runtime_compatibility_not_claimed": true
+}

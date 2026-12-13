@@ -1,0 +1,28 @@
+{
+  "stage": "SOURCE_GATE_PASS_REVIEW_CANDIDATE_NEXT",
+  "production_ready": false,
+  "full_business_cycle_verified": false,
+  "real_devices_verified": false,
+  "public_backend_verified": false,
+  "flutter_tests": 116,
+  "server_tests": 47,
+  "web_packaging_and_safeguard_tests": 32,
+  "new_features": [
+    "Prospective independent 24h return intake snapshot; existing receipts require manual policy review",
+    "Owner-only customer receipt confirmation: administrative permission is not customer acknowledgement",
+    "Append-only server return requests and review decisions with revision control",
+    "Only a matching posted/authoritative financial return can fulfill a request; review never posts money",
+    "Local/remote authenticated return repository without network-to-local write fallback",
+    "General customer archival independent of membership/account link/purchase eligibility",
+    "Explicit optional membership prompt after successful collection, reusing current flow"
+  ],
+  "still_open": [
+    "R23 single-application embedded server/client/sync modes",
+    "Remote commerce guest transport UI",
+    "Full customer identity activation/ban/benefits contracts",
+    "Actual UI purchase-to-collection and guest merge acceptance",
+    "Public TLS/LAN connectivity and device acceptance"
+  ],
+  "candidate_purpose": "nonproduction_review_only",
+  "preserve_v25": true
+}

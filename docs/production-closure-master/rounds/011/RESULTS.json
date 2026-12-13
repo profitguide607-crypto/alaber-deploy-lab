@@ -1,0 +1,107 @@
+{
+  "round": 11,
+  "baseline": "e11a2b4e561d49cb27ca88510fc0259e570110ab",
+  "task": "PCM-CHAT-01",
+  "tasks_closed_this_round": 0,
+  "targeted_tests": 40,
+  "targeted_exit": 0,
+  "baseline_targeted_success": 21,
+  "baseline_targeted_failure": 19,
+  "baseline_targeted_exit": 1,
+  "full_suite_files": 128,
+  "full_suite_counts": {
+    "success": 1564,
+    "failure": 0,
+    "error": 0,
+    "skipped": 6
+  },
+  "full_suite_exit": 0,
+  "chrome_vfs_files": 1,
+  "full_suite_method": "Full 128-file VM/Chrome run followed by optional loopback replay of three files; each file counted once, using optional-enabled results for those three files.",
+  "supplemental_loopback": {
+    "exit": 0,
+    "files": [
+      "test/core/guest_authority_live_http_readonly_test.dart",
+      "test/core/native_identity_live_http_readonly_test.dart",
+      "test/core/native_permission_reconcile_live_readonly_test.dart"
+    ],
+    "counts": {
+      "success": 5,
+      "failure": 0,
+      "error": 0,
+      "skipped": 0
+    },
+    "disposable_identity_databases_only": true,
+    "approved_external_host_acceptance": false
+  },
+  "analyze_exit": 0,
+  "format_exit": 0,
+  "release_gate_tests_passed": 11,
+  "release_gate_tests_exit": 0,
+  "total": 61,
+  "software_complete": 12,
+  "remaining": 49,
+  "production_accepted": 0,
+  "product_changed": true,
+  "server_changed": false,
+  "migrations_changed": false,
+  "migration_083": "out of operation; no uncovered need found",
+  "new_web_build": false,
+  "new_compiled_ui_acceptance": false,
+  "physical_phone_accepted": false,
+  "authorized_host_sync_accepted": false,
+  "android_built": false,
+  "workflow_triggered": false,
+  "pushed": false,
+  "published": false,
+  "production_ready": false,
+  "acceptance_limits": {
+    "adapter_only_security_proof": true,
+    "real_server_contacted_by_new_tests": false,
+    "real_business_transactions_created": false,
+    "inflight_requests_not_claimed_cancelled": true,
+    "old_assistant_browser_acceptance_preserved_not_replayed": true,
+    "full_chat_task_still_open": true
+  },
+  "changed_product_files": [
+    "app/lib/modules/messaging/infrastructure/messaging_provider.dart"
+  ],
+  "new_test_file": "app/test/core/messaging_transport_boundary_readonly_test.dart",
+  "unchanged_scopes": [
+    "server",
+    ".github/workflows",
+    "app/android",
+    "server/src/migrations"
+  ],
+  "test_source_provenance": {
+    "baseline": "e11a2b4e561d49cb27ca88510fc0259e570110ab",
+    "test_harness_sha256": "f0bb3b5da74e012c2a150f518d18ea26e65077526e00daf78860cf60e9c93221",
+    "baseline_source_sha256": "f93ba1007a4bd945acd9e9e8f49d8da422aa4b0e01b48dc083af4decea530cbc",
+    "restored_final_source_sha256": "3e967330dfd4d76f7062b93684ae55487c854211ec11ab93ad576e4230fcc1b7",
+    "final_source_restored": true,
+    "network": "adapter-only; no sockets or real server",
+    "baseline_test_exit": 1
+  },
+  "next_round_steps": [
+    "PCM-CHAT-01: إكمال قبول LOCAL من واجهات المنتج للمحادثات والمسودات وإعادة المحاولة والعزل والمرفقات؛ إثبات الإصلاح الجديد يتطلب تطبيقاً مجمعاً مطابقاً، ولا يجوز نسبته لحزمة الجولة 006 القديمة.",
+    "متابعة PCM-AST-02 حسب ترتيب السجل بعد النطاق المحلي المستقل للدردشة، دون ترك الموانع البرمجية كاختبارات أجهزة.",
+    "بعد اجتياز بوابة المعاينة وتوفر الهاتف: PCM-AUTH-01 وفق خريطة المراحل ثم PCM-AUTH-02؛ قبول SYNC مستقل على مضيف معتمد.",
+    "083 تبقى خارج التشغيل حتى حاجة غير مكررة؛ لا تغيير مخطط أو قاعدة حقيقية أو دفع أو Workflow أو Android أو نشر دون التفويض المطلوب."
+  ],
+  "audit_exit": 0,
+  "preview_exit": 1,
+  "preview_blockers": 46,
+  "software_subscopes_completed": 3,
+  "remaining_skipped_test_requirements": [
+    {
+      "file": "test/core/native_host_process_readonly_test.dart",
+      "count": 2,
+      "reason": "NATIVE_HOST_TEST_CAPSULE dart-define not supplied; not accepted as passed."
+    },
+    {
+      "file": "test/core/r18_typography_preview_readonly_test.dart",
+      "count": 4,
+      "reason": "R18_FONT_DIR / R18_PROOF_DIR optional font-proof inputs not supplied; not accepted as passed."
+    }
+  ]
+}

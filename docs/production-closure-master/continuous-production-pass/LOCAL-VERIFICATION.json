@@ -1,0 +1,42 @@
+{
+  "baseline_commit": "96e78950800b03eadfd72cef06c2bbadd967160a",
+  "changed_source_sha256": {
+    "app/lib/core/widgets/header_tools.dart": "3c2d71fea842d7599bb76edbbeae765385a55ceb9fd4bf9b689ad892c46340cc",
+    "app/lib/features/orders/account_screen.dart": "173662b7145dd562c9d21eb2e627095dcef35d6be15dc48a4ff0fabf7c5dddb8",
+    "app/lib/features/search/search_screen.dart": "65bdc8b32f8452de62e8e297918971fa790e1d3c9729a25d98a2992237ff2db9"
+  },
+  "build_sha256": "3f2aee61d54cd3215206aa3ca1846422e8e4a03799803761e2fe12dc48498645",
+  "targeted_tests": 28,
+  "browser": {
+    "viewport": {
+      "width": 390,
+      "height": 1050
+    },
+    "platform": "Chromium / compiled web / LOCAL",
+    "roles": {
+      "guest": {
+        "mixed_language_observed": false
+      },
+      "customer": {
+        "mixed_language_observed": false
+      }
+    },
+    "checks": {
+      "guest_localized_notifications": true,
+      "guest_no_internal_permission_label": true,
+      "company_existing_visible_to_owner": true,
+      "customer_localized_notifications": true,
+      "customer_no_internal_permission_label": true,
+      "customer_display_name_clean": true,
+      "company_guidance_visible": true,
+      "address_add_disabled": true,
+      "no_external_requests": true,
+      "no_page_errors": true
+    },
+    "stage": "done"
+  },
+  "limits": [
+    "لم تشمل جولة المتصفح الجديدة صفحة حساب المالك أو مصفوفة عربية كاملة؛ الاختبار للزائر والعميل على 390 بالإنجليزية.",
+    "لم يعد اختبار حفظ العنوان بعد اختيار الشركة على البناء الجديد."
+  ]
+}

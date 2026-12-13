@@ -1,0 +1,53 @@
+{
+  "mode": "lexical_source_inventory_only",
+  "database_opened": false,
+  "candidate_count": 31,
+  "candidates": [
+    "app/lib/features/account/company_admin_repository.dart",
+    "app/lib/features/account/company_profile_repository.dart",
+    "app/lib/features/account/currency_settings_repository.dart",
+    "app/lib/features/account/local_user_admin_repository.dart",
+    "app/lib/features/accounting/account_currencies_repository.dart",
+    "app/lib/features/accounting/bank_accounts_repository.dart",
+    "app/lib/features/accounting/chart_of_accounts_repository.dart",
+    "app/lib/features/accounting/customer_collections_repository.dart",
+    "app/lib/features/accounting/manual_sales_repository.dart",
+    "app/lib/features/accounting/payment_destination_store.dart",
+    "app/lib/features/accounting/wallet_accounts_repository.dart",
+    "app/lib/features/cart/commerce_addresses_orders.dart",
+    "app/lib/features/cart/commerce_local_checkout.dart",
+    "app/lib/features/cart/commerce_repository.dart",
+    "app/lib/features/cart/delivery_policy.dart",
+    "app/lib/features/catalog/catalog_admin_repository.dart",
+    "app/lib/features/catalog/catalog_read_cache.dart",
+    "app/lib/features/catalog/catalog_repository_implementation.dart",
+    "app/lib/features/catalog/inventory_admin_repository.dart",
+    "app/lib/features/company/company_categories_screen.dart",
+    "app/lib/features/connect/connect_repository.dart",
+    "app/lib/features/marketplace/marketplace_repository.dart",
+    "app/lib/features/notifications/notifications_repository.dart",
+    "app/lib/features/orders/customer_receipt_remote.dart",
+    "app/lib/features/orders/customer_statement_repository.dart",
+    "app/lib/features/orders/local_order_workflow.dart",
+    "app/lib/features/orders/sales_aftercare.dart",
+    "app/lib/features/payments/local_payment_service.dart",
+    "app/lib/features/purchasing/purchasing_repository.dart",
+    "app/lib/features/reports/cost_center_admin_repository.dart",
+    "app/lib/features/reports/financial_reports_repository.dart"
+  ],
+  "audited_guarded_paths": [
+    "app/lib/features/catalog/catalog_repository.dart",
+    "app/lib/features/catalog/catalog_repository_implementation.dart",
+    "app/lib/features/catalog/catalog_repository_helpers.dart",
+    "app/lib/features/catalog/catalog_read_cache.dart",
+    "app/lib/features/notifications/notifications_repository.dart",
+    "app/lib/features/orders/customer_receipt_remote.dart"
+  ],
+  "explicit_pending": [
+    "app/lib/features/catalog/catalog_admin_repository.dart",
+    "app/lib/features/account/company_admin_repository.dart",
+    "app/lib/features/cart/commerce_addresses_orders.dart"
+  ],
+  "known_review_boundary": "CatalogAdminRepository.uploadImage uses a separate Dio().put upload transport; this was observed, not changed or executed in R11-E.",
+  "caution": "Candidate list is not exhaustive and does not prove vulnerability or safety. Public catalogue is guarded through one facade; direct admin catalogue is NOT covered."
+}

@@ -1,0 +1,42 @@
+{
+  "scope": "actual_UI_navigation_and_negative_validation_only",
+  "current_source_built_and_opened": true,
+  "real_clicks": true,
+  "database_and_profile": "existing experimental UI workspace; no direct database/API writes",
+  "cases": [
+    {
+      "id": "UI-CASH-01",
+      "status": "observed",
+      "action": "حسابي ← الإدارة والإعدادات ← العملات وأسعار الصرف ← المراكز النقدية الأجنبية والصرف والتحويل",
+      "result": "فتح النموذج الجديد؛ ظهرت الحسابات النقدية القائمة."
+    },
+    {
+      "id": "UI-CASH-02",
+      "status": "observed_negative_validation_NOT_financial_acceptance",
+      "action": "نقر معاينة سند النقد بلا مرجع أو سبب",
+      "result": "ظهرت رسالة cash_identity_reference_reason_required. دليلها الأولي فُحص بصرياً؛ ليست معاملة أعمال."
+    },
+    {
+      "id": "UI-CASH-03",
+      "status": "defect_found_fixed_rebuilt_retested",
+      "action": "إدخال مبلغ وسعر 1 ومرجع وسبب من الواجهة",
+      "initial_result": "invalid_input بسبب تمرير 6 إلى FinancialNumbers.parseMinor الذي يقبل حتى4 فقط",
+      "fix": "CurrencyRateValue.fromDecimal(normalized).micro بحساب BigInt دقيق ومحدود؛ أصلحت واجهة سداد المورد كذلك."
+    },
+    {
+      "id": "UI-CASH-04",
+      "status": "observed_rejection_NOT_successful_transfer",
+      "action": "معاينة 100 YER من 1160 إلى1110 بمقابل100 وسعر1 ومرجعUI-FX-NEG-01",
+      "result": "الرسالة المرئية: الرصيد المثبت غير كافٍ أو القيمة غير صالحة. لا يُنشأ افتتاح أو رصيد مقابل افتراضي. عدد أزرار اعتماد سند النقد المعاين=0. لم ينفذ حفظ.",
+      "evidence": "ui/07-no-unproven-funds.png",
+      "trace": "ui/07-negative.json"
+    }
+  ],
+  "page_errors_in_observed_browser_sessions": [],
+  "font_network_requests_blocked_by_isolation": true,
+  "no_claim_all_runtime_errors_absent": true,
+  "responsive_mobile_review_executed": false,
+  "successful_financial_transactions_posted": 0,
+  "general_ledger_stock_supplier_currency_report_reconciliation_executed": false,
+  "business_cycle_accepted": false
+}

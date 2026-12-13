@@ -1,0 +1,232 @@
+{
+  "kind": "official_flutter_desktop_host_scaffolding_not_build_acceptance",
+  "identity": "com.alaber.app",
+  "existing_runtime_dart_replaced": false,
+  "production_build_attempted": false,
+  "signing_keys_created": false,
+  "existing_app_icon_reused": true,
+  "icon_source_sha256": "46d59bf67af509c73f04ad27e9e324cbe94ad314632dbafe931e849e3044e1d4",
+  "icon_verification": [
+    {
+      "path": "app/windows/runner/resources/app_icon.ico",
+      "bytes": 82616,
+      "verified": true
+    },
+    {
+      "path": "app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png",
+      "bytes": 235112,
+      "verified": true
+    }
+  ],
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "native_source_line_limit_passed": true,
+  "files": [
+    {
+      "path": "app/windows/.gitignore",
+      "sha256": "96345475f1a3c66bd32d28178fba151ab1506b35b1f7857b8f7651863093ea11"
+    },
+    {
+      "path": "app/windows/CMakeLists.txt",
+      "sha256": "9675f8e23cf50533aec70f970927d462ed28bfc66820a956c7372e492567b020"
+    },
+    {
+      "path": "app/windows/flutter/CMakeLists.txt",
+      "sha256": "1fe418971b6f41bb35ceb3d64113a835f3f6f171ecaa707bf232492b57a588d6"
+    },
+    {
+      "path": "app/windows/runner/CMakeLists.txt",
+      "sha256": "34119ec122e36940235ef4bc245fcfb43b6960ed443e28af1a8d833a81209b9e"
+    },
+    {
+      "path": "app/windows/runner/Runner.rc",
+      "sha256": "25f7e8a26d61fc20c5856515935e88b918c918b9725483d90768f064cea50044"
+    },
+    {
+      "path": "app/windows/runner/flutter_window.cpp",
+      "sha256": "dd185884c0b5301d400b58f12ebb36b1c8b326531597e531b40e44a6eeb0e943"
+    },
+    {
+      "path": "app/windows/runner/flutter_window.h",
+      "sha256": "38e0fcd3a0b83895852ec295cb70d90179c0dcd40d58f065eb5232a4ecd84898"
+    },
+    {
+      "path": "app/windows/runner/main.cpp",
+      "sha256": "51454b9f45ee8af3ebac1d04497d84af074d56f6e7068d0a3b1defcae2283617"
+    },
+    {
+      "path": "app/windows/runner/resource.h",
+      "sha256": "1fa98588b04561590ba1cf0521ab86a9db4a878312f21c9d5861d965ddd8d1ae"
+    },
+    {
+      "path": "app/windows/runner/resources/app_icon.ico",
+      "sha256": "d31369585d136c7618a190e41b4d090b04d91f6876b3f0419b98ef2ce33bf14c"
+    },
+    {
+      "path": "app/windows/runner/runner.exe.manifest",
+      "sha256": "825d243e9fa1542619909c1b72d09b3ed7c1f3b225bb8367c125835e5dc3f8aa"
+    },
+    {
+      "path": "app/windows/runner/utils.cpp",
+      "sha256": "6c2c87106b4b29d534c7edcafb3b7f7b9079caa3cdafa7e56671ad2adf5a2543"
+    },
+    {
+      "path": "app/windows/runner/utils.h",
+      "sha256": "95a7f7dddb832997cefa937a96f89472332277e75734a5de553610760b744b03"
+    },
+    {
+      "path": "app/windows/runner/win32_window.cpp",
+      "sha256": "9065f31ccf746cf8b390121f958f9e959033af864aed779597066625ed56bc36"
+    },
+    {
+      "path": "app/windows/runner/win32_window.h",
+      "sha256": "7dd03746b19dcf3542829b2f6e8ed40a2714ce5f2cb3b0e23f0118a2fcf62d62"
+    },
+    {
+      "path": "app/linux/.gitignore",
+      "sha256": "5ded4f1a9d10d34bf6ee5beb0711d88ee2ef07b0f07ace9ed77935a246e8eb82"
+    },
+    {
+      "path": "app/linux/CMakeLists.txt",
+      "sha256": "e7e7f0d0062b5e64179ae64e767f1b57852c52bfba2dd76435c97e8a66aa5dbb"
+    },
+    {
+      "path": "app/linux/flutter/CMakeLists.txt",
+      "sha256": "787189e2623313cfee590a0b553338eb9fc68b3af922ddd77c5d39c75f989aeb"
+    },
+    {
+      "path": "app/linux/runner/CMakeLists.txt",
+      "sha256": "8cdcfd911e770fd7d511c97c7bce6559486a815352a47c953f7ef632e236d2cc"
+    },
+    {
+      "path": "app/linux/runner/main.cc",
+      "sha256": "ea23f7cdf74091d63bba29ef60486370b766157b848f0cfe62bd8b1c1695a0c1"
+    },
+    {
+      "path": "app/linux/runner/my_application.cc",
+      "sha256": "3db93638fc1d2b8dc93f0ecf4c4202d93c8742505150cad114aadca200402da4"
+    },
+    {
+      "path": "app/linux/runner/my_application.h",
+      "sha256": "a4218d7ac0db8a9a6716daf216b2d4fc6bdc7ac647e3183078b2c962ebdfcf70"
+    },
+    {
+      "path": "app/macos/.gitignore",
+      "sha256": "ffec1a0bbd70547186b82ad4e49089bafab2de309b89de97c776d70debb179fa"
+    },
+    {
+      "path": "app/macos/Flutter/Flutter-Debug.xcconfig",
+      "sha256": "62290ad8e938bf410206d8c7e131262696b58a6df110d39faf3399396ffe61b1"
+    },
+    {
+      "path": "app/macos/Flutter/Flutter-Release.xcconfig",
+      "sha256": "62290ad8e938bf410206d8c7e131262696b58a6df110d39faf3399396ffe61b1"
+    },
+    {
+      "path": "app/macos/Runner/AppDelegate.swift",
+      "sha256": "ce9dbe45a57c59e85519da50a26c471615b9c8cdd85a8f4a39d2e480e62a4af4"
+    },
+    {
+      "path": "app/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "sha256": "bc6ba8105ca69651aeeb77358851590de295dca04681a1d58c0f449641c242f3"
+    },
+    {
+      "path": "app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png",
+      "sha256": "2e1a147e55e511173071edb526672964eda25dd5eadd9f27f867562cdfc56f10"
+    },
+    {
+      "path": "app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png",
+      "sha256": "749e86fa47498c8329f004908a1f75b9fa0ed6270827072e5a1f966f1ad1a236"
+    },
+    {
+      "path": "app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png",
+      "sha256": "b792a1510c378827d0bf46a18e106ddced522d3f92efa788bf95b9eecf96d374"
+    },
+    {
+      "path": "app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png",
+      "sha256": "74309dc127045267cc938bc581fa03661de15fca76520ef5c948920a58ce555d"
+    },
+    {
+      "path": "app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png",
+      "sha256": "f3becc6d40cf0a3cd4b888fb5fa27e7ba9985152d25c5a44c8f17d6d05e9e26f"
+    },
+    {
+      "path": "app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png",
+      "sha256": "46d59bf67af509c73f04ad27e9e324cbe94ad314632dbafe931e849e3044e1d4"
+    },
+    {
+      "path": "app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png",
+      "sha256": "98a94dfa9db2e47ae5cc22d4a1dd41bff6256e4713e0c98d91298a309e8f270f"
+    },
+    {
+      "path": "app/macos/Runner/Base.lproj/MainMenu.xib",
+      "sha256": "be9e9ef8469d3262370e0f0b855ed163cbf9c8362c59e330b2ffe63b86fa42f4"
+    },
+    {
+      "path": "app/macos/Runner/Configs/AppInfo.xcconfig",
+      "sha256": "26d418dec7ea0e2015f56ab59b4bf2f294ee6b3355d678c998edf5b1d0563e76"
+    },
+    {
+      "path": "app/macos/Runner/Configs/Debug.xcconfig",
+      "sha256": "8067d533ef6593760baad9a9855a786a7a77470fcc3f0925ec04fe43bc1ac4b0"
+    },
+    {
+      "path": "app/macos/Runner/Configs/Release.xcconfig",
+      "sha256": "7a6a4b4d973a23052fa0a0388dd261e32d311d7b66ba1bfc3b914b361808ac61"
+    },
+    {
+      "path": "app/macos/Runner/Configs/Warnings.xcconfig",
+      "sha256": "0e341a392b16ad302d12890aa3dac9257a6c10ece685437604259a85341645a3"
+    },
+    {
+      "path": "app/macos/Runner/DebugProfile.entitlements",
+      "sha256": "87f6dc9d1f52874f828eb3d7ebb4ab494cda9073e7af08146cb49c57051fb34b"
+    },
+    {
+      "path": "app/macos/Runner/Info.plist",
+      "sha256": "f253e89c512b3a9a81bc5cdd7a14bf932470f835f261654a808ea4549cd94aad"
+    },
+    {
+      "path": "app/macos/Runner/MainFlutterWindow.swift",
+      "sha256": "65c9613c11bcedfa51416b16c975d8ba6ff12b405fc19d60db8755d92e86d9fe"
+    },
+    {
+      "path": "app/macos/Runner/Release.entitlements",
+      "sha256": "8bfe16d652bfa70b84ab65f83d9f7e37982867959249b0107323338c4bdd4743"
+    },
+    {
+      "path": "app/macos/Runner.xcodeproj/project.pbxproj",
+      "sha256": "c8d44a3e1fcd88708a736df844520da1ebf66846478ee418a5991d5eed5c5c43"
+    },
+    {
+      "path": "app/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist",
+      "sha256": "dfa0f9bb85b95ccba9c6811adadf8cb407fb5d52088e89db83ebc308ec448542"
+    },
+    {
+      "path": "app/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme",
+      "sha256": "222e42ffc3cd1eb02c8d8d06ee7f7fcfc4fa519af5f8a17e58866b54dab2e4cf"
+    },
+    {
+      "path": "app/macos/Runner.xcworkspace/contents.xcworkspacedata",
+      "sha256": "46c3c9702ff7c5584e11c954d943cfb6e07fb26e3fbd072ddbc0f388aa352de1"
+    },
+    {
+      "path": "app/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist",
+      "sha256": "dfa0f9bb85b95ccba9c6811adadf8cb407fb5d52088e89db83ebc308ec448542"
+    },
+    {
+      "path": "app/macos/RunnerTests/RunnerTests.swift",
+      "sha256": "6bc180bc77c7def7a21d197233e25dff42cc493ab9d294632edafc18fdf0ac44"
+    }
+  ],
+  "deferred": {
+    "windows": "Windows host/Visual Studio SDK, signing certificate and device runtime required",
+    "macos": "macOS/Xcode host, Apple team/keychain/signing/notarization and runtime required",
+    "linux": "Current host missing GTK3, libsecret and clang; secure-storage, printer, file-picker, SQLite lock/runtime not accepted"
+  },
+  "code_commit": "3a2f8e947ebff71aec990a7211c9fbdcd5a632f6",
+  "desktop_media_picker_guard": "Desktop camera/crop disabled; plain file selection uses existing repository decoder/size guards; runtime not accepted."
+}

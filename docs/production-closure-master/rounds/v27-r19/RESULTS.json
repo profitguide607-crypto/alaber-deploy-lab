@@ -1,0 +1,36 @@
+{
+  "round": "v27-r19",
+  "source": "5bd2b5124eea4045f25d7c3b1cab69cf38ebc92f",
+  "bundleSha": "f17f37df9b0abad78a5b50d3c603108c80cba1949ab803734506efb6f5a38061",
+  "environment": "isolated Chromium 430x1050 Arabic, offline, restored four-company workspace",
+  "staff": {
+    "editorClosed": true,
+    "login": true,
+    "financialScreen": true,
+    "onlyAssignedPickerCompany": true,
+    "reportGenerated": true,
+    "foreignCompanyDeepLinkDenied": true,
+    "noBackupControls": true,
+    "backupRouteRedirected": true
+  },
+  "pageErrors": [],
+  "report": {
+    "kind": "trial balance",
+    "from": "2026-11-01",
+    "to": "2026-11-22",
+    "currency": "YER",
+    "companyCount": 1,
+    "debitMinor": 0,
+    "creditMinor": 0,
+    "rows": "none",
+    "foreignCompanyAttempt": "direct navigation redirected to account",
+    "exportClicked": false
+  },
+  "observedGap": "Legacy restored company without a code displayed the literal null in the picker",
+  "limits": [
+    "Not a nonzero accounting transaction or reconciliation test",
+    "No independent connected devices or server persistence",
+    "No production status changed"
+  ],
+  "archiveUnchanged": true
+}

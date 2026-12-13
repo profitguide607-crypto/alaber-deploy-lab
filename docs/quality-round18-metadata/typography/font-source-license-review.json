@@ -1,0 +1,101 @@
+{
+  "Cairo": {
+    "filename": "Cairo-variable.ttf",
+    "bytes": 599548,
+    "sha256": "667c987182391c91f4e57a2f455b1794fb5e3ee6ca4ef3383e86bb690fa9c964",
+    "Arabic_sample_missing_characters": [],
+    "Arabic_encoded_codepoints": 102,
+    "axes": {
+      "wght": {
+        "min": 200.0,
+        "default": 400.0,
+        "max": 1000.0
+      },
+      "slnt": {
+        "min": -11.0,
+        "default": 0.0,
+        "max": 11.0
+      }
+    },
+    "gsub_present": true,
+    "gpos_present": true
+  },
+  "Outfit": {
+    "filename": "Outfit-variable.ttf",
+    "bytes": 110884,
+    "sha256": "fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade",
+    "Arabic_sample_missing_characters": [
+      "إ",
+      "ا",
+      "ب",
+      "ة",
+      "ت",
+      "ح",
+      "د",
+      "ر",
+      "ز",
+      "ش",
+      "ض",
+      "ظ",
+      "ع",
+      "ف",
+      "ك",
+      "ل",
+      "م",
+      "و",
+      "ي",
+      "٠",
+      "١",
+      "٢",
+      "٣",
+      "٤",
+      "٥",
+      "٦",
+      "٧",
+      "٨",
+      "٩"
+    ],
+    "Arabic_encoded_codepoints": 0,
+    "axes": {
+      "wght": {
+        "min": 100.0,
+        "default": 100.0,
+        "max": 900.0
+      }
+    },
+    "gsub_present": true,
+    "gpos_present": true
+  },
+  "Current Noto Sans Arabic": {
+    "filename": "NotoSansArabic-Regular.ttf",
+    "bytes": 244072,
+    "sha256": "504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e",
+    "Arabic_sample_missing_characters": [],
+    "Arabic_encoded_codepoints": 255,
+    "axes": {},
+    "gsub_present": true,
+    "gpos_present": true
+  },
+  "decision": {
+    "Cairo": "Official unmodified Cairo used for headlineMedium/titleLarge/AppBar only after real Flutter comparison and320/360/480px RTL 1.5x layout probes. Current Noto body/buttons, colors, identifiers and assets retained. App-wide/native/browser acceptance still open.",
+    "Outfit": "Latin/Latin-ext metadata and no Arabic sample coverage; inspected and demonstrated in proof but not bundled as an Arabic font or shipped in app assets.",
+    "somargx/Cairo-Regular": "Search did not verify this exact composite source or a redistributable SomarGX license. Cairo-Regular is the official Cairo PostScript name in metadata; not proof that SomarGX is Cairo. No Somar third-party file bundled.",
+    "license": "Cairo and Outfit original OFL1.1 files retained. Cairo license included as app asset and registered in Flutter LicenseRegistry; fonts unmodified.",
+    "proof": "typography-flutter-proof.png: real Flutter widget rasterization, no production/app runtime claim.",
+    "scope": "Glyph-map/table inspection and bounded component proof only; does not establish every language or platform quality."
+  },
+  "sources": [
+    "https://github.com/google/fonts/tree/main/ofl/cairo",
+    "https://github.com/google/fonts/tree/main/ofl/outfit",
+    "https://github.com/google/fonts/raw/refs/heads/main/ofl/cairo/METADATA.pb",
+    "https://github.com/google/fonts/raw/refs/heads/main/ofl/outfit/METADATA.pb",
+    "https://github.com/google/fonts/raw/refs/heads/main/ofl/cairo/OFL.txt",
+    "https://github.com/google/fonts/raw/refs/heads/main/ofl/outfit/OFL.txt",
+    "https://github.com/google/fonts/raw/refs/heads/main/ofl/cairo/Cairo%5Bslnt%2Cwght%5D.ttf",
+    "https://github.com/google/fonts/raw/refs/heads/main/ofl/outfit/Outfit%5Bwght%5D.ttf",
+    "https://github.com/Gue3bara/Cairo",
+    "https://github.com/Outfitio/Outfit-Fonts",
+    "https://alfont.com/somar-2-arabic-font-download.html",
+    "https://www.behance.net/gallery/113169369/Somar-Sans-Typeface?locale=en_US"
+  ]
+}

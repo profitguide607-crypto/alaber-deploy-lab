@@ -1,0 +1,43 @@
+[
+  {
+    "stage": "root_cause",
+    "state": "readonly_observed",
+    "evidence": [
+      "open-observation.json",
+      "storage-metrics.json"
+    ],
+    "scope": "normal exclusive lock, current isolated IndexedDB, no SQLite/business connection created by raw metrics probe"
+  },
+  {
+    "stage": "compatible_VFS",
+    "state": "source_implemented_browser_byte_tests_and_full_app_open_verified",
+    "commits": [
+      "ad0205dc3213b980da425bdf3dc5fec971288fbe",
+      "e36d4679b8eb5d348beb8ebe1b1fc78300943cb7"
+    ],
+    "evidence": [
+      "browser-vfs-tests-final.txt",
+      "reviewer-runtime-o1-result.json",
+      "adapter-source-integrity.txt"
+    ]
+  },
+  {
+    "stage": "reviewer_authentication",
+    "state": "verified_in_full_app_not_refund_authorization",
+    "evidence": [
+      "reviewer-runtime-o1-run.txt",
+      "ui/independent-reviewer-orders.txt",
+      "ui/independent-reviewer-refund-panel.txt"
+    ]
+  },
+  {
+    "stage": "refund_authorization",
+    "state": "implemented_component_checked_runtime_assignment_unfinished",
+    "evidence": [
+      "reviewer-role-tests.txt",
+      "owner-permission-run.txt",
+      "ui/owner-existing-credential-not-accepted.txt"
+    ],
+    "limit": "Explicit role and truthful permission notice, no owner grant, no payout. Owner attempt timed out while collecting redacted diagnostic; no save marker exists."
+  }
+]

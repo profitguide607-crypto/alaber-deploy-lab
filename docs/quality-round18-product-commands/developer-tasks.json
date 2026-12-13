@@ -1,0 +1,192 @@
+[
+  {
+    "id": "FR01",
+    "priority": 1,
+    "task": "Currency persistent-editor and narrow-layout safety",
+    "status": "implemented_6_component_cases_actual_save_blocked_by_current_role",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR02",
+    "priority": 1,
+    "task": "Cloud shipping persistence-before-close and uncertainty fence",
+    "status": "implemented_3_fake_callback_cases_actual_server_pending",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR03",
+    "priority": 1,
+    "task": "Shared user editor waits for owner-protected save and retains failures",
+    "status": "implemented_4_callback_cases_no_permission_grant",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR04",
+    "priority": 1,
+    "task": "Historical rate-base read isolation without rewriting records",
+    "status": "implemented_8_pure_cases_full_quote_acceptance_pending",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR05",
+    "priority": 1,
+    "task": "Final-source actual isolated app observation",
+    "status": "observed_account_order_return_and_role_redirects_not_gate_acceptance",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR06",
+    "priority": 1,
+    "task": "Address in-flight submission/dismissal and stale-context review",
+    "status": "implemented_8_component_cases_runtime_pending_no_actual_address",
+    "gate_accepted": false,
+    "implementation_commit": "3a4bb77f3c02e8060000db302a64cabe5930d3f5"
+  },
+  {
+    "id": "FR07",
+    "priority": 1,
+    "task": "Awaited truthful feedback for instant network settings without enabling network",
+    "status": "implemented_18_new_cases_runtime_and_platform_persistence_pending_no_network_enabled",
+    "gate_accepted": false,
+    "implementation_commit": "3a4bb77f3c02e8060000db302a64cabe5930d3f5"
+  },
+  {
+    "id": "FR08",
+    "priority": 1,
+    "task": "Finish semantic save-surface review from68 lexical candidates; do not autosave financial commands",
+    "status": "FR08_5B_four_command_source_components_partial_local_publication_import_storage_and_C_open",
+    "gate_accepted": false,
+    "next": "FR08.5C",
+    "implementation_commit": "7908f118814b683ad50fb4b6974e917bf8caa690",
+    "evidence": "docs/quality-round18-product-commands/semantic-save-review.json"
+  },
+  {
+    "id": "FR09",
+    "priority": 1,
+    "task": "G3 original refund, independent evidence and full reconciliation",
+    "status": "blocked_current_role_and_original_payout_evidence_no_bypass",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR10",
+    "priority": 2,
+    "task": "G1/G2 actual ended-year and historical repayment/revaluation evidence",
+    "status": "open_requires_authorized_original_data",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR11",
+    "priority": 2,
+    "task": "G4 actual authorized reports aging balances and exports",
+    "status": "open_current_reviewer_redirected",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR12",
+    "priority": 2,
+    "task": "G5 approved server/storage push/pull retry conflict session integration",
+    "status": "open_external_environment_G5_2_not_repeated",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR13",
+    "priority": 3,
+    "task": "G6 real host/device release approval signing publication",
+    "status": "open_no_original_signing_or_production_approval",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR14",
+    "priority": 4,
+    "task": "Import/export horizontal labels and confirmed completion UI",
+    "status": "implemented_8_presentation_cases_no_live_restore",
+    "gate_accepted": false,
+    "implementation_commit": "10699e188ba2686c39b8a6b4b06d8fb666256408",
+    "evidence": "docs/quality-round18-metadata/semantic-save-review.json"
+  },
+  {
+    "id": "FR15",
+    "priority": 5,
+    "task": "Research and visually validate Cairo/Outfit references and typography licensing",
+    "status": "official_Cairo_headings_integrated_7_cases_full_app_and_Somar_pending",
+    "gate_accepted": false,
+    "implementation_commit": "10699e188ba2686c39b8a6b4b06d8fb666256408",
+    "evidence": "docs/quality-round18-metadata/semantic-save-review.json"
+  },
+  {
+    "id": "FR08.1",
+    "priority": 1,
+    "task": "Reachable through two catalog controls. Company is captured during boot, unscoped categories are included, and dialog writes use retained DB/company after await without a current actor/company check in this screen. Save closes before put; controllers are not disposed here. No role grant or runtime attack performed.",
+    "status": "implemented_component_verified_storage_and_full_app_pending",
+    "gate_accepted": false,
+    "implementation_commit": "f51329e519c58037a286acf7a0e1a7d80cc34e8c",
+    "evidence": "docs/quality-round18-company-safety/semantic-save-review.json"
+  },
+  {
+    "id": "FR08.2",
+    "priority": 1,
+    "task": "Dialog returns and closes before repository.create executes; input is lost on failure and raw error is displayed. Repository creates the owner scope as part of its existing transaction.",
+    "status": "implemented_9_callback_cases_actual_owner_transaction_not_run",
+    "gate_accepted": false,
+    "implementation_commit": "f51329e519c58037a286acf7a0e1a7d80cc34e8c",
+    "evidence": "docs/quality-round18-company-safety/semantic-save-review.json"
+  },
+  {
+    "id": "FR08.3",
+    "priority": 1,
+    "task": "Dialog collects data before caller invokes create. This is not proof of persistence and must not show a success state before the actual repository result.",
+    "status": "implemented_component_verified_server_runtime_pending",
+    "gate_accepted": false,
+    "implementation_commit": "10699e188ba2686c39b8a6b4b06d8fb666256408",
+    "evidence": "docs/quality-round18-metadata/semantic-save-review.json"
+  },
+  {
+    "id": "FR08.4",
+    "priority": 1,
+    "task": "Dialog returns a tax draft; approval is an explicitly separate operation. No default tax rate, retroactive invoice rewrite or automatic approval may be introduced by a general save helper.",
+    "status": "implemented_component_verified_sqlite_server_pending",
+    "gate_accepted": false,
+    "implementation_commit": "10699e188ba2686c39b8a6b4b06d8fb666256408",
+    "evidence": "docs/quality-round18-metadata/semantic-save-review.json"
+  },
+  {
+    "id": "FR08.5",
+    "priority": 1,
+    "task": "Complete remaining semantic save review; distinguish metadata drafts from posting/payment/approval/inventory commands; preserve existing idempotency and financial authority.",
+    "status": "FR08_5B_four_command_source_components_partial_local_publication_import_storage_and_C_open",
+    "gate_accepted": false,
+    "implementation_commit": "7908f118814b683ad50fb4b6974e917bf8caa690",
+    "evidence": "docs/quality-round18-product-commands/semantic-save-review.json",
+    "next": "FR08.5C"
+  },
+  {
+    "id": "FR08.5A",
+    "priority": 1,
+    "task": "Catalog category create: await exact scoped acknowledgement, no uncertain offline substitute",
+    "status": "implemented_63_new_component_cases_actual_DB_server_and_full_UI_pending",
+    "implementation_commit": "961914dbf8dcc4c0eade9355177c454c0e4947e4",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR08.5B",
+    "priority": 1,
+    "task": "Explicit product create/update price publish acknowledgements and editor uncertainty fence; create can include prices",
+    "status": "source_144_component_cases_actual_storage_server_full_screen_and_local_publication_import_pending",
+    "implementation_commit": "7908f118814b683ad50fb4b6974e917bf8caa690",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR08.5C-stock",
+    "priority": 1,
+    "task": "Review same-payload idempotency key retention on pending inventory commands and pinned context",
+    "status": "bounded_source_finding_not_implemented",
+    "gate_accepted": false
+  },
+  {
+    "id": "FR08.5C-payment",
+    "priority": 1,
+    "task": "Review actual receipt acknowledgement independently from void review success; preserve manual original statement and server authority",
+    "status": "bounded_source_finding_not_implemented_no_financial_execution",
+    "gate_accepted": false
+  }
+]

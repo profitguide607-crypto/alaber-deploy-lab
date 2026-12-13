@@ -1,0 +1,36 @@
+{
+  "observations_from_round": 27,
+  "verification_in_028": "prior evidence and bundle hashes matched; no new browser run",
+  "english_roles": {
+    "guest": [
+      "البحث في المنتجات",
+      "الإشعارات",
+      "الرسائل وخدمة العملاء",
+      "عميل زائر"
+    ],
+    "customer": [
+      "البحث الشامل",
+      "الإشعارات",
+      "الرسائل وخدمة العملاء",
+      "تغيير كلمة المرور"
+    ],
+    "owner": [
+      "البحث الشامل",
+      "الإشعارات",
+      "الرسائل وخدمة العملاء",
+      "تغيير كلمة المرور",
+      "وضع التشغيل والمزامنة",
+      "التقارير"
+    ]
+  },
+  "static_follow_up": [
+    "account_screen.dart: connected login identifier and company reload error, mandatory password messaging, address actions and confirmation",
+    "search_screen.dart and header_tools.dart: search and notification tooltips",
+    "visitor_identity.dart: distinguish generated guest label from stored user data; do not translate customer-provided names"
+  ],
+  "dynamic_acceptance_pending": [
+    "add/edit/delete/cancel an address, loading and error states in ar/en",
+    "role-gated and cloud-only controls and failure state in ar/en on matching build",
+    "expanded account cards and app-wide copy coverage"
+  ]
+}

@@ -1,0 +1,31 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart
+00:00 +0: selection preview has no commit; separate approval restores only the frozen original target without local writes
+00:00 +1: forged preview field protocol cannot become approval
+00:00 +2: forged preview field workspace_id cannot become approval
+00:00 +3: forged preview field owner_user_id cannot become approval
+00:01 +4: forged preview field identity_request_hash cannot become approval
+00:01 +5: forged preview field definition_manifest_hash cannot become approval
+00:01 +6: forged preview field source_permission_hash cannot become approval
+00:01 +7: forged preview field challenge cannot become approval
+00:01 +8: forged preview field target_hash cannot become approval
+00:01 +9: forged preview field proof cannot become approval
+00:02 +10: forged preview field authority_activated cannot become approval
+00:02 +11: forged preview field business_data_imported cannot become approval
+00:02 +12: forged preview field expires_at cannot become approval
+00:02 +13: forged preview field scopes cannot become approval
+00:02 +14: forged preview field restored_scope_count cannot become approval
+00:02 +15: invalid committed receipt command_hash is not reported as success
+00:03 +16: invalid committed receipt operation_id is not reported as success
+00:03 +17: invalid committed receipt source_permission_hash is not reported as success
+00:03 +18: invalid committed receipt target_hash is not reported as success
+00:03 +19: invalid committed receipt restored_scope_count is not reported as success
+00:03 +20: invalid committed receipt scopes is not reported as success
+00:04 +21: invalid committed receipt permissions_reconciled is not reported as success
+00:04 +22: invalid committed receipt grants_permissions is not reported as success
+00:04 +23: invalid committed receipt authority_activated is not reported as success
+00:04 +24: invalid committed receipt business_data_imported is not reported as success
+00:04 +25: no targets means no request; invalid target indices never leave the client
+00:04 +26: cancellation or scope change discards prior consent and cannot send commit
+00:05 +27: existing binding preview is a no-op and cannot be force-committed
+00:05 +28: new preview invalidates older approval and uses a fresh challenge
+00:05 +29: All tests passed!

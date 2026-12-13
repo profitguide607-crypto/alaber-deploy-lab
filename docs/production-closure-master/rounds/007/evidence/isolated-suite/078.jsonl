@@ -1,0 +1,25 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":25683,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2266}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":9,"line":null,"column":null,"url":null},"type":"group","time":2268}
+{"test":{"id":3,"name":"state is not published before the persistence boundary completes","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":54,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart"},"type":"testStart","time":2268}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2335}
+{"test":{"id":4,"name":"persistence failure leaves previously applied settings unchanged","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":73,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart"},"type":"testStart","time":2335}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2343}
+{"test":{"id":5,"name":"concurrent update is rejected rather than overwriting in-flight state","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":89,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart"},"type":"testStart","time":2344}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2349}
+{"test":{"id":6,"name":"unsafe explicit URL rejects without fallback or persistence","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":108,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart"},"type":"testStart","time":2349}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2353}
+{"test":{"id":7,"name":"metadata normalization does not turn on network or synchronization","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":124,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart"},"type":"testStart","time":2353}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2358}
+{"test":{"id":8,"name":"controller invalidation cannot publish an old completed write","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":147,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart"},"type":"testStart","time":2358}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2366}
+{"test":{"id":9,"name":"retry after failure is explicit and uses the original current state","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":171,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart"},"type":"testStart","time":2367}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2371}
+{"test":{"id":10,"name":"stale caller context is rejected before storage is invoked","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":191,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart"},"type":"testStart","time":2371}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2377}
+{"test":{"id":11,"name":"revoked caller context during persistence cannot publish new settings","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":203,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/r18_network_commit_readonly_test.dart"},"type":"testStart","time":2377}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2381}
+{"success":true,"type":"done","time":2399}

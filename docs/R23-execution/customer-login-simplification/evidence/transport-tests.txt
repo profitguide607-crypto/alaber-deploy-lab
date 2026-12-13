@@ -1,0 +1,22 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart: late former-user refresh cannot overwrite cleared session
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart: late former-user refresh cannot overwrite another customer
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart: delayed former-account response is not delivered into new customer context
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart: delayed anonymous response is not delivered into new customer context
+00:00 +4: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: parallel unauthorized requests share one refresh rotation and replay with new access token
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: authenticated auth endpoints retain the bearer token
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: expired refresh clears tokens and notifies the session exactly once
+00:00 +7: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart
+00:01 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: exact scheme, host, port and API-path boundary, never arbitrary absolute URL
+00:01 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: unbound legacy online tokens are retained but never transmitted
+00:01 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: another issuer cannot receive access token or trigger refresh
+00:01 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: absolute URL override cannot bypass base URL authority
+00:01 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: matching authority attaches one bearer and disables redirects
+00:01 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: login never forwards a former bearer or follows redirects
+00:01 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: delayed response from former authority is rejected without erasing tokens
+00:01 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: logout body with former refresh token cannot cross authority
+00:01 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: secure storage writes issuer and token pair as one versioned record
+00:01 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: legacy storage is not guessed, silently rebound or erased
+00:01 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: ephemeral session retains issuer but persists no online credentials
+00:01 +18: All tests passed!

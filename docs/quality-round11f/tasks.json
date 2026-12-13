@@ -1,0 +1,79 @@
+{
+  "phase": "R11-F",
+  "inherits": "../quality-round11e/tasks.json",
+  "inherited_tasks_preserved": true,
+  "tasks": [
+    {
+      "id": "R11F-01",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "تغليف API إدارة الكتالوج الثلاث عشرة بصلاحية catalog:write الحالية ونطاق قاعدة/جلسة/شركة؛ تنفيذ واحد موزع إلى parts دون واجهات جديدة"
+    },
+    {
+      "id": "R11F-02",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "تحقق company/product في المدخلات والردود وحذف metadata الداخلية من wire DTO وتجنب تفكيك companyId بالفاصل colon"
+    },
+    {
+      "id": "R11F-03",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "رفع مستقل بلا بيانات دخول API أو redirects، مع حارس الصيانة والشبكة وانتهاء جلسة الرفع وحدودها وأخطاء بلا عنوان أو بيانات طلب"
+    },
+    {
+      "id": "R11F-04",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "إلغاء النقل النشط وانتظار توقفه قبل الصيانة؛ الإلغاء/خطأ الشهادة/الرفض ليس fallback لكتابة offline"
+    },
+    {
+      "id": "R11F-05",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "إزالة Dio().put الخام من sync وحقن uploader محروس مشترك يدعم companyId وcompany_id؛ غيابه يرفض الرفع"
+    },
+    {
+      "id": "R11F-06",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "حد 4 MiB متوافق مع backup وتحقق توقيع أولي JPEG/PNG/WebP قبل الرفع واللصق؛ XFile بدلاً من dart:io المباشر"
+    },
+    {
+      "id": "R11F-07",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "معرّف مخبأ مستقل لكل صورة وعمليات إسقاط محلية ذرية وعدم إعادة queue حذف مؤكد من الخادم"
+    },
+    {
+      "id": "R11F-08",
+      "priority": "P0",
+      "status": "pending_storage_provider_review",
+      "title": "تفويض/توقيع التخزين وCORS وقيود المضيف وتنظيف orphan بعد نقل غير مؤكد؛ عقد upload-session الحالي لا يثبت مصادقة مزود التخزين"
+    },
+    {
+      "id": "R11F-09",
+      "priority": "P0",
+      "status": "pending_existing_design",
+      "title": "مراجعة domain apply/idempotency وإعادة الرفع عند retry قبل المصالحة أو ادعاء exactly-once؛ لا تغيير id أو hash لعمليات قائمة"
+    },
+    {
+      "id": "R11F-10",
+      "priority": "P0",
+      "status": "deferred_ui_acceptance",
+      "title": "قبول الرفع والإلغاء وتبديل الصلاحيات والأقفال والنسخ والاستعادة على الويب وAndroid؛ لم ينفذ"
+    },
+    {
+      "id": "R11F-11",
+      "priority": "P0",
+      "status": "pending_next_source_round",
+      "title": "CompanyAdminRepository وcommerce المباشر ثم مراجعة بقية inventory؛ لا ادعاء تغطية جميع المستودعات"
+    },
+    {
+      "id": "R11F-12",
+      "priority": "P1",
+      "status": "pending_existing_plan",
+      "title": "R10 فشل التوصيل والاسترداد ومعرف الدخول الثانوي، ثم دليل ديناميكي/عملات ثم التوصيل والدفع والكتالوج والإشعارات والطباعة وواتساب"
+    }
+  ]
+}

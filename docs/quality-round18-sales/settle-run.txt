@@ -1,0 +1,60 @@
+sales-orders-before-settlement
+- button "الرئيسية علامة التبويب 1 من 5"
+- button "التصنيفات علامة التبويب 2 من 5"
+- button "طلباتي علامة التبويب 3 من 5"
+- button "السلة علامة التبويب 4 من 5"
+- button "حسابي علامة التبويب 5 من 5"
+- button "محلي / دون اتصال محلي / دون اتصال"
+- button "البحث الشامل"
+- heading "طلباتي" [level=2]
+- group:
+  - button "الطلب ORD-0001 shipped · 225 YER"
+sales-remaining-collection-dialog
+- alertdialog:
+  - text: تسجيل دفعة
+  - group:
+    - text: "سند قبض مرتبط بالفاتورة: ORD-0001"
+    - textbox "المبلغ"
+    - button "حساب التحصيل الصندوق النقدي"
+  - button "إلغاء"
+  - button "تأكيد التحصيل"
+sales-overpayment-rejected
+- alertdialog:
+  - text: تسجيل دفعة
+  - group:
+    - text: "سند قبض مرتبط بالفاتورة: ORD-0001"
+    - textbox "المبلغ" [invalid]: "176"
+    - text: أدخل مبلغاً موجباً لا يتجاوز الرصيد.
+    - button "حساب التحصيل الصندوق النقدي"
+  - button "إلغاء"
+  - button "تأكيد التحصيل"
+sales-paid-before-delivery
+- button "الرئيسية علامة التبويب 1 من 5"
+- button "التصنيفات علامة التبويب 2 من 5"
+- button "طلباتي علامة التبويب 3 من 5"
+- button "السلة علامة التبويب 4 من 5"
+- button "حسابي علامة التبويب 5 من 5"
+- button "محلي / دون اتصال محلي / دون اتصال"
+- button "البحث الشامل"
+- heading "السداد والتحصيل" [level=2]
+- button "تحديث"
+- group:
+  - checkbox "الكل" [checked]
+  - checkbox "تم الشحن"
+- group:
+  - 'checkbox "المحصل: الكل"'
+  - 'checkbox "الموصل: الكل"'
+  - 'checkbox "حساب النقدية: الكل"'
+- group:
+  - 'group "طلب رقم ORD-0001 تم الشحن العميل: اختبار دورة البيع المعزولة R18 إجمالي الطلب 225 ر.ي الدفع: عند الاستلام رسوم التوصيل: 25 ر.ي خصم البضائع: 0 ر.ي المدفوع: 225 · المتبقي: 0 أُنشئ: 2026-11-04 11:28 • الموافقة: 2026-11-04 11:29"':
+    - 'group "صنف قبول المشتريات والعملات R16 سعر الوحدة: 100 ر.ي الكمية: 2 إجمالي البند: 200 ر.ي"':
+      - img "صنف قبول المشتريات والعملات R16"
+    - button "الضمان والمرتجعات"
+    - button "توجيه التحصيل والتوصيل"
+    - button "تعليق الفاتورة"
+- text: تم تسجيل تحصيل
+Traceback (most recent call last):
+  File "/home/user/round18-sales/ui_sales_settle.py", line 15, in <module>
+    assert 'تسجيل تحصيل' not in t
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

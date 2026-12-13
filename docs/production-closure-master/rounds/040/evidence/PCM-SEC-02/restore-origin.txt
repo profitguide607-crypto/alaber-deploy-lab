@@ -1,0 +1,3 @@
+origin: found in working tree as server/test/data-witness-host-readonly.test.mjs (correct name uses hyphen, earlier round used "data-witness-host.readonly.test.mjs" -> MISSING was a filename error, not a missing test)
+in-deleted-history: none (git log --diff-filter=D | grep witness = empty)
+restored_from_sha: not needed (file never deleted); present at baseline 92b2f0d

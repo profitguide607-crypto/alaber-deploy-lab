@@ -1,0 +1,13 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":21227,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_keys_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_keys_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":7,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2489}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":null,"column":null,"url":null},"type":"group","time":2494}
+{"test":{"id":3,"name":"5 secure client key path is exact, purpose scoped, read only and no fallback","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_keys_readonly_test.dart"},"type":"testStart","time":2495}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2993}
+{"test":{"id":4,"name":"5 missing secure key does not create, rotate or try accounting/chat slots","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":62,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_keys_readonly_test.dart"},"type":"testStart","time":2996}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3357}
+{"test":{"id":5,"name":"5 wrong scope and altered role names cannot import another key envelope","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":81,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/data_witness_keys_readonly_test.dart"},"type":"testStart","time":3358}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3664}
+{"success":true,"type":"done","time":3695}

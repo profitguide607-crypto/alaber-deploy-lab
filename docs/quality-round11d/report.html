@@ -1,0 +1,60 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>R11-D — حواجز الكتابة والمصالحة</title><style>body{font-family:Arial,sans-serif;max-width:1100px;margin:32px auto;padding:0 20px;line-height:1.8;color:#203747}h1{border:1px solid #abc;border-radius:14px;padding:18px}.notice{background:#fff2d9;padding:16px;border-radius:12px}td,th{border:1px solid #ccd;padding:9px;text-align:right}table{border-collapse:collapse;width:100%}pre{white-space:pre-wrap;direction:ltr;text-align:left}code{direction:ltr;display:inline-block}</style><h1>الجولة R11-D: حراسة الكتابات المحلية وقفل native</h1><p>2026-11-02 — متابعة المصدر <code>7a4cd3149d66c8d13b89b0b4aad62d6865396073</code></p><p class="notice"><strong>تحقق ساكن فقط.</strong> لا بناء أو نشر، لا فتح SQLite من الأدوات، لا معاملات أعمال أو قواعد موازية أو نسخة بيانات فعلية. لا تعديل لنسخة Surge أو بيانات المستخدم. لا شهادة جاهزية إنتاجية.</p><h2>ما أضيف في المصدر</h2><p>حجز isolate قبل أي await في فتح native، ثم قفل ملف تعاوني غير حاجب وحصرية اتصال SQLite، قبل تهيئة المخطط. لا اسم قاعدة بديل ولا حذف لملف القفل، ويظل خطأ الإغلاق مانعاً لإعادة الفتح. تختلف أقفال POSIX وWindows، وحجز isolate يعتمد بيئة Flutter؛ لا ضمان قبول قبل تجربة الأجهزة.</p><p>حاجز على نقاط الكتابة العامة والمعاملات يمنع الكتابة العادية أثناء الصيانة. عمل المالك وحده يحمل capability متصلة بالـlease الحية؛ ينتهي مفعولها عند نهاية الصيانة حتى لأطفال async. أضيف generation للحفظ المؤجل في المساعد المشترك وإقرار استلام العميل. حراسة callback المعاملة المتزامنة تمنع كتابات الأطفال المتأخرة بعد اكتمالها أو رفض Future.</p><p>عند وصول إقرار قديم، يمكن فقط تحرير إرسال غير مؤكد بمعرّف العملية نفسه وبحارس الجيل السابق؛ لا تطبيق لرد قديم أو تقدم cursor. استيراد JSON القديم يفرض quarantine أيضاً، وsetter لا يزيلها دون مسار اعتماد منفذ. لم يضف مسار اعتماد أو نقطة API جديدة.</p><h2>حدود ومخاطر مفتوحة</h2><p>الكتالوج والإشعارات ومستودعات مباشرة أخرى لم تُغلف بالكامل بعد. المنع أثناء الصيانة لا يكفي للحفظ المتأخر بعد انتهائها إن لم يُلتقط الجيل قبل await. لا تدّعِ تغطية شاملة. لم تُجرَ تجارب سلوكية للأقفال أو المعاملات أو النسخ والاستعادة.</p><p>تضم الحزمة تصميم شروط المصالحة مستنداً إلى عقود الخادم الحالية. يوجد حد مراجعة بين استدعاء خدمة الدومين وتسجيل سجل idempotency اللاحق؛ لا يعني ذلك إثبات ترحيل مالي مكرر، لكنه يمنع ادعاء exactly-once قبل مراجعة الدومينات. التصميم لا يتيح اتصالاً استثنائياً أو موافقة ذاتية، ويظل الحظر قائماً.</p><h2>نتائج الفحص</h2><pre>{
+  &quot;phase&quot;: &quot;R11-D&quot;,
+  &quot;date&quot;: &quot;2026-11-02&quot;,
+  &quot;base_commit&quot;: &quot;7a4cd3149d66c8d13b89b0b4aad62d6865396073&quot;,
+  &quot;static_checks_passed&quot;: true,
+  &quot;checks&quot;: {
+    &quot;dart-format-check&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;flutter-analyze&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;typescript-no-emit&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;clean-product-source&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;backup-source-contracts&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;line-limits&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;diff-check&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;backup-guard-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;production-guard-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;restore-script-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    }
+  },
+  &quot;source_contract_count&quot;: 24,
+  &quot;runtime_files_inspected&quot;: 473,
+  &quot;line_length_warning_count&quot;: 16,
+  &quot;route_files_changed&quot;: [],
+  &quot;behavioral_tests_executed&quot;: false,
+  &quot;ui_acceptance_executed&quot;: false,
+  &quot;databases_opened_by_tools&quot;: false,
+  &quot;business_transactions_executed&quot;: false,
+  &quot;parallel_business_database_created&quot;: false,
+  &quot;sqlite_data_backup_created&quot;: false,
+  &quot;builds_executed&quot;: false,
+  &quot;deployed&quot;: false
+}</pre><h2>سجل المهام</h2><table><tr><th>المعرف</th><th>المهمة</th><th>الحالة</th></tr><tr><td>R11D-01</td><td>قفل native قبل فتح القاعدة: حجز isolate وقفل ملف بلا انتظار وحصرية اتصال SQLite؛ بلا قاعدة بديلة</td><td>implemented_source_static_verified</td></tr><tr><td>R11D-02</td><td>حاجز أمام نقاط الكتابة العامة والمعاملات والصفوف والcache وoutbox أثناء الصيانة</td><td>implemented_source_static_verified</td></tr><tr><td>R11D-03</td><td>صلاحية صيانة مرتبطة بالlease الحية؛ سحب صلاحية descendants المؤجلة بعد نهاية العملية</td><td>implemented_source_static_verified</td></tr><tr><td>R11D-04</td><td>generation للكتابات المؤجلة في المساعد المشترك وإقرار استلام العميل؛ رفض الحفظ بعد الصيانة أو الإغلاق</td><td>implemented_source_static_verified</td></tr><tr><td>R11D-05</td><td>رفض كتابة أطفال callback async لمعاملة متزامنة بعد نهايتها، حتى عند رفض Future</td><td>implemented_source_static_verified</td></tr><tr><td>R11D-06</td><td>تحرير حالة إرسال غير مؤكد فقط للحارس السابق للصيانة دون تطبيق رد أو تعديل operation ID</td><td>implemented_source_static_verified</td></tr><tr><td>R11D-07</td><td>استيراد الصفوف القديم يفرض quarantine؛ setter يرفض إزالة الحظر دون مسار اعتماد منفذ</td><td>implemented_source_static_verified</td></tr><tr><td>R11D-08</td><td>شروط المصالحة ومصدر الخادم والشركات والعملات ونتائج العمليات؛ لا endpoint أو زر تفعيل جديد</td><td>design_recorded_not_implemented</td></tr><tr><td>R11D-09</td><td>تغطية المستودعات المباشرة غير المغلفة، خصوصاً الكتالوج والإشعارات؛ الحاجز أثناء الصيانة لا يكفي لحفظ متأخر بعدها</td><td>pending_source_inventory</td></tr><tr><td>R11D-10</td><td>قبول أقفال native/web وحفظ WASM والمعاملات والنسخ والاستعادة على الأجهزة بعد الخطة؛ لم ينفذ</td><td>deferred_ui_acceptance</td></tr><tr><td>R11D-11</td><td>مراجعة الفاصل بين معاملة خدمة الدومين وتسجيل sync_push_idempotency قبل ادعاء exactly-once</td><td>pending_server_review</td></tr><tr><td>R11D-12</td><td>فشل التوصيل والاسترداد قبل الاعتراف بالإيراد ومعرف الدخول الثانوي؛ بعدها جولة الدليل الديناميكي متعدد العملات</td><td>pending_existing_plan</td></tr><tr><td>R11D-13</td><td>التوصيل والدفع والكتالوج والإشعارات والطباعة والواتساب والمساعد وفق السجل الموروث دون تكرار</td><td>pending_existing_plan</td></tr></table><h2>قبول الواجهة المؤجل</h2><ol><li>قبول لاحق من التطبيق الجاهز فقط: نافذتان أو isolateان وعملية ثانية لنفس مساحة native؛ يجب الرفض دون قاعدة بديلة، ثم الفتح بعد إغلاق المالك.</li><li>التحقق على Android وWindows وLinux/macOS من حجز IsolateNameServer وأقفال الملفات وحصرية SQLite. أقفال POSIX تعاونية ومختلفة بين الأنظمة؛ لا قبول نظري.</li><li>أثناء صيانة من المالك، محاولة تعديل منتج/سند/cache من شاشة أخرى: رفض الكتابة قبل أي SQL أعمال، وعدم إعادة المحاولة تلقائياً بعد الصيانة.</li><li>بدء حفظ مؤجل عبر guardDeferredWrites قبل الصيانة، ثم إنهاؤه بعدها: رفضه بسبب generation وعدم إنشاء outbox أو مستند بديل.</li><li>التأكد من أن استعادة SQLite وتصفير الواجهة والseed المحايد الضروري يعمل عبر capability الخاصة فقط؛ أي child future بعد إغلاق lease يرفض الكتابة.</li><li>callback async داخل transaction المتزامنة: rollback ثم منع الكتابة المتأخرة. callback متزامن ومعاملات متداخلة مشروعة يجب أن تبقى ذرية.</li><li>استلام عميل عبر شبكة تبدأ قبل الصيانة؛ لا اعتماد إقرار قديم أو استبدال الإسقاط المحلي بعدها، والعملية تبقى قابلة للمراجعة بمعرّفها الأصلي.</li><li>مصدر JSON القديم: استعادة تجريبية معتمدة لاحقاً لا تزيل quarantine؛ محاولة setter لإزالة العلامة ترفض، ولا اتصال للخادم.</li><li>فشل فتح/قفل/إغلاق native: إبقاء المالك والحظر عند اللزوم، لا حذف lock inode أو فتح اسم آخر. أعطال الأنظمة والتبويبات القديمة تظل بوابة إصدار.</li><li>لا تجرب المصالحة بالخادم الحقيقي: العقد تصميم فقط. التجربة التجارية الواحدة والنسخة SQLite مع الصور تبقيان بعد اكتمال الخطة والاعتماد.</li></ol><h2>التصميم ونقطة المتابعة</h2><p>المراجع التفصيلية: reconnect-design.json وcontinuity.json داخل docs/quality-round11d وفي حزمة الأدلة. جميع مهام الجولات السابقة موروثة دون إسقاط.</p></html>

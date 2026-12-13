@@ -1,0 +1,85 @@
+{
+  "candidate_version": "3.1.0+34",
+  "build_source_commit": "37ec6b5c47462df6d9af4c244bcf22b6e20e270a",
+  "production_allowed": false,
+  "web": {
+    "url": "https://alaber-v25.surge.sh/",
+    "source_commit": "37ec6b5c47462df6d9af4c244bcf22b6e20e270a",
+    "main_js_sha256": "8a646d5781dc523137e63ad1f82697d2e3c8a00338667b64b49179ae0176cedb",
+    "remote_compiled_hash_verified": true,
+    "backend_deployed": false,
+    "production_ready": false,
+    "old_v24_modified": false
+  },
+  "android": {
+    "source_commit": "37ec6b5c47462df6d9af4c244bcf22b6e20e270a",
+    "artifacts": [
+      {
+        "artifact": "Alaber-v25-owner-android-candidates",
+        "artifact_sha256": "c2d59426517a2c7773f91ef727a13590d8634fd87df96f12726c36339435d964",
+        "github_digest_verified": true
+      }
+    ],
+    "apks": [
+      {
+        "name": "app-arm64-v8a-release.apk",
+        "bytes": 35776215,
+        "sha256": "52e6be5dfdb7e8ca2757ac0d408273276e7f2d7ae459229bce1c710e5113c092",
+        "owner_signature_verified": true
+      },
+      {
+        "name": "app-armeabi-v7a-release.apk",
+        "bytes": 34581355,
+        "sha256": "c1f5ebd8f1c2edc2b84d0e7e456a07624998d252e2c6f897a078891986d17657",
+        "owner_signature_verified": true
+      }
+    ],
+    "physical_device_acceptance": false,
+    "production_ready": false,
+    "run_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42504257755"
+  },
+  "tests": {
+    "native_regression": 51,
+    "chrome_image_regression": 8,
+    "candidate_policy": 15,
+    "license_and_category_readonly": 64,
+    "http_security_source_contracts": 4,
+    "known_dependency_vulnerabilities": 0,
+    "flutter_analyze": "clean"
+  },
+  "actual_ui": {
+    "category_save_and_readback": true,
+    "imported_drafts": 13,
+    "imported_photos": 13,
+    "no_warehouse_required_for_draft": true,
+    "no_stock_or_financial_posting": true,
+    "images_byte_identical_to_input": true,
+    "chart_records_reconciled_pdf_excel": 67,
+    "a4_pdf_pages": 3,
+    "image_pages": 3,
+    "image_dimensions": [
+      2480,
+      3507
+    ],
+    "calendar_opened": true,
+    "mobile_and_desktop_preview": true,
+    "anonymous_report_denied": true,
+    "encrypted_backup_saved_and_reselected": true,
+    "restore_same_trial_snapshot_only": true,
+    "reset_performed": false,
+    "closed_database_error_reproduced": false,
+    "external_sync_quarantine_preserved": true
+  },
+  "remaining": [
+    "Physical Android installation and actual system share/printer acceptance (no adb device connected)",
+    "Full purchasing/receiving/sales/collections/returns business cycle not accepted",
+    "Review external input price units before linking/publishing; no inferred price rescale",
+    "Full report-source reconciliation across all business units, permissions and online server",
+    "Thermal 58/80mm printer acceptance and full reference-design comparison",
+    "Source UI polish: user-facing technical image error and long text table wrapping remain review items"
+  ],
+  "source_archive_created": false,
+  "source_uploaded_here": false,
+  "trial_data_in_build": false,
+  "task_count": 101
+}

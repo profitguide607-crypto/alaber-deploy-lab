@@ -1,0 +1,32 @@
+{
+  "phase": "R11-H",
+  "date": "2026-11-02",
+  "base_commit": "e0e454689ab71fd84c09d9ed04fba401019551fd",
+  "status": "source-only static-verified; NOT behaviorally accepted",
+  "next_steps": [
+    "Read R11-H diff, address-replay-contract.json, tasks and AGENTS.md; preserve every inherited task.",
+    "Next source scope: guard remaining cart()/addToCart()/remove()/setQuantity()/checkout() with actor/company/warehouse/database fences; preserve approved invoice snapshots and request keys. Then LocalUserAdminRepository.",
+    "Do not reintroduce repository address HTTP writes or generic /sync/push address writes. Address commands must retain one canonical sender and immutable IDs/hashes.",
+    "Historical address operations remain review-held; no automatic resolution or reconnect approval. Design an owner-authorized reconciliation UI separately without rewriting pending IDs or deleting data.",
+    "Review sender interruption/recovery, cross-device GET freshness and coordinated server/client upgrade; await approved UI acceptance before closing replay risk behaviorally.",
+    "Continue R10 failed delivery/refund, storage provider/locks, dynamic multicurrency chart, delivery/payment/catalog/search/notifications/print/WhatsApp and all inherited release obligations.",
+    "Only after whole-plan approval: matching clean v23 builds, one synthetic UI acceptance session, save/verify SQLite+images, future tests restore that backup."
+  ],
+  "do_not": [
+    "No DB opening, business tests, shadow databases, builds, Surge or other deployment or production migrations during source rounds.",
+    "Never clear restore_review_required, auto-replay legacy addresses, rewrite old operation IDs/request hashes, merge/delete suspected duplicates or reinterpret invoices.",
+    "No all-path coverage, distributed exactly-once or production readiness claims from lexical checks. No SQLite data backup was created here.",
+    "Do not deploy this backend alone against old clients; address write upgrade is coordinated. Preserve identity, design, local-only data and existing upload safeguards."
+  ],
+  "address_single_sender_implemented_in_source": true,
+  "address_atomic_idempotency_implemented_in_source": true,
+  "legacy_address_replay_held_in_source": true,
+  "address_protocol_behaviorally_accepted": false,
+  "historical_reconciliation_complete": false,
+  "restore_review_cleared": false,
+  "reconnect_protocol_approved": false,
+  "all_cart_paths_guarded": false,
+  "builds_executed": false,
+  "deployment_changed": false,
+  "sqlite_data_backup_created": false
+}

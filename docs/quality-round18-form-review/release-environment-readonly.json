@@ -1,0 +1,29 @@
+{
+  "source_commit": "12281b0e949d1de359a23434e48e33c2019071cf",
+  "host_platform": "linux",
+  "tools_on_PATH": {
+    "clang": false,
+    "pkg-config": true,
+    "flutter": false,
+    "xcodebuild": false,
+    "codesign": false,
+    "signtool": false
+  },
+  "production_env_presence_only": {
+    "ALABER_PRODUCTION_RELEASE_ENABLED": false,
+    "ALABER_PRODUCTION_API_URLS": false,
+    "ALABER_ANDROID_KEYSTORE_BASE64": false,
+    "ALABER_ANDROID_KEYSTORE_PASSWORD": false,
+    "ALABER_ANDROID_KEY_ALIAS": false,
+    "ALABER_ANDROID_KEY_PASSWORD": false
+  },
+  "android_key_properties_exists": false,
+  "keys_generated": false,
+  "env_values_logged": false,
+  "release_dispatched": false,
+  "production_release_gate_passed": false,
+  "note": "A true presence flag is not validation of a usable key, server, signing identity or environment. No approval or production signing attempted.",
+  "flutter_sdk_executable_available": true,
+  "gtk+-3.0_available": false,
+  "libsecret-1_available": false
+}

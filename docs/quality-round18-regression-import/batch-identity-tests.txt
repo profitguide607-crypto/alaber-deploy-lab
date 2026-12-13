@@ -1,0 +1,31 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_batch_identity_readonly_test.dart
+00:00 +0: noncolliding identity is unchanged
+00:00 +1: product SKU collision fails before persistence
+00:00 +2: slug collision fails before persistence
+00:00 +3: create variant collision fails before persistence
+00:00 +4: explicitly foreign company is isolated
+00:00 +5: unscoped collision cannot be silently adopted
+00:00 +6: contradictory aliases require review
+00:00 +7: same product dual projections allowed only for identity-equivalent rows
+00:00 +8: divergent same-product cache cannot be overwritten
+00:00 +9: malformed variant cache fails closed
+00:00 +10: batch duplicate sku caught in whole-file preflight
+00:00 +11: batch duplicate slug caught in whole-file preflight
+00:00 +12: batch duplicate variant caught before first callback
+00:00 +13: empty batch cannot claim success
+00:00 +14: unsafe import image URL is preflight-only javascript:alert(1)
+00:00 +15: unsafe import image URL is preflight-only http://host.invalid/x
+00:00 +16: unsafe import image URL is preflight-only https://u:p@host.invalid/x
+00:00 +17: unsafe import image URL is preflight-only https://host.invalid/x?token=secret
+00:00 +18: unsafe import image URL is preflight-only https://host.invalid/x#fragment
+00:00 +19: invalid tail row prevents any inert create callback
+00:00 +20: ordered exact callbacks retain a confirmed prefix
+00:00 +21: unconfirmed pending stops batch and prohibits retry
+00:00 +22: unconfirmed local_pending stops batch and prohibits retry
+00:00 +23: unconfirmed requires_online_commit stops batch and prohibits retry
+00:00 +24: lost image acknowledgement retains created product but no completed row
+00:00 +25: late context cannot advance or publish next row
+00:00 +26: duplicate header cannot overwrite a prior column
+00:00 +27: unclosed CSV quotation is rejected
+00:00 +28: caller late edits do not change the frozen batch plan
+00:00 +29: All tests passed!

@@ -1,0 +1,42 @@
+{
+  "scope": "UI-exported isolated neutral workspace only, no financial cycle",
+  "encrypted_file": "workspace-1793627138634.alabersqlite",
+  "encrypted_sha256": "b9debd806e7ca24fa414ac1ec4129df3b68c029d21814ce7d5a752192a89932b",
+  "archive_entries": [
+    "business.sqlite",
+    "manifest.json"
+  ],
+  "sqlite_sha256": "90199be4d65f88597a68183b62832379e82cbe6bec7b91e9fe5915c7a089a1b6",
+  "sqlite_size": 196608,
+  "integrity_check": "ok",
+  "tables": [
+    "local_schema_meta",
+    "local_entity_registry",
+    "cache_entries",
+    "sync_metadata",
+    "app_settings",
+    "sync_operations",
+    "sync_conflicts",
+    "entity_records"
+  ],
+  "manifests": {
+    "manifest.json": {
+      "format": "alaber-sqlite-media-backup",
+      "version": 1,
+      "createdAt": "2026-11-02T13:45:32.423Z",
+      "localSchemaVersion": 2,
+      "sourceDeviceHash": "4ee55548516bdd5f0e22bbc37c1bd26dae125274604895ea4a261ee69e9767fa",
+      "database": {
+        "name": "business.sqlite",
+        "bytes": 196608,
+        "sha256": "90199be4d65f88597a68183b62832379e82cbe6bec7b91e9fe5915c7a089a1b6"
+      },
+      "images": [],
+      "externalMediaCount": 0,
+      "syncReplayRequiresReview": true
+    }
+  },
+  "server_database_not_used_as_ui_backup": true,
+  "actual_photographs_added": false,
+  "financial_transactions_created": false
+}

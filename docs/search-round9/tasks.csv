@@ -1,0 +1,13 @@
+﻿id,task,status,evidence
+S01,محرك محلي مستقل وتطبيع العربية والأرقام وعزل الشركة,closed,round9_local_search_test.dart
+S02,حقل اقتراحات وسياق ثابت وزر عدسة وإرجاع ID,closed,round9_search_widgets_test.dart
+S03,شاشة مستقلة بفلاتر وتفاصيل وترقيم صفحات,closed,round9_search_widgets_test.dart
+S04,API عامة ومخصصة بالأنواع مع الصلاحيات وDTO,closed,server/test/search*.test.mjs
+S05,بحث المتجر العام ومنع كشف العملاء والدفاتر,closed,server/test/search-http.test.mjs
+S06,ربط النماذج المالية والمشتريات والكتالوج والسلة,closed,source mappings + existing regression tests
+S07,استعادة كاش قديم دون حذف IndexedDB/localStorage,closed,cache-browser.json
+S08,إصلاح v23 المنشورة دون تغيير Dart JS,closed,live-v23-check.json + matching SHA256
+S09,حذف مواقع النسخ v20 وv21 وv22 والإبقاء على v23,closed,surge-sites-final.log + curl 404/200
+S10,دفع المصدر للمستودع وتغليفه,closed,origin/main verified b58ec2170033af0cbee39b47db7c45f884f3ff70
+S11,بناء Android أو Web بميزة البحث,deferred_by_user,لم ينفذ
+S12,نشر API إنتاجية واختبار الهاتف الفعلي,deferred,خارج نطاق هذه الجولة

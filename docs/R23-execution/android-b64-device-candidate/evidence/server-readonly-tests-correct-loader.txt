@@ -1,0 +1,774 @@
+TAP version 13
+# (node:1207) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: legacy assistant batch (assistant_message) is rejected before registration, idempotency, locks or domain writes
+ok 1 - legacy assistant batch (assistant_message) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 1.672189
+  type: 'test'
+  ...
+# Subtest: legacy assistant batch (assistant_message,metadata_probe) is rejected before registration, idempotency, locks or domain writes
+ok 2 - legacy assistant batch (assistant_message,metadata_probe) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 0.192095
+  type: 'test'
+  ...
+# Subtest: legacy assistant batch (metadata_probe,assistant_message) is rejected before registration, idempotency, locks or domain writes
+ok 3 - legacy assistant batch (metadata_probe,assistant_message) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 0.161077
+  type: 'test'
+  ...
+# Subtest: direct domain dispatch cannot bypass explicit-only chat policy
+ok 4 - direct domain dispatch cannot bypass explicit-only chat policy
+  ---
+  duration_ms: 0.651887
+  type: 'test'
+  ...
+# Subtest: company manager feed excludes old assistant content without deleting records or hiding connection config
+ok 5 - company manager feed excludes old assistant content without deleting records or hiding connection config
+  ---
+  duration_ms: 2.575557
+  type: 'test'
+  ...
+# Subtest: anchor backend is mandatory; no file-only or omitted provider fallback exists
+ok 6 - anchor backend is mandatory; no file-only or omitted provider fallback exists
+  ---
+  duration_ms: 36.320256
+  type: 'test'
+  ...
+# Subtest: MODEL: rollback of all witness-directory files cannot roll back the independent checkpoint
+ok 7 - MODEL: rollback of all witness-directory files cannot roll back the independent checkpoint
+  ---
+  duration_ms: 36.021763
+  type: 'test'
+  ...
+# Subtest: MODEL: deletion of witness state cannot reset a live pinned anchor with ownerApproved=true
+ok 8 - MODEL: deletion of witness state cannot reset a live pinned anchor with ownerApproved=true
+  ---
+  duration_ms: 18.68044
+  type: 'test'
+  ...
+# Subtest: anchor ahead with missing exact candidate fails closed instead of guessing committed data
+ok 9 - anchor ahead with missing exact candidate fails closed instead of guessing committed data
+  ---
+  duration_ms: 21.076533
+  type: 'test'
+  ...
+# Subtest: anchor unavailable blocks signed reads and mutation without accepting old local head
+ok 10 - anchor unavailable blocks signed reads and mutation without accepting old local head
+  ---
+  duration_ms: 22.861576
+  type: 'test'
+  ...
+# Subtest: malformed fresh anchor result rejected: identity
+ok 11 - malformed fresh anchor result rejected: identity
+  ---
+  duration_ms: 8.455346
+  type: 'test'
+  ...
+# Subtest: malformed fresh anchor result rejected: negative-generation
+ok 12 - malformed fresh anchor result rejected: negative-generation
+  ---
+  duration_ms: 14.260696
+  type: 'test'
+  ...
+# Subtest: malformed fresh anchor result rejected: fractional-generation
+ok 13 - malformed fresh anchor result rejected: fractional-generation
+  ---
+  duration_ms: 14.500003
+  type: 'test'
+  ...
+# Subtest: malformed fresh anchor result rejected: wrong-checkpoint
+ok 14 - malformed fresh anchor result rejected: wrong-checkpoint
+  ---
+  duration_ms: 17.789729
+  type: 'test'
+  ...
+# Subtest: malformed fresh anchor result rejected: extra-field
+ok 15 - malformed fresh anchor result rejected: extra-field
+  ---
+  duration_ms: 13.636268
+  type: 'test'
+  ...
+# Subtest: MODEL: old counter value with current checkpoint is not accepted as a valid generation
+ok 16 - MODEL: old counter value with current checkpoint is not accepted as a valid generation
+  ---
+  duration_ms: 18.480825
+  type: 'test'
+  ...
+# Subtest: audit failure occurs before any trusted checkpoint advancement or candidate publication
+ok 17 - audit failure occurs before any trusted checkpoint advancement or candidate publication
+  ---
+  duration_ms: 11.84215
+  type: 'test'
+  ...
+# Subtest: candidate persistence failure does not advance trusted anchor or change committed journal
+ok 18 - candidate persistence failure does not advance trusted anchor or change committed journal
+  ---
+  duration_ms: 17.767225
+  type: 'test'
+  ...
+# Subtest: MODEL: refusal before anchor advance discards only uncommitted candidate on next load
+ok 19 - MODEL: refusal before anchor advance discards only uncommitted candidate on next load
+  ---
+  duration_ms: 23.126908
+  type: 'test'
+  ...
+# Subtest: MODEL: lost anchor acknowledgement completes exact candidate without a second advance
+ok 20 - MODEL: lost anchor acknowledgement completes exact candidate without a second advance
+  ---
+  duration_ms: 23.18921
+  type: 'test'
+  ...
+# Subtest: MODEL: final file failure after anchor advance recovers exact staged state on reopen
+ok 21 - MODEL: final file failure after anchor advance recovers exact staged state on reopen
+  ---
+  duration_ms: 27.100564
+  type: 'test'
+  ...
+# Subtest: MODEL: interrupted candidate cleanup is completed without losing final file or advancing again
+ok 22 - MODEL: interrupted candidate cleanup is completed without losing final file or advancing again
+  ---
+  duration_ms: 28.825545
+  type: 'test'
+  ...
+# Subtest: MODEL: tampered staged candidate cannot repair a rolled-back checkpoint
+ok 23 - MODEL: tampered staged candidate cannot repair a rolled-back checkpoint
+  ---
+  duration_ms: 14.105426
+  type: 'test'
+  ...
+# Subtest: MODEL: counter reset or replacement is rejected rather than auto-enrolled
+ok 24 - MODEL: counter reset or replacement is rejected rather than auto-enrolled
+  ---
+  duration_ms: 15.869667
+  type: 'test'
+  ...
+# Subtest: anchor atomic compare-and-advance permits one winning expected generation
+ok 25 - anchor atomic compare-and-advance permits one winning expected generation
+  ---
+  duration_ms: 0.541235
+  type: 'test'
+  ...
+# Subtest: invalid advancement acknowledgement is never accepted: old-generation
+ok 26 - invalid advancement acknowledgement is never accepted: old-generation
+  ---
+  duration_ms: 0.250132
+  type: 'test'
+  ...
+# Subtest: invalid advancement acknowledgement is never accepted: jump-generation
+ok 27 - invalid advancement acknowledgement is never accepted: jump-generation
+  ---
+  duration_ms: 0.096558
+  type: 'test'
+  ...
+# Subtest: invalid advancement acknowledgement is never accepted: wrong-digest
+ok 28 - invalid advancement acknowledgement is never accepted: wrong-digest
+  ---
+  duration_ms: 0.082008
+  type: 'test'
+  ...
+# Subtest: invalid advancement acknowledgement is never accepted: different-anchor
+ok 29 - invalid advancement acknowledgement is never accepted: different-anchor
+  ---
+  duration_ms: 0.078343
+  type: 'test'
+  ...
+# Subtest: anchor checkpoint is bound to exact state, not only its sequence
+ok 30 - anchor checkpoint is bound to exact state, not only its sequence
+  ---
+  duration_ms: 14.135051
+  type: 'test'
+  ...
+# Subtest: old staged candidate cannot impersonate a newer retained anchor checkpoint
+ok 31 - old staged candidate cannot impersonate a newer retained anchor checkpoint
+  ---
+  duration_ms: 29.217598
+  type: 'test'
+  ...
+# Subtest: missing candidate never causes a second advance after an uncertain successful anchor update
+ok 32 - missing candidate never causes a second advance after an uncertain successful anchor update
+  ---
+  duration_ms: 13.111218
+  type: 'test'
+  ...
+# Subtest: existing native transport rejects data-witness-read-v1 sealed without database access or listener
+ok 33 - existing native transport rejects data-witness-read-v1 sealed without database access or listener
+  ---
+  duration_ms: 209.72998
+  type: 'test'
+  ...
+# Subtest: existing native transport rejects data-witness-read-v1 plaintext without database access or listener
+ok 34 - existing native transport rejects data-witness-read-v1 plaintext without database access or listener
+  ---
+  duration_ms: 4.782254
+  type: 'test'
+  ...
+# Subtest: existing native transport rejects data-witness-commit-v1 sealed without database access or listener
+ok 35 - existing native transport rejects data-witness-commit-v1 sealed without database access or listener
+  ---
+  duration_ms: 4.550713
+  type: 'test'
+  ...
+# Subtest: existing native transport rejects data-witness-commit-v1 plaintext without database access or listener
+ok 36 - existing native transport rejects data-witness-commit-v1 plaintext without database access or listener
+  ---
+  duration_ms: 3.267912
+  type: 'test'
+  ...
+# Subtest: existing native transport rejects data-witness-status-v1 sealed without database access or listener
+ok 37 - existing native transport rejects data-witness-status-v1 sealed without database access or listener
+  ---
+  duration_ms: 3.769521
+  type: 'test'
+  ...
+# Subtest: existing native transport rejects data-witness-status-v1 plaintext without database access or listener
+ok 38 - existing native transport rejects data-witness-status-v1 plaintext without database access or listener
+  ---
+  duration_ms: 3.044736
+  type: 'test'
+  ...
+# Subtest: no existing runtime entrypoint binds the witness; configured cloud URL is not native-channel authority
+ok 39 - no existing runtime entrypoint binds the witness; configured cloud URL is not native-channel authority
+  ---
+  duration_ms: 3.303904
+  type: 'test'
+  ...
+# Subtest: 1 same existing host anchor persists pinned CAS head across restart
+ok 40 - 1 same existing host anchor persists pinned CAS head across restart
+  ---
+  duration_ms: 40.606908
+  type: 'test'
+  ...
+# Subtest: 1 concurrent same-head CAS has exactly one successful writer
+ok 41 - 1 concurrent same-head CAS has exactly one successful writer
+  ---
+  duration_ms: 20.090812
+  type: 'test'
+  ...
+# Subtest: 1 refuses wrong-head without changing anchor
+ok 42 - 1 refuses wrong-head without changing anchor
+  ---
+  duration_ms: 25.359566
+  type: 'test'
+  ...
+# Subtest: 1 refuses wrong-generation without changing anchor
+ok 43 - 1 refuses wrong-generation without changing anchor
+  ---
+  duration_ms: 21.485253
+  type: 'test'
+  ...
+# Subtest: 1 refuses wrong-identity without changing anchor
+ok 44 - 1 refuses wrong-identity without changing anchor
+  ---
+  duration_ms: 13.900014
+  type: 'test'
+  ...
+# Subtest: 1 refuses same-head without changing anchor
+ok 45 - 1 refuses same-head without changing anchor
+  ---
+  duration_ms: 13.145076
+  type: 'test'
+  ...
+# Subtest: 1 missing anchor fails closed and enrollment cannot replace a head
+ok 46 - 1 missing anchor fails closed and enrollment cannot replace a head
+  ---
+  duration_ms: 26.929936
+  type: 'test'
+  ...
+# Subtest: 1 full-host rollback remains an explicitly demonstrated separate limitation
+ok 47 - 1 full-host rollback remains an explicitly demonstrated separate limitation
+  ---
+  duration_ms: 19.17351
+  type: 'test'
+  ...
+# Subtest: 3 active host lock cannot be stolen; existing lock inode retained
+ok 48 - 3 active host lock cannot be stolen; existing lock inode retained
+  ---
+  duration_ms: 12.347849
+  type: 'test'
+  ...
+# Subtest: 3 forced-killed lock owner recovers by kernel lock release, no stale-file delete
+ok 49 - 3 forced-killed lock owner recovers by kernel lock release, no stale-file delete
+  ---
+  duration_ms: 246.644661
+  type: 'test'
+  ...
+# Subtest: 3 opt-in process lock wraps existing witness journal without altering protocol
+ok 50 - 3 opt-in process lock wraps existing witness journal without altering protocol
+  ---
+  duration_ms: 21.782423
+  type: 'test'
+  ...
+# Subtest: 5 runtime key witness-signing rejects substitution along actual disk-load path
+ok 51 - 5 runtime key witness-signing rejects substitution along actual disk-load path
+  ---
+  duration_ms: 7.050947
+  type: 'test'
+  ...
+# Subtest: 5 runtime key witness-audit rejects substitution along actual disk-load path
+ok 52 - 5 runtime key witness-audit rejects substitution along actual disk-load path
+  ---
+  duration_ms: 7.010087
+  type: 'test'
+  ...
+# Subtest: 5 runtime key witness-journal rejects substitution along actual disk-load path
+ok 53 - 5 runtime key witness-journal rejects substitution along actual disk-load path
+  ---
+  duration_ms: 5.945262
+  type: 'test'
+  ...
+# Subtest: 5 enrollment never overwrites and cannot run without owner approval
+ok 54 - 5 enrollment never overwrites and cannot run without owner approval
+  ---
+  duration_ms: 3.065189
+  type: 'test'
+  ...
+# Subtest: 4 local process boundary rejects symlink-root
+ok 55 - 4 local process boundary rejects symlink-root
+  ---
+  duration_ms: 1.601287
+  type: 'test'
+  ...
+# Subtest: 4 local process boundary rejects shared-mode
+ok 56 - 4 local process boundary rejects shared-mode
+  ---
+  duration_ms: 1.251685
+  type: 'test'
+  ...
+# Subtest: 4 local process boundary rejects overlap
+ok 57 - 4 local process boundary rejects overlap
+  ---
+  duration_ms: 1.093843
+  type: 'test'
+  ...
+# Subtest: 5 runtime key store refuses permissive file modes before material load
+ok 58 - 5 runtime key store refuses permissive file modes before material load
+  ---
+  duration_ms: 2.568774
+  type: 'test'
+  ...
+# Subtest: 3 kernel mode rejects a legacy orphan lock without deleting it
+ok 59 - 3 kernel mode rejects a legacy orphan lock without deleting it
+  ---
+  duration_ms: 11.796576
+  type: 'test'
+  ...
+# Subtest: 3 legacy callers refuse root marked with kernel lock mode
+ok 60 - 3 legacy callers refuse root marked with kernel lock mode
+  ---
+  duration_ms: 25.252868
+  type: 'test'
+  ...
+# Subtest: 5 key enrollment rejects using accounting or chat roots as key storage
+ok 61 - 5 key enrollment rejects using accounting or chat roots as key storage
+  ---
+  duration_ms: 1.548338
+  type: 'test'
+  ...
+# Subtest: 3 locks belong to exact root inode, not a shared current-directory filename
+ok 62 - 3 locks belong to exact root inode, not a shared current-directory filename
+  ---
+  duration_ms: 17.99791
+  type: 'test'
+  ...
+# Subtest: 4 readonly host collector reports only local fixture metadata and never claims deployed acceptance
+ok 63 - 4 readonly host collector reports only local fixture metadata and never claims deployed acceptance
+  ---
+  duration_ms: 41.99031
+  type: 'test'
+  ...
+# Subtest: 1 witness compare-and-swap stores opaque commitment and signed audit atomically without business/chat connection
+ok 64 - 1 witness compare-and-swap stores opaque commitment and signed audit atomically without business/chat connection
+  ---
+  duration_ms: 48.384601
+  type: 'test'
+  ...
+# Subtest: 1 witness persists across service close/reopen with a fresh read challenge
+ok 65 - 1 witness persists across service close/reopen with a fresh read challenge
+  ---
+  duration_ms: 29.484603
+  type: 'test'
+  ...
+# Subtest: 1 stale preapproved base cannot overwrite a later witness commitment
+ok 66 - 1 stale preapproved base cannot overwrite a later witness commitment
+  ---
+  duration_ms: 32.136249
+  type: 'test'
+  ...
+# Subtest: 1 rejects changed signed request scope
+ok 67 - 1 rejects changed signed request scope
+  ---
+  duration_ms: 11.017086
+  type: 'test'
+  ...
+# Subtest: 1 rejects changed signed request device
+ok 68 - 1 rejects changed signed request device
+  ---
+  duration_ms: 13.004645
+  type: 'test'
+  ...
+# Subtest: 1 rejects changed signed request nonce
+ok 69 - 1 rejects changed signed request nonce
+  ---
+  duration_ms: 14.104154
+  type: 'test'
+  ...
+# Subtest: 1 rejects changed signed request protocol
+ok 70 - 1 rejects changed signed request protocol
+  ---
+  duration_ms: 7.177565
+  type: 'test'
+  ...
+# Subtest: 1 rejects changed signed request issued_at
+ok 71 - 1 rejects changed signed request issued_at
+  ---
+  duration_ms: 9.501388
+  type: 'test'
+  ...
+# Subtest: 1 replayed same mutation cannot advance witness twice
+ok 72 - 1 replayed same mutation cannot advance witness twice
+  ---
+  duration_ms: 14.025694
+  type: 'test'
+  ...
+# Subtest: 1 expired head receipt is rejected even in a newly signed mutation frame
+ok 73 - 1 expired head receipt is rejected even in a newly signed mutation frame
+  ---
+  duration_ms: 11.134287
+  type: 'test'
+  ...
+# Subtest: 3 crash afterStage recovers status without automatic stale-approval replay
+ok 74 - 3 crash afterStage recovers status without automatic stale-approval replay
+  ---
+  duration_ms: 12.164602
+  type: 'test'
+  ...
+# Subtest: 3 crash afterRemote recovers status without automatic stale-approval replay
+ok 75 - 3 crash afterRemote recovers status without automatic stale-approval replay
+  ---
+  duration_ms: 18.179267
+  type: 'test'
+  ...
+# Subtest: 2 audit failure before local staging leaves no pending object or server commit
+ok 76 - 2 audit failure before local staging leaves no pending object or server commit
+  ---
+  duration_ms: 7.608749
+  type: 'test'
+  ...
+# Subtest: 3 complete local rollback cannot erase the independent witness head
+ok 77 - 3 complete local rollback cannot erase the independent witness head
+  ---
+  duration_ms: 27.362641
+  type: 'test'
+  ...
+# Subtest: 3 lost server journal does not silently reinitialize or accept an older epoch
+ok 78 - 3 lost server journal does not silently reinitialize or accept an older epoch
+  ---
+  duration_ms: 6.487535
+  type: 'test'
+  ...
+# Subtest: 3 witness lock is exclusive and stale locks are never silently stolen
+ok 79 - 3 witness lock is exclusive and stale locks are never silently stolen
+  ---
+  duration_ms: 9.556323
+  type: 'test'
+  ...
+# Subtest: 4 witness root cannot be the accounting or old-chat root or a nested directory
+ok 80 - 4 witness root cannot be the accounting or old-chat root or a nested directory
+  ---
+  duration_ms: 8.361227
+  type: 'test'
+  ...
+# Subtest: 4 witness refuses symlink alias to a forbidden store
+ok 81 - 4 witness refuses symlink alias to a forbidden store
+  ---
+  duration_ms: 8.853542
+  type: 'test'
+  ...
+# Subtest: 4 public-readable witness root is rejected
+ok 82 - 4 public-readable witness root is rejected
+  ---
+  duration_ms: 10.447769
+  type: 'test'
+  ...
+# Subtest: 5 equal underlying root values are rejected, not merely differently named
+ok 83 - 5 equal underlying root values are rejected, not merely differently named
+  ---
+  duration_ms: 5.762698
+  type: 'test'
+  ...
+# Subtest: 5 wrong server encryption or audit key cannot read/advance existing journal
+ok 84 - 5 wrong server encryption or audit key cannot read/advance existing journal
+  ---
+  duration_ms: 9.929559
+  type: 'test'
+  ...
+# Subtest: 5 client data root is necessary for local plaintext; witness signing and audit roots do not decrypt it
+ok 85 - 5 client data root is necessary for local plaintext; witness signing and audit roots do not decrypt it
+  ---
+  duration_ms: 13.30677
+  type: 'test'
+  ...
+# Subtest: 6 reference protocol refuses media or binary-file inputs {"kind":"media","payload":{}}
+ok 86 - 6 reference protocol refuses media or binary-file inputs {"kind":"media","payload":{}}
+  ---
+  duration_ms: 7.730671
+  type: 'test'
+  ...
+# Subtest: 6 reference protocol refuses media or binary-file inputs {"kind":"data","payload":{"media":"not allowed"}}
+ok 87 - 6 reference protocol refuses media or binary-file inputs {"kind":"data","payload":{"media":"not allowed"}}
+  ---
+  duration_ms: 9.540124
+  type: 'test'
+  ...
+# Subtest: 6 reference protocol refuses media or binary-file inputs {"kind":"data","payload":{"bytes":[1,2]}}
+ok 88 - 6 reference protocol refuses media or binary-file inputs {"kind":"data","payload":{"bytes":[1,2]}}
+  ---
+  duration_ms: 8.185886
+  type: 'test'
+  ...
+# Subtest: 6 reference protocol refuses media or binary-file inputs {"kind":"data","payload":{"file":"not allowed"}}
+ok 89 - 6 reference protocol refuses media or binary-file inputs {"kind":"data","payload":{"file":"not allowed"}}
+  ---
+  duration_ms: 6.258243
+  type: 'test'
+  ...
+# Subtest: 6 server receipt cannot be forged by a different Ed25519 key
+ok 90 - 6 server receipt cannot be forged by a different Ed25519 key
+  ---
+  duration_ms: 9.515909
+  type: 'test'
+  ...
+# Subtest: 6 old signed response replay fails a new random request challenge
+ok 91 - 6 old signed response replay fails a new random request challenge
+  ---
+  duration_ms: 6.438505
+  type: 'test'
+  ...
+# Subtest: 2 changed reviewed head cannot reach witness mutation
+ok 92 - 2 changed reviewed head cannot reach witness mutation
+  ---
+  duration_ms: 8.664625
+  type: 'test'
+  ...
+# Subtest: 2 changed reviewed operation cannot reach witness mutation
+ok 93 - 2 changed reviewed operation cannot reach witness mutation
+  ---
+  duration_ms: 6.531357
+  type: 'test'
+  ...
+# Subtest: 2 changed reviewed ciphertext cannot reach witness mutation
+ok 94 - 2 changed reviewed ciphertext cannot reach witness mutation
+  ---
+  duration_ms: 10.985209
+  type: 'test'
+  ...
+# Subtest: 2 changed reviewed approval cannot reach witness mutation
+ok 95 - 2 changed reviewed approval cannot reach witness mutation
+  ---
+  duration_ms: 7.028625
+  type: 'test'
+  ...
+# Subtest: 2 false owner approval does not stage or mutate anything
+ok 96 - 2 false owner approval does not stage or mutate anything
+  ---
+  duration_ms: 10.123912
+  type: 'test'
+  ...
+# Subtest: 2 witness audit failure before file publication preserves byte-identical original head
+ok 97 - 2 witness audit failure before file publication preserves byte-identical original head
+  ---
+  duration_ms: 8.517165
+  type: 'test'
+  ...
+# Subtest: 2 two concurrent mutations do not lose an acknowledged witness head
+ok 98 - 2 two concurrent mutations do not lose an acknowledged witness head
+  ---
+  duration_ms: 29.118799
+  type: 'test'
+  ...
+# Subtest: 3 altered final command remains unconfirmed and status recovery never resubmits commit
+ok 99 - 3 altered final command remains unconfirmed and status recovery never resubmits commit
+  ---
+  duration_ms: 16.454366
+  type: 'test'
+  ...
+# Subtest: 3 altered final sequence remains unconfirmed and status recovery never resubmits commit
+ok 100 - 3 altered final sequence remains unconfirmed and status recovery never resubmits commit
+  ---
+  duration_ms: 20.916239
+  type: 'test'
+  ...
+# Subtest: 3 altered final head remains unconfirmed and status recovery never resubmits commit
+ok 101 - 3 altered final head remains unconfirmed and status recovery never resubmits commit
+  ---
+  duration_ms: 18.55102
+  type: 'test'
+  ...
+# Subtest: 3 altered final commit remains unconfirmed and status recovery never resubmits commit
+ok 102 - 3 altered final commit remains unconfirmed and status recovery never resubmits commit
+  ---
+  duration_ms: 19.287192
+  type: 'test'
+  ...
+# Subtest: 3 an old completed operation cannot be promoted as current after another device-generation head
+ok 103 - 3 an old completed operation cannot be promoted as current after another device-generation head
+  ---
+  duration_ms: 28.578228
+  type: 'test'
+  ...
+# Subtest: 3 modified local pending evidence cannot be recovered into plaintext
+ok 104 - 3 modified local pending evidence cannot be recovered into plaintext
+  ---
+  duration_ms: 14.861374
+  type: 'test'
+  ...
+# Subtest: 3 signed read of a different server epoch is not silently accepted
+ok 105 - 3 signed read of a different server epoch is not silently accepted
+  ---
+  duration_ms: 8.396251
+  type: 'test'
+  ...
+# Subtest: 3 corrupted encrypted witness file fails closed rather than resetting sequence
+ok 106 - 3 corrupted encrypted witness file fails closed rather than resetting sequence
+  ---
+  duration_ms: 11.248645
+  type: 'test'
+  ...
+# Subtest: 4 forbid roots are canonicalized, not compared by different path names only
+ok 107 - 4 forbid roots are canonicalized, not compared by different path names only
+  ---
+  duration_ms: 6.317184
+  type: 'test'
+  ...
+# Subtest: 4 no default witness root or implicit reuse is available
+ok 108 - 4 no default witness root or implicit reuse is available
+  ---
+  duration_ms: 7.914247
+  type: 'test'
+  ...
+# Subtest: 5 witness key buffers are copied and cannot be replaced by caller mutation after construction
+ok 109 - 5 witness key buffers are copied and cannot be replaced by caller mutation after construction
+  ---
+  duration_ms: 13.638121
+  type: 'test'
+  ...
+# Subtest: 6 witness frame never accepts data or media field media
+ok 110 - 6 witness frame never accepts data or media field media
+  ---
+  duration_ms: 11.179872
+  type: 'test'
+  ...
+# Subtest: 6 witness frame never accepts data or media field payload
+ok 111 - 6 witness frame never accepts data or media field payload
+  ---
+  duration_ms: 12.581746
+  type: 'test'
+  ...
+# Subtest: 6 witness frame never accepts data or media field ciphertext
+ok 112 - 6 witness frame never accepts data or media field ciphertext
+  ---
+  duration_ms: 10.737142
+  type: 'test'
+  ...
+# Subtest: 6 witness frame never accepts data or media field plaintext
+ok 113 - 6 witness frame never accepts data or media field plaintext
+  ---
+  duration_ms: 9.664745
+  type: 'test'
+  ...
+# Subtest: 6 oversized request and overdeep canonical values fail before journal mutation
+ok 114 - 6 oversized request and overdeep canonical values fail before journal mutation
+  ---
+  duration_ms: 9.13518
+  type: 'test'
+  ...
+# Subtest: 1 MODEL: full server journal rollback fails against independently retained anchor
+ok 115 - 1 MODEL: full server journal rollback fails against independently retained anchor
+  ---
+  duration_ms: 18.608801
+  type: 'test'
+  ...
+# Subtest: 5 client construction rejects actual root collision client-encryption-equals-auth
+ok 116 - 5 client construction rejects actual root collision client-encryption-equals-auth
+  ---
+  duration_ms: 13.729881
+  type: 'test'
+  ...
+# Subtest: 5 client construction rejects actual root collision client-encryption-equals-audit
+ok 117 - 5 client construction rejects actual root collision client-encryption-equals-audit
+  ---
+  duration_ms: 6.69325
+  type: 'test'
+  ...
+# Subtest: 5 client construction rejects actual root collision client-encryption-equals-accounting
+ok 118 - 5 client construction rejects actual root collision client-encryption-equals-accounting
+  ---
+  duration_ms: 13.830639
+  type: 'test'
+  ...
+# Subtest: 5 client construction rejects actual root collision client-encryption-equals-chat
+ok 119 - 5 client construction rejects actual root collision client-encryption-equals-chat
+  ---
+  duration_ms: 7.787248
+  type: 'test'
+  ...
+# Subtest: 3 empty restored client cannot silently enroll itself over a nonempty witness
+ok 120 - 3 empty restored client cannot silently enroll itself over a nonempty witness
+  ---
+  duration_ms: 15.937797
+  type: 'test'
+  ...
+# Subtest: 3 old committed local receipt is verified, not just compared by sequence
+ok 121 - 3 old committed local receipt is verified, not just compared by sequence
+  ---
+  duration_ms: 24.930962
+  type: 'test'
+  ...
+# Subtest: 3 offline witness does not produce a successful read or implicit offline acceptance
+ok 122 - 3 offline witness does not produce a successful read or implicit offline acceptance
+  ---
+  duration_ms: 26.019991
+  type: 'test'
+  ...
+# Subtest: 1 explicitly approved provision cannot overwrite an existing server epoch
+ok 123 - 1 explicitly approved provision cannot overwrite an existing server epoch
+  ---
+  duration_ms: 7.808059
+  type: 'test'
+  ...
+# Subtest: 2 journal encryption/write failure leaves original encrypted checkpoint unchanged
+ok 124 - 2 journal encryption/write failure leaves original encrypted checkpoint unchanged
+  ---
+  duration_ms: 15.731655
+  type: 'test'
+  ...
+# Subtest: 6 unknown top-level fields are rejected for data-witness-read-v1
+ok 125 - 6 unknown top-level fields are rejected for data-witness-read-v1
+  ---
+  duration_ms: 11.483347
+  type: 'test'
+  ...
+# Subtest: 6 unknown top-level fields are rejected for data-witness-status-v1
+ok 126 - 6 unknown top-level fields are rejected for data-witness-status-v1
+  ---
+  duration_ms: 16.739608
+  type: 'test'
+  ...
+# Subtest: 5 same Ed25519 identity cannot serve as both device and server witness authority
+ok 127 - 5 same Ed25519 identity cannot serve as both device and server witness authority
+  ---
+  duration_ms: 13.142491
+  type: 'test'
+  ...
+1..127
+# tests 127
+# suites 0
+# pass 127
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4709.170967

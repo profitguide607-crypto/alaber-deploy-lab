@@ -1,0 +1,85 @@
+{
+  "phase": "R11-D",
+  "inherits": "../quality-round11c/tasks.json",
+  "inherited_tasks_preserved": true,
+  "tasks": [
+    {
+      "id": "R11D-01",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "قفل native قبل فتح القاعدة: حجز isolate وقفل ملف بلا انتظار وحصرية اتصال SQLite؛ بلا قاعدة بديلة"
+    },
+    {
+      "id": "R11D-02",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "حاجز أمام نقاط الكتابة العامة والمعاملات والصفوف والcache وoutbox أثناء الصيانة"
+    },
+    {
+      "id": "R11D-03",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "صلاحية صيانة مرتبطة بالlease الحية؛ سحب صلاحية descendants المؤجلة بعد نهاية العملية"
+    },
+    {
+      "id": "R11D-04",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "generation للكتابات المؤجلة في المساعد المشترك وإقرار استلام العميل؛ رفض الحفظ بعد الصيانة أو الإغلاق"
+    },
+    {
+      "id": "R11D-05",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "رفض كتابة أطفال callback async لمعاملة متزامنة بعد نهايتها، حتى عند رفض Future"
+    },
+    {
+      "id": "R11D-06",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "تحرير حالة إرسال غير مؤكد فقط للحارس السابق للصيانة دون تطبيق رد أو تعديل operation ID"
+    },
+    {
+      "id": "R11D-07",
+      "priority": "P0",
+      "status": "implemented_source_static_verified",
+      "title": "استيراد الصفوف القديم يفرض quarantine؛ setter يرفض إزالة الحظر دون مسار اعتماد منفذ"
+    },
+    {
+      "id": "R11D-08",
+      "priority": "P0",
+      "status": "design_recorded_not_implemented",
+      "title": "شروط المصالحة ومصدر الخادم والشركات والعملات ونتائج العمليات؛ لا endpoint أو زر تفعيل جديد"
+    },
+    {
+      "id": "R11D-09",
+      "priority": "P0",
+      "status": "pending_source_inventory",
+      "title": "تغطية المستودعات المباشرة غير المغلفة، خصوصاً الكتالوج والإشعارات؛ الحاجز أثناء الصيانة لا يكفي لحفظ متأخر بعدها"
+    },
+    {
+      "id": "R11D-10",
+      "priority": "P0",
+      "status": "deferred_ui_acceptance",
+      "title": "قبول أقفال native/web وحفظ WASM والمعاملات والنسخ والاستعادة على الأجهزة بعد الخطة؛ لم ينفذ"
+    },
+    {
+      "id": "R11D-11",
+      "priority": "P0",
+      "status": "pending_server_review",
+      "title": "مراجعة الفاصل بين معاملة خدمة الدومين وتسجيل sync_push_idempotency قبل ادعاء exactly-once"
+    },
+    {
+      "id": "R11D-12",
+      "priority": "P0",
+      "status": "pending_existing_plan",
+      "title": "فشل التوصيل والاسترداد قبل الاعتراف بالإيراد ومعرف الدخول الثانوي؛ بعدها جولة الدليل الديناميكي متعدد العملات"
+    },
+    {
+      "id": "R11D-13",
+      "priority": "P1",
+      "status": "pending_existing_plan",
+      "title": "التوصيل والدفع والكتالوج والإشعارات والطباعة والواتساب والمساعد وفق السجل الموروث دون تكرار"
+    }
+  ]
+}

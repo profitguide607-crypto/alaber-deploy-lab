@@ -1,0 +1,210 @@
+TAP version 13
+# (node:49851) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: legacy assistant batch (assistant_message) is rejected before registration, idempotency, locks or domain writes
+ok 1 - legacy assistant batch (assistant_message) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 1.654615
+  type: 'test'
+  ...
+# Subtest: legacy assistant batch (assistant_message,metadata_probe) is rejected before registration, idempotency, locks or domain writes
+ok 2 - legacy assistant batch (assistant_message,metadata_probe) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 0.174622
+  type: 'test'
+  ...
+# Subtest: legacy assistant batch (metadata_probe,assistant_message) is rejected before registration, idempotency, locks or domain writes
+ok 3 - legacy assistant batch (metadata_probe,assistant_message) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 0.125306
+  type: 'test'
+  ...
+# Subtest: direct domain dispatch cannot bypass explicit-only chat policy
+ok 4 - direct domain dispatch cannot bypass explicit-only chat policy
+  ---
+  duration_ms: 0.936766
+  type: 'test'
+  ...
+# Subtest: company manager feed excludes old assistant content without deleting records or hiding connection config
+ok 5 - company manager feed excludes old assistant content without deleting records or hiding connection config
+  ---
+  duration_ms: 7.847611
+  type: 'test'
+  ...
+# (node:49859) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: synchronous effect and acknowledgement commit together with service transaction calls unchanged
+ok 6 - synchronous effect and acknowledgement commit together with service transaction calls unchanged
+  ---
+  duration_ms: 5.479233
+  type: 'test'
+  ...
+# Subtest: failure after domain COMMIT but before acknowledgement rolls back the effect
+ok 7 - failure after domain COMMIT but before acknowledgement rolls back the effect
+  ---
+  duration_ms: 1.50015
+  type: 'test'
+  ...
+# Subtest: failure inside a service transaction does not persist an effect or an ack
+ok 8 - failure inside a service transaction does not persist an effect or an ack
+  ---
+  duration_ms: 0.613451
+  type: 'test'
+  ...
+# Subtest: existing command-local savepoints and recoverable nested rollbacks preserve original semantics
+ok 9 - existing command-local savepoints and recoverable nested rollbacks preserve original semantics
+  ---
+  duration_ms: 1.679923
+  type: 'test'
+  ...
+# Subtest: multiple synchronous service commits remain inside one atomic envelope
+ok 10 - multiple synchronous service commits remain inside one atomic envelope
+  ---
+  duration_ms: 0.697993
+  type: 'test'
+  ...
+# Subtest: async callbacks are rejected before invocation and custom thenables cannot commit
+ok 11 - async callbacks are rejected before invocation and custom thenables cannot commit
+  ---
+  duration_ms: 0.578664
+  type: 'test'
+  ...
+# Subtest: unbalanced service transaction is rolled back and the connection remains usable
+ok 12 - unbalanced service transaction is rolled back and the connection remains usable
+  ---
+  duration_ms: 0.675174
+  type: 'test'
+  ...
+# Subtest: outer transaction ownership is not stolen or rolled back
+ok 13 - outer transaction ownership is not stolen or rolled back
+  ---
+  duration_ms: 0.43365
+  type: 'test'
+  ...
+# Subtest: reentrant scope, bare COMMIT and compound transaction control fail closed
+ok 14 - reentrant scope, bare COMMIT and compound transaction control fail closed
+  ---
+  duration_ms: 0.953952
+  type: 'test'
+  ...
+# Subtest: comment-prefixed control and opaque exec cannot escape the envelope
+ok 15 - comment-prefixed control and opaque exec cannot escape the envelope
+  ---
+  duration_ms: 0.919284
+  type: 'test'
+  ...
+# Subtest: connection method descriptors are restored exactly after success and failure
+ok 16 - connection method descriptors are restored exactly after success and failure
+  ---
+  duration_ms: 0.556255
+  type: 'test'
+  ...
+# Subtest: audited domain allowlist excludes network/assistant and unknown operations before dispatch
+ok 17 - audited domain allowlist excludes network/assistant and unknown operations before dispatch
+  ---
+  duration_ms: 0.196113
+  type: 'test'
+  ...
+# (node:49867) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the actual push coordinator commits counter effect, feed and ack once across a lost response retry
+ok 18 - the actual push coordinator commits counter effect, feed and ack once across a lost response retry
+  ---
+  duration_ms: 3.973314
+  type: 'test'
+  ...
+# Subtest: ack persistence failure after a service commit leaves no effect/event and retry is safe
+ok 19 - ack persistence failure after a service commit leaves no effect/event and retry is safe
+  ---
+  duration_ms: 1.889468
+  type: 'test'
+  ...
+# Subtest: event persistence failure rolls back the fake effect before acknowledgement and releases the entity lease
+ok 20 - event persistence failure rolls back the fake effect before acknowledgement and releases the entity lease
+  ---
+  duration_ms: 0.968353
+  type: 'test'
+  ...
+# Subtest: unsupported asynchronous path is refused before the applier is ever invoked
+ok 21 - unsupported asynchronous path is refused before the applier is ever invoked
+  ---
+  duration_ms: 1.043829
+  type: 'test'
+  ...
+# (node:49875) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: pull scopes cart metadata to actor AND registered company, keeping personal addresses private
+ok 22 - pull scopes cart metadata to actor AND registered company, keeping personal addresses private
+  ---
+  duration_ms: 3.175775
+  type: 'test'
+  ...
+# Subtest: latest version excludes unowned legacy company records and other actors personal carts
+ok 23 - latest version excludes unowned legacy company records and other actors personal carts
+  ---
+  duration_ms: 0.693789
+  type: 'test'
+  ...
+# Subtest: pull rejects malformed cursors and invalid limits before any database access
+ok 24 - pull rejects malformed cursors and invalid limits before any database access
+  ---
+  duration_ms: 0.957595
+  type: 'test'
+  ...
+# Subtest: valid page limits and safe cursor boundaries retain deterministic cursor progression
+ok 25 - valid page limits and safe cursor boundaries retain deterministic cursor progression
+  ---
+  duration_ms: 0.868205
+  type: 'test'
+  ...
+# Subtest: resolution keys isolate identical operation IDs by account and device, preserving legacy metadata
+ok 26 - resolution keys isolate identical operation IDs by account and device, preserving legacy metadata
+  ---
+  duration_ms: 1.223905
+  type: 'test'
+  ...
+# Subtest: legacy resolution without device remains supported only when unambiguous
+ok 27 - legacy resolution without device remains supported only when unambiguous
+  ---
+  duration_ms: 0.840317
+  type: 'test'
+  ...
+# Subtest: accepted operations, invalid metadata and another account cannot become conflict resolutions
+ok 28 - accepted operations, invalid metadata and another account cannot become conflict resolutions
+  ---
+  duration_ms: 1.055478
+  type: 'test'
+  ...
+# Subtest: device revocation, lost membership and company mismatch block resolution writes
+ok 29 - device revocation, lost membership and company mismatch block resolution writes
+  ---
+  duration_ms: 0.933138
+  type: 'test'
+  ...
+# Subtest: repeated resolution updates only the same scoped metadata row
+ok 30 - repeated resolution updates only the same scoped metadata row
+  ---
+  duration_ms: 0.932796
+  type: 'test'
+  ...
+# Subtest: a pre-existing mismatched owner at the scoped key is never overwritten
+ok 31 - a pre-existing mismatched owner at the scoped key is never overwritten
+  ---
+  duration_ms: 1.384144
+  type: 'test'
+  ...
+# Subtest: controller binds resolution lookup to the device proof already checked by its guard
+ok 32 - controller binds resolution lookup to the device proof already checked by its guard
+  ---
+  duration_ms: 0.316918
+  type: 'test'
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1615.701239

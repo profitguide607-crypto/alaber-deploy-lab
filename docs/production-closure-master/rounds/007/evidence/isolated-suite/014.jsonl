@@ -1,0 +1,17 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":21570,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_authority_recovery_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_authority_recovery_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":5}
+{"count":1,"time":18,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2372}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":null,"column":null,"url":null},"type":"group","time":2374}
+{"test":{"id":3,"name":"late secure write retains original scoped recovery proof but cannot publish success for a new account","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":22,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_authority_recovery_readonly_test.dart"},"type":"testStart","time":2375}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2582}
+{"test":{"id":4,"name":"guest endpoint 401 never refreshes or clears an unrelated account session","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_authority_recovery_readonly_test.dart"},"type":"testStart","time":2583}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2607}
+{"test":{"id":5,"name":"guest proof cannot promote cached account with bearer authority null","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":71,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_authority_recovery_readonly_test.dart"},"type":"testStart","time":2608}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2646}
+{"test":{"id":6,"name":"guest proof cannot promote cached account with bearer authority https://another-issuer.invalid/v1","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":71,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_authority_recovery_readonly_test.dart"},"type":"testStart","time":2647}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2676}
+{"test":{"id":7,"name":"account preview without the original scoped guest proof has no network side effects","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":90,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_authority_recovery_readonly_test.dart"},"type":"testStart","time":2676}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2690}
+{"success":true,"type":"done","time":2707}

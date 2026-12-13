@@ -1,0 +1,122 @@
+{
+  "url": "http://127.0.0.1:8767/",
+  "source_commit": "e6f7af4486443292577723d4b8a433ddccea422e",
+  "release": "v24-review-fbc4b5eabc90a940",
+  "js_sha256_verified": true,
+  "cases": [
+    {
+      "viewport": "desktop",
+      "first_frame": true,
+      "http_status": 200,
+      "reload_status": 200,
+      "page_errors": [],
+      "failed_assets": [],
+      "blocked_external_or_business_requests": [
+        {
+          "url": "https://fonts.gstatic.com/s/notosansarabic/v28/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfyGyvvnCBFQLaig.woff2",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/notosansarabic/v28/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfyGyvvnCBFQLaig.woff2",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/notosansarabic/v28/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfyGyvvnCBFQLaig.woff2",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/notosansindicsiyaqnumbers/v16/6xK5dTJFKcWIu4bpRBjRZRpsIYHabOeZ8UZLubTzpXNHKx2TPOpVd5Iu.woff2",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/notosansindicsiyaqnumbers/v16/6xK5dTJFKcWIu4bpRBjRZRpsIYHabOeZ8UZLubTzpXNHKx2TPOpVd5Iu.woff2",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/notosansindicsiyaqnumbers/v16/6xK5dTJFKcWIu4bpRBjRZRpsIYHabOeZ8UZLubTzpXNHKx2TPOpVd5Iu.woff2",
+          "method": "GET"
+        }
+      ],
+      "guest_routes": [
+        {
+          "path": "catalog",
+          "url": "http://127.0.0.1:8767/#/catalog",
+          "visited": true
+        },
+        {
+          "path": "categories",
+          "url": "http://127.0.0.1:8767/#/categories",
+          "visited": true
+        },
+        {
+          "path": "account",
+          "url": "http://127.0.0.1:8767/#/account",
+          "visited": true
+        }
+      ],
+      "service_workers": 0,
+      "no_credentials_or_business_transactions": true
+    },
+    {
+      "viewport": "mobile",
+      "first_frame": true,
+      "http_status": 200,
+      "reload_status": 200,
+      "page_errors": [],
+      "failed_assets": [],
+      "blocked_external_or_business_requests": [
+        {
+          "url": "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/notocoloremoji/v32/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFabsE4tq3luCC7p-aXxcn.3.woff2",
+          "method": "GET"
+        }
+      ],
+      "guest_routes": [
+        {
+          "path": "catalog",
+          "url": "http://127.0.0.1:8767/#/catalog",
+          "visited": true
+        },
+        {
+          "path": "categories",
+          "url": "http://127.0.0.1:8767/#/categories",
+          "visited": true
+        },
+        {
+          "path": "account",
+          "url": "http://127.0.0.1:8767/#/account",
+          "visited": true
+        }
+      ],
+      "service_workers": 0,
+      "no_credentials_or_business_transactions": true
+    }
+  ],
+  "passed": false,
+  "admin_save_or_backend_contract_acceptance": false,
+  "financial_or_stock_acceptance": false
+}
+Traceback (most recent call last):
+  File "/home/user/r20_browser_check.py", line 52, in <module>
+    (O/f'{label}-browser.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2));assert result['passed']
+                                                                                                                                                             ~~~~~~^^^^^^^^^^
+AssertionError

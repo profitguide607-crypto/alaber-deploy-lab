@@ -1,0 +1,54 @@
+{
+  "round": "R18",
+  "continuation_commit": "273feae2755c7a901d5e5ee313ccca5434e400f5",
+  "accepted": 15,
+  "total": 38,
+  "tasks": [
+    {
+      "id": "G3-ROOT",
+      "status": "root_cause_confirmed_actual_UI_awaiting_approved_business_configuration",
+      "evidence": "ui/shipping-latest.png; ui/banks-latest.png"
+    },
+    {
+      "id": "G3-REFRESH",
+      "status": "source_fixed_not_financially_accepted",
+      "commit": "5d7d678aca11b04dcd80617452068a11ef98f855"
+    },
+    {
+      "id": "G2-FX",
+      "status": "source_implemented_UI_no_missing_correction_not_financially_accepted",
+      "commit": "ba39ef9bc450f94ecff9f610696f302811195a3f"
+    },
+    {
+      "id": "G4-STATEMENT",
+      "status": "source_hardened_15_readonly_checks_not_financially_accepted",
+      "commit": "25730c2990df07be819f1778b2bb2c79a463c48e"
+    },
+    {
+      "id": "G5.2",
+      "status": "accepted_actual_full_app_UI",
+      "commit": "fb0684df03e129bcf85ac186d57ec20feefe04f4",
+      "evidence": "full-app-lock-acceptance.json"
+    },
+    {
+      "id": "G1",
+      "status": "open_software_and_financial_acceptance_not_implemented"
+    },
+    {
+      "id": "G3-CYCLE",
+      "status": "blocked_configuration_and_open_financial_acceptance"
+    },
+    {
+      "id": "G4-REMAINING",
+      "status": "open_customer_aging_sales_reports_server_balance_acceptance"
+    },
+    {
+      "id": "G5-REMAINING",
+      "status": "external_server_identity_services_missing_and_unaccepted"
+    },
+    {
+      "id": "G6",
+      "status": "blocked_release_resources_credentials_and_open_acceptance"
+    }
+  ]
+}

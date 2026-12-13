@@ -1,0 +1,19 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart
+00:00 +0: snapshot is detached and retains scope, units and freshness
+00:00 +1: currency mismatch and unsafe minor-unit amounts are rejected
+00:00 +2: CSV neutralizes user formulas but preserves numeric negatives
+00:00 +2 -1: CSV neutralizes user formulas but preserves numeric negatives [E]
+  Expected: <true>
+    Actual: <false>
+  
+  package:matcher                                                           expect
+  package:flutter_test/src/widget_tester.dart 473:18                        expect
+  test/features/reports/r18_report_snapshot_export_readonly_test.dart 64:7  main.<fn>
+  
+00:00 +2 -1: JSON preserves original data rather than spreadsheet escaping
+00:00 +3 -1: XLSX uses text cells for user formulas and integer cells for money
+00:00 +4 -1: PDF encodes with bundled Arabic fonts and a PDF signature
+00:00 +5 -1: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: CSV neutralizes user formulas but preserves numeric negatives

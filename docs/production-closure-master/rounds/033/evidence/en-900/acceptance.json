@@ -1,0 +1,143 @@
+{
+  "stage": "done",
+  "checks": {
+    "guest_localized_notifications": true,
+    "guest_no_internal_permission_label": true,
+    "company_existing_visible_to_owner": true,
+    "customer_localized_notifications": true,
+    "customer_no_internal_permission_label": true,
+    "customer_display_name_clean": true,
+    "company_visible_to_customer_and_selected": true,
+    "blank_address_remains_open": true,
+    "address_validation_feedback": true,
+    "no_external_requests": true,
+    "no_missing_assets": true,
+    "no_page_errors": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [],
+  "font_assets": [
+    "/assets/assets/fonts/NotoEmoji-Variable.ttf",
+    "/assets/assets/fonts/NotoEmoji-Variable.ttf"
+  ],
+  "baseline_commit": "8846df89e9307c490a22833159d3a61d45a530a1",
+  "main_js_sha256": "0691ef3ebb91ec30cf6346024aec6382df462f3142d672e55d8881f6dcb823ac",
+  "limits": {
+    "local_only": true,
+    "profile": true,
+    "physical_android": false,
+    "live_sync": false,
+    "fixture_injection": false,
+    "business_transactions_created": false,
+    "actors_created_through_ui": []
+  },
+  "api": [],
+  "language": "en",
+  "roles": {
+    "guest": {
+      "mixed_language_observed": true
+    },
+    "customer": {
+      "mixed_language_observed": true
+    }
+  },
+  "platform": "Chromium / compiled web / LOCAL",
+  "viewport": {
+    "width": 900,
+    "height": 1050
+  },
+  "method": "browser automation exercising visual UI, no human/device acceptance",
+  "cases": [
+    {
+      "id": "account-guest",
+      "role": "guest",
+      "steps": [
+        "Enter using guest UI",
+        "Open account",
+        "Review notifications and labels while scrolling"
+      ],
+      "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+      "actual": {
+        "localized_notifications": true,
+        "internal_permission_label": false,
+        "mixed_language_observed": true
+      },
+      "status": "copy_gap",
+      "screenshot": "screenshots/en-guest.png"
+    },
+    {
+      "id": "account-customer",
+      "role": "customer",
+      "steps": [
+        "Enter using customer UI",
+        "Open account",
+        "Review notifications and labels while scrolling"
+      ],
+      "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+      "actual": {
+        "localized_notifications": true,
+        "internal_permission_label": false,
+        "mixed_language_observed": true
+      },
+      "status": "copy_gap",
+      "screenshot": "screenshots/en-customer.png"
+    },
+    {
+      "id": "address-empty",
+      "role": "customer",
+      "steps": [
+        "Open add address",
+        "Submit empty form"
+      ],
+      "expected": "Validation feedback is visible and dialog stays open",
+      "actual": "Validation feedback captured; editor stayed open",
+      "status": "pass",
+      "screenshot": "screenshots/address-invalid.png"
+    },
+    {
+      "id": "address-cancel",
+      "role": "customer",
+      "steps": [
+        "Cancel invalid blank form"
+      ],
+      "expected": "Editor closes without saving",
+      "actual": "Editor closed; no successful save reported",
+      "status": "pass",
+      "screenshot": "screenshots/address-cancelled.png"
+    },
+    {
+      "id": "address-save",
+      "role": "customer",
+      "steps": [
+        "Open add address",
+        "Enter a valid synthetic address",
+        "Save"
+      ],
+      "expected": "Editor closes and synthetic row is visible",
+      "actual": "Synthetic row and address line visible",
+      "status": "pass",
+      "screenshot": "screenshots/address-saved.png"
+    },
+    {
+      "id": "address-relogin",
+      "role": "customer",
+      "steps": [
+        "Sign out",
+        "Reload browser",
+        "Sign in with same account",
+        "Open delivery addresses"
+      ],
+      "expected": "Synthetic address remains visible after reload and sign in",
+      "actual": "Synthetic row and address line visible",
+      "status": "pass",
+      "screenshot": "screenshots/address-after-relogin.png"
+    }
+  ],
+  "address_save": {
+    "outcome": "closed",
+    "visible_before_relogin": true,
+    "visible_after_relogin": true
+  },
+  "ok": true
+}

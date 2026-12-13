@@ -1,0 +1,50 @@
+{
+  "request": {
+    "company_id": "local-admin-company",
+    "kind": "exchange",
+    "from_account": "1160",
+    "from_currency": "YER",
+    "from_minor": 100,
+    "to_account": "1110",
+    "to_currency": "YER",
+    "to_minor": 100,
+    "to_rate_micro": 1000000,
+    "at": "2026-11-03T14:16:55.057Z"
+  },
+  "stage": "validated",
+  "validation_passed": true,
+  "journal_written": false,
+  "cash_event_written": false,
+  "exchange_snapshot": {
+    "from_currency": "YER",
+    "to_currency": "YER",
+    "numerator": 1,
+    "denominator": 1,
+    "from_minor_unit": 0,
+    "to_minor_unit": 0,
+    "rate_micro_display": 1000000,
+    "source_rate_id": null,
+    "valid_from": null,
+    "as_of": "2026-11-03T14:16:55.057Z",
+    "rounding": "line_component_half_up"
+  },
+  "funds": {
+    "company_id": "local-admin-company",
+    "account": "1160",
+    "currency": "YER",
+    "functional_currency": "YER",
+    "as_of": "2026-11-03T14:16:55.057Z",
+    "functional_ledger_minor": 1000,
+    "attributed_foreign_carrying_minor": 0,
+    "unattributed_functional_minor": 1000,
+    "available_currency_minor": 1000,
+    "journal_ids": [
+      "voucher:local-admin-company:admin-1793715352183000"
+    ],
+    "cash_event_ids": [],
+    "evidence_valid": true,
+    "amount_units": "minor_units_not_natural_currency"
+  },
+  "reference": "R16-TRANSFER-01",
+  "authorization_at_preview": true
+}

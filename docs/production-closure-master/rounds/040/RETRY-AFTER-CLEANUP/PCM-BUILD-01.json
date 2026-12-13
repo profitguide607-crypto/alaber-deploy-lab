@@ -1,0 +1,10 @@
+{
+ "task_id": "PCM-BUILD-01",
+ "before_memory_mb": 1989,
+ "after_memory_mb": 1989,
+ "disk_free_gb_before": 3.7,
+ "disk_free_gb_after": 7.9,
+ "result": "FAILED (same OOM/signal-9 class)",
+ "reason": "swap ممنوع (Operation not permitted) والذاكرة الفعلية لم تتغير؛ تحرير القرص لا يرفع سقف RAM",
+ "evidence_path": "rounds/040/evidence/PCM-BUILD-01/retry-after-cleanup.txt"
+}

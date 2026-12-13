@@ -1,0 +1,554 @@
+{
+  "old": {
+    "repository": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026",
+    "private": true,
+    "default_branch": "main",
+    "branches": {
+      "main": "7b7bd5e5b7ce506993833484ac7167fff926cf65",
+      "v19-cycles": "934f3183f3998b1c315c6f73c6825388ca2dd1df"
+    },
+    "tags": {
+      "alaber-review-b59-df49ff3a37c6": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+      "alaber-review-b59-056c2f15eaa2": "056c2f15eaa2d6a8243d0feec7e91c32a58d469c",
+      "alaber-r23-b56": "c8379a634f26941a0dda6cc07bc1aadde73ecff9",
+      "alaber-chat-b54": "75a70a536acc28f37c25b348a69992a6c396f70a",
+      "alaber-build-b59-df49ff3a37c6": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+      "alaber-build-b59-056c2f15eaa2": "056c2f15eaa2d6a8243d0feec7e91c32a58d469c",
+      "alaber-3.1.0-r20-owner-candidate-b32": "debf5d5e6a8c20f84f3e27e221852ecfd6dafab4"
+    },
+    "secret_names": [
+      "R20_ANDROID_KEYSTORE_B64",
+      "R20_ANDROID_KEY_ALIAS",
+      "R20_SIGNING_PASSWORD",
+      "R20_WINDOWS_PFX_B64"
+    ],
+    "releases": [
+      {
+        "tag": "alaber-review-b59-df49ff3a37c6",
+        "url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/tag/alaber-review-b59-df49ff3a37c6",
+        "draft": false,
+        "assets": [
+          {
+            "name": "AlABER-Android-3.1.0-b59-arm64.apk",
+            "size": 40987166,
+            "digest": "sha256:9cc6660149d64b909bf1923bd06b7708227bca8753c5d1e9c64f8e22292210de"
+          },
+          {
+            "name": "AlABER-Android-3.1.0-b59-arm64.apk.signing.txt",
+            "size": 1053,
+            "digest": "sha256:10967b982612ceecc889a872ff78b822c17b3a72ff2647f746b6f426f96fcffc"
+          },
+          {
+            "name": "AlABER-Android-3.1.0-b59-armv7.apk",
+            "size": 39825078,
+            "digest": "sha256:f1d272468652f467551940819eeb2cee394a4797db8f6cadec4dcf59a8590dfe"
+          },
+          {
+            "name": "AlABER-Android-3.1.0-b59-armv7.apk.signing.txt",
+            "size": 1053,
+            "digest": "sha256:10967b982612ceecc889a872ff78b822c17b3a72ff2647f746b6f426f96fcffc"
+          },
+          {
+            "name": "AlABER-Linux-3.1.0-b59-review.tar.gz",
+            "size": 80307692,
+            "digest": "sha256:f6749136318325d949c9a287c5d7a2a38a12a33c3528fe9db9d6b81909e15950"
+          },
+          {
+            "name": "AlABER-Source-3.1.0-b59.zip",
+            "size": 94544475,
+            "digest": "sha256:2e982bf68f880eb56e9b4eb7321c098580aea2cbe546ef72d8c4caf2945a5e63"
+          },
+          {
+            "name": "AlABER-Web-V26-3.1.0-b59.zip",
+            "size": 18778020,
+            "digest": "sha256:b0747044bc6bf7e783a9875232e4e224e196b86411b554ead4e267820c2bd5d0"
+          },
+          {
+            "name": "android-DELIVERY-MANIFEST.json",
+            "size": 1398,
+            "digest": "sha256:3ca67ea5456898fcaa604583482d704af2e4dfd76f96f311e7694681e2c13b2f"
+          },
+          {
+            "name": "android-SHA256SUMS.txt",
+            "size": 202,
+            "digest": "sha256:f431262777cfda87f81f8999505ee13d2458bbe19c00b303c4eb7551400a4452"
+          },
+          {
+            "name": "android-SOURCE-REVIEW.json",
+            "size": 133,
+            "digest": "sha256:2801d7757199b8ecef8bd2c517cd59af366d1fc53b128656ebf627b0c52f1df0"
+          },
+          {
+            "name": "android-VERSION-VERIFIED.json",
+            "size": 180,
+            "digest": "sha256:909e88b0b1bbfc4658a6389a52858ef02fe0ce8c944d6a5927a05512d6fbcaed"
+          },
+          {
+            "name": "native-capsule.json",
+            "size": 393,
+            "digest": "sha256:184ea3d4329787fdba08e1eea3af6a82f23218fac33af9b165cf8bd9ef52ea8e"
+          },
+          {
+            "name": "native-DELIVERY-MANIFEST.json",
+            "size": 891,
+            "digest": "sha256:d34be4b3ab96a94037108d2ee1c7bcfd5519952ba2bb9bdfbde5405eeb9b786f"
+          },
+          {
+            "name": "native-SHA256SUMS.txt",
+            "size": 103,
+            "digest": "sha256:cb12c69bc268da381afc640c059bb61c9901889ee04402e37078d6de1f12f79d"
+          },
+          {
+            "name": "native-SOURCE-REVIEW.json",
+            "size": 158,
+            "digest": "sha256:3640e55cbfed00ccd6d1d57334695ee58bafce01b3067eeba1d7555ffbb41b18"
+          },
+          {
+            "name": "native-VERSION-VERIFIED.json",
+            "size": 182,
+            "digest": "sha256:45a1cc35de2cbc98282238847cd9b1c230d0b6b130de5dc7b6cdfb6a22c9d231"
+          },
+          {
+            "name": "sqlite-native-verification.json",
+            "size": 951,
+            "digest": "sha256:caee38b1cd2a1215d776f53571c8b6ef4bd0c3a2e91ea7adc37b1d1c068c706d"
+          },
+          {
+            "name": "web-DELIVERY-MANIFEST.json",
+            "size": 452,
+            "digest": "sha256:35b9a57ff9dcb0a61566d0b1fdb29d73f8ef0a1cfe21034df3e98eb864847d2d"
+          },
+          {
+            "name": "web-VERSION-VERIFIED.json",
+            "size": 175,
+            "digest": "sha256:ad5396c50899ec2d8e14e6e2878a9a24ab785e61a028069497276fe5f4bca8c6"
+          }
+        ]
+      },
+      {
+        "tag": "alaber-r23-b56",
+        "url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/tag/alaber-r23-b56",
+        "draft": false,
+        "assets": [
+          {
+            "name": "AlABER-Android-3.1.0-b56-arm64.apk",
+            "size": 39869452,
+            "digest": "sha256:58fc456a570144b622a70d559b953a527ddd867ddc02a606ec27324898acbf3b"
+          },
+          {
+            "name": "AlABER-Android-3.1.0-b56-armv7.apk",
+            "size": 38822052,
+            "digest": "sha256:5cb860ca194056197942d37203f1d6a5e5c17e8a7f69e7f0ddeab469ba1af08a"
+          },
+          {
+            "name": "AlABER-R23-b56-Source-and-Reports.zip",
+            "size": 93489001,
+            "digest": "sha256:0e6bc7f536643d000630d7bc32354314b8c5300ccd23be01221a42ad4d883db5"
+          },
+          {
+            "name": "AlABER-Standalone-Node-Server-b56.zip",
+            "size": 1042267,
+            "digest": "sha256:fcc85c7cc80a593d9b3fc3d336b0d4fb4550a46405a76b96deec56c825d0e52d"
+          },
+          {
+            "name": "AlABER-Web-V26-3.1.0-b56.zip",
+            "size": 17697083,
+            "digest": "sha256:9d4133669a14c2f8c5171e27be925b95a7681db5cc359982a48c61cf1263aea0"
+          },
+          {
+            "name": "ANDROID-B56-STATUS.json",
+            "size": 599,
+            "digest": "sha256:0ed5da754bdd5f9c743fc5a61e136674915110fa35227619ef95c146df952063"
+          },
+          {
+            "name": "CI-RUN.json",
+            "size": 186,
+            "digest": "sha256:58de46dc2bcff301fe4b89b25390670247737d11bf086f27dc1d1aab06512b1a"
+          },
+          {
+            "name": "CI-STATUS.json",
+            "size": 519,
+            "digest": "sha256:dc78e36debdba91f897e2c1540a9f3d504da3256f7807f8b5da0ba1ad37632d8"
+          },
+          {
+            "name": "DEPLOYMENT.json",
+            "size": 379,
+            "digest": "sha256:3b219cff49ab3a383e9e30744bd899bca503f31ba34bd927d457cb9596f923c3"
+          },
+          {
+            "name": "NEXT-ENVIRONMENT-AR.txt",
+            "size": 502,
+            "digest": "sha256:cf382ef42d4d1ae9e1f3259b58523cd5852278daae11f6923d6a6c827d290134"
+          },
+          {
+            "name": "NPM-AUDIT.json",
+            "size": 364,
+            "digest": "sha256:168048106882cebcc4650d9ecd09ee9f2365b712e1c3e949f5489d46644111c9"
+          },
+          {
+            "name": "PIN.json",
+            "size": 213,
+            "digest": "sha256:9250a0d5689e09f1f617f4661bae90b772eb6ae4f3f426e3c875db4e5d20b041"
+          },
+          {
+            "name": "PRODUCTION-READINESS.json",
+            "size": 2382,
+            "digest": "sha256:f608f81e96093a75ba673fd1a184fb9a1006c3f0a09773f37adaae79a4540bc4"
+          },
+          {
+            "name": "REPORT-AR.txt",
+            "size": 8741,
+            "digest": "sha256:551f8951154716a03477c8b92c27729a113845e83bedd5818831bce69c513bdf"
+          },
+          {
+            "name": "RUNTIME-SMOKE.json",
+            "size": 536,
+            "digest": "sha256:c585d38d58632f5cdd5f9d392ad0fc54966158a67c075223688eaa4cb663943c"
+          },
+          {
+            "name": "SHA256-MANIFEST.json",
+            "size": 3053,
+            "digest": "sha256:b911d6b20b0971bccf5357bf2a545a0d42c549ab2f5a2da852609cfbd5dc101f"
+          },
+          {
+            "name": "TASK-REGISTER.csv",
+            "size": 8862,
+            "digest": "sha256:c392c073bced190ab3b5e07067abd3f12abdbddf66955165fd931f9da9df2c81"
+          },
+          {
+            "name": "TASK-REGISTER.json",
+            "size": 16984,
+            "digest": "sha256:da8084c61dc856f9364779e0e5e2c1a2067542b1dbbfeaf749cb319c44e1d40a"
+          },
+          {
+            "name": "UI-ACCEPTANCE.json",
+            "size": 851,
+            "digest": "sha256:71892812bc373e16760814505bc7919e7e8786d00fbd2b68a1f64fe8c35eb411"
+          },
+          {
+            "name": "Verification-Evidence-b56.zip",
+            "size": 331802,
+            "digest": "sha256:df324bb15d04ed571caae243c1961e6a2071273062c8ac845d86690f680e1283"
+          }
+        ]
+      },
+      {
+        "tag": "alaber-chat-b54",
+        "url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/tag/alaber-chat-b54",
+        "draft": false,
+        "assets": [
+          {
+            "name": "AlABER-Android-3.1.0-b54-arm64.apk",
+            "size": 39803052,
+            "digest": "sha256:3aedd25ac20ac711b6113478b417e200c0f7b78217ff5c94927060796fee20dc"
+          },
+          {
+            "name": "AlABER-Android-3.1.0-b54-armv7.apk",
+            "size": 38690116,
+            "digest": "sha256:afa4abf4da6218937fb07d5918ec83e292273f7276541f29202ca328387cf05b"
+          },
+          {
+            "name": "AlABER-Local-Server-b54.zip",
+            "size": 1028886,
+            "digest": "sha256:c1aa8ca2d0e74fb3fbb91972d9d9a3db5c32d7438b67864d26b6bef6ead47e0c"
+          },
+          {
+            "name": "AlABER-Web-3.1.0-b54.zip",
+            "size": 17677516,
+            "digest": "sha256:0b7cd57bc77c67293935eb52e3d024cf1f4fefff7d231e093bf285df84e48d14"
+          },
+          {
+            "name": "ANDROID-B54-STATUS.json",
+            "size": 795,
+            "digest": "sha256:e0a3fd01900bc90b1e691b9eba9519e092b4192f9b3834afd5697d6c8980f2aa"
+          },
+          {
+            "name": "CI-RUN.json",
+            "size": 186,
+            "digest": "sha256:b2ad2309c9e879f612148ed0661be929495dfbe202e814d848eee49cee7b739f"
+          },
+          {
+            "name": "DEPLOYMENT.json",
+            "size": 323,
+            "digest": "sha256:f6ec1ff1c6b60d54c528b787f97b288b7919d869077e8e2accfd07ed78d303df"
+          },
+          {
+            "name": "OWNER-CHECKLIST-AR.txt",
+            "size": 2274,
+            "digest": "sha256:a8783cd014011d0bbc35c58830f4af9e865c14acf3ed1ae4a6b686e7063ab0d1"
+          },
+          {
+            "name": "PIN.json",
+            "size": 137,
+            "digest": "sha256:875e2b7ac2657a3474053d2a1579721fdb436ab3a9403ace048df30ace947cf5"
+          },
+          {
+            "name": "REPORT-AR.txt",
+            "size": 1547,
+            "digest": "sha256:2bbfe7bfd78c759ad30e1816ea55a1c911fc2761d1ec966fa66d07ba257e326f"
+          },
+          {
+            "name": "SHA256-MANIFEST.json",
+            "size": 2518,
+            "digest": "sha256:b8554c29738611d0475782f48fec5d99f370eb646da7909eff4b47f1e81803f6"
+          },
+          {
+            "name": "UI-ACCEPTANCE.json",
+            "size": 455,
+            "digest": "sha256:128565a8658c28aa0ac02c48c21539aa059145140030b87d79249ee7ffe973c1"
+          },
+          {
+            "name": "Verification-Evidence.zip",
+            "size": 14035,
+            "digest": "sha256:d173cb87e6d52c47a179d917fd4723639adb1c9db0b11d7779d492cca3e8552a"
+          }
+        ]
+      }
+    ]
+  },
+  "new": {
+    "repository": "https://github.com/yemenfasterb/Yemenfast11.11.2026",
+    "private": true,
+    "default_branch": "main",
+    "branches": {
+      "audit/p0-sync-recovery-baseline": "ddaca9cb67eebef93b62999a453ea2956e0237a7",
+      "legacy/v19-cycles-934f3183f399": "934f3183f3998b1c315c6f73c6825388ca2dd1df",
+      "main": "0b53d8ea0554c6bb8ae9c3c75128826859ad57f9",
+      "v19-cycles": "2ced605d0b249b1aa25306071cc3dc99cfc9fad0"
+    },
+    "tags": {
+      "v18-baseline": "44b186de80d9e74463aaeb25d6b3432718579d8d",
+      "baseline-yemenfast-2026-11-11": "7d4535919a296f4c871aadbb3398816e3dacc3a1",
+      "atomic-recovery-57020ebde4b0": "bead811f87d9263591402b893eea218acbd23684",
+      "alaber-review-b59-df49ff3a37c6": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+      "alaber-review-b59-056c2f15eaa2": "056c2f15eaa2d6a8243d0feec7e91c32a58d469c",
+      "alaber-r23-b56": "c8379a634f26941a0dda6cc07bc1aadde73ecff9",
+      "alaber-chat-b54": "75a70a536acc28f37c25b348a69992a6c396f70a",
+      "alaber-build-b59-df49ff3a37c6": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+      "alaber-build-b59-056c2f15eaa2": "056c2f15eaa2d6a8243d0feec7e91c32a58d469c",
+      "alaber-3.1.0-r20-owner-candidate-b32": "debf5d5e6a8c20f84f3e27e221852ecfd6dafab4"
+    },
+    "secret_names": [
+      "R20_ANDROID_KEYSTORE_B64",
+      "R20_ANDROID_KEY_ALIAS",
+      "R20_LICENSE_ISSUER_PRIVATE_PEM",
+      "R20_SIGNING_PASSWORD",
+      "R20_UPDATES_ISSUER_PRIVATE_PEM",
+      "R20_WINDOWS_PFX_B64"
+    ],
+    "releases": [
+      {
+        "tag": "alaber-review-b60-55db2b1766d0",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/untagged-33e4108a7da8e41368a4",
+        "draft": true,
+        "assets": [
+          {
+            "name": "AlABER-Linux-3.1.0-b60-review.tar.gz",
+            "size": 80318294,
+            "digest": "sha256:e5081a41674207ca6a29c13dcddb9a3fa256ed925e9e2e5f8119aa96e4c8b8a3"
+          },
+          {
+            "name": "AlABER-Source-3.1.0-b60.zip",
+            "size": 95148477,
+            "digest": "sha256:cd0e95c06f2b09c9ba341f4390df69c067df4143823829203bde0d75f98961a1"
+          },
+          {
+            "name": "AlABER-Web-V26-3.1.0-b60.zip",
+            "size": 18783369,
+            "digest": "sha256:a37373deece6ea02a35abfe21eee8b0b1b1b6cc1b9843db1d0aa2c879357c826"
+          },
+          {
+            "name": "native-capsule.json",
+            "size": 393,
+            "digest": "sha256:108cc1e14923a8c7e3ed3c5339fe88903a78ba9d1f48227496be0e4a870e894b"
+          },
+          {
+            "name": "native-DELIVERY-MANIFEST.json",
+            "size": 891,
+            "digest": "sha256:ee903b2ecbdd116853404bfaa8fabd847972c84b1aeaa3627f3ba7c851cef325"
+          },
+          {
+            "name": "native-SHA256SUMS.txt",
+            "size": 103,
+            "digest": "sha256:2c74a5afb271d0de284631a05029f551f54bcc228532572d428edcc43bf107c3"
+          },
+          {
+            "name": "native-SOURCE-REVIEW.json",
+            "size": 158,
+            "digest": "sha256:c5578c6387073df311a38453bbd4d83298abbdcbc955df3b18db56258bf8d27a"
+          },
+          {
+            "name": "native-VERSION-VERIFIED.json",
+            "size": 182,
+            "digest": "sha256:ce31720639a71e9cd566e0c4c1587bb7a8f74564ef539fa7750fbc264ae64f5f"
+          },
+          {
+            "name": "web-DELIVERY-MANIFEST.json",
+            "size": 452,
+            "digest": "sha256:4bce7837ed10a4bc2d985431fc05accc6aaf5883628a1bfeb93bce0988d87b09"
+          },
+          {
+            "name": "web-VERSION-VERIFIED.json",
+            "size": 175,
+            "digest": "sha256:fd7422019b5167a3f8e3235d39cea9fc5a2cb496c7c6240d58b528c2649d93b6"
+          }
+        ]
+      },
+      {
+        "tag": "baseline-yemenfast-2026-11-11",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/baseline-yemenfast-2026-11-11",
+        "draft": false,
+        "assets": [
+          {
+            "name": "CONTINUE-NEXT-CHAT-AR.txt",
+            "size": 4752,
+            "digest": "sha256:b7e666a4a5b9e3b3c263391bfde1fa7c0087137595bd4646eb569a7d56fef0a2"
+          },
+          {
+            "name": "MIGRATION-VERIFICATION.json",
+            "size": 1164,
+            "digest": "sha256:752285bbe9016a2aab0b870ebc8aa14bf4f86dbc7f11e2f3f2a380d2198fb439"
+          },
+          {
+            "name": "SHA256-MANIFEST.json",
+            "size": 1214,
+            "digest": "sha256:1076c70fbb8d94000a6b89cfcc69396f6e552ee9d2a5b7af37d9088c68a4773a"
+          },
+          {
+            "name": "TASK-REGISTER.csv",
+            "size": 16166,
+            "digest": "sha256:f3ed148ac5adefba7f2eacf268de16c9925f444a715022a4793b65d0797cd45b"
+          },
+          {
+            "name": "TASK-REGISTER.json",
+            "size": 33334,
+            "digest": "sha256:b1917759b8d6b9753be3b7d576dc4b279b49279811f1f99a77c42aa54c57b3f6"
+          },
+          {
+            "name": "Yemenfast11.11.2026-Full-Source-Baseline.zip",
+            "size": 94823250,
+            "digest": "sha256:9fbd0a8952e746f1f3fc64c0e6a415ebab793482aad21370003b4b9d086d477f"
+          },
+          {
+            "name": "Yemenfast11.11.2026-Handoff.zip",
+            "size": 366568,
+            "digest": "sha256:6fb8db528d1f943264a00831b14e62cf00ee13835cd7335d5d8cec10e599c472"
+          }
+        ]
+      },
+      {
+        "tag": "atomic-recovery-57020ebde4b0",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/atomic-recovery-57020ebde4b0",
+        "draft": false,
+        "assets": [
+          {
+            "name": "AlABER-Current-Readiness.json",
+            "size": 10286,
+            "digest": "sha256:2340ef3fc3f7a869215fe0aab6d384b91a4642071bd607580f120ba6df539beb"
+          },
+          {
+            "name": "AlABER-Current-Report-AR.txt",
+            "size": 4790,
+            "digest": "sha256:53b5db31c4b1ef40b09cf963c3027634cf3d7bf04c0e5550362a4249f78f1abd"
+          },
+          {
+            "name": "AlABER-Execution-and-Atomic-Recovery-Evidence.zip",
+            "size": 306932,
+            "digest": "sha256:b2044c98ed397d7b6f2d27154b608530be458e977ab4702b0dc9def5ae6d1aa6"
+          },
+          {
+            "name": "AlABER-Tasks.csv",
+            "size": 16984,
+            "digest": "sha256:ab6395e468f4be94d18c22abf20bb4c4eea8690a96f425866a62362840b36881"
+          },
+          {
+            "name": "AlABER-Tasks.json",
+            "size": 34343,
+            "digest": "sha256:06914e61fca7e4c62a453055bf828a4191dac59f7280a1ed46e98a12765bbfac"
+          },
+          {
+            "name": "DELIVERY.json",
+            "size": 524,
+            "digest": "sha256:715c12cc90eed54fd86905daf0254233d73778e3569fd6cb80ff2a3121ef18e0"
+          },
+          {
+            "name": "SHA256-MANIFEST.json",
+            "size": 1216,
+            "digest": "sha256:57ad7f2f5a67bdeb7b20c8904f6a9c26620548a9e45e8da54d36206a30cb3dfd"
+          },
+          {
+            "name": "Yemenfast-Current-Full-Source.zip",
+            "size": 95115583,
+            "digest": "sha256:2ce372ba129e602bc6e8d78030ff2f2dfec02d6d261577dc789d4c3874bccea5"
+          }
+        ]
+      }
+    ]
+  },
+  "refs_verification": [
+    {
+      "kind": "branch_history",
+      "name": "main",
+      "legacy_sha": "7b7bd5e5b7ce506993833484ac7167fff926cf65",
+      "included_in_current_main": true
+    },
+    {
+      "kind": "branch",
+      "name": "v19-cycles",
+      "preserved_as": "legacy/v19-cycles-934f3183f399",
+      "sha": "934f3183f3998b1c315c6f73c6825388ca2dd1df",
+      "identical": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-review-b59-df49ff3a37c6",
+      "sha": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+      "identical": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-review-b59-056c2f15eaa2",
+      "sha": "056c2f15eaa2d6a8243d0feec7e91c32a58d469c",
+      "identical": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-r23-b56",
+      "sha": "c8379a634f26941a0dda6cc07bc1aadde73ecff9",
+      "identical": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-chat-b54",
+      "sha": "75a70a536acc28f37c25b348a69992a6c396f70a",
+      "identical": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-build-b59-df49ff3a37c6",
+      "sha": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+      "identical": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-build-b59-056c2f15eaa2",
+      "sha": "056c2f15eaa2d6a8243d0feec7e91c32a58d469c",
+      "identical": true
+    },
+    {
+      "kind": "tag",
+      "name": "alaber-3.1.0-r20-owner-candidate-b32",
+      "sha": "debf5d5e6a8c20f84f3e27e221852ecfd6dafab4",
+      "identical": true
+    }
+  ],
+  "all_legacy_git_refs_preserved": true,
+  "legacy_secret_names_missing_at_destination": [],
+  "secret_values_read_from_github": false,
+  "encrypted_secrets_value_equality_api_verifiable": false,
+  "original_signing_material_proof": "OWNER-IDENTITY-PRESERVATION.json",
+  "legacy_repository_deleted_or_modified": false,
+  "legacy_release_binaries_all_copied": false,
+  "legacy_releases_retained_at_original": true,
+  "production_ready": false
+}

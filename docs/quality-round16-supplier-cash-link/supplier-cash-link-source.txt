@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "static_only": true,
+  "runtime_business_transactions_executed": 0,
+  "financial_acceptance": false,
+  "checks": [
+    {
+      "name": "Foreign settlement requires same invoice currency and non-base cash",
+      "passed": true
+    },
+    {
+      "name": "No future or pre-position payment dates",
+      "passed": true
+    },
+    {
+      "name": "Settlement cannot exceed foreign invoice debt or cash quantity",
+      "passed": true
+    },
+    {
+      "name": "Cash and supplier principal released from independent carrying bases",
+      "passed": true
+    },
+    {
+      "name": "Liability FX comes only from spot minus released liability",
+      "passed": true
+    },
+    {
+      "name": "Cash FX comes only from spot minus released cash",
+      "passed": true
+    },
+    {
+      "name": "Dedicated realized FX account used",
+      "passed": true
+    },
+    {
+      "name": "Current-year unrealized is released proportionally and fully at exhaustion",
+      "passed": true
+    },
+    {
+      "name": "Reclassification does not create overall income twice",
+      "passed": true
+    },
+    {
+      "name": "Plan uses existing strict entry validator",
+      "passed": true
+    },
+    {
+      "name": "One negative cash quantity and carrying leg per settlement",
+      "passed": true
+    },
+    {
+      "name": "Cash event shares exact supplier journal identifier",
+      "passed": true
+    },
+    {
+      "name": "Linked cash writer does not create a second journal or expense voucher",
+      "passed": true
+    },
+    {
+      "name": "One monetary journal remains in atomic savepoint",
+      "passed": true
+    },
+    {
+      "name": "Linked event written within same supplier transaction",
+      "passed": true
+    },
+    {
+      "name": "After-save cash availability remains reconciled",
+      "passed": true
+    },
+    {
+      "name": "Frozen cash state retained for exact supplier replay",
+      "passed": true
+    },
+    {
+      "name": "Cash replay independently recomputes linked plan",
+      "passed": true
+    },
+    {
+      "name": "Cash replay validates supplier event hash and previous cash basis",
+      "passed": true
+    },
+    {
+      "name": "Both readers expect same one journal payload",
+      "passed": true
+    },
+    {
+      "name": "No standalone cash reversal can orphan supplier ledger",
+      "passed": true
+    },
+    {
+      "name": "Foreign settlement counted as payment not return",
+      "passed": true
+    },
+    {
+      "name": "Existing invoice UI exposes separate foreign payment",
+      "passed": true
+    },
+    {
+      "name": "Invoice futures are stable between edits and refreshed on provider identity change",
+      "passed": true
+    },
+    {
+      "name": "No business sample data inserted into runtime link engine",
+      "passed": true
+    }
+  ]
+}

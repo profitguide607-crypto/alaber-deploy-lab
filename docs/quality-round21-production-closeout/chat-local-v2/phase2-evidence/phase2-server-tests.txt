@@ -1,0 +1,260 @@
+TAP version 13
+# (node:57386) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: canonical message fields are immutable and archived forever
+ok 1 - canonical message fields are immutable and archived forever
+  ---
+  duration_ms: 7.262551
+  type: 'test'
+  ...
+# Subtest: delete and edit API attempts preserve content and create append-only audit
+ok 2 - delete and edit API attempts preserve content and create append-only audit
+  ---
+  duration_ms: 3.62154
+  type: 'test'
+  ...
+# Subtest: no audit key means no partial message or receipt persisted
+ok 3 - no audit key means no partial message or receipt persisted
+  ---
+  duration_ms: 2.724019
+  type: 'test'
+  ...
+# Subtest: same nonce is idempotent; payload mutation is rejected
+ok 4 - same nonce is idempotent; payload mutation is rejected
+  ---
+  duration_ms: 3.038344
+  type: 'test'
+  ...
+# Subtest: sent delivered and read follow actual recipient acknowledgments only
+ok 5 - sent delivered and read follow actual recipient acknowledgments only
+  ---
+  duration_ms: 4.401442
+  type: 'test'
+  ...
+# Subtest: duplicate read acknowledgment emits no feedback event
+ok 6 - duplicate read acknowledgment emits no feedback event
+  ---
+  duration_ms: 2.978826
+  type: 'test'
+  ...
+# Subtest: unread counters decrease only for the appropriate recipient
+ok 7 - unread counters decrease only for the appropriate recipient
+  ---
+  duration_ms: 3.393837
+  type: 'test'
+  ...
+# Subtest: tenant and membership guards reject guessed room and message IDs
+ok 8 - tenant and membership guards reject guessed room and message IDs
+  ---
+  duration_ms: 3.149227
+  type: 'test'
+  ...
+# Subtest: reply references cannot quote a private or prejoin message
+ok 9 - reply references cannot quote a private or prejoin message
+  ---
+  duration_ms: 3.587936
+  type: 'test'
+  ...
+# Subtest: reactions are controlled values, deduplicated and scoped
+ok 10 - reactions are controlled values, deduplicated and scoped
+  ---
+  duration_ms: 5.939004
+  type: 'test'
+  ...
+# Subtest: customer cannot hide records; archive/theme preferences are private
+ok 11 - customer cannot hide records; archive/theme preferences are private
+  ---
+  duration_ms: 2.987248
+  type: 'test'
+  ...
+# Subtest: search is bound SQL and returns only member-visible messages
+ok 12 - search is bound SQL and returns only member-visible messages
+  ---
+  duration_ms: 3.045809
+  type: 'test'
+  ...
+# Subtest: forward preserves original content and requires source and destination membership
+ok 13 - forward preserves original content and requires source and destination membership
+  ---
+  duration_ms: 3.527511
+  type: 'test'
+  ...
+# Subtest: unconfigured cloud media fails closed and DB stores no binary
+ok 14 - unconfigured cloud media fails closed and DB stores no binary
+  ---
+  duration_ms: 2.107236
+  type: 'test'
+  ...
+# Subtest: context merchant and customer type come from authority not untrusted input
+ok 15 - context merchant and customer type come from authority not untrusted input
+  ---
+  duration_ms: 2.031317
+  type: 'test'
+  ...
+# Subtest: business settings validate hours/timezone/commands and do not execute commands
+ok 16 - business settings validate hours/timezone/commands and do not execute commands
+  ---
+  duration_ms: 4.318755
+  type: 'test'
+  ...
+# Subtest: customer-to-customer conversations require mutual contact consent
+ok 17 - customer-to-customer conversations require mutual contact consent
+  ---
+  duration_ms: 2.877871
+  type: 'test'
+  ...
+# Subtest: archive does not delete canonical messages
+ok 18 - archive does not delete canonical messages
+  ---
+  duration_ms: 3.09587
+  type: 'test'
+  ...
+# Subtest: real WebSocket uses one-use tickets, authenticated scope and revocation
+ok 19 - real WebSocket uses one-use tickets, authenticated scope and revocation
+  ---
+  duration_ms: 193.826253
+  type: 'test'
+  ...
+# Subtest: local OTP: six digits, encrypted storage, expiry and previous-device revocation
+ok 20 - local OTP: six digits, encrypted storage, expiry and previous-device revocation
+  ---
+  duration_ms: 10.194291
+  type: 'test'
+  ...
+# Subtest: encrypted local backup restores a standalone SQLite copy without outbound requests
+ok 21 - encrypted local backup restores a standalone SQLite copy without outbound requests
+  ---
+  duration_ms: 31.997913
+  type: 'test'
+  ...
+# Subtest: local FAQ has no invented stock, price, discount or payment confirmation
+ok 22 - local FAQ has no invented stock, price, discount or payment confirmation
+  ---
+  duration_ms: 92.889224
+  type: 'test'
+  ...
+# Subtest: store knowledge requires manager, validates shape, and is company isolated
+ok 23 - store knowledge requires manager, validates shape, and is company isolated
+  ---
+  duration_ms: 5.563815
+  type: 'test'
+  ...
+# Subtest: smart suggestions are drafts and summary never confirms a payment claim
+ok 24 - smart suggestions are drafts and summary never confirms a payment claim
+  ---
+  duration_ms: 5.599314
+  type: 'test'
+  ...
+# Subtest: assistant request retries preserve exactly one question and one reply
+ok 25 - assistant request retries preserve exactly one question and one reply
+  ---
+  duration_ms: 7.279157
+  type: 'test'
+  ...
+# Subtest: assistant purchase flow remains a draft and a retry cannot advance it twice
+ok 26 - assistant purchase flow remains a draft and a retry cannot advance it twice
+  ---
+  duration_ms: 8.2805
+  type: 'test'
+  ...
+# Subtest: assistant transaction rolls back question when reply fails
+ok 27 - assistant transaction rolls back question when reply fails
+  ---
+  duration_ms: 5.058385
+  type: 'test'
+  ...
+# (node:57398) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: support contact is explicit and never forwards AI transcript
+ok 28 - support contact is explicit and never forwards AI transcript
+  ---
+  duration_ms: 4.547487
+  type: 'test'
+  ...
+# Subtest: group invitation exposes no history before acceptance or afterward for pre-join messages
+ok 29 - group invitation exposes no history before acceptance or afterward for pre-join messages
+  ---
+  duration_ms: 2.66529
+  type: 'test'
+  ...
+# Subtest: cross-company and unauthorized customer discovery are denied
+ok 30 - cross-company and unauthorized customer discovery are denied
+  ---
+  duration_ms: 1.855624
+  type: 'test'
+  ...
+# Subtest: idempotent retry never duplicates or changes a stored message
+ok 31 - idempotent retry never duplicates or changes a stored message
+  ---
+  duration_ms: 1.670212
+  type: 'test'
+  ...
+# Subtest: revocation is rechecked on reads and sends, even with an old room ID
+ok 32 - revocation is rechecked on reads and sends, even with an old room ID
+  ---
+  duration_ms: 1.345238
+  type: 'test'
+  ...
+# Subtest: labels are private and do not mutate payment or order records
+ok 33 - labels are private and do not mutate payment or order records
+  ---
+  duration_ms: 1.75219
+  type: 'test'
+  ...
+# Subtest: feature gate, input length, direction spoofing and rate limits fail closed
+ok 34 - feature gate, input length, direction spoofing and rate limits fail closed
+  ---
+  duration_ms: 5.463039
+  type: 'test'
+  ...
+# Subtest: emits the full baseline header set on every response
+ok 35 - emits the full baseline header set on every response
+  ---
+  duration_ms: 1.577793
+  type: 'test'
+  ...
+# Subtest: never sends HSTS outside production to avoid poisoning localhost
+ok 36 - never sends HSTS outside production to avoid poisoning localhost
+  ---
+  duration_ms: 0.181671
+  type: 'test'
+  ...
+# Subtest: locks down every powerful browser capability asked about in the audit
+ok 37 - locks down every powerful browser capability asked about in the audit
+  ---
+  duration_ms: 0.25336
+  type: 'test'
+  ...
+# Subtest: the API policy forbids document, script, font and image loading
+ok 38 - the API policy forbids document, script, font and image loading
+  ---
+  duration_ms: 0.317911
+  type: 'test'
+  ...
+# Subtest: report-only mode keeps the same policy but does not enforce it
+ok 39 - report-only mode keeps the same policy but does not enforce it
+  ---
+  duration_ms: 0.138293
+  type: 'test'
+  ...
+# Subtest: the Flutter Web policy allows wasm only where SQLite needs it
+ok 40 - the Flutter Web policy allows wasm only where SQLite needs it
+  ---
+  duration_ms: 0.110857
+  type: 'test'
+  ...
+# Subtest: applies headers through the fastify onSend hook
+ok 41 - applies headers through the fastify onSend hook
+  ---
+  duration_ms: 0.348971
+  type: 'test'
+  ...
+1..41
+# tests 41
+# suites 0
+# pass 41
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 967.725221

@@ -1,0 +1,85 @@
+{
+  "source_commit": "35341ea5270f78c1d6555679e8b84ca7942cf5bd",
+  "test": "read-only bootstrap stage trace, no credential entry or sign-in submission",
+  "existing_isolated_profile": true,
+  "service_workers": "blocked_for_preview_cache_isolation_not_workspace_lock_bypass",
+  "expected_main_js_sha256": "bd72b2bfbd48126f9d618c514c86b689de71312da7175f9c83debd6ec2e06af9",
+  "loaded_main_js_verified": true,
+  "observations": [
+    {
+      "seconds": 6.5,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 13.1,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 19.6,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 26.2,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 32.8,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 39.4,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 45.8,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    },
+    {
+      "seconds": 52.2,
+      "stages": [
+        "networkSettings"
+      ],
+      "sign_in_button_count": 0,
+      "hash": "#/sign-in"
+    }
+  ],
+  "financial_actions_executed": 0,
+  "credentials_read_or_entered": false,
+  "refund_reservation_225_YER_changed": false,
+  "G5_2_repeated": false,
+  "gate_acceptance": false,
+  "served_main_js_sha256": "bd72b2bfbd48126f9d618c514c86b689de71312da7175f9c83debd6ec2e06af9",
+  "page_errors": [],
+  "final_stages": [
+    "networkSettings"
+  ],
+  "original_indexeddb_unchanged": true
+}

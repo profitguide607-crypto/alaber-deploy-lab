@@ -1,0 +1,38 @@
+{
+  "round": 10,
+  "date": "2026-11-01",
+  "tested_code_commit": "034e1e1a6edabeb5c0e7d55bc9c45f8f45d88343",
+  "no_android_build": true,
+  "no_web_build": true,
+  "no_deployment": true,
+  "ci_skip_requested": true,
+  "flutter": {
+    "passed": 619,
+    "files": 113,
+    "all_passed": true
+  },
+  "server": {
+    "passed": 253,
+    "all_passed": true
+  },
+  "final_targeted_passed": 39,
+  "quality_checks": {
+    "analyze": 0,
+    "line_limits": 0,
+    "diff": 0,
+    "server": 0,
+    "release_policy": 0
+  },
+  "legacy_behavior": "Previously recognized invoices and legacy order status flow preserved; new on_receipt_v1 orders require customer acknowledgement.",
+  "privacy": "Autocomplete only accesses same-owner and same-company records; no public contact-to-account lookup.",
+  "offline": "Local-only writes stay local. Remote acknowledgement is queued and is not shown as delivered until acknowledged by the server.",
+  "limitations": [
+    "No APK or Web release built or deployed this round.",
+    "No physical-device UAT or live-cloud migration performed.",
+    "Tracking in the existing session is implemented; outbound email/SMS tracking-link or OTP recovery delivery is not configured.",
+    "Receipt undertaking is a text acknowledgement, not a legally certified electronic signature.",
+    "Physical-stock zero-cost server checkout under deferred recognition requires positive valuation; zero-cost service lines are distinct.",
+    "A financial return before receipt recognition fails closed; a dedicated failed-delivery return/refund contract remains a separate continuation item.",
+    "Secondary accounts retain a unique login identifier while contact channels may repeat. New account creation remains optional; guest checkout never requires a password."
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "round": 6,
+  "baseline_commit": "b3c32b5cde474974b5afe34ca79b02a86efe35f0",
+  "source_commit_after": "10b39f634f6a744d346ab5782b4bb68404a199c2",
+  "private_web_only": true,
+  "public_deployment": false,
+  "android_build_dispatched": false,
+  "production_ready": false,
+  "code_changes": 3,
+  "change_list": [
+    "app/lib/features/connect/connect_header_button.dart: smart_toy_outlined -> AssistantGlyph(kind: headset, size 22, onSurface) with Key('connect-assistant-glyph')",
+    "app/lib/modules/assistant/presentation/assistant_floating_dock.dart: hover/pressed states (_hovered/_pressed, scale .94 pressed / 1.04 hover / 1.07 dragging) with wake()",
+    "app/test/features/catalog/r18_final_storefront_readonly_test.dart: 3 finders moved from find.byIcon(Icons.smart_toy_outlined) to find.byKey(Key('connect-assistant-glyph')) (same count, not loosened)",
+    "app/test/goldens/assistant_dock_dark_test.dart + assistant_dock_dark.png: dark-mode golden for the floating dock"
+  ],
+  "gates": {
+    "dart_format_changed_files": {
+      "exit": 0,
+      "changed": 0,
+      "scope": "4 files touched this round"
+    },
+    "flutter_analyze": {
+      "exit": 0,
+      "result": "No issues found!"
+    },
+    "golden_update_then_verify": {
+      "exit": 0,
+      "result": "All tests passed!"
+    },
+    "directed_tests": {
+      "exit": 0,
+      "count": 61
+    },
+    "regression_two_failures_pre_existing": {
+      "exit": 1,
+      "failures": [
+        "DioSyncTransport sends the entity record version",
+        "token swap after capabilities still sends frozen expected owner and retains the same operation"
+      ],
+      "proof": "same two failures with working tree stashed (baseline-3.txt)"
+    },
+    "full_suite": {
+      "result": "reached +1010 ~10 -2 with the same two pre-existing failures; no final EXIT line was emitted before the poll window closed",
+      "exit": null
+    },
+    "audit_gate": {
+      "exit": 0,
+      "tasks": 60,
+      "software_open": 46,
+      "production_ready": false,
+      "errors": []
+    },
+    "local_flutter_build_web": {
+      "exit": 1,
+      "reason": "dart2js process killed with exit code -9 (resource limit); not a source error"
+    },
+    "private_ci_web_build": {
+      "run_id": 44447351878,
+      "conclusion": "success",
+      "collect_exit": 0,
+      "zip": "release draft, prerelease, download_restore_verified=true"
+    }
+  },
+  "compiled_web_acceptance": {
+    "browser": "Playwright chromium headless, 390x1000, hasTouch, same-origin file serving, external origins blocked",
+    "owner_login_and_password_rotation": true,
+    "admin_connect_switches_after_save": {
+      "تفعيل المساعد المحلي لهذه الشركة": "checked",
+      "إظهار أيقونة المساعد العائمة": "checked",
+      "السماح بوصف الكتالوج المنشور": "checked"
+    },
+    "dock_nodes_on_catalog": 0,
+    "dock_nodes_on_cart": 0,
+    "any_assistant_semantics_nodes": 0,
+    "drag_test_executed": false,
+    "persistence_test_executed": false,
+    "behind_button_click_test_executed": false,
+    "verdict": "NOT_PROVEN",
+    "note": "The floating dock is intentionally not drawn on HomeScreen (/catalog); acceptance moved to /cart and /account, but zero assistant semantics nodes appeared even with both local-assistant switches saved as checked, so this environment cannot confirm glyph visibility, diagonal drag, session persistence or click-through. No static capture was substituted."
+  },
+  "pcm_ast_01": {
+    "status": "BLOCKED_COMPILED_WEB_ACCEPTANCE",
+    "software_complete": true,
+    "production_accepted": false
+  },
+  "screenshots": [
+    "01-owner-connect.png",
+    "01b-owner-connect-saved.png",
+    "02-catalog.png",
+    "02-cart.png"
+  ],
+  "unverified": [
+    "physical Android drag with a real finger",
+    "compiled-web dock visibility",
+    "position survival across sign-out/sign-in of the owner",
+    "real approved host and multidevice sync"
+  ]
+}

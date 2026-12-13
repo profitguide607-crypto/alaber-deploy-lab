@@ -1,0 +1,38 @@
+{
+ "round": "R103",
+ "base": "5fc386a839cb71c0d922ba4621acb58957cc46ee",
+ "indicators": {
+  "software_readiness": {
+   "verdict": "blocked",
+   "open_items_total": 36,
+   "software_blocker": 2,
+   "blocking_evidence": "flutter full suite does not complete: test/core/ hangs (EXIT 124) and receipt identity fails 3/3",
+   "note": "R102 said code_complete_for_now; that was wrong. A real software defect blocks stability."
+  },
+  "preview_acceptance": {
+   "verdict": "not_accepted",
+   "acceptance_blocker": 23,
+   "environment_blocker": 4
+  },
+  "production_readiness": {
+   "verdict": "not_accepted",
+   "owner_approval_blocker": 3,
+   "device_blocker": 4
+  },
+  "ci_readiness": {
+   "verdict": "partial",
+   "server": "success",
+   "web": "success",
+   "surge": "success",
+   "apk": "success",
+   "web_smoke": "failure_cause_unconfirmed",
+   "emulator": "unconfirmed"
+  }
+ },
+ "unresolved": [
+  "receipt identity: repository_context_changed, 0/3 passes",
+  "full suite hang located in test/core/ but the exact file is not identified",
+  "web-smoke failing on 5fc386a with the env fix in place",
+  "emulator not verified"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "round": 85,
+  "step": 3,
+  "method": "POST",
+  "path": "/v1/orders/r85e-order-b/return-requests",
+  "actor": "customer (JWT)",
+  "status": 201,
+  "body": {
+    "id": "4d92e5df-c8be-405f-99be-d4d80cadb645",
+    "company_id": "company-1",
+    "order_id": "r85e-order-b",
+    "user_id": "ff9b1985-478e-4c4f-bce5-5972ba7e6f19",
+    "guest_session_id": null,
+    "principal_key": "user:ff9b1985-478e-4c4f-bce5-5972ba7e6f19",
+    "reason": "المنتج غير مطابق للوصف ويحتاج إرجاعًا موثقًا",
+    "manual_policy_review": 1,
+    "created_at": "2026-11-24T23:02:46.741Z",
+    "state": "pending_review",
+    "revision": 0,
+    "decision_note": null,
+    "sales_return_id": null
+  },
+  "seeded": {
+    "order": "r85e-order-b",
+    "invoice": "r85e-invoice-b"
+  }
+}

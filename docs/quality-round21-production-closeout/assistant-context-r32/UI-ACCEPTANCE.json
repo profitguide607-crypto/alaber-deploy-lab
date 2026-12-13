@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "checks": [
+    "cart_context_chip_inserts_without_sending_answer_requires_explicit_send",
+    "explicit_session_personalization_defaults_off_and_resets_on_close",
+    "inventory_purchasing_knowledge_screens_context_and_curated_guides_real_UI",
+    "published_product_followup_and_refresh_offline_no_stale_price_FAQ_and_zero_query_requests",
+    "published_product_card_explicit_confirmation_opens_existing_scoped_detail"
+  ],
+  "errors": [],
+  "production_ready": false,
+  "accepted_scope": "desktop real UI plus mobile visual preview only",
+  "all_requested_UI_checks_passed": false,
+  "mobile_visual_preview": true,
+  "mobile_typing_acceptance": "pending: browser automation input remained empty after viewport resize; no actual-device acceptance claimed",
+  "original_floating_setting_restored": false,
+  "query_network_requests": 0,
+  "financial_transactions_created": false,
+  "direct_db_access": false,
+  "previous_probe_failure": "AssertionError()"
+}

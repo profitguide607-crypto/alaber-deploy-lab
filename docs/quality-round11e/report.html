@@ -1,0 +1,60 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>R11-E — سياق الكتالوج والإشعارات</title><style>body{font-family:Arial,sans-serif;max-width:1100px;margin:32px auto;padding:0 20px;line-height:1.8;color:#203747}h1{border:1px solid #abc;border-radius:14px;padding:18px}.notice{background:#fff2d9;padding:16px;border-radius:12px}td,th{border:1px solid #ccd;padding:9px;text-align:right}table{border-collapse:collapse;width:100%}pre{white-space:pre-wrap;direction:ltr;text-align:left}code{direction:ltr;display:inline-block}</style><h1>الجولة R11-E: تغليف كتالوج المتجر وعزل الإشعارات</h1><p>2026-11-02 — متابعة المصدر <code>c953cf029495d256aaa1b9ac1c2b3c1b85873d51</code></p><p class="notice"><strong>فحص ساكن فقط، لا قبول سلوكي.</strong> لا بناء أو نشر، لا فتح SQLite من الأدوات، لا معاملات أو تجربة أعمال أو قواعد موازية أو نسخة بيانات فعلية. لم تتغير نسخة Surge أو بيانات المستخدم.</p><h2>المنفذ في المصدر</h2><p>حُصّن guardDeferredWrites ليمنع سياقاً قديماً من الكتابة في instance جديدة، ويعيد التحقق بعد اكتمال العمل، مع شرط صلاحية يربط الجلسة والشركة. تغليف واجهات كتالوج المتجر والتحديث الصامت يتم عبر facade واحدة وتنفيذ خاص واحد؛ لا تكرار لخطوات العمل ولا تغيير للـprovider أو API أو المسارات. إخفاق السياق لم يعد يُبتلع كإخفاق cache عادي.</p><p>مخبأ الإشعارات أصبح محدداً بالمستخدم والشركة مع recipient_user_id ودعم recipient_id القديم. عقد list في الخادم يحصر المستخدم لكنه لا يعيد عمود المستلم؛ لذلك تربط النتيجة الموثوقة بمستخدم الطلب فقط. يرفض رد شركة/مستلم/معرف مخالف، وتُحفظ الدفعة بعد التحقق داخل معاملة. سجلات قديمة بلا مستلم موثق تُخفى ولا تُحذف أو تُنسب للمستخدم التالي. التحديثات تحفظ الحالة محلياً ولا تعيد resolved/expired إلى حالة سابقة.</p><p>شاشة الإشعارات الحالية ترفض نتائج refresh الأقدم وتعيد فحص المستلم والصلاحية قبل العرض أو الإجراء أو فتح الرابط، وتفصل العداد والخطأ والتحميل عن الجلسة السابقة. لا شاشة أو مسار جديد. أُخرج invalidate من Zone الصيانة كي لا ترث التهيئة الجديدة capability قديمة.</p><h2>حدود ومهام مفتوحة</h2><p>إدارة الكتالوج المباشرة ليست مشمولة بعد. رُصد عميل Dio منفصل لرفع الصورة في CatalogAdminRepository، ولم يُنفذ أو يُعدل في هذه الجولة؛ تحصينه الأولوية التالية. ملف async-persistence-inventory.json حصر لغوي لمرشحين، وليس قائمة ثغرات مؤكدة أو إثبات تغطية كاملة. بقية مسارات التجارة والحسابات تحتاج مراجعتها.</p><p>قبول تبديل الحسابات والشركات والتحديث البطيء، وإقلاع الاختيار المحفوظ، وشكل الواجهة الحقيقي والنسخ والاستعادة لم يُنفذ. مصالحة الخادم وإعادة المزامنة ما زالتا غير معتمدتين؛ يبقى الحظر قائماً. لم تُعدّل فواتير أو أرصدة أو أسعار مستندات قديمة.</p><h2>الفحص الساكن</h2><pre>{
+  &quot;phase&quot;: &quot;R11-E&quot;,
+  &quot;date&quot;: &quot;2026-11-02&quot;,
+  &quot;base_commit&quot;: &quot;c953cf029495d256aaa1b9ac1c2b3c1b85873d51&quot;,
+  &quot;static_checks_passed&quot;: true,
+  &quot;checks&quot;: {
+    &quot;dart-format-check&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;flutter-analyze&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;typescript-no-emit&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;clean-product-source&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;backup-source-contracts&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;line-limits&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;diff-check&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;backup-guard-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;production-guard-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;restore-script-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    }
+  },
+  &quot;source_contract_count&quot;: 31,
+  &quot;runtime_files_inspected&quot;: 476,
+  &quot;line_length_warning_count&quot;: 16,
+  &quot;route_files_changed&quot;: [],
+  &quot;behavioral_tests_executed&quot;: false,
+  &quot;ui_acceptance_executed&quot;: false,
+  &quot;databases_opened_by_tools&quot;: false,
+  &quot;business_transactions_executed&quot;: false,
+  &quot;parallel_business_database_created&quot;: false,
+  &quot;sqlite_data_backup_created&quot;: false,
+  &quot;builds_executed&quot;: false,
+  &quot;deployed&quot;: false
+}</pre><h2>سجل المهام</h2><table><tr><th>المعرف</th><th>المهمة</th><th>الحالة</th></tr><tr><td>R11E-01</td><td>رفض انتقال سياق مؤجل أو صلاحية صيانة إلى instance قاعدة جديدة بعد إعادة الفتح</td><td>implemented_source_static_verified</td></tr><tr><td>R11E-02</td><td>نطاق موحد يربط قاعدة البيانات والجلسة والشركة قبل انتظار الأعمال ويعيد التحقق عند الحفظ والعودة</td><td>implemented_source_static_verified</td></tr><tr><td>R11E-03</td><td>تغليف واجهات كتالوج المتجر التسع مع refresh الصامت؛ نقل التنفيذ مرة واحدة إلى part خاص دون تكرار أو تغيير API</td><td>implemented_source_static_verified</td></tr><tr><td>R11E-04</td><td>الإشعارات: مفاتيح مخبأ للمستخدم والشركة، مستلم موثق، دفعة حفظ ذرية، رفض رد مخالف أو إلغاء صيانة</td><td>implemented_source_static_verified</td></tr><tr><td>R11E-05</td><td>واجهة الإشعارات: رفض refresh قديم وإخفاء صفوف/عداد/خطأ جلسة سابقة، وفحص الصلاحية قبل الإجراء أو فتح الرابط</td><td>implemented_source_static_verified</td></tr><tr><td>R11E-06</td><td>إعادة تهيئة database provider بعد الخروج من capability الصيانة لا داخلها</td><td>implemented_source_static_verified</td></tr><tr><td>R11E-07</td><td>حصر مرشحي الحفظ المؤجل؛ إدارة الكتالوج ورفع الصور والربط المؤسسي ومسارات التجارة المباشرة تبقى مفتوحة</td><td>inventory_recorded_review_pending</td></tr><tr><td>R11E-08</td><td>تحصين CatalogAdminRepository وعميل Dio المنفصل للرفع مع تثبيت سياق الجلسة والمصدر بلا تجاوز حظر الاتصال</td><td>pending_review</td></tr><tr><td>R11E-09</td><td>مراجعة idempotency بين domain apply وسجل الخادم ثم بروتوكول المصالحة؛ إبقاء quarantine وعدم اعتماد ذاتي</td><td>pending_existing_design</td></tr><tr><td>R11E-10</td><td>قبول تبديل الجلسات والشركات والتحديث البطيء وصور الكتالوج ومخبأ الإشعارات والاستعادة على أجهزة حقيقية بعد الخطة</td><td>deferred_ui_acceptance</td></tr><tr><td>R11E-11</td><td>R10 فشل التوصيل والاسترداد ومعرف الدخول الثانوي ثم الدليل الديناميكي والعملات ثم التوصيل والدفع والكتالوج والوثائق وواتساب</td><td>pending_existing_plan</td></tr></table><h2>قبول الواجهة المؤجل</h2><ol><li>اختبار لاحق في التطبيق الجاهز فقط: استجابة كتالوج تتأخر ثم صيانة تنتهي أو provider يعاد فتحه؛ لا حفظ في القاعدة الجديدة ولا عرض استجابة قديمة.</li><li>بدء شركات/عملات/فئات/علامات/منتجات/تفاصيل/مستودعات أو تحديث صامت ثم تبديل الجلسة أو الشركة؛ رفض النتائج القديمة مع إعادة اشتراك الشركات عند اختيار شركة جديد.</li><li>إعادة التشغيل مع selected_company_id محفوظ أو أول شركة فقط؛ يجب أن يكتمل اشتراك الشركات دون خطأ دائم أو دوران تحديثات.</li><li>مستخدم A ثم B في نفس الشركة، أو شركة C ثم D: المخبأ والعداد والصفوف والأخطاء السابقة لا تنتقل. الصف القديم بلا مستلم يبقى مخفياً دون حذف.</li><li>server list لا يعيد recipient_user_id: ربط النتيجة بالمستخدم الذي طلبها فقط؛ company أو recipient مخالف صريح يرفض كامل الدفعة قبل الحفظ.</li><li>قراءة/حل إشعار عبر الشبكة ثم offline: يظهر التحديث في مخبأ الحساب نفسه، ولا يرجع resolved أو expired إلى unread/read.</li><li>إلغاء الصيانة ليس عطل اتصال: لا fallback كتابة بديل ولا outbox جديد. HTTP 403 لا يستبدل الرد بقائمة مخبأة غير مخولة.</li><li>طلبان لشاشة الإشعارات مع فلترين مختلفين: الأحدث وحده يطبق. بعد logout أو تبديل الجلسة، لا صفوف أو شارة أو رسالة خطأ من الجلسة السابقة.</li><li>الاستعادة/التصفير ثم invalidate: إنشاء provider الجديد يجري بعد نهاية lease؛ يبقى الحظر فعالاً، ولا تنتقل capability إلى seed أو callbacks جديدة.</li><li>لا اختبار رفع خلفي ولا معاملات ولا قاعدة موازية. إدارة الكتالوج ورفع الصور تحتاجان جولة المصدر التالية قبل الاعتماد.</li></ol><p>التفاصيل في continuity.json وtasks.json وasync-persistence-inventory.json داخل docs/quality-round11e وحزمة الأدلة؛ جميع المهام السابقة موروثة دون إسقاط.</p></html>

@@ -1,0 +1,90 @@
+TAP version 13
+# (node:3187) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: existing service revokes exact imported user/company role only; original receipt replay cannot restore it
+ok 1 - existing service revokes exact imported user/company role only; original receipt replay cannot restore it
+  ---
+  duration_ms: 508.40411
+  type: 'test'
+  ...
+# Subtest: foreign-user cannot revoke an imported role or reassign it
+ok 2 - foreign-user cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 390.908579
+  type: 'test'
+  ...
+# Subtest: foreign-company cannot revoke an imported role or reassign it
+ok 3 - foreign-company cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 319.726852
+  type: 'test'
+  ...
+# Subtest: forged-code cannot revoke an imported role or reassign it
+ok 4 - forged-code cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 340.902546
+  type: 'test'
+  ...
+# Subtest: built-in-admin cannot revoke an imported role or reassign it
+ok 5 - built-in-admin cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 296.39298
+  type: 'test'
+  ...
+# Subtest: missing-actor-access cannot revoke an imported role or reassign it
+ok 6 - missing-actor-access cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 311.880387
+  type: 'test'
+  ...
+# Subtest: split-permissions cannot revoke an imported role or reassign it
+ok 7 - split-permissions cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 307.759016
+  type: 'test'
+  ...
+# Subtest: revoked-actor cannot revoke an imported role or reassign it
+ok 8 - revoked-actor cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 322.070274
+  type: 'test'
+  ...
+# Subtest: suspended-actor cannot revoke an imported role or reassign it
+ok 9 - suspended-actor cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 316.241739
+  type: 'test'
+  ...
+# Subtest: last real effective manager is protected on role and membership removal, regardless of role label
+ok 10 - last real effective manager is protected on role and membership removal, regardless of role label
+  ---
+  duration_ms: 330.3757
+  type: 'test'
+  ...
+# Subtest: second active manager permits one revocation but cannot itself be removed as the last manager
+ok 11 - second active manager permits one revocation but cannot itself be removed as the last manager
+  ---
+  duration_ms: 343.816349
+  type: 'test'
+  ...
+# Subtest: inactive imported members remain visible and revocable without activating account or allowing ordinary inactive membership
+ok 12 - inactive imported members remain visible and revocable without activating account or allowing ordinary inactive membership
+  ---
+  duration_ms: 307.218579
+  type: 'test'
+  ...
+# Subtest: suspended manager does not substitute for last active manager and failure audits cannot leave partial revocation
+ok 13 - suspended manager does not substitute for last active manager and failure audits cannot leave partial revocation
+  ---
+  duration_ms: 298.874605
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5013.821231

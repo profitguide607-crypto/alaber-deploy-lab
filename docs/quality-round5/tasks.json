@@ -1,0 +1,87 @@
+{
+  "baseline": "3194d388b1b44968ced94057a852993f2e2c1df2",
+  "safety_commit": "87dd1a2b3cb4db685dbaa04324280df9d807c1af",
+  "production_ready": false,
+  "legacy_tasks": "../quality-round4/tasks.json",
+  "test_evidence": "app/test/round5_*_test.dart",
+  "tasks": [
+    {
+      "id": "R5-01",
+      "task": "حاجز تعليق الفاتورة داخل خدمة التحصيل والإلغاء والشحن",
+      "status": "closed",
+      "evidence_or_reason": "round5_routing_safety_test: hold blocks workflow receipt cancellation and shipment",
+      "commit": "5dc4e5e96a9e3479f53a3ed3a850f17446c6297a"
+    },
+    {
+      "id": "R5-02",
+      "task": "توجيه المحصل والموصل وحساب الاستلام مع حفظ النطاق عند وجود عملية معلقة",
+      "status": "closed",
+      "evidence_or_reason": "round5_routing_safety_test: scoped order routing survives an outstanding operation",
+      "commit": "5dc4e5e96a9e3479f53a3ed3a850f17446c6297a"
+    },
+    {
+      "id": "R5-03",
+      "task": "تسجيل المسارات في حارس الصلاحيات والتحقق من الشركة والمستخدم عند الكتابة",
+      "status": "closed",
+      "evidence_or_reason": "new admin routes registered; unauthorized routing denied; cloud routing fails closed",
+      "commit": "5dc4e5e96a9e3479f53a3ed3a850f17446c6297a"
+    },
+    {
+      "id": "R5-04",
+      "task": "دقة المبالغ في حوار تحصيل الطلب وسند القبض والعملة المسجلة",
+      "status": "closed",
+      "evidence_or_reason": "FinancialNumbers exact minor units; receiving account never converts invoice currency",
+      "commit": "5dc4e5e96a9e3479f53a3ed3a850f17446c6297a"
+    },
+    {
+      "id": "R5-05",
+      "task": "منع تكرار حسابات المحصلين والموصلين مع حفظ الأسماء المعدلة",
+      "status": "closed",
+      "evidence_or_reason": "initial seed 9; repeat 0; imported noncanonical code remains one",
+      "commit": "5dc4e5e96a9e3479f53a3ed3a850f17446c6297a"
+    },
+    {
+      "id": "R5-06",
+      "task": "اختبار السند والقيود وفئات التوصيل بالنقر والمقاسات والثيمين",
+      "status": "closed",
+      "evidence_or_reason": "round5_visual_interactions_test.dart: all six viewport/theme click cases pass",
+      "commit": "5dc4e5e96a9e3479f53a3ed3a850f17446c6297a"
+    },
+    {
+      "id": "R5-07",
+      "task": "سند القبض المستقل وربطه التلقائي بالفواتير",
+      "status": "blocked",
+      "evidence_or_reason": "السند مستقل وغير موزع: لا يُعتبر سداد فاتورة ولا يتغير رصيدها إلا بمسار التحصيل المرتبط الحالي. واجهة تخصيص السند لم تُنفذ."
+    },
+    {
+      "id": "R5-08",
+      "task": "مزامنة توجيه الطلب والتعليق والسند والفئات إلى الخادم",
+      "status": "blocked",
+      "evidence_or_reason": "الخادم لا يملك عقداً لهذه الإجراءات؛ واجهة الكتابة الجديدة تقبل الشركات المحلية فقط؛ لا يُدعى نجاح المزامنة السحابية."
+    },
+    {
+      "id": "R5-09",
+      "task": "تفعيل دفع عملة أجنبية بغير عملة الفاتورة",
+      "status": "blocked",
+      "evidence_or_reason": "اختيار حساب الاستلام ليس تحويل عملة؛ الترحيل يحتفظ بعملة الفاتورة ويشترط دعم الحساب لها. التسوية بعملة أخرى تتطلب عقد تحويل وترحيل معتمد."
+    },
+    {
+      "id": "R5-10",
+      "task": "ضمان وعهدة COD لمدة 24 ساعة ومرتجع مبيعات مؤكد من المستودع",
+      "status": "blocked",
+      "evidence_or_reason": "وجود حسابات الموصلين ليس تنفيذ استحقاق الضمان أو عملية المرتجع. تبقى R4-10 وR4-13 مفتوحتين."
+    },
+    {
+      "id": "R5-11",
+      "task": "بناء ويب v23 للمعاينة منخفض الاستهلاك",
+      "status": "in_progress",
+      "evidence_or_reason": "بعد نجاح التحقق فقط: no wasm dry run، O1، إصدار 1.0.23+23؛ نسخة مراجعة وليست اعتماد إنتاج 9/10."
+    },
+    {
+      "id": "R5-12",
+      "task": "Android",
+      "status": "blocked",
+      "evidence_or_reason": "مؤجل حسب طلب المستخدم؛ المصدر يحتوي منصة Android دون APK جديد."
+    }
+  ]
+}

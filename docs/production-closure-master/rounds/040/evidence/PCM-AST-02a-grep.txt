@@ -1,0 +1,8 @@
+app/lib/modules/assistant/presentation/local_assistant_entry.dart:21:    final service = ref.watch(localAssistantServiceProvider).asData?.value;
+app/lib/modules/assistant/presentation/local_assistant_entry.dart:45:    final service = ref.watch(localAssistantServiceProvider).asData?.value;
+app/lib/modules/assistant/presentation/local_assistant_chat.dart:49:    final state = ref.watch(localAssistantServiceProvider);
+app/lib/modules/assistant/presentation/local_assistant_admin.dart:11:      .watch(localAssistantServiceProvider)
+app/lib/modules/assistant/infrastructure/local_assistant_service.dart:25:final localAssistantServiceProvider = FutureProvider<LocalAssistantService?>((
+app/lib/modules/assistant/infrastructure/local_assistant_service.dart:217:    ref.invalidate(localAssistantServiceProvider);
+app/lib/modules/assistant/infrastructure/local_assistant_service.dart:264:    ref.invalidate(localAssistantServiceProvider);
+app/lib/modules/assistant/infrastructure/local_assistant_service.dart:290:    ref.invalidate(localAssistantServiceProvider);

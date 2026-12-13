@@ -1,0 +1,22 @@
+{
+  "source_commit": "f391d0fd9a7749d5b52dca437213b369d43256db",
+  "run_id": "44245741140",
+  "artifact_kind": "owner_signed_maximum_release_candidate_NOT_PRODUCTION_ACCEPTED",
+  "production_ready": false,
+  "production_activated": false,
+  "published": false,
+  "production_signing_identity": "existing_owner_R20_certificate_pinned",
+  "preview_disclosure": false,
+  "offline_review": true,
+  "no_new_server_api_provider": true,
+  "real_device_tested": false,
+  "open_gates": [
+    "production_configuration",
+    "live_transport_acceptance",
+    "actual_secure_storage_acceptance",
+    "deployed_host_acceptance",
+    "unimplemented_identity_and_business_integration",
+    "full_business_UI_acceptance"
+  ],
+  "binary_produced": true
+}

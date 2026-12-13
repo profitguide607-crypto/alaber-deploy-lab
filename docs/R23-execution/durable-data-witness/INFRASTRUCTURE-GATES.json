@@ -1,0 +1,81 @@
+{
+  "deployed_host_inspected": false,
+  "keys_read_or_provisioned_in_production": false,
+  "new_host_or_api": false,
+  "read_only_collector_fixture_tested": true,
+  "collector": "scripts/witness-host-readonly-audit.mjs",
+  "issues": [
+    {
+      "id": "HOST-ACCESS",
+      "description": "Existing host is owner-reported; verified host identity/read-only session and service PID unavailable.",
+      "impact": "Cannot prove actual process ACL/UID separation, installed flock or existing transport binding. Point 4 live acceptance OPEN.",
+      "options": [
+        "Authorized secure read-only access to SAME existing host; run collector and separately verify service identity/effective access.",
+        "Preserve unactivated source; do not deploy or create another host/API."
+      ],
+      "category": "INFRASTRUCTURE_ACCESS_NOT_REPEATED_OWNER_PERMISSION",
+      "owner_question_required_now": false
+    },
+    {
+      "id": "TRANSPORT-BINDING",
+      "description": "Existing WitnessService has no production module/HTTP route in inspected source; Flutter transport injected, actual host connection not verified.",
+      "impact": "Interoperability proved by real service via local TEST IPC only; no claim existing deployed endpoint is usable.",
+      "options": [
+        "Inspect and bind only the already-existing owner-authorized transport when verified; no new route/API.",
+        "If no existing transport is found, record exact incompatibility for next session; no silent API creation."
+      ]
+    },
+    {
+      "id": "PLATFORM-DURABILITY",
+      "description": "Durable native file adapter tested on Linux with file flush + rename; dart:io portable directory fsync and Web/Windows persistence not accepted.",
+      "impact": "No physical power-loss guarantee or all-platform acceptance. No storage schema/migration added.",
+      "options": [
+        "Run authorized native device power-loss and permissions acceptance later.",
+        "Keep unsupported platform path inactive; review an existing-platform adapter within scope before implementing."
+      ]
+    },
+    {
+      "id": "KEY-ENROLLMENT",
+      "description": "Secure client key creation/recovery and trusted live pin enrollment not activated or attested; missing keys fail closed. Server key-path enrollment implemented and tested only in isolated fixtures.",
+      "impact": "No usable production key attestation; test probes do not prove live keystore.",
+      "options": [
+        "Complete existing secure enrollment/pin channel under exact-source approval and platform acceptance.",
+        "Do not create/rotate real keys, read secrets, or reuse session/accounting/chat material implicitly."
+      ]
+    },
+    {
+      "id": "AUDIT-CAPACITY",
+      "description": "Candidate local audit bounded to 512 metadata events; reserves stage+finish space; never silently purges retained evidence. JSON data capped at 16384 UTF-8 bytes and envelope 262144 bytes.",
+      "impact": "At capacity, writes fail closed before remote commitment; reads retained. Not a large-scale engine claim.",
+      "options": [
+        "Keep current bounded candidate for review.",
+        "Any archival/compaction expansion needs separate scope and proof, not implemented now."
+      ]
+    },
+    {
+      "id": "LEGACY-LOCK",
+      "description": "Existing O_EXCL marker lock is not automatically deleted; new kernel-lock regime refuses a root containing legacy lock.",
+      "impact": "Real pre-existing orphan needs operational fencing and evidence; SIGKILL recovery implemented for opted-in unactivated kernel regime, not permission to steal old locks.",
+      "options": [
+        "Inspect actual host lock regime under read-only access; plan fenced maintenance if needed.",
+        "Leave legacy roots untouched."
+      ]
+    },
+    {
+      "id": "HOST-ROLLBACK",
+      "description": "Same host and anchor restored together is outside accepted mitigation guarantee.",
+      "impact": "P0 MITIGATED_NOT_CLOSED; final activation gate, not source development blocker per latest signed clarification.",
+      "options": [
+        "Keep explicit residual-risk disclosure and final owner gate; no new provider/infrastructure."
+      ]
+    },
+    {
+      "id": "REVIEWS-SIGNATURE",
+      "description": "No actual independent reviews completed; no final activation signature for this exact source.",
+      "impact": "Activation prohibited.",
+      "options": [
+        "Two actual independent reviewers then owner exact-SHA written signature after live gates. No self-review relabeling."
+      ]
+    }
+  ]
+}

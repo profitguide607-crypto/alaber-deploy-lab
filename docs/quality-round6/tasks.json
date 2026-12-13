@@ -1,0 +1,103 @@
+{
+  "source_commit": "622aa82ce0fa23e94503f056f0e1d9356862c521",
+  "production_ready": false,
+  "date": "2026-10-31",
+  "tasks": [
+    {
+      "id": "R6-01",
+      "task": "ثبات الموجّه وتسجيل الدخول وتغيير كلمة المرور واستعادة المسار",
+      "status": "closed",
+      "evidence_or_blocker": "round6_router_lifetime_test + browser-results.json: 7 checks passed on compiled JS"
+    },
+    {
+      "id": "R6-02",
+      "task": "حماية آخر تعديل أثناء رد المزامنة وإيقاف إشعارات runtime بعد التخلص",
+      "status": "closed",
+      "evidence_or_blocker": "round6_sync_race_test: old ACK preserves newer outbox; disposed runtime completes safely"
+    },
+    {
+      "id": "R6-03",
+      "task": "دورة الضامن والعهدة المحلية",
+      "status": "partial",
+      "evidence_or_blocker": "24h policy, assigned guarantor, documented management override, collection clearing, balanced journals tested; manually invoked, no automatic cash disbursement or online contract"
+    },
+    {
+      "id": "R6-04",
+      "task": "مرتجع المبيعات المحلي ورد الرصيد",
+      "status": "partial",
+      "evidence_or_blocker": "request then warehouse confirmation, original cost reversal, custody relief and customer credit/refund tested; untaxed local invoices only; no tax return contract or cloud integration"
+    },
+    {
+      "id": "R6-05",
+      "task": "واجهة ما بعد البيع المحلية",
+      "status": "closed_local_scope",
+      "evidence_or_blocker": "6 viewport/theme click tests at 390/768/1440; warehouse confirmation before posting; online companies rejected"
+    },
+    {
+      "id": "R6-06",
+      "task": "منع الإلغاء المباشر بعد الشحن",
+      "status": "closed",
+      "evidence_or_blocker": "round6_aftercare_test: warehouse return required; rollback tested on inactive COGS account"
+    },
+    {
+      "id": "R6-07",
+      "task": "فصل أصول العرض عن الإنتاج دون فقد الصور",
+      "status": "closed",
+      "evidence_or_blocker": "53 product fixture photos moved to fixtures/catalog-products; production pubspec excludes demo/products; explicit demo preparation script; artifact scan passes"
+    },
+    {
+      "id": "R6-08",
+      "task": "إصلاح مسار الإصدار القديم وتوحيد بوابته",
+      "status": "closed_local_scope",
+      "evidence_or_blocker": "canonical protected workflow reused; 14 release/artifact policy tests pass locally; remote CI execution not certified"
+    },
+    {
+      "id": "R6-09",
+      "task": "إعادة البناء والتحقق في متصفح محلي",
+      "status": "closed_review_scope",
+      "evidence_or_blocker": "v1.0.23+23 build exit 0; actual served JS SHA matches; 7 browser acceptance checks; not a live deployment"
+    },
+    {
+      "id": "R6-10",
+      "task": "تخصيص سند القبض المستقل للفواتير",
+      "status": "open",
+      "evidence_or_blocker": "requires transactional allocations, idempotency, over-allocation rejection and prevention of duplicate cash posting"
+    },
+    {
+      "id": "R6-11",
+      "task": "عقود ومزامنة الخادم للدورات الجديدة",
+      "status": "open",
+      "evidence_or_blocker": "routing/holds/categories/vouchers/custody/returns require authoritative server contracts and multi-tenant authorization/idempotency tests; new aftercare is local-only"
+    },
+    {
+      "id": "R6-12",
+      "task": "التسوية بعملة مختلفة وفروق الصرف",
+      "status": "open",
+      "evidence_or_blocker": "receiving-account selection does not change invoice currency; exact-rate quote foundation exists but foreign settlement posting is not integrated"
+    },
+    {
+      "id": "R6-13",
+      "task": "جاهزية التشغيل الفعلي",
+      "status": "blocked_external",
+      "evidence_or_blocker": "protected production settings/API hostname, TLS/server deployment and signed Android release unavailable/unverified; no deployment claimed"
+    },
+    {
+      "id": "R6-14",
+      "task": "تراخيص وحقوق المكونات والأصول",
+      "status": "partial",
+      "evidence_or_blocker": "228 enumerated installed/resolved components with available texts; 8 package locations lack a local license file; legal/branding rights review pending"
+    },
+    {
+      "id": "R6-15",
+      "task": "تدوير بيانات الاعتماد التي ظهرت سابقًا",
+      "status": "blocked_external",
+      "evidence_or_blocker": "previously exposed repository credential must be revoked/rotated in the owner account; no token is reproduced in reports or archives"
+    },
+    {
+      "id": "R6-16",
+      "task": "اختبارات التحمل والتعافي والمراقبة على بيئة مستهدفة",
+      "status": "open",
+      "evidence_or_blocker": "load/latency targets, restore drill on deployment data, alert delivery and rollback need real environment evidence"
+    }
+  ]
+}

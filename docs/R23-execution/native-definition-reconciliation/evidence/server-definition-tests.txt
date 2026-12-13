@@ -1,0 +1,182 @@
+TAP version 13
+# (node:17502) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: explicit v1-to-v2 definition reconciliation stages no canonical writes, previews read-only, atomically commits additions/labels/currencies/center links without grants
+ok 1 - explicit v1-to-v2 definition reconciliation stages no canonical writes, previews read-only, atomically commits additions/labels/currencies/center links without grants
+  ---
+  duration_ms: 566.996993
+  type: 'test'
+  ...
+# Subtest: chunk acknowledgment replay/resume remains byte-identical; conflicting chunk cannot change staged bytes
+ok 2 - chunk acknowledgment replay/resume remains byte-identical; conflicting chunk cannot change staged bytes
+  ---
+  duration_ms: 378.901725
+  type: 'test'
+  ...
+# Subtest: later label update uses last approved manifest; replay of either old import or old reconciliation never undoes it
+ok 3 - later label update uses last approved manifest; replay of either old import or old reconciliation never undoes it
+  ---
+  duration_ms: 347.857063
+  type: 'test'
+  ...
+# Subtest: definition reconciliation missing-chunks rejects without canonical effects
+ok 4 - definition reconciliation missing-chunks rejects without canonical effects
+  ---
+  duration_ms: 317.52058
+  type: 'test'
+  ...
+# Subtest: definition reconciliation foreign-workspace rejects without canonical effects
+ok 5 - definition reconciliation foreign-workspace rejects without canonical effects
+  ---
+  duration_ms: 290.419672
+  type: 'test'
+  ...
+# Subtest: definition reconciliation unknown-field rejects without canonical effects
+ok 6 - definition reconciliation unknown-field rejects without canonical effects
+  ---
+  duration_ms: 297.434656
+  type: 'test'
+  ...
+# Subtest: definition reconciliation wrong-owner rejects without canonical effects
+ok 7 - definition reconciliation wrong-owner rejects without canonical effects
+  ---
+  duration_ms: 315.66591
+  type: 'test'
+  ...
+# Subtest: definition reconciliation edited-proof rejects without canonical effects
+ok 8 - definition reconciliation edited-proof rejects without canonical effects
+  ---
+  duration_ms: 328.773486
+  type: 'test'
+  ...
+# Subtest: definition reconciliation edited-delta rejects without canonical effects
+ok 9 - definition reconciliation edited-delta rejects without canonical effects
+  ---
+  duration_ms: 338.589672
+  type: 'test'
+  ...
+# Subtest: definition reconciliation stale-target rejects without canonical effects
+ok 10 - definition reconciliation stale-target rejects without canonical effects
+  ---
+  duration_ms: 305.650049
+  type: 'test'
+  ...
+# Subtest: definition reconciliation expired rejects without canonical effects
+ok 11 - definition reconciliation expired rejects without canonical effects
+  ---
+  duration_ms: 381.55514
+  type: 'test'
+  ...
+# Subtest: definition reconciliation remove-account rejects without canonical effects
+ok 12 - definition reconciliation remove-account rejects without canonical effects
+  ---
+  duration_ms: 273.044945
+  type: 'test'
+  ...
+# Subtest: definition reconciliation remove-currency rejects without canonical effects
+ok 13 - definition reconciliation remove-currency rejects without canonical effects
+  ---
+  duration_ms: 279.902397
+  type: 'test'
+  ...
+# Subtest: definition reconciliation retype rejects without canonical effects
+ok 14 - definition reconciliation retype rejects without canonical effects
+  ---
+  duration_ms: 275.227488
+  type: 'test'
+  ...
+# Subtest: definition reconciliation change-system-key rejects without canonical effects
+ok 15 - definition reconciliation change-system-key rejects without canonical effects
+  ---
+  duration_ms: 276.652249
+  type: 'test'
+  ...
+# Subtest: definition reconciliation change-functional-currency rejects without canonical effects
+ok 16 - definition reconciliation change-functional-currency rejects without canonical effects
+  ---
+  duration_ms: 293.450156
+  type: 'test'
+  ...
+# Subtest: definition reconciliation change-active rejects without canonical effects
+ok 17 - definition reconciliation change-active rejects without canonical effects
+  ---
+  duration_ms: 313.352487
+  type: 'test'
+  ...
+# Subtest: definition reconciliation change-default rejects without canonical effects
+ok 18 - definition reconciliation change-default rejects without canonical effects
+  ---
+  duration_ms: 273.868545
+  type: 'test'
+  ...
+# Subtest: definition reconciliation change-inventory-account rejects without canonical effects
+ok 19 - definition reconciliation change-inventory-account rejects without canonical effects
+  ---
+  duration_ms: 286.601481
+  type: 'test'
+  ...
+# Subtest: definition reconciliation foreign-existing-id rejects without canonical effects
+ok 20 - definition reconciliation foreign-existing-id rejects without canonical effects
+  ---
+  duration_ms: 273.377915
+  type: 'test'
+  ...
+# Subtest: definition reconciliation unreviewed-source-policy rejects without canonical effects
+ok 21 - definition reconciliation unreviewed-source-policy rejects without canonical effects
+  ---
+  duration_ms: 274.993207
+  type: 'test'
+  ...
+# Subtest: definition reconciliation downgrade-center rejects without canonical effects
+ok 22 - definition reconciliation downgrade-center rejects without canonical effects
+  ---
+  duration_ms: 293.307658
+  type: 'test'
+  ...
+# Subtest: definition reconciliation foreign-code-collision rejects without canonical effects
+ok 23 - definition reconciliation foreign-code-collision rejects without canonical effects
+  ---
+  duration_ms: 294.463951
+  type: 'test'
+  ...
+# Subtest: audit failure rolls back newly added graph, currencies, warehouse links, labels and receipt
+ok 24 - audit failure rolls back newly added graph, currencies, warehouse links, labels and receipt
+  ---
+  duration_ms: 326.883067
+  type: 'test'
+  ...
+# Subtest: definition receipts, source manifest proof and staged chunks are append-only
+ok 25 - definition receipts, source manifest proof and staged chunks are append-only
+  ---
+  duration_ms: 284.422167
+  type: 'test'
+  ...
+# Subtest: 1502 additional neutral chart accounts use bounded authenticated review pages and a compact commit, not a hidden response-size account ceiling
+ok 26 - 1502 additional neutral chart accounts use bounded authenticated review pages and a compact commit, not a hidden response-size account ceiling
+  ---
+  duration_ms: 1331.783226
+  type: 'test'
+  ...
+# Subtest: review pages reject stale database, unknown tokens and indices without writes
+ok 27 - review pages reject stale database, unknown tokens and indices without writes
+  ---
+  duration_ms: 356.680069
+  type: 'test'
+  ...
+# (node:17511) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 083 appends to a real v82 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+ok 28 - 083 appends to a real v82 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+  ---
+  duration_ms: 801.392779
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11222.749295

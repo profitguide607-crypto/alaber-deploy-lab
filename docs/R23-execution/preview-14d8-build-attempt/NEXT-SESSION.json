@@ -1,0 +1,55 @@
+{
+  "checkpoint_evidence_base": "52656056cdf546635594d08da074964121455f75",
+  "accepted_source_commit": "14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65",
+  "accepted_source_sha256": "918ed74865a95aa17d071d58bbbfee031aff571fb4cb528ca41aa199ed0b6b6c",
+  "latest_owner_authorization": "Preview web + test-key APK only. Production gates do NOT prohibit preview. Stop compilation on fundamental build failure.",
+  "current_state": "PREVIEW_BASIC_WEB_BUILD_FAILED_ANDROID_SDK_UNAVAILABLE_NO_DELIVERABLES",
+  "issues": [
+    {
+      "id": "WEB-COMPILATION",
+      "description": "dart2js exited -9 during exact-source O1 web compilation after about 468 seconds. No main.dart.js produced.",
+      "impact": "No runnable web preview, no UI acceptance/screenshot, no artifact hash. Partial index.html must not be delivered as app.",
+      "options": [
+        "Use a separately authorized adequate build environment/resources for SAME exact source; preserve flags and hashes.",
+        "Record failure and do not retry after owner basic-build stop rule during this round."
+      ]
+    },
+    {
+      "id": "ANDROID-SDK",
+      "description": "Flutter doctor cannot locate Android SDK; no Android device/emulator acceptance available.",
+      "impact": "APK not built or signed, no test key fingerprint or actual Keystore acceptance. This is a toolchain absence, not a compilation success/failure claim.",
+      "options": [
+        "Prepare Android SDK/build-tools in an authorized build environment before next build attempt.",
+        "Use only test signing, never owner/production signing credentials, when a compliant preview is possible."
+      ]
+    },
+    {
+      "id": "PREVIEW-UI-VS-EXACT-SOURCE",
+      "description": "Approved main/app_root has no preview banner/gap disclosure hook. LOCAL_OFFLINE_REVIEW is an offline behavior switch, not configurable preview warning UI. Native MainActivity does not consume disclosure assets/metadata.",
+      "impact": "A filename/readme/asset alone cannot satisfy visible Preview — Not Production + three gaps inside APK. Cannot claim source-identical app displays new UI text that source does not contain.",
+      "options": [
+        "After successful web compile, a clearly identified external HTML preview shell may display disclosures while preserving compiled Dart bytes; not implemented here due build failure.",
+        "APK needs a separately approved UI-only preview wrapper/build overlay or source disclosure hook; any such change must be transparently hashed and distinguished from exact original artifact. No silent runtime modification, resource trick or fabricated screenshot."
+      ]
+    },
+    {
+      "id": "OPEN-PRODUCTION-GATES",
+      "description": "Transport, real secure storage and deployed host acceptance remain open; P0 mitigated not closed.",
+      "impact": "Owner explicitly allows previews despite these gaps, but production path remains unactivated.",
+      "options": [
+        "Preserve these as production gates, not a blanket refusal of preview authorization.",
+        "After two REAL preview packages exist, await owner preview signatures before any production builds/distribution."
+      ]
+    }
+  ],
+  "next_safe_steps": [
+    "Preserve exact source, existing evidence and all prior progress; do not substitute old build.",
+    "Resolve build resource/toolchain prerequisites and the visible-UI-vs-exact-source constraint before another authorized build round.",
+    "When build can run, record exact flags, raw/package hashes and test-key certificate; never create production keys or enable witness/server/migrations.",
+    "Do not claim Keystore accepted until actual Android device execution, and keep Windows/Web storage/power loss explicitly untested.",
+    "No current binaries exist to sign. Wait for owner signatures only after two genuine correctly labelled preview deliverables are supplied."
+  ],
+  "stop_reason": "FOUNDATIONAL_WEB_BUILD_FAILURE",
+  "source_code_modified": false,
+  "owner_approval_repeatedly_requested": false
+}

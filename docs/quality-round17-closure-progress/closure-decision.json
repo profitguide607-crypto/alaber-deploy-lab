@@ -1,0 +1,24 @@
+{
+  "decision": "REJECTED_INCOMPLETE",
+  "S06_closed": false,
+  "S07_closed": false,
+  "S08_closed": false,
+  "S09_closed": false,
+  "release_allowed": false,
+  "remaining_software_or_acceptance_blockers": [
+    "fiscal-year close/open unrealized rollforward not implemented or UI accepted",
+    "legacy paid-after-revaluation history remains guarded pending dedicated treatment",
+    "server sync push/pull conflict write retry acceptance not executed",
+    "second-tab expected lock message not UI accepted"
+  ],
+  "environment_blockers": [
+    "compiler RAM exhaustion proven by kernel log and heap measurements; swap not permitted",
+    "Android production signing keystore not supplied",
+    "iOS build tools unavailable on Linux",
+    "physical Android/iOS/printing/scanning device acceptance unavailable"
+  ],
+  "Surge_V24_status": "NOT_DEPLOYED_NO_NEW_URL",
+  "public_web_url": null,
+  "encrypted_backup_created_and_restored": true,
+  "source_snapshot_kind": "updated_checkpoint_not_final_release"
+}

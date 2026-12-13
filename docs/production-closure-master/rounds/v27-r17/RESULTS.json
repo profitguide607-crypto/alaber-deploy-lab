@@ -1,0 +1,21 @@
+{
+  "round": "v27-r17",
+  "testedBase": "9a49ec4922b9f0d021f0157b082ad78b27488279",
+  "scope": "isolated Chromium, Arabic 430x1050, restored four-company workspace",
+  "staff": {
+    "createdThroughUi": true,
+    "savedRole": "local financial manager for company 2",
+    "independentLogin": true,
+    "expected": "financial reports open for authorized staff",
+    "actual": "redirected to account",
+    "ownerOnlyBackupTest": "NOT_RUN",
+    "crossCompanyUiIsolation": "NOT_PROVEN"
+  },
+  "diagnosticChange": "Aligning initial route guard scope resolution did not eliminate redirect; experiment reverted",
+  "automatedServerCompanyScope": {
+    "passed": 10,
+    "failed": 0
+  },
+  "pageErrors": [],
+  "productionAccepted": false
+}

@@ -1,0 +1,14 @@
+00:00 +0: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart                                                                                                            00:01 +0: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart                                                                                                            00:02 +0: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart                                                                                                            00:03 +0: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart                                                                                                            lib/core/localization/app_strings.dart:7:1: Error: Export directives must precede part directives.
+Try moving the export directives before the part directives.
+export 'app_strings_backup.dart';
+^^^^^^
+00:03 +0 -1: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart [E]                                                                                                     
+  Failed to load "/home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart":
+  Compilation failed for testPath=/home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart: lib/core/localization/app_strings.dart:7:1: Error: Export directives must precede part directives.
+  Try moving the export directives before the part directives.
+  export 'app_strings_backup.dart';
+  ^^^^^^
+  .
+
+To run this test again: /home/user/flutter/bin/cache/dart-sdk/bin/dart test /home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart -p vm --plain-name 'loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart'
+00:03 +0 -1: Some tests failed.                                                                                                                                                                        

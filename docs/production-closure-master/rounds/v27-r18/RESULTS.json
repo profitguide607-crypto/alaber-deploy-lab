@@ -1,0 +1,31 @@
+{
+  "round": "v27-r18",
+  "bundleSha": "f17f37df9b0abad78a5b50d3c603108c80cba1949ab803734506efb6f5a38061",
+  "browser": {
+    "staff": {
+      "editorClosed": true,
+      "login": true,
+      "financialScreen": true,
+      "noBackupControls": true,
+      "backupRouteRedirected": true
+    },
+    "pageErrors": [],
+    "viewport": "430x1050",
+    "locale": "ar",
+    "mode": "offline isolated acceptance"
+  },
+  "flutter": {
+    "passed": 40,
+    "includes": [
+      "role template customization",
+      "customer registration and permission restrictions",
+      "local repository persistence"
+    ]
+  },
+  "authorizationChange": "Use membership directory for local admin routing and reports permission directory for local report filters; storefront rules unchanged",
+  "limits": [
+    "Financial screen showed one company; no explicit cross-company denial or report posting asserted",
+    "No sync or production acceptance",
+    "No new permission role or second workspace owner"
+  ]
+}

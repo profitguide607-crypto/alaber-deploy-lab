@@ -1,0 +1,82 @@
+{
+  "status": "PROPOSAL_ONLY_NOT_APPLIED_TO_MAIN_NOT_OWNER_APPROVED",
+  "baseline_commit": "a6af235f0851ff72d9a93a40fb884ade173b3fa2",
+  "scope": "ITEM_1_ONLY_PLUS_READ_ONLY_UNIFIED_ANALYSIS_GATE",
+  "patch_file": "ACCOUNT-KEYS-UNAPPROVED.patch.gz",
+  "patch_compression": "gzip",
+  "patch_sha256": "0be3a93f6703489e0524a80ea10047f9bd69568f036885db21dff42fc1e6b3a4",
+  "compressed_patch_sha256": "870ec9fa465458c53096dde18462ff007cc18bf06281d66301655813277987c2",
+  "log_normalization": "Trailing whitespace only; unnormalized originals retained in execution evidence",
+  "patch_applies_cleanly": true,
+  "patch_reverse_check_passed_in_isolated_worktree": true,
+  "main_runtime_sources_unchanged": true,
+  "main_runtime_hashes_verified": 1640,
+  "proposal_changed_files": [
+    "server/src/accounting/native-account-key-review.ts",
+    "server/src/accounting/native-account-keys.ts",
+    "server/src/accounting/native-account-key-pages.ts",
+    "server/test/native-account-keys-readonly.test.mjs"
+  ],
+  "proposal_sha256": {
+    "server/src/accounting/native-account-key-review.ts": "d7359b09e7b6bc0151ef6c1b66bc1c24c1c388a84a9e4684e19239c9abc06cef",
+    "server/src/accounting/native-account-keys.ts": "efcdf7a2e76e6cff140803af6240e01e17ecc947c0cbe253b1bbbd976e642d01",
+    "server/src/accounting/native-account-key-pages.ts": "4e743cf9463c1a6238c9c0236f7520911b26d52c9fb138aa4247dfad4075b19c",
+    "server/test/native-account-keys-readonly.test.mjs": "fdc145c42f701bb10de55293b1c672febab4dbf37c71f754152caf17151921fc"
+  },
+  "proposal_tests": 71,
+  "baseline_named_checks_preserved": 32,
+  "additional_proposal_checks": 39,
+  "proposal_failures": 0,
+  "proposal_skipped": 0,
+  "negative_control": {
+    "old_source_checks": 2,
+    "old_source_pass": 1,
+    "old_source_expected_failures": 1,
+    "new_source_checks_pass": 2,
+    "original_main_source_still_unfixed": true
+  },
+  "unified_flutter_cli_analyze": {
+    "command": "flutter analyze --no-pub",
+    "exit_code": 0,
+    "result": "No issues found!",
+    "source_scope": "MAIN_APP_AT_BASELINE_UNCHANGED_DART_SOURCES",
+    "source_unchanged": true,
+    "full_flutter_analyze_passed": true,
+    "analysis_options_unchanged": true,
+    "sdk_version_file": "flutter-version.json"
+  },
+  "verified_in_proposal": [
+    "AK-SELF-01 mixed manual-key provenance rejection with null and echoed client values",
+    "Original keys and legitimately prior approved keys distinguished from manually keyed accounts",
+    "Receipts include only actually changed bindings; old provenance marker is rejected, not silently upgraded",
+    "Bounded 4096-byte paged review with full hash, per-page hash and HMAC, 8192-byte response cap and 1 MiB request cap unchanged",
+    "Read-only review pages must be consumed before either synthetic approval; no inference of actual human reading or owner consent",
+    "Expiry, owner suspension, target change, incorrect page order, replay, restart/foreign-connection cache absence reject",
+    "Account update, receipt write and audit failure all roll back metadata atomically"
+  ],
+  "not_closed": [
+    "Two independent technical reviews and two human owner approvals are absent",
+    "Patch is intentionally NOT applied to main and runtime candidate there retains previously documented flaw",
+    "Owner UI/credential/session/company binding and real sealed transport integration are not implemented",
+    "AK-SELF-02 inventory contract conflict and AK-SELF-03 definition update overlay remain open; no policy or v2 edits",
+    "Large multi-company/multi-request commit acceptance and native/UI acceptance remain open"
+  ],
+  "independent_reviews_completed": 0,
+  "human_owner_approvals": 0,
+  "migration_083_needed_for_this_primitive": false,
+  "migration_083_executed": false,
+  "migration_083_approved": false,
+  "new_migrations": 0,
+  "migration_files_preserved": 83,
+  "baseline_schema_tested": 82,
+  "neutral_chart_tested_accounts": 1502,
+  "main_app_built": false,
+  "web_v26_updated": false,
+  "production_built_or_published": false,
+  "quarantine_lifted": false,
+  "business_transactions_generated": false,
+  "production_ready": false,
+  "readiness_percent": null,
+  "register_entries": 48,
+  "other_product_items_started": false
+}

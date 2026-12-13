@@ -1,0 +1,71 @@
+{
+  "checkpoint": "B62_OWNER_SIGNED_BANNER_FREE_WITH_REAL_AUTH_P0_FIXES_NO_PUBLICATION",
+  "source_built": "bc05a25116e36f83c170a19c279aec4cb7da47d1",
+  "apk_sha256": "b1e7fc9596cff2f1898d4e7e3ca2be4c8f94c4d6cf1ba403f513ffcd5ec966bf",
+  "runtime_aggregate_sha256": "18a31dec1959155b550b89b1273da604c17348728a445c18e37753bf41cb9ff7",
+  "what_closed_this_round": [
+    {
+      "id": "P0-REMOTE-LOCAL-OWNER-BOUNDARY",
+      "status": "CLOSED_IN_AUTH_PROFILE_INGRESS_SOURCE_AND_REGRESSION_TESTS",
+      "implementation": "SessionUser.fromRemoteJson now rejects remote local-admin/local-only/guest claims, invalid or inactive principal and malformed/duplicate scopes; AuthRepository.currentUser uses only this decoder. Local backup decoding preserved.",
+      "tests": "29 new adversarial cases; auth boundary suite 45 passed; combined Flutter suite 360 passed",
+      "limits": "Not a claim all identity or data-authority P0 tasks are closed."
+    },
+    {
+      "id": "P0-MALFORMED-CREDENTIAL-PERSISTENCE",
+      "status": "CLOSED_IN_TOKEN_WRITE_INPUT_VALIDATION",
+      "implementation": "Reject empty, non-string, whitespace/control-character or oversized token values before session storage write. Existing issuer binding retained.",
+      "tests": "Malformed token vectors assert zero storage writes and no /auth/me projection."
+    },
+    {
+      "id": "UI-PREVIEW-BANNER",
+      "status": "REMOVED_FROM_B62_COMPILE_CONFIGURATION",
+      "implementation": "PREVIEW=false in exact-source build; product/root path remains unchanged and detailed gaps moved to report.",
+      "limits": "Removing UI banner is not production activation or an assertion all P0 issues are closed."
+    }
+  ],
+  "what_remains": [
+    {
+      "id": "REGISTRATION",
+      "type": "UNIMPLEMENTED_SOFTWARE",
+      "evidence": "app/lib/app/app.dart /register redirects to /sign-in; legacy screen generates local OTP, shows code and claims success without durable account binding",
+      "impact": "Cannot claim unified customer registration or phone ownership complete",
+      "next": "Implement authority-backed registration using existing approved identity/storage contracts; no local OTP promotion"
+    },
+    {
+      "id": "AUTHORITY",
+      "type": "UNIMPLEMENTED_INTEGRATION_AND_INFRASTRUCTURE",
+      "evidence": "Existing transport rejects witness protocol; durable client remains unconnected; full-domain/LAN/identity authority gates recorded in task register",
+      "impact": "Cannot safely lift live authority/data quarantine by deleting guard conditions",
+      "next": "Wire approved real transport, prove scope and CAS on actual host; keep data/session/restore guards"
+    },
+    {
+      "id": "PRODUCTION_CONFIGURATION",
+      "type": "OWNER_INFRASTRUCTURE",
+      "evidence": "No production environment or approved API variables; production workflow signing slot names not configured although R20 owner signing slots exist",
+      "impact": "Protected production mode preconditions unmet; existing owner key can sign maximum candidate only",
+      "next": "Owner supplies approved live endpoint and authorizes mapping existing key through protected production environment; never request secrets in chat"
+    },
+    {
+      "id": "DEVICE_AND_BUSINESS_ACCEPTANCE",
+      "type": "OWNER_ENVIRONMENT",
+      "evidence": "No physical Android/Keystore/power-cut or authorized end-to-end business UI cycle in this environment",
+      "impact": "Scoped widgets and cryptographic checks do not establish real-device or business acceptance",
+      "next": "Owner tests on isolated device/profile with authorized UI data and backup; never delete existing app data"
+    },
+    {
+      "id": "SMART_ID",
+      "type": "UNIMPLEMENTED_SOFTWARE",
+      "evidence": "SMART-ID-P2/P3/P4/P5 and unified registration tasks are explicitly not implemented in the retained 48-item register",
+      "impact": "Not honest to classify these as hardware-only nonblocking tests",
+      "next": "Implement biometric device challenge, revocation, consent and passkey/recovery contracts in their tracked tasks before claiming these features"
+    }
+  ],
+  "remaining_software_is_not_reclassified_as_device_only": true,
+  "next_action": "Implement tracked real registration and identity/device authority using approved contracts; obtain protected production host/RP/origin/configuration through secure channel. Preserve current data guards, old migrations and closed subscopes. Do not publish until actual acceptance.",
+  "evidence": "final-production-reconciliation/STATUS.json",
+  "all_P0_closed": false,
+  "production_ready": false,
+  "software_execution_owner_authorized": true,
+  "no_repeated_permission_request_for_already_authorized_work": true
+}

@@ -1,0 +1,5 @@
+00:00 +0 -1: session storage failure leaves no committed customer (biometric=true) [E]
+  Expected: empty
+00:00 +0 -2: session storage failure leaves no committed customer (biometric=false) [E]
+  Expected: empty
+00:00 +0 -2: Some tests failed.

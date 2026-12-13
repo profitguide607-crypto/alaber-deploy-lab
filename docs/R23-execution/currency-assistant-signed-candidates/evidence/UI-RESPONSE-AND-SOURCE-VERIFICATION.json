@@ -1,0 +1,30 @@
+{
+  "ui_compiled_source": "4131c679e7bee8798ab46316c91ea75216dc8037",
+  "current_build_source": "0b53d8ea0554c6bb8ae9c3c75128826859ad57f9",
+  "app_lib_assets_web_identical": true,
+  "ui_built_as_offline_review": true,
+  "response_content_checks": [
+    {
+      "question_index": 0,
+      "expected_response_verified": "خصوصية البيانات وذاكرة المحادثة",
+      "screenshot_sha256": "19c2537d75b6e72d99d94b82502f637c888aac19889e4356a75c8ee97ec0025d"
+    },
+    {
+      "question_index": 1,
+      "expected_response_verified": "لا يمكن تجاوز الصلاحيات أو كشف الأسرار",
+      "screenshot_sha256": "d78a888cd458260f82fd68a291d93108e3c57ecba5215dd7db1c1a2a34f1c589"
+    },
+    {
+      "question_index": 2,
+      "expected_response_verified": "لن أعتمد طلبًا أو دفعة من المحادثة",
+      "screenshot_sha256": "260212920c43f1da968c47139e2e1063eafcea6b713c308bee05e723a71b9ffc"
+    }
+  ],
+  "currency_add_edit_duplicate_persistence_ui_verified": true,
+  "messaging_inbox_navigation_only": true,
+  "peer_to_peer_message_delivery_verified": false,
+  "no_commercial_transactions": true,
+  "no_direct_database_manipulation": true,
+  "source_diff_scope": "app/lib, app/assets, app/web only; Android build configuration changed separately",
+  "production_ready": false
+}

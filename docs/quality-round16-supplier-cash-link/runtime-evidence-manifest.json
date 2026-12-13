@@ -1,0 +1,577 @@
+{
+  "baseline_commit": "7418e7c77fe038332a8c559a41e60fb2445e609f",
+  "successful_UI_documents": 5,
+  "successful_UI_documents_total": 14,
+  "execution_method": "actual local application UI; report exports downloaded using built-in export; no API business posts or database edits",
+  "reconciliation": "ui/reconciliation.json",
+  "supplier_statement_matched": true,
+  "inventory_receipt_matched": true,
+  "inventory_adjustments_accepted": false,
+  "supplier_return_accepted": false,
+  "cross_year_transition_accepted": false,
+  "foreign_conversion_accepted": false,
+  "full_S06_S07_acceptance": false,
+  "failure_evidence": [
+    {
+      "path": "ui/supplier-invoice-before-post.json",
+      "reason": "Lost form picker identity while a newly constructed Future.wait unmounted the form on each state change; fixed stable source futures and rebuilt."
+    },
+    {
+      "path": "ui/supplier-invoice-preview-after-fix.json",
+      "reason": "YER selected with USD rate12; validation correctly rejected; selected USD and reran UI without forcing button."
+    },
+    {
+      "path": "ui/product-registered.json",
+      "reason": "Product rejected because required image missing; added existing app icon explicitly as test image through real picker; no artificial stock opening."
+    },
+    {
+      "path": "ui/foreign-convert-preview.png",
+      "reason": "USD to EUR preview rejected purchase_account_requires_configuration: destination analytic account does not support EUR; no conversion posted, USD6 remains with carrying72."
+    }
+  ],
+  "documents": [
+    {
+      "reference": "R16-SUPPLIER-CASH-ACQUIRE-01",
+      "amount_USD": 10,
+      "cost_YER": 100
+    },
+    {
+      "invoice_id": "PI-1793720823333000",
+      "foreign_USD": 10,
+      "base_YER": 120,
+      "stock_quantity": 10
+    },
+    {
+      "journal_id": "monetary:local-admin-company:supplier-1793721015480000",
+      "foreign_USD": 5,
+      "supplier_carrying_released_YER": 60,
+      "cash_carrying_released_YER": 50,
+      "cash_FX_gain_YER": 10
+    },
+    {
+      "journal_id": "monetary:local-admin-company:supplier-1793721048879000",
+      "foreign_USD": 5,
+      "supplier_carrying_released_YER": 60,
+      "cash_carrying_released_YER": 50,
+      "cash_FX_gain_YER": 10
+    },
+    {
+      "reference": "R16-FX-ACQUIRE-02",
+      "foreign_USD": 6,
+      "cost_YER": 72,
+      "purpose": "conversion not yet accepted; funds retained, not removed"
+    }
+  ],
+  "files": [
+    {
+      "path": "analyze-linked-payment.txt",
+      "sha256": "0d588415f79fac09c8fe06dcda7dc192d35ab7f38ecb4c34815ab3892bce64a8",
+      "bytes": 48
+    },
+    {
+      "path": "build-after-picker-fix.txt",
+      "sha256": "29b4c42cdf6839f8c7c2e6a550f50aa8acded724397bcb55fd342182ed2813bc",
+      "bytes": 756
+    },
+    {
+      "path": "build-linked-payment.txt",
+      "sha256": "67216a0f5813b74c2b6a954bafff8b1217289928eff77c8101a15ba70d2f4d14",
+      "bytes": 756
+    },
+    {
+      "path": "build.txt",
+      "sha256": "914df454a9fccefb4d72fd7c71ae5dffcbc5bb726e09c9b320f9920440744bf5",
+      "bytes": 756
+    },
+    {
+      "path": "ui/account-chart-before-EUR.json",
+      "sha256": "c1975238f4544f94295029a6055a3009d1a6d512f0a602dc005814f8212fbbf2",
+      "bytes": 68
+    },
+    {
+      "path": "ui/account-chart-before-EUR.png",
+      "sha256": "8b5b622ad9545648ecb50c688edda45be360abc556181b99920d7a2929b11392",
+      "bytes": 12456
+    },
+    {
+      "path": "ui/balance-sheet.csv",
+      "sha256": "ed37701d278dd414a1157b156659428b7f04376b283e1f80c53e76a4e3060615",
+      "bytes": 955
+    },
+    {
+      "path": "ui/balance-sheet.png",
+      "sha256": "821f986eb95b860eff6da321abf36018ed41e5984c0542e424f8c0b05f3fe2ab",
+      "bytes": 132338
+    },
+    {
+      "path": "ui/catalog-before-setup.json",
+      "sha256": "12c56e35f376af12347ef41e1934ebe393bbb57f61d8495c379b74ea87cbd10b",
+      "bytes": 1214
+    },
+    {
+      "path": "ui/catalog-before-setup.png",
+      "sha256": "6a300207b6734461c61a483498042022bd0e0c2d3fc093f7c374f82500631412",
+      "bytes": 45182
+    },
+    {
+      "path": "ui/catalog-new-product-form.json",
+      "sha256": "7d793385c9c37649c3dd1ca4ddd41d89e8b76370055cc787afc435ccff43c1cd",
+      "bytes": 1746
+    },
+    {
+      "path": "ui/catalog-new-product-form.png",
+      "sha256": "11576a37845cd65bc88ccc083c17c2c4c9a1a994b54600ecd2a834c32c5c11a7",
+      "bytes": 97726
+    },
+    {
+      "path": "ui/currency-position.png",
+      "sha256": "87479078801458ed8b24afe334f18555ce78cc2186fe3f059e946de95fbca80d",
+      "bytes": 320831
+    },
+    {
+      "path": "ui/foreign-acquire-posted.json",
+      "sha256": "7f9e5dc6d03b2bb7326a099c2d3fae14ea04c54f4a71c1f0dc04b186a5e913d9",
+      "bytes": 4512
+    },
+    {
+      "path": "ui/foreign-acquire-posted.png",
+      "sha256": "afdf771c262e547846776b7a61e9fc4caf2addaba8f5ac013a6a787f772b5b8f",
+      "bytes": 240957
+    },
+    {
+      "path": "ui/foreign-acquire-preview.json",
+      "sha256": "7513e7474e6b669faf6f7afe80868909e246d5ae015e06166b12164ce87e8598",
+      "bytes": 4228
+    },
+    {
+      "path": "ui/foreign-acquire-preview.png",
+      "sha256": "f875b30b92b38d3cb71026a4fe3bec5cb5dc21e72bfa7a24d4d3cce21c75336f",
+      "bytes": 219549
+    },
+    {
+      "path": "ui/foreign-acquire-selection.json",
+      "sha256": "fa494e08937b584822881d8a9333fb5f61f2af5c1fc98ac46c27527ac5ba2912",
+      "bytes": 5384
+    },
+    {
+      "path": "ui/foreign-acquire-selection.png",
+      "sha256": "0b0c6ac850024aae0c3a2ba3e67d5efb926c73675e6438b61dccb59d194ea2da",
+      "bytes": 269901
+    },
+    {
+      "path": "ui/foreign-convert-preview.json",
+      "sha256": "f3d49c6648702a3175622f5d1c692976cfa33a7bcdcea821b2d559f54dab294b",
+      "bytes": 4488
+    },
+    {
+      "path": "ui/foreign-convert-preview.png",
+      "sha256": "744929090de62b3d667840a473bf58cda7d1aa84d065647cbe249e4032a22b2e",
+      "bytes": 244866
+    },
+    {
+      "path": "ui/foreign-convert-selection.json",
+      "sha256": "195766fbaa0de4ccf82e6e85f9e83e5f676115ea4ac7fbe16bed55c257283ef0",
+      "bytes": 5590
+    },
+    {
+      "path": "ui/foreign-convert-selection.png",
+      "sha256": "81e1bb1d154a69b4ae236e1683502108bcfeb71033883ea5fd6bbdd7ef8996d4",
+      "bytes": 263364
+    },
+    {
+      "path": "ui/inventory-movement.png",
+      "sha256": "7eb53f6543199a3ff6a0d89a46ee679b8490dcd1692d351fe2d32af31420fe10",
+      "bytes": 74931
+    },
+    {
+      "path": "ui/invoice-before-setup.json",
+      "sha256": "4a3656160e26c3171aebdda996b67edea572ccab7282f47ee044a2d8df238cad",
+      "bytes": 2278
+    },
+    {
+      "path": "ui/invoice-before-setup.png",
+      "sha256": "88eebfbf221b6abab12f2a79fd8b1bcdd4df9ef3caac9f2b4204b9382cf9a8e0",
+      "bytes": 90357
+    },
+    {
+      "path": "ui/invoice-currency-selected.json",
+      "sha256": "5d57d38457ffc2d717a22c27bfae2b308d2361a3fce9fe4718b2b7c3d337bf22",
+      "bytes": 2257
+    },
+    {
+      "path": "ui/invoice-currency-selected.png",
+      "sha256": "d49446d396f91e8cb5d5e741020d3b198dd56085b029c2b9261caf82462a6d7f",
+      "bytes": 89748
+    },
+    {
+      "path": "ui/invoice-list-before-retry.json",
+      "sha256": "c1975238f4544f94295029a6055a3009d1a6d512f0a602dc005814f8212fbbf2",
+      "bytes": 68
+    },
+    {
+      "path": "ui/invoice-list-before-retry.png",
+      "sha256": "ce98d311480a44df705c1a1579ad11dbc3823bfc3416608d508b9b308b448449",
+      "bytes": 12191
+    },
+    {
+      "path": "ui/invoice-rate-12-approved.json",
+      "sha256": "84c81129d1b8a27380817dddf360d086dfb349d2c21a761a2ec1c0d6e087c5ea",
+      "bytes": 1950
+    },
+    {
+      "path": "ui/invoice-rate-12-approved.png",
+      "sha256": "6dcccc6d2cf6d8b9a77733c95621d16288537530bca072fe6b536984fbca7aa5",
+      "bytes": 96845
+    },
+    {
+      "path": "ui/journal-1.png",
+      "sha256": "4f3507b1e2968c7989a759558a394f7c2ad33cf3739d86f7a13ba5b60d3ff28c",
+      "bytes": 159223
+    },
+    {
+      "path": "ui/journal-10.png",
+      "sha256": "fed3cad500cc79e713d71f66cb79094cc31277d4858ed86908909e8e69f515dc",
+      "bytes": 257303
+    },
+    {
+      "path": "ui/journal-11.png",
+      "sha256": "b4cbf310cd4231c8cc0fcec940b6d48e5537f6fafe5e17836940e05e2a1a7544",
+      "bytes": 264956
+    },
+    {
+      "path": "ui/journal-12.png",
+      "sha256": "1c95f0a24b7a4944098b5eb176696c28c159b70cc89b2f8613212841344b6828",
+      "bytes": 272735
+    },
+    {
+      "path": "ui/journal-13.png",
+      "sha256": "8578d3e83dc9c9a89d8a260208cbb6f356d2d662bacf3fdd71caad542d0ff5dc",
+      "bytes": 279692
+    },
+    {
+      "path": "ui/journal-14.png",
+      "sha256": "d7310fd03e29557c93059cb8b553df438df7d3e74c676661c7c343febc79b4be",
+      "bytes": 287998
+    },
+    {
+      "path": "ui/journal-2.png",
+      "sha256": "a9f08515b02d47cf3cf54c219fbb4280a9dc4741f81a8588da57b7af3ca6417e",
+      "bytes": 169831
+    },
+    {
+      "path": "ui/journal-3.png",
+      "sha256": "13642e87f28cdccdaee69c8462dd512bb32f5743588fe2663de1dc83c878840d",
+      "bytes": 182631
+    },
+    {
+      "path": "ui/journal-4.png",
+      "sha256": "9d2cecd56d7c16f55ef04bf2548b237dd5548207fdad6bd342991b6658e6e06d",
+      "bytes": 191435
+    },
+    {
+      "path": "ui/journal-5.png",
+      "sha256": "fd66828abbfb3a1b7da04d2750f355ff754fbb7da6dcca1b1e1afe77d133e906",
+      "bytes": 199138
+    },
+    {
+      "path": "ui/journal-6.png",
+      "sha256": "1d6c5c82fc5bead556472aaa205ffe60e150daf58114b17e5bc8e7e7016f15a8",
+      "bytes": 215635
+    },
+    {
+      "path": "ui/journal-7.png",
+      "sha256": "54cba136be75d0a136688e4ff586b29aa4a86031c077eea19a26dc6a0d78e77d",
+      "bytes": 233340
+    },
+    {
+      "path": "ui/journal-8.png",
+      "sha256": "31b954b3945a0509e4f1292b53ae7cbc7571d9ec66101851b18d889fc73e32c5",
+      "bytes": 241374
+    },
+    {
+      "path": "ui/journal-9.png",
+      "sha256": "6b950a62a8b3c26f3986e237ca611ec7af597ac9cbd66f5b44b26aee988c611a",
+      "bytes": 248971
+    },
+    {
+      "path": "ui/journals-expanded.png",
+      "sha256": "d7310fd03e29557c93059cb8b553df438df7d3e74c676661c7c343febc79b4be",
+      "bytes": 287998
+    },
+    {
+      "path": "ui/ledger-reports.json",
+      "sha256": "b4e115e9050d0c5d56ebcf39454ed472400f05c3bf6c466b104657883f4a999d",
+      "bytes": 14686
+    },
+    {
+      "path": "ui/product-before-save.json",
+      "sha256": "1e649c0770d549f0e75cb416e4c2d03a14d90285843f71e30603a6e46e6c8007",
+      "bytes": 1915
+    },
+    {
+      "path": "ui/product-before-save.png",
+      "sha256": "8e6632988857edea16c0ccb35022f60b3136ebc2c88fcdfc5a6370ce7231378e",
+      "bytes": 108978
+    },
+    {
+      "path": "ui/product-registered.json",
+      "sha256": "23a34f593510467ea2452cea37c301b28718b76162bc7f172cd47ec8b1b03f06",
+      "bytes": 1875
+    },
+    {
+      "path": "ui/product-registered.png",
+      "sha256": "b92464acb9da45a25ee54c8cd32017173cca9ed2ef08b3dca019b240721fb7e9",
+      "bytes": 107098
+    },
+    {
+      "path": "ui/product-valid-after-save.json",
+      "sha256": "a64860a5b409010aaef12d3cccc2247834279a2fd0b247073ff7e4123f91380c",
+      "bytes": 2151
+    },
+    {
+      "path": "ui/product-valid-after-save.png",
+      "sha256": "8a31efa1dea2934135c19da90b065b9f7c9a14e08b29babbc2a1fdfac28aeafd",
+      "bytes": 165168
+    },
+    {
+      "path": "ui/product-valid-before-save.json",
+      "sha256": "bb68b568332ee659ad1e0cb36373d24d65089db25645612f28d13a490b285cef",
+      "bytes": 2031
+    },
+    {
+      "path": "ui/product-valid-before-save.png",
+      "sha256": "3fcf4aff126b56f3a393a36d0077566149ada6d338c0002352af6aac7e389e7f",
+      "bytes": 113611
+    },
+    {
+      "path": "ui/profit-and-loss.csv",
+      "sha256": "4dd086abb08771c3e1ed2ea8ef5d041a1c1bc910c230f96bdd7e051ca5a84ac0",
+      "bytes": 540
+    },
+    {
+      "path": "ui/profit-and-loss.png",
+      "sha256": "c88b34df4e025de80848e39d5e3a9c9aafef8109f59692af7e1ed52d9c82aa17",
+      "bytes": 122118
+    },
+    {
+      "path": "ui/reconciliation.json",
+      "sha256": "6ce595d46fc23ec4d526524e998fab5e3dfea208f47968d33b263b1dddaf0f06",
+      "bytes": 2301
+    },
+    {
+      "path": "ui/supplier-accounts-menu.json",
+      "sha256": "c1975238f4544f94295029a6055a3009d1a6d512f0a602dc005814f8212fbbf2",
+      "bytes": 68
+    },
+    {
+      "path": "ui/supplier-accounts-menu.png",
+      "sha256": "b2998f2dd76f19a7a4ec13bebe91a0929646187fcb00fbe6f5f9534b0b67ce70",
+      "bytes": 130154
+    },
+    {
+      "path": "ui/supplier-before-save.json",
+      "sha256": "c823731fb47708206615ce641f86cee91df31840566e11f4a22c9dbdc4710fbf",
+      "bytes": 582
+    },
+    {
+      "path": "ui/supplier-before-save.png",
+      "sha256": "971c19e68f9abbeb990331cddd5462007ddbf09e24c58b84e9ad68fd887fe8de",
+      "bytes": 107986
+    },
+    {
+      "path": "ui/supplier-cash-acquire-preview.json",
+      "sha256": "1f730cac0e79b29eeafd7673b8ad825a9a29648cec750ca00dccf9792f1c43e2",
+      "bytes": 4231
+    },
+    {
+      "path": "ui/supplier-cash-acquire-preview.png",
+      "sha256": "ff3db4a604f9c47e950adf9e4515cab20bf784e6a9b72e90fc06e0d706c9b872",
+      "bytes": 220035
+    },
+    {
+      "path": "ui/supplier-cash-acquired.json",
+      "sha256": "51e0edaf6b54741213ce48ce64d3b131828258e93b222cb2fd2c1746b0e29752",
+      "bytes": 4518
+    },
+    {
+      "path": "ui/supplier-cash-acquired.png",
+      "sha256": "90be82305348ede8cfd06f5705f4d54f7173bd9f2d4e935e03bdeef9547ae8de",
+      "bytes": 240897
+    },
+    {
+      "path": "ui/supplier-cash-selection.json",
+      "sha256": "317c7435dc1ccdfabd806393cccb9c2d7454ee49ab4cd308df8733ef3a0bc7aa",
+      "bytes": 4285
+    },
+    {
+      "path": "ui/supplier-cash-selection.png",
+      "sha256": "d42c0420a8cc449ec5364a5518848c27cb6c4ed11d4b2cc5295d86a2f33b0008",
+      "bytes": 245450
+    },
+    {
+      "path": "ui/supplier-full-detail-before-payment.json",
+      "sha256": "24554bda3d44450ef2765bcd7e687e54b4965b9d90bb721600d1bf2a8543f55d",
+      "bytes": 1708
+    },
+    {
+      "path": "ui/supplier-full-detail-before-payment.png",
+      "sha256": "46d9fe5fac2aefeb174ba735a50ba9add053b030d54b8b333a7ffc84f32f281a",
+      "bytes": 92846
+    },
+    {
+      "path": "ui/supplier-full-payment-posted.json",
+      "sha256": "e00a0b486d2a3d2956109514268185882e4d7e0c0dda3d6872c4aa1e6f5c2d08",
+      "bytes": 2271
+    },
+    {
+      "path": "ui/supplier-full-payment-posted.png",
+      "sha256": "46558dfa2c3337933e4c837dab8addc125fffb98f5131a86c4b530aad3c89855",
+      "bytes": 145815
+    },
+    {
+      "path": "ui/supplier-full-payment-preview.json",
+      "sha256": "7ed573d946fdd2e02c805a5735ea932b659c301f6c4680fdc735c92451327786",
+      "bytes": 3243
+    },
+    {
+      "path": "ui/supplier-full-payment-preview.png",
+      "sha256": "91031d323ee5799e452765645b96829a4cf5d1e43148b682e475cfa218b017c2",
+      "bytes": 192247
+    },
+    {
+      "path": "ui/supplier-invoice-before-post.json",
+      "sha256": "5d57d38457ffc2d717a22c27bfae2b308d2361a3fce9fe4718b2b7c3d337bf22",
+      "bytes": 2257
+    },
+    {
+      "path": "ui/supplier-invoice-before-post.png",
+      "sha256": "63636c93b822a762e8aba2aa5213f1be7f3098d6c73763a087b693819b3ca405",
+      "bytes": 93613
+    },
+    {
+      "path": "ui/supplier-invoice-posted.json",
+      "sha256": "2db2c095bdc1ff73982f4bc60bf4e18ed3d86c00e9e71d1afa479f51f94c6943",
+      "bytes": 333
+    },
+    {
+      "path": "ui/supplier-invoice-posted.png",
+      "sha256": "054cf3b40741cb724e67cd24f11866f62558f99116d0605f5e478ed4a05bbc53",
+      "bytes": 137152
+    },
+    {
+      "path": "ui/supplier-invoice-preview-USD-after-fix.json",
+      "sha256": "35be030d8f370dc2eac58047cdab4b0b945f649259284a2ce80f445b35861bd3",
+      "bytes": 2613
+    },
+    {
+      "path": "ui/supplier-invoice-preview-USD-after-fix.png",
+      "sha256": "39756c6b05964d41d67c9a946a28205b2d330055dd0ef264b0b8f7182884df68",
+      "bytes": 128870
+    },
+    {
+      "path": "ui/supplier-invoice-preview-after-fix.json",
+      "sha256": "3b13f673ef65cd2cfd0bbd9dad7ad2d704dfeca040f40429da7ba4b0db354019",
+      "bytes": 2327
+    },
+    {
+      "path": "ui/supplier-invoice-preview-after-fix.png",
+      "sha256": "1f6ad87831258ac9a1c4adf2ff30e1c4c825fbdceb89c578d95c87aa2b106fcb",
+      "bytes": 108237
+    },
+    {
+      "path": "ui/supplier-partial-detail-before-payment.json",
+      "sha256": "c1975238f4544f94295029a6055a3009d1a6d512f0a602dc005814f8212fbbf2",
+      "bytes": 68
+    },
+    {
+      "path": "ui/supplier-partial-detail-before-payment.png",
+      "sha256": "fc44984ee080e149c3d0b74567bccb0b0b5258c472140b6377c1c8ea6cd3cc7e",
+      "bytes": 12456
+    },
+    {
+      "path": "ui/supplier-partial-payment-posted.json",
+      "sha256": "55637b4f9c441631386ff0d5ed6cd86d3826934275f0fcaeea97a13269ee726e",
+      "bytes": 2981
+    },
+    {
+      "path": "ui/supplier-partial-payment-posted.png",
+      "sha256": "d5efc02f420c1ff05077f123a5f01fcb46bee2f6605a193458a372f54d5161bb",
+      "bytes": 167790
+    },
+    {
+      "path": "ui/supplier-partial-payment-preview.json",
+      "sha256": "f446f69f5dc753197209a6d0db37d7df4b768df7c145bc38c18d63d2570c2bff",
+      "bytes": 2981
+    },
+    {
+      "path": "ui/supplier-partial-payment-preview.png",
+      "sha256": "170912f48c778516a4d83b8349ee8357429ad078c7c22a82228f224e2fbc6a21",
+      "bytes": 174160
+    },
+    {
+      "path": "ui/supplier-registered.json",
+      "sha256": "4a3656160e26c3171aebdda996b67edea572ccab7282f47ee044a2d8df238cad",
+      "bytes": 2278
+    },
+    {
+      "path": "ui/supplier-registered.png",
+      "sha256": "5ffa6f70f13c341d2a40cdf2170b198132040f302e75e7841c9dd1fbf67535ff",
+      "bytes": 93544
+    },
+    {
+      "path": "ui/supplier-selected-after-fix.json",
+      "sha256": "6727000dfe91f313884e8186fa4f991e342ec7606a5f88343ac5c306d93e68a6",
+      "bytes": 2257
+    },
+    {
+      "path": "ui/supplier-selected-after-fix.png",
+      "sha256": "46fb8f77e520be107fcc9498b63a4ee6bc0a5221a3af0a3f5589d2ea466978f5",
+      "bytes": 92718
+    },
+    {
+      "path": "ui/supplier-statement-before-selection.json",
+      "sha256": "c1975238f4544f94295029a6055a3009d1a6d512f0a602dc005814f8212fbbf2",
+      "bytes": 68
+    },
+    {
+      "path": "ui/supplier-statement-before-selection.png",
+      "sha256": "7b5a638fd3fc35ca6116af9e19ed410d7e7bcd91f84ab7dc780a1b7c7adf2527",
+      "bytes": 12027
+    },
+    {
+      "path": "ui/supplier-statement-readback.json",
+      "sha256": "35dd7bec67937c25e41077ae667b5019fc4627998627e9c195b5e65d2e7ea0a8",
+      "bytes": 1832
+    },
+    {
+      "path": "ui/supplier-statement-readback.png",
+      "sha256": "36fe3f6fb3871fc724d7b6daeadfebdb988f6925250c8161ad7bcd7741c9df84",
+      "bytes": 105901
+    },
+    {
+      "path": "ui/supplier-statement.png",
+      "sha256": "8b5a195309dfe03e14e5c89a2bdb3b6536498d884a2790a8d4dd7b2c75cd5e47",
+      "bytes": 90956
+    },
+    {
+      "path": "ui/trial-balance.csv",
+      "sha256": "8bad97b32b4249b5ad85ef6015452c23b8326d3b39ed2db468f703a35ff8b7ae",
+      "bytes": 1309
+    },
+    {
+      "path": "ui/trial-balance.png",
+      "sha256": "2f0320b02a14363a7cef61dea7fe458fd7dfc82f6148d9762782d7207bcfe7a4",
+      "bytes": 153525
+    },
+    {
+      "path": "ui/warehouse-search-menu.json",
+      "sha256": "cd7e2603b191da027aa5fb19e0a9a9f3a6608403693726b10276e451a825564a",
+      "bytes": 1825
+    },
+    {
+      "path": "ui/warehouse-search-menu.png",
+      "sha256": "4d99a745b2868d31c0abfeb527685f6dd27c6968ebc6c696055387ce1dbd7e00",
+      "bytes": 58927
+    }
+  ]
+}

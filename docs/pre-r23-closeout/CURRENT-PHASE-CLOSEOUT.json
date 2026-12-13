@@ -1,0 +1,40 @@
+{
+  "phase": "CURRENT_PHASE_PRE_R23",
+  "date": "2026-11-10",
+  "baseline_commit": "20fce5b",
+  "source_commit": "f790fbed6cbbc62597306443ba6df7fe7177360a",
+  "source_commits": [
+    "7e5c3e9663c5dfed56c71c756a42fa77b5276880",
+    "bcf302120315015bb633bfb98b98bc7b2a3274a7",
+    "f790fbed6cbbc62597306443ba6df7fe7177360a"
+  ],
+  "status": "DOCUMENTARY_CLOSED_WITH_EXPLICIT_CARRY_FORWARD",
+  "source_verified": true,
+  "full_business_acceptance": false,
+  "flutter_tests": 112,
+  "flutter_groups": [
+    70,
+    42
+  ],
+  "server_tests": 42,
+  "runtime_seed_data": false,
+  "commercial_transactions_created": false,
+  "built_this_phase": false,
+  "deployed_this_phase": false,
+  "production_ready": false,
+  "physical_devices_tested": false,
+  "r23_execution_started": false,
+  "verification_scope": "Changed assistant/chat/context/permissions and read-only widget contracts; no new end-to-end commercial transaction",
+  "historical_evidence": "../quality-round21-production-closeout/chat-release-r36/FINAL-B54.json",
+  "historical_deployment_not_reverified_now": true,
+  "known_open_software_gaps": [
+    "online membership/returns contract",
+    "secure identity conversion and account lifecycle acceptance",
+    "collection-completion membership prompt",
+    "general visitor archival and distinct ban semantics",
+    "full guest assistant support",
+    "membership benefits and specific customer report query authorization",
+    "return ticket reconciliation with authoritative return documents"
+  ],
+  "environment_note": "Two combined Flutter commands timed out at the r33 compile boundary with disk at 99%. Only reproducible build/test caches were removed; final separate groups passed. No user database or release artifact removed."
+}

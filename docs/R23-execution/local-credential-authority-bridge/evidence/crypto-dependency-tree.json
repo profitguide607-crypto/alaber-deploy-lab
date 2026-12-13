@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "name": "alaber-server",
+  "dependencies": {
+    "@noble/hashes": {
+      "version": "2.4.0",
+      "resolved": "https://registry.npmjs.org/@noble/hashes/-/hashes-2.4.0.tgz",
+      "overridden": false
+    },
+    "pdfkit": {
+      "version": "0.20.2",
+      "resolved": "https://registry.npmjs.org/pdfkit/-/pdfkit-0.20.2.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@noble/hashes": {
+          "version": "1.8.0",
+          "resolved": "https://registry.npmjs.org/@noble/hashes/-/hashes-1.8.0.tgz",
+          "overridden": false
+        }
+      }
+    }
+  }
+}

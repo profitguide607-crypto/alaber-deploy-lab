@@ -1,0 +1,21 @@
+- button "محلي / دون اتصال محلي / دون اتصال"
+- button "البحث الشامل"
+- heading "حسابي" [level=2]
+- button "تسجيل الخروج"
+- group:
+  - text: مراجع دورة معزولة R18 r18-reviewer@example.invalid
+  - button "صندوق الإشعارات عرض التنبيهات وتحديث حالتها"
+  - button "إدارة الجلسات"
+  - switch "المظهر الداكن حفظ الاختيار على هذا الجهاز"
+  - button "وضع التشغيل والمزامنة Offline-first / Hybrid / Online-only"
+  - button "المبيعات والموافقات"
+  - button "إدارة الطلبات"
+  - button "الموافقات على المبيعات"
+  - button "التوزيع والشركاء"
+  - group "عنوان التوصيل":
+    - button "إضافة عنوان"
+  - text: لا توجد بيانات للعرض حالياً
+  - button "تسجيل الخروج"
+- tablist:
+  - tab "طلباتي"
+  - tab "حسابي" [selected]

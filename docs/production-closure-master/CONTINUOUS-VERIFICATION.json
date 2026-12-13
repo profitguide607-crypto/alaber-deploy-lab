@@ -1,0 +1,28 @@
+{
+  "baseline": "bcdea52b7ac21a7f1f448a570902e68acb54f810",
+  "purpose": "تحديث أدلة محلية مستمر؛ لا اعتماد جديد ولا تقرير نهائي",
+  "tasks": 61,
+  "software_complete": 17,
+  "production_accepted": 12,
+  "preview_blockers": 41,
+  "production_ready": false,
+  "publication_authorized": false,
+  "release_policy_tests_passed": 21,
+  "external_gates_open": [
+    "EXT-ANDROID-BIO",
+    "EXT-HOST-APPROVAL",
+    "EXT-REAL-BUSINESS",
+    "EXT-PLATFORM-LABS"
+  ],
+  "verified_task_subscopes": {
+    "PCM-SEC-01": {
+      "verified": "نجح 20 اختبار خادم دفاعيًا، و41 اختبارًا محليًا موجّهًا للتراخيص والخصوصية والصلاحيات والأرشيف. npm audit للاعتماديات التشغيلية للخادم أبلغ عن صفر في وقت الفحص فقط.",
+      "open": "حقوق الأصول وإشعارات الرخص وإفصاحات المتاجر والخصوصية لم تُعتمد بالكامل؛ النتائج لا تعمم على اعتماد أمن الإنتاج."
+    },
+    "LEGACY-R23-SOURCE-HYGIENE": {
+      "verified": "تحليل Flutter نظيف، مدقق المصدر مر، حد الأسطر مر مع 37 تحذيرًا. من 1001 ملف Dart/TypeScript، لا ملفات متطابقة كاملة؛ كتلة مشتركة واحدة بين محرر المستخدمين والصلاحيات، والأخيرة تعيد تحديد المستخدم وتصفّر ذاكرة قائمة المستخدمين بعد الحفظ.",
+      "open": "فحص التكرار حرفي لا دلالي؛ المراجع الديناميكية لم تُحسم ولا حذف أو دمج غير مثبت."
+    }
+  },
+  "source_or_runtime_changed": false
+}

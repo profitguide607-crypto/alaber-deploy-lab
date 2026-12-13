@@ -1,0 +1,68 @@
+{
+  "scope": [
+    "test/core",
+    "test/features/auth"
+  ],
+  "mode": "125 VM file runs and 1 declared browser-only file on Chrome; concurrency 1; VM per-test 30s / per-file 75s; Chrome command bound 240s",
+  "file_count": 126,
+  "completed_files": 126,
+  "counts": {
+    "success": 1490,
+    "failure": 2,
+    "error": 1,
+    "skipped": 10
+  },
+  "aggregate_exit": 1,
+  "failed_files": [
+    {
+      "file": "test/core/guest_link_owner_contract_readonly_test.dart",
+      "exit": 1,
+      "timed_out": false,
+      "done_success": false,
+      "counts": {
+        "success": 9,
+        "failure": 1,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [
+        "token swap after capabilities still sends frozen expected owner and retains the same operation"
+      ],
+      "seconds": 4.86
+    },
+    {
+      "file": "test/core/sync_engine_test.dart",
+      "exit": 1,
+      "timed_out": false,
+      "done_success": false,
+      "counts": {
+        "success": 9,
+        "failure": 1,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [
+        "DioSyncTransport sends the entity record version"
+      ],
+      "seconds": 3.13
+    },
+    {
+      "file": "test/features/auth/auth_repository_test.dart",
+      "exit": 1,
+      "timed_out": false,
+      "done_success": false,
+      "counts": {
+        "success": 1,
+        "failure": 0,
+        "error": 1,
+        "skipped": 0
+      },
+      "failed_tests": [
+        "phone registration omits email and preserves server identity aliases"
+      ],
+      "seconds": 4.04
+    }
+  ],
+  "monolithic_run": "Stalled without done event; SIGTERM sent. Flutter returned 0 but the run is NOT accepted. Isolated execution is authoritative.",
+  "test_files_excluded": []
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "253610f0d67bd7f6373d45a821e7d24fd8d26e44",
+  "existing_tasks": [
+    "SMART-ID-P1",
+    "P0-AUTHORITY"
+  ],
+  "new_duplicate_tasks": 0,
+  "scope": "Revoke imported company permission sets using the existing role DELETE endpoint and existing permissions UI; never assign/copy imported private roles.",
+  "steps": [
+    "Match the private role deterministic identity to its immutable import proof and exact target user/company; reject forged/foreign role codes.",
+    "Enforce both live company permissions and protect last effective active manager inside the immediate transaction; audit failures roll back revocation.",
+    "Keep imported suspended/pending members visible to an authorized company manager for revocation without activating them; preserve ordinary active-only listing contract.",
+    "Allow removal, not assignment, in existing guarded client repository; hide internal role hashes with localized names; reuse the existing separate confirmation dialog and read-only states.",
+    "Metadata-only real imported SQLite/service/controller contracts, source transport/Widget confirmation tests, historical import replay and unchanged quarantine; no financial suite or release build."
+  ],
+  "out_of_scope": [
+    "New grant/edit/rebind of imported source authority",
+    "Runtime quarantine release or business-data activation",
+    "Physical signed-package UI acceptance"
+  ],
+  "production_ready": false,
+  "only_deferred_task": "R23-CHAT-REFERRAL-REWARDS"
+}

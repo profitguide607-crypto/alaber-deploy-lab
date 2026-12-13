@@ -1,0 +1,17 @@
+{
+  "round": "R107",
+  "head": "c55f770ec2a04b464c576840291ca59473daf422",
+  "software_closure_percent": null,
+  "closed_this_round": 0,
+  "open_software": [
+    "catalog_engine: 4 failing tests",
+    "round5_routing_safety: 3 failing tests",
+    "integration hosts: 4 not runnable",
+    "full flutter suite: incomplete",
+    "dart2js/web build: blocked by 2GB host RAM"
+  ],
+  "blocked_by_environment": [
+    "dart2js OOM (cgroup 1989MB, no swap)"
+  ],
+  "honest_statement": "لم يتحقق الإغلاق 100%. لا يُسلَّم للمالك كعمل مكتمل."
+}

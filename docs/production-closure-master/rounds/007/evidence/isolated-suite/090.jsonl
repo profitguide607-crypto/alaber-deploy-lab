@@ -1,0 +1,28 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":26286,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_engine_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_engine_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1734}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":10,"line":null,"column":null,"url":null},"type":"group","time":1736}
+{"test":{"id":3,"name":"pushes outbox once and applies pull cursor","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":32,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_engine_test.dart"},"type":"testStart","time":1736}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1816}
+{"test":{"id":4,"name":"does not overwrite an entity with a pending local operation","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":46,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_engine_test.dart"},"type":"testStart","time":1816}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1831}
+{"test":{"id":5,"name":"keeps the local cursor and returns a result when pull is unavailable","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":58,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_engine_test.dart"},"type":"testStart","time":1831}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1841}
+{"test":{"id":6,"name":"does not replace an equal local version with a different remote payload","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":69,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_engine_test.dart"},"type":"testStart","time":1841}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1854}
+{"test":{"id":7,"name":"starts a new outbox entity at version 1 and increments on update","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":82,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_engine_test.dart"},"type":"testStart","time":1854}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1866}
+{"test":{"id":8,"name":"DioSyncTransport sends the entity record version","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":110,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_engine_test.dart"},"type":"testStart","time":1867}
+{"testID":8,"error":"Expected: 'applied'\n  Actual: 'conflict'\n   Which: is different.\n          Expected: applied\n            Actual: conflict\n                    ^\n           Differ at offset 0\n","stackTrace":"package:matcher                                     expect\npackage:flutter_test/src/widget_tester.dart 473:18  expect\ntest/core/sync_engine_test.dart 151:5               main.<fn>\n","isFailure":true,"type":"error","time":1916}
+{"testID":8,"result":"failure","skipped":false,"hidden":false,"type":"testDone","time":1917}
+{"test":{"id":9,"name":"DioSyncTransport replays a normal inventory receipt through the domain API","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":155,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_engine_test.dart"},"type":"testStart","time":1918}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1928}
+{"test":{"id":10,"name":"DioSyncTransport maps adjustments and never posts local-only movements","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":214,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_engine_test.dart"},"type":"testStart","time":1928}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1934}
+{"test":{"id":11,"name":"manual invoice replay uses the accounting API and stable idempotency key","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":281,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_engine_test.dart"},"type":"testStart","time":1934}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1939}
+{"test":{"id":12,"name":"push reconciliation applies an authoritative domain response at the local version","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":322,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_engine_test.dart"},"type":"testStart","time":1940}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1951}
+{"success":false,"type":"done","time":1969}

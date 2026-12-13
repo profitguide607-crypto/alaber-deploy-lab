@@ -1,0 +1,20 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart
+test/features/auth/assistant_presentation_integration_readonly_test.dart:122:14: Error: The getter 'items' isn't defined for the type 'DropdownButtonFormField<AssistantPersona>'.
+ - 'DropdownButtonFormField' is from 'package:flutter/src/material/dropdown.dart' ('../../../../sdk/flutter/packages/flutter/lib/src/material/dropdown.dart').
+ - 'AssistantPersona' is from 'package:app/modules/assistant/domain/assistant_intent.dart' ('lib/modules/assistant/domain/assistant_intent.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'items'.
+            .items!
+             ^^^^^
+00:00 +0 -1: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart [E]
+  Failed to load "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart":
+  Compilation failed for testPath=/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: test/features/auth/assistant_presentation_integration_readonly_test.dart:122:14: Error: The getter 'items' isn't defined for the type 'DropdownButtonFormField<AssistantPersona>'.
+   - 'DropdownButtonFormField' is from 'package:flutter/src/material/dropdown.dart' ('../../../../sdk/flutter/packages/flutter/lib/src/material/dropdown.dart').
+   - 'AssistantPersona' is from 'package:app/modules/assistant/domain/assistant_intent.dart' ('lib/modules/assistant/domain/assistant_intent.dart').
+  Try correcting the name to the name of an existing getter, or defining a getter or field named 'items'.
+              .items!
+               ^^^^^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/assistant_presentation_integration_readonly_test.dart

@@ -1,0 +1,133 @@
+{
+  "mode": "static_source_contracts_only",
+  "opened_database": false,
+  "behavioral_acceptance": false,
+  "executed_business_transactions": false,
+  "checks": [
+    {
+      "name": "Cart read and all mutation entry points use shared guarded work",
+      "passed": true
+    },
+    {
+      "name": "Remote and local checkout implementations are private and remain single implementations",
+      "passed": true
+    },
+    {
+      "name": "Cart quiet refresh receives its own nested context guard",
+      "passed": true
+    },
+    {
+      "name": "Cart authority is re-read from persisted principal or visitor policy",
+      "passed": true
+    },
+    {
+      "name": "Selected company warehouse and permission are checked at persistence boundary",
+      "passed": true
+    },
+    {
+      "name": "Cart reads exactly one account-company-warehouse scope",
+      "passed": true
+    },
+    {
+      "name": "Unauthorized reads are not silently converted to empty cart",
+      "passed": true
+    },
+    {
+      "name": "Full cart response validated before refresh transaction",
+      "passed": true
+    },
+    {
+      "name": "Cart set acknowledgements and full response cache are atomic",
+      "passed": true
+    },
+    {
+      "name": "Delete URL encodes ID and requires an existing scoped line",
+      "passed": true
+    },
+    {
+      "name": "Cancellation and certificate failure cannot become offline cart fallback",
+      "passed": true
+    },
+    {
+      "name": "Newer outstanding mutations are not rolled back by an older rejection",
+      "passed": true
+    },
+    {
+      "name": "Caller checkout snapshot copied before entering guarded asynchronous work",
+      "passed": true
+    },
+    {
+      "name": "Checkout response validated before every successful response return",
+      "passed": true
+    },
+    {
+      "name": "Checkout acknowledgement original placeholder projection and cleanup atomic",
+      "passed": true
+    },
+    {
+      "name": "Checkout clears only unchanged reviewed line versions without a newer pending mutation",
+      "passed": true
+    },
+    {
+      "name": "Recognition policy idempotency and address quarantine not relaxed",
+      "passed": true
+    },
+    {
+      "name": "Cart provider refreshes on actor company warehouse and sync settlement",
+      "passed": true
+    },
+    {
+      "name": "Local admin public facade guards list create update and activation",
+      "passed": true
+    },
+    {
+      "name": "No anonymous disk-owner fallback and owner must belong to selected active company",
+      "passed": true
+    },
+    {
+      "name": "Owner and database snapshot rechecked around password awaits",
+      "passed": true
+    },
+    {
+      "name": "New user and credential pointer published in guarded local transaction",
+      "passed": true
+    },
+    {
+      "name": "Target snapshot unique email and last-manager rules checked again at final update",
+      "passed": true
+    },
+    {
+      "name": "Guest policy update and its audit are in one guarded transaction",
+      "passed": true
+    },
+    {
+      "name": "Cloud cached profiles cannot be converted into local user accounts",
+      "passed": true
+    },
+    {
+      "name": "Mutable permission lists frozen before asynchronous admin work",
+      "passed": true
+    },
+    {
+      "name": "Staged passwords do not overwrite an active identifier-keyed credential",
+      "passed": true
+    },
+    {
+      "name": "Login uses only committed credential pointer or explicit legacy fallback",
+      "passed": true
+    },
+    {
+      "name": "Self password flow publishes a new pointer only after current-context checks",
+      "passed": true
+    },
+    {
+      "name": "No plaintext or password hash written to SQLite user mutation payloads",
+      "passed": true
+    },
+    {
+      "name": "One in-flight checkout claim per live database and scope, always released",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

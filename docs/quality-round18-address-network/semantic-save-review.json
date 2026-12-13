@@ -1,0 +1,115 @@
+{
+  "source_commit": "3a4bb77f3c02e8060000db302a64cabe5930d3f5",
+  "reviews": [
+    {
+      "id": "FR06",
+      "paths": [
+        "app/lib/features/orders/account_screen.dart",
+        "app/lib/features/orders/account_address_editor.dart"
+      ],
+      "scope": "Address add/edit only; delete was not changed",
+      "findings": "Existing address form allowed repeated submit and dismissal while work was in-flight; immediate controller disposal after dialog return; no explicit stale-actor/database/company checks at the presentation boundary.",
+      "change": "Existing scoped repository retained, new extracted stateful editor, single-submit and busy pop/cancel guards, draft discard confirmation, context before/after save, local vs pending notice, unverified result blocks fresh-ID retry, no invented country for new address.",
+      "verification": "8 new callback/widget cases; no actual address or repository write",
+      "status": "implemented_component_verified_runtime_pending",
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/orders/account_screen.dart": "62a7f0793b0ca2b1ebb425b18785b7b97f796679b14c3a15b409145302299a9b",
+        "app/lib/features/orders/account_address_editor.dart": "a3a776ef6a5ea110b828c88f358018f388374fe1584862b2e14c4757de8a48c3"
+      }
+    },
+    {
+      "id": "FR07",
+      "paths": [
+        "app/lib/features/account/network_settings_screen.dart",
+        "app/lib/features/account/network_settings_editor_actions.dart",
+        "app/lib/core/routing/app_preferences.dart",
+        "app/lib/core/routing/network_settings_controller.dart"
+      ],
+      "scope": "Network settings editor/controller; no API calls, actual enabling, sync execution or database lifetime change",
+      "findings": "Previous controller published settings before awaiting storage and wrote keys separately. UI submitted field changes without truthful awaited feedback.",
+      "change": "Draft until explicit Save; publish after guarded same-workspace atomic metadata write/readback; serial update rejection; caller/session/company/generation checks; explicit invalid URLs reject instead of silently selecting another destination; legacy restore fallback retained; local success not server acceptance; restart only settings restoration on load retry.",
+      "verification": "9 new controller/fake-persistence cases and9 screen cases; no SQLite or network",
+      "status": "implemented_component_verified_runtime_pending",
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/account/network_settings_screen.dart": "d69d14d2612bedd68a0ee02be62f1b87194aa6af90c49b484a74a89e78925fcd",
+        "app/lib/features/account/network_settings_editor_actions.dart": "01e90e720567edf6edcb53abb90fbd1fd1b2d0001ff23127f876a9b5febde6a6",
+        "app/lib/core/routing/app_preferences.dart": "879994c39ae90de90bee9041337d4352578a500a20a78201afebacd1f9f5e190",
+        "app/lib/core/routing/network_settings_controller.dart": "348da6af86f623c928372297eff780e1585619a6a620c7be76ec372154387d9f"
+      }
+    },
+    {
+      "id": "FR08.1",
+      "paths": [
+        "app/lib/features/company/company_categories_screen.dart",
+        "app/lib/features/catalog/catalog_hub_screen.dart",
+        "app/lib/features/catalog/amazon/catalog_editor_screen.dart"
+      ],
+      "scope": "Reachability from catalog screens, _boot/_reload and _edit/_delete source; not an exploit or runtime acceptance test",
+      "findings": "Reachable through two catalog controls. Company is captured during boot, unscoped categories are included, and dialog writes use retained DB/company after await without a current actor/company check in this screen. Save closes before put; controllers are not disposed here. No role grant or runtime attack performed.",
+      "change": "None this batch: top-priority next review must reuse existing catalog permission policy, verify fresh actor and same workspace, exclude ambiguous scopes without deleting historical rows, guard write/dismissal and validate parent scope/cycles. Do not invent a cloud/local authority.",
+      "verification": "Source review only; store/repository/backend boundaries and all parent/reference constraints still need implementation review",
+      "status": "open_internal_high_priority_next",
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/company/company_categories_screen.dart": "aebb6712789e024d177c62cafd82f8d94fc7aba232b4bcbe043a7ce5202b14a4",
+        "app/lib/features/catalog/catalog_hub_screen.dart": "cffe6081525b1d7f059731888a65e76b73d4d13293520e088b34844aa8647fe4",
+        "app/lib/features/catalog/amazon/catalog_editor_screen.dart": "0310099339a1487f2b29d504f1f495ff362bb9dfeb59a665865ba8ffa765318c"
+      }
+    },
+    {
+      "id": "FR08.2",
+      "paths": [
+        "app/lib/features/account/company_admin_screen.dart",
+        "app/lib/features/account/company_admin_repository.dart"
+      ],
+      "scope": "Company creation dialog and existing repository owner transaction",
+      "findings": "Dialog returns and closes before repository.create executes; input is lost on failure and raw error is displayed. Repository creates the owner scope as part of its existing transaction.",
+      "change": "None. Next fix presentation timing, single-submit and stale-context handling without altering repository authorization/role rules or creating a real company.",
+      "verification": "Source review only; existing owner transaction was not run",
+      "status": "open_internal_after_FR08_1",
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/account/company_admin_screen.dart": "2d73cb21354fcb8cbd84bb6fef9ff4d90f2b6a6473c1334ced9bf8389c23b28f",
+        "app/lib/features/account/company_admin_repository.dart": "388a6e9f3b53b9afd640a2a57ee90f12ff349b845c6f023a809813695d9e5e6b"
+      }
+    },
+    {
+      "id": "FR08.3",
+      "paths": [
+        "app/lib/features/reports/cost_center_admin_dialogs.dart",
+        "app/lib/features/reports/cost_center_admin_screen.dart"
+      ],
+      "scope": "showCostCenterDialog and _create caller only",
+      "findings": "Dialog collects data before caller invokes create. This is not proof of persistence and must not show a success state before the actual repository result.",
+      "change": "None. Preserve financial context/permission/assignment contracts; inspect repositories before adding save feedback.",
+      "verification": "Selected UI/caller source only, not complete cost-center audit",
+      "status": "open_internal_financial_metadata_review",
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/reports/cost_center_admin_dialogs.dart": "97fdc0b02eca88bf3797665485fc460afb32460691e501ceeaf81b16f458d405",
+        "app/lib/features/reports/cost_center_admin_screen.dart": "b41049ee18c944ad81cb9e5603c6264e420c1ba8b68d0d62ffd57971d73e59b3"
+      }
+    },
+    {
+      "id": "FR08.4",
+      "paths": [
+        "app/lib/features/account/sales_tax_rule_dialog.dart",
+        "app/lib/features/account/tax_policy_screen.dart"
+      ],
+      "scope": "Draft collection via _add; separate _approve path",
+      "findings": "Dialog returns a tax draft; approval is an explicitly separate operation. No default tax rate, retroactive invoice rewrite or automatic approval may be introduced by a general save helper.",
+      "change": "None. Review draft persistence/return timing separately from effective-date approval and irreversible state.",
+      "verification": "Selected UI/caller source only; no tax write or approval test",
+      "status": "open_internal_preserve_separate_approval",
+      "accepted": false,
+      "source_sha256": {
+        "app/lib/features/account/sales_tax_rule_dialog.dart": "8d8c1f1346bbe6ac71a2cb65f1ca317f642e3f17e81918ed8ed4047163f2c483",
+        "app/lib/features/account/tax_policy_screen.dart": "79d187ecc9d7429ca67dc8ea9ccfa7b74c9b7c9f6923317ef83a4295d18b37aa"
+      }
+    }
+  ],
+  "complete_app_review": false,
+  "selected_scope_only": true
+}

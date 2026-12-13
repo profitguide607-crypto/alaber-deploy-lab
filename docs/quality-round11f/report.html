@@ -1,0 +1,64 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>R11-F — إدارة الكتالوج ورفع الصور</title><style>body{font-family:Arial,sans-serif;max-width:1100px;margin:32px auto;padding:0 20px;line-height:1.8;color:#203747}h1{border:1px solid #abc;border-radius:14px;padding:18px}.notice{background:#fff2d9;padding:16px;border-radius:12px}td,th{border:1px solid #ccd;padding:9px;text-align:right}table{border-collapse:collapse;width:100%}pre{white-space:pre-wrap;direction:ltr;text-align:left}code{direction:ltr;display:inline-block}</style><h1>الجولة R11-F: تحصين إدارة الكتالوج ورفع الصور</h1><p>2026-11-02 — متابعة المصدر <code>b711dfeefa864da1b4b4cc2fbed4f9e90ede5568</code></p><p class="notice"><strong>فحص ساكن فقط.</strong> لا بناء أو نشر أو تشغيل تطبيق أو فتح SQLite من الأدوات أو معاملات تجريبية أو قواعد موازية أو نسخة بيانات فعلية. لم تُرفع أو تُنزّل صور ولم تتغير نسخة Surge أو بيانات المستخدم.</p><h2>المنفذ في المصدر</h2><p>أصبح مستودع إدارة الكتالوج واجهة واحدة تحرس 13 عملية بصلاحية catalog:write الحالية ونطاق الجلسة والشركة والقاعدة، بما في ذلك descendants للتحديث الصامت. التنفيذ الأصلي موزع مرة واحدة في parts وظيفية بدلاً من تضخم ملف واحد؛ لا شاشة أو مسار جديد ولا تغيير لتوقيعات API العامة. تُفحص scopes قبل إسقاط الرد، ولا يستخرج companyId بتقسيم colon.</p><p>الرفع المباشر ورفع المزامنة يستعملان ناقلاً واحداً محروساً منفصلاً عن Dio المصادقة، بلا بيانات دخول API أو redirects. أزيل Dio().put الخام من مسار sync، وغياب uploader المحقون يرفض العملية. تسجل النواقل CancelToken وتلغيها الصيانة وتنتظر انتهاءها قبل العمل ذي الصلاحية. الأخطاء لا تحمل signed URL أو request body، والإلغاء والشهادة والرفض لا تتحول إلى كتابة offline.</p><p>يفحص upload-session الحالي method وHTTPS وexpiry وstorageKey/MIME والحدود، ويمنع query في publicUrl المخزّن. حد الملف واللصق المحلي 4 MiB توافقاً مع backup؛ التحقق الأولي من JPEG/PNG/WebP ليس decoder كاملاً. XFile يحل محل dart:io المباشر في هذا المسار. تتولى معاملات محلية جمع إسقاطات المنتج/الصورة، ولكل صورة مفتاح cache مستقل، والحذف المؤكد لا يعاد queue. تُفصل metadata المخبأ عن wire DTO.</p><h2>حدود يجب عدم إخفائها</h2><p>لم يُجر قبول فعلي للرفع أو CORS أو الأجهزة. طريقة إنشاء upload-session في الخادم لا تحتوي شفرة توقيع تشفيري؛ لا نستنتج منها أن مزود التخزين عام أو آمن. التفويض الفعلي والمضيفون وإعدادات التخزين تحتاج مراجعة منفصلة قبل الإصدار. الإلغاء لا يرجع bytes قبلها الخادم، وتنظيف orphan وidempotency للرفع ما زالا قيد المراجعة.</p><p>بقيت مفاتيح كيانات قديمة مركبة بـcolon للتوافق، ولم يُنفذ ترحيل مفاتيح شامل. بقية المستودعات ليست كلها مغطاة. لا تعديل لفواتير أو أرصدة أو أسعار تاريخية؛ لا إزالة لحظر المزامنة. المصدر ليس شهادة جاهزية إنتاجية.</p><h2>نتائج الفحص</h2><pre>{
+  &quot;phase&quot;: &quot;R11-F&quot;,
+  &quot;date&quot;: &quot;2026-11-02&quot;,
+  &quot;base_commit&quot;: &quot;b711dfeefa864da1b4b4cc2fbed4f9e90ede5568&quot;,
+  &quot;static_checks_passed&quot;: true,
+  &quot;checks&quot;: {
+    &quot;dart-format&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;dart-format-check&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;flutter-analyze&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;typescript-no-emit&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;clean-product-source&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;backup-source-contracts&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;line-limits&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;diff-check&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;backup-guard-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;production-guard-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;restore-script-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    }
+  },
+  &quot;source_contract_count&quot;: 40,
+  &quot;runtime_files_inspected&quot;: 484,
+  &quot;line_length_warning_count&quot;: 15,
+  &quot;route_files_changed&quot;: [],
+  &quot;behavioral_tests_executed&quot;: false,
+  &quot;ui_acceptance_executed&quot;: false,
+  &quot;databases_opened_by_tools&quot;: false,
+  &quot;business_transactions_executed&quot;: false,
+  &quot;parallel_business_database_created&quot;: false,
+  &quot;sqlite_data_backup_created&quot;: false,
+  &quot;builds_executed&quot;: false,
+  &quot;deployed&quot;: false
+}</pre><h2>سجل المهام</h2><table><tr><th>المعرف</th><th>المهمة</th><th>الحالة</th></tr><tr><td>R11F-01</td><td>تغليف API إدارة الكتالوج الثلاث عشرة بصلاحية catalog:write الحالية ونطاق قاعدة/جلسة/شركة؛ تنفيذ واحد موزع إلى parts دون واجهات جديدة</td><td>implemented_source_static_verified</td></tr><tr><td>R11F-02</td><td>تحقق company/product في المدخلات والردود وحذف metadata الداخلية من wire DTO وتجنب تفكيك companyId بالفاصل colon</td><td>implemented_source_static_verified</td></tr><tr><td>R11F-03</td><td>رفع مستقل بلا بيانات دخول API أو redirects، مع حارس الصيانة والشبكة وانتهاء جلسة الرفع وحدودها وأخطاء بلا عنوان أو بيانات طلب</td><td>implemented_source_static_verified</td></tr><tr><td>R11F-04</td><td>إلغاء النقل النشط وانتظار توقفه قبل الصيانة؛ الإلغاء/خطأ الشهادة/الرفض ليس fallback لكتابة offline</td><td>implemented_source_static_verified</td></tr><tr><td>R11F-05</td><td>إزالة Dio().put الخام من sync وحقن uploader محروس مشترك يدعم companyId وcompany_id؛ غيابه يرفض الرفع</td><td>implemented_source_static_verified</td></tr><tr><td>R11F-06</td><td>حد 4 MiB متوافق مع backup وتحقق توقيع أولي JPEG/PNG/WebP قبل الرفع واللصق؛ XFile بدلاً من dart:io المباشر</td><td>implemented_source_static_verified</td></tr><tr><td>R11F-07</td><td>معرّف مخبأ مستقل لكل صورة وعمليات إسقاط محلية ذرية وعدم إعادة queue حذف مؤكد من الخادم</td><td>implemented_source_static_verified</td></tr><tr><td>R11F-08</td><td>تفويض/توقيع التخزين وCORS وقيود المضيف وتنظيف orphan بعد نقل غير مؤكد؛ عقد upload-session الحالي لا يثبت مصادقة مزود التخزين</td><td>pending_storage_provider_review</td></tr><tr><td>R11F-09</td><td>مراجعة domain apply/idempotency وإعادة الرفع عند retry قبل المصالحة أو ادعاء exactly-once؛ لا تغيير id أو hash لعمليات قائمة</td><td>pending_existing_design</td></tr><tr><td>R11F-10</td><td>قبول الرفع والإلغاء وتبديل الصلاحيات والأقفال والنسخ والاستعادة على الويب وAndroid؛ لم ينفذ</td><td>deferred_ui_acceptance</td></tr><tr><td>R11F-11</td><td>CompanyAdminRepository وcommerce المباشر ثم مراجعة بقية inventory؛ لا ادعاء تغطية جميع المستودعات</td><td>pending_next_source_round</td></tr><tr><td>R11F-12</td><td>R10 فشل التوصيل والاسترداد ومعرف الدخول الثانوي، ثم دليل ديناميكي/عملات ثم التوصيل والدفع والكتالوج والإشعارات والطباعة وواتساب</td><td>pending_existing_plan</td></tr></table><h2>قبول الواجهة المؤجل</h2><ol><li>بعد اكتمال الخطة والبناء المعتمد فقط: إنشاء/تعديل/نشر/تسعير/صور بفئات صلاحيات مختلفة؛ يجب رفض الضيف والمستخدم غير المخول أو الذي يلزمه تغيير كلمة المرور.</li><li>تحديث كتالوج صامت أو حفظ متأخر مع تبديل الجلسة/الشركة/الصلاحية/القاعدة؛ لا كتابة أو عرض بيانات قديمة ولا queue بعد الإلغاء.</li><li>رفع مباشر ورفع image من outbox: كلاهما يمر بالخدمة نفسها. عدم وجود uploader محقون يرفض بدلاً من HTTP خام.</li><li>بدء صيانة أثناء PUT: CancelToken يلغي ويُنتظر انتهاء النقل قبل الاستعادة. الطلب الذي قبله الخادم بالفعل قد يترك orphan؛ لا حذف تلقائي غير معتمد.</li><li>رفض upload-session غير HTTPS أو منتهي أو method غير PUT أو storageKey لشركة/منتج آخر أو headers إضافية أو public URL ذي query. لا أسرار URL في الخطأ أو المخزن.</li><li>ملف خاطئ MIME أو توقيع أو أكبر من 4 MiB يرفض قبل النقل. جرّب XFile في الويب/Android مع CORS. لا اعتبار فحص magic decoder كاملاً.</li><li>إضافة صورتين offline لا تتصادمان في cache ID. حذف remote مؤكد لا يُعاد queue. تغييرات primary والcover والمنتج/الإدارة المحلية تبقى ذرية عند الفشل.</li><li>مراجعة wire DTO مع الخادم الحقيقي في بيئة قبول معتمدة: metadata شركة/منتج داخل cache لا تسرب كحقول غير مسموحة في الطلب.</li><li>تجربة واحدة UI ببيانات اصطناعية بعد الخطة فقط، ثم حفظ SQLite مع الصور والتحقق من الملف خارج التطبيق والاستعادة منه للتجارب اللاحقة.</li><li>لا موافقة تشغيلية للتخزين أو المزامنة من الفحص الساكن؛ تبقى المصالحة وبيئات التخزين والأقفال بوابات قبول مستقلة.</li></ol><p>التفاصيل في continuity.json وtasks.json وasync-persistence-inventory.json وstorage-contract-review.json ضمن docs/quality-round11f وحزمة الأدلة. جميع الجولات السابقة موروثة دون إسقاط.</p></html>

@@ -1,0 +1,58 @@
+{
+  "current_state": "MAXIMUM_OWNER_SIGNED_ANDROID_RC_BUILT_AND_VERIFIED_NOT_PRODUCTION_ACCEPTED",
+  "source_built": "228b9e43a23383214ebe60c9cd3f594dac7e63a7",
+  "apk_sha256": "f0927e2c72d5c773814e5cfaa82003b05eb0a83fcc07a1e7e79e46058b6c6e84",
+  "runtime_aggregate_sha256": "baafbec4138808a6223ac0a695a2a3b894fc854614d7d2f0ce26435506494a6b",
+  "private_unpublished_draft": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/untagged-cc1dcaf0d97339243500",
+  "all_known_completed_branches_merged": true,
+  "user_order": "Build official Android or maximum final achievable build; push integrated source; do not publish. No false universal closure.",
+  "completed": [
+    "integrated completed preview UI and retained historical audit into main",
+    "315 targeted Flutter + 4 preview flag cases",
+    "122 witness server + 10 production guard + 5 artifact guard cases",
+    "release-mode ARM64 APK signed with existing owner certificate and independently verified",
+    "temporary build gates restored; no publishing or activation"
+  ],
+  "remaining": [
+    {
+      "id": "REGISTRATION",
+      "type": "UNIMPLEMENTED_SOFTWARE",
+      "evidence": "app/lib/app/app.dart /register redirects to /sign-in; legacy screen generates local OTP, shows code and claims success without durable account binding",
+      "impact": "Cannot claim unified customer registration or phone ownership complete",
+      "next": "Implement authority-backed registration using existing approved identity/storage contracts; no local OTP promotion"
+    },
+    {
+      "id": "AUTHORITY",
+      "type": "UNIMPLEMENTED_INTEGRATION_AND_INFRASTRUCTURE",
+      "evidence": "Existing transport rejects witness protocol; durable client remains unconnected; full-domain/LAN/identity authority gates recorded in task register",
+      "impact": "Cannot safely lift live authority/data quarantine by deleting guard conditions",
+      "next": "Wire approved real transport, prove scope and CAS on actual host; keep data/session/restore guards"
+    },
+    {
+      "id": "PRODUCTION_CONFIGURATION",
+      "type": "OWNER_INFRASTRUCTURE",
+      "evidence": "No production environment or approved API variables; production workflow signing slot names not configured although R20 owner signing slots exist",
+      "impact": "Protected production mode preconditions unmet; existing owner key can sign maximum candidate only",
+      "next": "Owner supplies approved live endpoint and authorizes mapping existing key through protected production environment; never request secrets in chat"
+    },
+    {
+      "id": "DEVICE_AND_BUSINESS_ACCEPTANCE",
+      "type": "OWNER_ENVIRONMENT",
+      "evidence": "No physical Android/Keystore/power-cut or authorized end-to-end business UI cycle in this environment",
+      "impact": "Scoped widgets and cryptographic checks do not establish real-device or business acceptance",
+      "next": "Owner tests on isolated device/profile with authorized UI data and backup; never delete existing app data"
+    },
+    {
+      "id": "SMART_ID",
+      "type": "UNIMPLEMENTED_SOFTWARE",
+      "evidence": "SMART-ID-P2/P3/P4/P5 and unified registration tasks are explicitly not implemented in the retained 48-item register",
+      "impact": "Not honest to classify these as hardware-only nonblocking tests",
+      "next": "Implement biometric device challenge, revocation, consent and passkey/recovery contracts in their tracked tasks before claiming these features"
+    }
+  ],
+  "next_safe_action": "Owner installs on an isolated device/profile, reviews exact APK hash, supplies authorized live-host configuration through secure settings; implement tracked registration/authority integration before claiming full production. Do not delete user app data or remove data/scope/restore guards.",
+  "new_web_build": false,
+  "production_ready": false,
+  "publication_allowed": false,
+  "installation_warning": "Actual versionCode=61; older split APKs may use ABI-inflated codes. Owner-device upgrade compatibility unverified. Do not uninstall, wipe data or force downgrade. Inspect installed package first."
+}

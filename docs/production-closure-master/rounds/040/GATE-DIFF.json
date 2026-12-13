@@ -1,0 +1,22 @@
+{
+ "run01": {
+  "tasks": 61,
+  "software_open": 40,
+  "errors": 88,
+  "gate_exit": 1
+ },
+ "run02": {
+  "tasks": 64,
+  "software_open": 42,
+  "errors": 92,
+  "gate_exit": 1
+ },
+ "closed": [],
+ "newly_open": [
+  "acceptance_open:PCM-AST-02a",
+  "acceptance_open:PCM-BUILD-01",
+  "software_open:PCM-AST-02a",
+  "software_open:PCM-BUILD-01"
+ ],
+ "explanation": "software_open 40→42 وtasks 61→64: الجولة أضافت ثلاث مهام P0 (PCM-SEC-02 مغلقة، PCM-BUILD-01 وPCM-AST-02a مفتوحتان بدليل). لا انخفاض صافٍ لأن كل إغلاق صاحبه فتح مبرّر بدليل؛ والبوابة لم تُخفَّف."
+}

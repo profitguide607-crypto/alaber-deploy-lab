@@ -1,0 +1,33 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":26490,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":16,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2758}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":13,"line":null,"column":null,"url":null},"type":"group","time":2760}
+{"test":{"id":3,"name":"fresh principals are independent, stable and not device credentials","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":15,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":2761}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2836}
+{"test":{"id":4,"name":"legacy device identity preserved with schema marker false","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":33,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":2837}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2847}
+{"test":{"id":5,"name":"legacy device identity preserved with schema marker true","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":33,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":2847}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2857}
+{"test":{"id":6,"name":"principal survives physical SQLite close and reopen unchanged","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":63,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":2857}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2948}
+{"test":{"id":7,"name":"reopen refuses missing migrated identity without replacement","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":77,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":2949}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3024}
+{"test":{"id":8,"name":"reopen refuses corrupt migrated identity without replacement","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":77,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":3025}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3106}
+{"test":{"id":9,"name":"reopen refuses future_version migrated identity without replacement","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":77,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":3107}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3227}
+{"test":{"id":10,"name":"metadata API refuses identity rebinding even in maintenance","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":111,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":3228}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3241}
+{"test":{"id":11,"name":"missing or corrupt principal fails closed, never guesses device identity","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":128,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":3242}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3250}
+{"test":{"id":12,"name":"reset preserves visitor principal and restore-review quarantine","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":151,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":3251}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3258}
+{"test":{"id":13,"name":"JSON backup cannot transfer source visitor identity to another workspace","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":171,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":3259}
+{"testID":13,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3280}
+{"test":{"id":14,"name":"SQLite snapshot excludes visitor metadata and retains target identity","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":189,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":3280}
+{"testID":14,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3341}
+{"test":{"id":15,"name":"VisitorIdentity reuses principal without creating an account or outbox","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":230,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/visitor_identity_metadata_readonly_test.dart"},"type":"testStart","time":3341}
+{"testID":15,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3353}
+{"success":true,"type":"done","time":3376}

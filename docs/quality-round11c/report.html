@@ -1,0 +1,60 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>R11-C — حواجز الصيانة والاتصال</title><style>body{font-family:Arial,sans-serif;max-width:1100px;margin:32px auto;padding:0 20px;line-height:1.8;color:#213747}h1{border:1px solid #aac;border-radius:14px;padding:18px}.notice{background:#fff1d6;padding:16px;border-radius:12px}td,th{border:1px solid #ccd;padding:9px;text-align:right}table{border-collapse:collapse;width:100%}pre{direction:ltr;text-align:left;white-space:pre-wrap}code{direction:ltr;display:inline-block}</style><h1>الجولة R11-C: تحصين تداخل الصيانة والمزامنة</h1><p>متابعة من المصدر <code>156ab96b58e5740cad528f5e521b939612a35505</code> — 2026-11-02</p><p class="notice"><strong>فحص ساكن فقط، وليس قبولاً سلوكياً.</strong> لا بناء أو نشر أو قاعدة بيانات مفتوحة من الأدوات أو معاملات تجريبية أو نسخة بيانات SQLite فعلية. لم تتغير نسخة Surge.</p><h2>التغيير في المصدر</h2><p>قفل Web Locks حصري وتعاوني على origin قبل تحميل IndexedDB، رفض تبويب ثانٍ بلا انتظار أو steal، ومنع الاتصال الموازي داخل الصفحة. إعادة فتح القاعدة تنتظر حفظ وإغلاق VFS السابقة. عند فشل الحفظ يُحتفظ بحاجز الخطأ ولا تفتح مرآة بديلة. القفل مستمر طوال عمر الصفحة، ويتطلب HTTPS/localhost ومتصفحاً داعماً.</p><p>أضيف رمز generation مستقل يتغير عند بداية/نهاية الصيانة وإغلاق القاعدة، مع حارس موحد للطلبات والردود والأخطاء وتجديد جلسة الدخول. تنتظر الصيانة عمليات المصادقة والمزامنة بمهلة 45 ثانية قبل استبدال البيانات. يتحقق محرك المزامنة بعد انتظار push/pull حتى للنواقل المخصصة، دون اعتبار إقرار قديم اعتماداً لبيانات محلية. لا يعد إلغاء الصيانة انتهاء جلسة.</p><p>أضيفت مراجعة حظر المزامنة للمالك داخل الشاشة الحالية دون مسار جديد؛ تعرض host وأعداد العمليات والتعارضات فقط، بلا شبكة أو تعديل أو زر تفعيل. منع الرجوع أثناء الصيانة يدعم الحفاظ على العملية لكنه ليس دليلاً لقبول UX على الأجهزة.</p><h2>حدود لا يجوز إخفاؤها</h2><p>القفل تعاوني ولا يمنع كود إصدار قديم لا يطلبه؛ يجب إغلاق التبويبات القديمة عند ترقية مستقبلية. لا قفل عمليات native جديد في هذه الجولة. التحكم في الكتابات المحلية المؤجلة بعد رد سبق قبوله يحتاج مراجعة إضافية. فحوص النصوص لا تثبت فعالية القفل أو متانة flush أو عدم سباق التخزين الآمن.</p><p>اعتماد إعادة الاتصال الفعلي غير منفذ. يجب إبقاء restore_review_required حتى تصميم مصالحة موثوقة لهوية المصدر والشركات والعملات والعمليات المحتمل وصولها للخادم. لا حذف تلقائي لبيانات حقيقية، ولا إعادة تفسير للفواتير السابقة.</p><h2>نتائج الفحص</h2><pre>{
+  &quot;phase&quot;: &quot;R11-C&quot;,
+  &quot;date&quot;: &quot;2026-11-02&quot;,
+  &quot;base_commit&quot;: &quot;156ab96b58e5740cad528f5e521b939612a35505&quot;,
+  &quot;static_checks_passed&quot;: true,
+  &quot;checks&quot;: {
+    &quot;dart-format-check&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;flutter-analyze&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;typescript-no-emit&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;clean-product-source&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;backup-source-contracts&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;line-limits&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;diff-check&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;backup-guard-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;production-guard-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;restore-script-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    }
+  },
+  &quot;source_contract_count&quot;: 17,
+  &quot;runtime_files_inspected&quot;: 471,
+  &quot;route_files_changed&quot;: [],
+  &quot;behavioral_tests_executed&quot;: false,
+  &quot;ui_acceptance_executed&quot;: false,
+  &quot;databases_opened_by_tools&quot;: false,
+  &quot;business_transactions_executed&quot;: false,
+  &quot;parallel_business_database_created&quot;: false,
+  &quot;sqlite_data_backup_created&quot;: false,
+  &quot;builds_executed&quot;: false,
+  &quot;deployed&quot;: false,
+  &quot;warning_note&quot;: &quot;17 non-blocking 450-499-line warnings; no source file reaches 500 lines.&quot;
+}</pre><h2>سجل المهام</h2><table><tr><th>المعرف</th><th>المهمة</th><th>الحالة</th></tr><tr><td>R11C-01</td><td>قفل Web Locks حصري قبل فتح IndexedDB، تبويب واحد لكل origin وبلا steal أو fallback DB</td><td>implemented_source_static_verified</td></tr><tr><td>R11C-02</td><td>منع اتصال ويب موازٍ وحاجز flush/close قبل إعادة الفتح وعدم إخفاء خطأ الحفظ</td><td>implemented_source_static_verified</td></tr><tr><td>R11C-03</td><td>تدوير generation عند بدء/انتهاء الصيانة والإغلاق ورفض الردود القديمة بعد انتهاء الصيانة</td><td>implemented_source_static_verified</td></tr><tr><td>R11C-04</td><td>حماية عميل تجديد الدخول المستقل وانتظار عمليات المصادقة قبل الاستعادة بلا اعتبار إلغاء الصيانة انتهاء جلسة</td><td>implemented_source_static_verified</td></tr><tr><td>R11C-05</td><td>تحقق مستقل بعد push/pull حتى للنواقل المخصصة، وإبقاء معرّف العملية عند عدم تأكد الإقرار</td><td>implemented_source_static_verified</td></tr><tr><td>R11C-06</td><td>إغلاق الاتصال إذا اكتمل الفتح بعد إلغاء provider؛ مهلة 45 ثانية قبل أي عملية صيانة</td><td>implemented_source_static_verified</td></tr><tr><td>R11C-07</td><td>مراجعة حظر المزامنة داخل الشاشة الحالية للمالك فقط، بلا اتصال أو إزالة حظر أو كشف أسرار الوجهة</td><td>implemented_source_static_verified</td></tr><tr><td>R11C-08</td><td>اعتماد إعادة الاتصال الفعلي: هوية المصدر والشركات والعملات ومصالحة الطلبات المحتمل استلامها بالخادم؛ لا زر تجاوز</td><td>blocked_pending_reconciliation_design</td></tr><tr><td>R11C-09</td><td>قبول حقيقي للويب وAndroid، تبويبين، غياب Web Locks، انقطاع الحفظ ومرحلة refresh، دون تجارب خلفية</td><td>deferred_ui_acceptance_after_plan</td></tr><tr><td>R11C-10</td><td>إغلاق تبويبات الإصدارات القديمة قبل ترقية مستقبلية؛ القفل التعاوني لا يتحكم في كود قديم لا يطلبه</td><td>pending_review</td></tr><tr><td>R11C-11</td><td>تعدد نوافذ/عمليات native والكتابات المحلية المؤجلة بعد رد سبق قبوله؛ لا ادعاء تغطية شاملة</td><td>pending_review</td></tr><tr><td>R11C-12</td><td>R10 فشل التوصيل والاسترداد قبل الاعتراف بالإيراد وعرض معرف الدخول الثانوي</td><td>pending_existing_plan</td></tr><tr><td>R11C-13</td><td>جولة الدليل الديناميكي والشركات والبنوك والمحافظ والعملاء والعملات دون حدود ثابتة أو جمع عملات</td><td>pending_existing_plan</td></tr><tr><td>R11C-14</td><td>فلاتر التوصيل ومصدر السعر الواحد والإجمالي ثم توسيع الدفع عبر البنك والمحفظة</td><td>pending_existing_plan</td></tr><tr><td>R11C-15</td><td>الكتالوج والحقول الإضافية والإشعارات والمستندات والطباعة والواتساب والمساعد، مع عدم تكرار البحث القائم</td><td>pending_existing_plan</td></tr></table><h2>قبول الواجهة المؤجل</h2><ol><li>بعد اعتماد البناء فقط: فتح تبويب أول ثم ثانٍ على origin نفسه؛ الثاني يجب أن يرفض فتح القاعدة قبل IndexedDB. إغلاق الأول ثم إعادة تحميل الثاني.</li><li>تحقق على متصفح بلا Web Locks أو بيئة غير آمنة: رفض واضح، لا قاعدة بديلة ولا تجاوز، ولا claim دعم قبل التجربة.</li><li>إغلاق التبويبات القديمة التي لا تتعاون بالقفل قبل أي ترقية؛ اختبار مسارين URL على origin واحد ومساري شركة في مساحة واحدة.</li><li>طلب HTTP قبل الصيانة ثم رد بعد انتهائها: رفضه اعتماداً على generation حتى لو عاد الاتصال متاحاً. كرر مع خطأ 401 وrefresh قائم.</li><li>بدء صيانة أثناء قراءة/كتابة token في التخزين الآمن: لا تنفيذ استعادة قبل انتهاء المصادقة؛ مهلة 45 ثانية تلغي الصيانة بلا استبدال بيانات.</li><li>نفس السباق مع ناقل SyncTransport مخصص: لا تطبيق رد push/pull قديم ولا تقدم cursor؛ يبقى operation ID نفسه عند إعادة المحاولة.</li><li>استعادة ثم إلغاء/إعادة فتح provider: انتظار close/flush السابق. حقن فشل حفظ من اختبار واجهة معتمد: لا فتح مرآة جديدة ولا إخفاء الخطأ.</li><li>مراجعة الحظر بالمالك فقط: تعرض أعداداً وhost دون أسرار ولا طلب شبكة ولا تعديل بيانات؛ إغلاقها لا يزيل quarantine.</li><li>فحص token refresh عند تعطيل الشبكة، وتغيير كلمة المرور والمالك والخروج؛ لا إنتهاء جلسة تلقائي بسبب إلغاء صيانة فقط.</li><li>حفظ ملف النسخة خارج التطبيق ثم إعادة اختياره والتحقق منه قبل أي RESET، واختبار الصور والاستعادة بعد إعادة تشغيل متصفح/Android فعلي.</li><li>اختبار 390/768/1440، تكبير الخط، الضوء والظلام، ومحاولة الرجوع أثناء _busy؛ لا اعتماد واجهة اعتماداً على التحليل الساكن.</li><li>تبقى الكتابات المؤجلة داخل خدمة بعد رد سبق قبوله والنوافذ/العمليات native نقاط مراجعة مستقلة قبل إغلاق سلامة الاستعادة.</li></ol></html>

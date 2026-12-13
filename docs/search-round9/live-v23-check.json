@@ -1,0 +1,38 @@
+{
+  "url": "https://alaber-v23.surge.sh/",
+  "release": {
+    "release": "v23-2ed2ba377c9a62fa",
+    "version": "1.0.23+23",
+    "main_js_sha256": "2ed2ba377c9a62fa0a15dab62bd1698a73127916cb692ed62f84a527fed18dd3",
+    "dart_rebuilt": false,
+    "search_module_in_this_build": false,
+    "demo_seed": true,
+    "production_ready": false
+  },
+  "hash_verified": true,
+  "cases": [
+    {
+      "name": "desktop",
+      "http": 200,
+      "first_frame": true,
+      "login_field": true,
+      "page_errors": [],
+      "service_workers": 0,
+      "text_excerpt": "AlABER\nEnglish\nAlABER\nبوابتك إلى تجارة أذكى\nعزل واضح لكل شركة\nيعمل بلا إنترنت\nادخل إلى مساحة عملك بثقة، أو استكشف المتجر كزائر في لحظات.\nتسجيل الدخول\nإظهار كلمة المرور\nالشركة كل الشركات المسموح بها\nتسجيل الدخول\nدخول كعميل (زائر)",
+      "passed": true,
+      "reload_first_frame": true
+    },
+    {
+      "name": "mobile-emulated",
+      "http": 200,
+      "first_frame": true,
+      "login_field": true,
+      "page_errors": [],
+      "service_workers": 0,
+      "text_excerpt": "AlABER\nEnglish\nتسجيل الدخول\nإظهار كلمة المرور\nالشركة كل الشركات المسموح بها\nتسجيل الدخول\nدخول كعميل (زائر)",
+      "passed": true,
+      "reload_first_frame": true
+    }
+  ],
+  "all_passed": true
+}

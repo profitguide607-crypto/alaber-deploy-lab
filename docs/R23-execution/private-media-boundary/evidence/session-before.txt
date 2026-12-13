@@ -1,0 +1,158 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart
+00:00 +0: exact current scoped session parses without changing source or claiming storage proof
+00:00 +1: missing maxBytes is rejected without persistence
+00:00 +2: missing expiresAt is rejected without persistence
+00:00 +3: missing method is rejected without persistence
+00:00 +4: missing storageKey is rejected without persistence
+00:00 +5: missing headers is rejected without persistence
+00:00 +6: missing uploadUrl is rejected without persistence
+00:00 +7: missing publicUrl is rejected without persistence
+00:00 +8: advertised storage limit 0 cannot expand the 4MiB client boundary
+00:00 +9: advertised storage limit 31 cannot expand the 4MiB client boundary
+00:00 +10: advertised storage limit 4194305 cannot expand the 4MiB client boundary
+00:00 +10 -1: advertised storage limit 4194305 cannot expand the 4MiB client boundary [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Closure: () => CatalogUploadSession>
+     Which: returned <Instance of 'CatalogUploadSession'>
+
+  package:matcher                                                        expect
+  package:flutter_test/src/widget_tester.dart 473:18                     expect
+  test/features/catalog/private_media_session_readonly_test.dart 26:133  main.<fn>
+
+00:00 +10 -1: advertised storage limit 25000000 cannot expand the 4MiB client boundary
+00:00 +10 -2: advertised storage limit 25000000 cannot expand the 4MiB client boundary [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Closure: () => CatalogUploadSession>
+     Which: returned <Instance of 'CatalogUploadSession'>
+
+  package:matcher                                                        expect
+  package:flutter_test/src/widget_tester.dart 473:18                     expect
+  test/features/catalog/private_media_session_readonly_test.dart 26:133  main.<fn>
+
+00:00 +10 -2: advertised storage limit 32.5 cannot expand the 4MiB client boundary
+00:00 +11 -2: advertised storage limit NaN cannot expand the 4MiB client boundary
+00:00 +11 -3: advertised storage limit NaN cannot expand the 4MiB client boundary [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Closure: () => CatalogUploadSession>
+     Which: threw UnsupportedError:<Unsupported operation: Infinity or NaN toInt>
+            stack dart:core                                                              double.toInt
+                  package:app/features/catalog/catalog_upload_session.dart 58:28         new CatalogUploadSession.parse
+                  test/features/catalog/private_media_session_readonly_test.dart 13:181  parse
+                  test/features/catalog/private_media_session_readonly_test.dart 26:144  main.<fn>.<fn>
+                  package:matcher                                                        expect
+                  package:flutter_test/src/widget_tester.dart 473:18                     expect
+                  test/features/catalog/private_media_session_readonly_test.dart 26:133  main.<fn>
+
+            which is not an instance of 'FormatException'
+
+  package:matcher                                                        expect
+  package:flutter_test/src/widget_tester.dart 473:18                     expect
+  test/features/catalog/private_media_session_readonly_test.dart 26:133  main.<fn>
+
+00:00 +11 -3: advertised storage limit Infinity cannot expand the 4MiB client boundary
+00:00 +11 -4: advertised storage limit Infinity cannot expand the 4MiB client boundary [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Closure: () => CatalogUploadSession>
+     Which: threw UnsupportedError:<Unsupported operation: Infinity or NaN toInt>
+            stack dart:core                                                              double.toInt
+                  package:app/features/catalog/catalog_upload_session.dart 58:28         new CatalogUploadSession.parse
+                  test/features/catalog/private_media_session_readonly_test.dart 13:181  parse
+                  test/features/catalog/private_media_session_readonly_test.dart 26:144  main.<fn>.<fn>
+                  package:matcher                                                        expect
+                  package:flutter_test/src/widget_tester.dart 473:18                     expect
+                  test/features/catalog/private_media_session_readonly_test.dart 26:133  main.<fn>
+
+            which is not an instance of 'FormatException'
+
+  package:matcher                                                        expect
+  package:flutter_test/src/widget_tester.dart 473:18                     expect
+  test/features/catalog/private_media_session_readonly_test.dart 26:133  main.<fn>
+
+00:00 +11 -4: expired or overlong -5 minute grant is rejected
+00:00 +12 -4: expired or overlong 11 minute grant is rejected
+00:00 +12 -5: expired or overlong 11 minute grant is rejected [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Closure: () => CatalogUploadSession>
+     Which: returned <Instance of 'CatalogUploadSession'>
+
+  package:matcher                                                        expect
+  package:flutter_test/src/widget_tester.dart 473:18                     expect
+  test/features/catalog/private_media_session_readonly_test.dart 29:179  main.<fn>
+
+00:00 +12 -5: expired or overlong 120 minute grant is rejected
+00:00 +12 -6: expired or overlong 120 minute grant is rejected [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Closure: () => CatalogUploadSession>
+     Which: returned <Instance of 'CatalogUploadSession'>
+
+  package:matcher                                                        expect
+  package:flutter_test/src/widget_tester.dart 473:18                     expect
+  test/features/catalog/private_media_session_readonly_test.dart 29:179  main.<fn>
+
+00:00 +12 -6: noncanonical or foreign object key is rejected
+00:00 +13 -6: noncanonical or foreign object key is rejected
+00:00 +14 -6: noncanonical or foreign object key is rejected
+00:00 +15 -6: noncanonical or foreign object key is rejected
+00:00 +16 -6: noncanonical or foreign object key is rejected
+00:00 +17 -6: noncanonical or foreign object key is rejected
+00:00 +18 -6: caller prefix cannot bypass exact purpose and owner scope
+00:00 +18 -7: caller prefix cannot bypass exact purpose and owner scope [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Closure: () => CatalogUploadSession>
+     Which: returned <Instance of 'CatalogUploadSession'>
+
+  package:matcher                                                       expect
+  package:flutter_test/src/widget_tester.dart 473:18                    expect
+  test/features/catalog/private_media_session_readonly_test.dart 35:77  main.<fn>
+
+00:00 +19 -7: caller prefix cannot bypass exact purpose and owner scope
+00:00 +20 -7: caller prefix cannot bypass exact purpose and owner scope
+00:00 +21 -7: invalid storage URL yields only a sanitized validation error
+00:00 +22 -7: invalid storage URL yields only a sanitized validation error
+00:00 +23 -7: invalid storage URL yields only a sanitized validation error
+00:00 +24 -7: invalid storage URL yields only a sanitized validation error
+00:00 +25 -7: invalid storage URL yields only a sanitized validation error
+00:00 +26 -7: public reference never keeps the signed upload query
+00:00 +27 -7: unrequested authorization headers are rejected
+00:00 +28 -7: logo destination must be its company, not an arbitrary different identifier
+00:00 +28 -8: logo destination must be its company, not an arbitrary different identifier [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Closure: () => CatalogUploadSession>
+     Which: returned <Instance of 'CatalogUploadSession'>
+
+  package:matcher                                                       expect
+  package:flutter_test/src/widget_tester.dart 473:18                    expect
+  test/features/catalog/private_media_session_readonly_test.dart 42:93  main.<fn>
+
+00:00 +28 -8: invalid encoded byte size 0 is rejected
+00:00 +29 -8: invalid encoded byte size 1 is rejected
+00:00 +29 -9: invalid encoded byte size 1 is rejected [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Closure: () => CatalogUploadSession>
+     Which: returned <Instance of 'CatalogUploadSession'>
+
+  package:matcher                                                        expect
+  package:flutter_test/src/widget_tester.dart 473:18                     expect
+  test/features/catalog/private_media_session_readonly_test.dart 43:116  main.<fn>
+
+00:00 +29 -9: invalid encoded byte size 15 is rejected
+00:00 +29 -10: invalid encoded byte size 15 is rejected [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Closure: () => CatalogUploadSession>
+     Which: returned <Instance of 'CatalogUploadSession'>
+
+  package:matcher                                                        expect
+  package:flutter_test/src/widget_tester.dart 473:18                     expect
+  test/features/catalog/private_media_session_readonly_test.dart 43:116  main.<fn>
+
+00:00 +29 -10: invalid encoded byte size 4194305 is rejected
+00:00 +30 -10: expired typed session remains expired at storage dispatch
+00:00 +31 -10: image signature checks remain bounded and do not pretend to decode pixels
+00:00 +32 -10: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: advertised storage limit 25000000 cannot expand the 4MiB client boundary
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: advertised storage limit 4194305 cannot expand the 4MiB client boundary
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: advertised storage limit Infinity cannot expand the 4MiB client boundary
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: advertised storage limit NaN cannot expand the 4MiB client boundary
+  ... and 6 more

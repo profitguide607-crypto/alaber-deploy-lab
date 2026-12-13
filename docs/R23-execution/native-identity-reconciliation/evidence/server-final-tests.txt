@@ -1,0 +1,1185 @@
+TAP version 13
+# (node:15760) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: legacy assistant batch (assistant_message) is rejected before registration, idempotency, locks or domain writes
+ok 1 - legacy assistant batch (assistant_message) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 1.482256
+  type: 'test'
+  ...
+# Subtest: legacy assistant batch (assistant_message,metadata_probe) is rejected before registration, idempotency, locks or domain writes
+ok 2 - legacy assistant batch (assistant_message,metadata_probe) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 0.158738
+  type: 'test'
+  ...
+# Subtest: legacy assistant batch (metadata_probe,assistant_message) is rejected before registration, idempotency, locks or domain writes
+ok 3 - legacy assistant batch (metadata_probe,assistant_message) is rejected before registration, idempotency, locks or domain writes
+  ---
+  duration_ms: 0.121246
+  type: 'test'
+  ...
+# Subtest: direct domain dispatch cannot bypass explicit-only chat policy
+ok 4 - direct domain dispatch cannot bypass explicit-only chat policy
+  ---
+  duration_ms: 0.572509
+  type: 'test'
+  ...
+# Subtest: company manager feed excludes old assistant content without deleting records or hiding connection config
+ok 5 - company manager feed excludes old assistant content without deleting records or hiding connection config
+  ---
+  duration_ms: 5.685226
+  type: 'test'
+  ...
+# (node:15768) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: membership-by-email trims and matches case-insensitively; adds customer once and audits refusals without email
+ok 6 - membership-by-email trims and matches case-insensitively; adds customer once and audits refusals without email
+  ---
+  duration_ms: 120.366944
+  type: 'test'
+  ...
+# Subtest: every mutation requires both permissions in the requested company; GET users remains companies:manage-only
+ok 7 - every mutation requires both permissions in the requested company; GET users remains companies:manage-only
+  ---
+  duration_ms: 233.922884
+  type: 'test'
+  ...
+# Subtest: allow-listed role assignment is idempotent; forbidden roles, inactive/cross-company targets, and removals are audited
+ok 8 - allow-listed role assignment is idempotent; forbidden roles, inactive/cross-company targets, and removals are audited
+  ---
+  duration_ms: 129.770552
+  type: 'test'
+  ...
+# Subtest: legacy grant/revoke routes use the same two-permission service; suspended ordinary member revoke cascades roles
+ok 9 - legacy grant/revoke routes use the same two-permission service; suspended ordinary member revoke cascades roles
+  ---
+  duration_ms: 133.626244
+  type: 'test'
+  ...
+# Subtest: last effective active manager is protected by an immediate transaction; suspended managers do not substitute
+ok 10 - last effective active manager is protected by an immediate transaction; suspended managers do not substitute
+  ---
+  duration_ms: 131.473347
+  type: 'test'
+  ...
+# (node:15780) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: review plan preserves IDs and sums only reviewed bounded cart quantities
+ok 11 - review plan preserves IDs and sums only reviewed bounded cart quantities
+  ---
+  duration_ms: 2.662324
+  type: 'test'
+  ...
+# Subtest: authenticated guest ownership link is scoped, consented, atomic, idempotent and does not grant privileges
+ok 12 - authenticated guest ownership link is scoped, consented, atomic, idempotent and does not grant privileges
+  ---
+  duration_ms: 689.652817
+  type: 'test'
+  ...
+# (node:15792) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 077 upgrades v76 metadata without changing IDs, hashes, customers or any applied migration fingerprint
+ok 13 - 077 upgrades v76 metadata without changing IDs, hashes, customers or any applied migration fingerprint
+  ---
+  duration_ms: 747.313618
+  type: 'test'
+  ...
+# (node:15799) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Dart local verifier authenticates through real HTTP without granting administrative permission
+ok 14 - Dart local verifier authenticates through real HTTP without granting administrative permission
+  ---
+  duration_ms: 1278.428634
+  type: 'test'
+  ...
+# (node:15811) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Node CommonJS can load portable Argon2 and accepts unchanged Dart verifier
+ok 15 - Node CommonJS can load portable Argon2 and accepts unchanged Dart verifier
+  ---
+  duration_ms: 1032.607492
+  type: 'test'
+  ...
+# Subtest: existing scrypt hashes still verify without rehash or password change
+ok 16 - existing scrypt hashes still verify without rehash or password change
+  ---
+  duration_ms: 689.8662
+  type: 'test'
+  ...
+# Subtest: legacy passwords retain DTO Unicode emoji and presentation-selector length semantics
+ok 17 - legacy passwords retain DTO Unicode emoji and presentation-selector length semantics
+  ---
+  duration_ms: 778.404771
+  type: 'test'
+  ...
+# Subtest: malformed formats, arbitrary costs and oversized values fail before derivation
+ok 18 - malformed formats, arbitrary costs and oversized values fail before derivation
+  ---
+  duration_ms: 1.350619
+  type: 'test'
+  ...
+# Subtest: KDF admission is bounded, releases thrown work and never exceeds two derivations
+ok 19 - KDF admission is bounded, releases thrown work and never exceeds two derivations
+  ---
+  duration_ms: 319.315092
+  type: 'test'
+  ...
+# Subtest: real AuthService login preserves identifier verifier and grants no new roles
+ok 20 - real AuthService login preserves identifier verifier and grants no new roles
+  ---
+  duration_ms: 1161.725685
+  type: 'test'
+  ...
+# (node:15823) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: changed source permissions show exact add/remove delta before atomic selected-role swap without identity or original receipt changes
+ok 21 - changed source permissions show exact add/remove delta before atomic selected-role swap without identity or original receipt changes
+  ---
+  duration_ms: 516.804908
+  type: 'test'
+  ...
+# Subtest: versioned policy is revocable from existing authorized administration; old restore cannot resurrect superseded privileges
+ok 22 - versioned policy is revocable from existing authorized administration; old restore cannot resurrect superseded privileges
+  ---
+  duration_ms: 392.254084
+  type: 'test'
+  ...
+# Subtest: changed-source policy changed-credential cannot modify the target
+ok 23 - changed-source policy changed-credential cannot modify the target
+  ---
+  duration_ms: 325.854962
+  type: 'test'
+  ...
+# Subtest: changed-source policy changed-alias cannot modify the target
+ok 24 - changed-source policy changed-alias cannot modify the target
+  ---
+  duration_ms: 347.181804
+  type: 'test'
+  ...
+# Subtest: changed-source policy owner-promotion cannot modify the target
+ok 25 - changed-source policy owner-promotion cannot modify the target
+  ---
+  duration_ms: 303.991942
+  type: 'test'
+  ...
+# Subtest: changed-source policy new-user cannot modify the target
+ok 26 - changed-source policy new-user cannot modify the target
+  ---
+  duration_ms: 306.00279
+  type: 'test'
+  ...
+# Subtest: changed-source policy changed-definition cannot modify the target
+ok 27 - changed-source policy changed-definition cannot modify the target
+  ---
+  duration_ms: 290.28242
+  type: 'test'
+  ...
+# Subtest: changed-source policy unknown-permission cannot modify the target
+ok 28 - changed-source policy unknown-permission cannot modify the target
+  ---
+  duration_ms: 344.468941
+  type: 'test'
+  ...
+# Subtest: changed-source policy changed-catalog cannot modify the target
+ok 29 - changed-source policy changed-catalog cannot modify the target
+  ---
+  duration_ms: 382.33855
+  type: 'test'
+  ...
+# Subtest: changed-source policy foreign-role cannot modify the target
+ok 30 - changed-source policy foreign-role cannot modify the target
+  ---
+  duration_ms: 296.410837
+  type: 'test'
+  ...
+# Subtest: changed-source policy modified-private-role cannot modify the target
+ok 31 - changed-source policy modified-private-role cannot modify the target
+  ---
+  duration_ms: 332.097787
+  type: 'test'
+  ...
+# Subtest: changed-source policy new-company cannot modify the target
+ok 32 - changed-source policy new-company cannot modify the target
+  ---
+  duration_ms: 292.955124
+  type: 'test'
+  ...
+# Subtest: changed-source policy suspended-target cannot modify the target
+ok 33 - changed-source policy suspended-target cannot modify the target
+  ---
+  duration_ms: 280.142699
+  type: 'test'
+  ...
+# Subtest: changed-source policy proof cannot modify the target
+ok 34 - changed-source policy proof cannot modify the target
+  ---
+  duration_ms: 280.762608
+  type: 'test'
+  ...
+# Subtest: changed-source policy delta cannot modify the target
+ok 35 - changed-source policy delta cannot modify the target
+  ---
+  duration_ms: 303.604958
+  type: 'test'
+  ...
+# Subtest: changed-source policy changed-target cannot modify the target
+ok 36 - changed-source policy changed-target cannot modify the target
+  ---
+  duration_ms: 284.123416
+  type: 'test'
+  ...
+# Subtest: changed-source policy duplicate-target cannot modify the target
+ok 37 - changed-source policy duplicate-target cannot modify the target
+  ---
+  duration_ms: 284.842674
+  type: 'test'
+  ...
+# Subtest: permission removals may leave zero permissions but cannot remove the last effective manager
+ok 38 - permission removals may leave zero permissions but cannot remove the last effective manager
+  ---
+  duration_ms: 276.798741
+  type: 'test'
+  ...
+# Subtest: policy audit failure rolls back new role, permission rows, selected binding swap and receipt
+ok 39 - policy audit failure rolls back new role, permission rows, selected binding swap and receipt
+  ---
+  duration_ms: 284.665758
+  type: 'test'
+  ...
+# Subtest: multiple explicit policy changes preserve old versions and show new current-state deltas
+ok 40 - multiple explicit policy changes preserve old versions and show new current-state deltas
+  ---
+  duration_ms: 293.950233
+  type: 'test'
+  ...
+# Subtest: fully rehashed changed credential cannot be disguised as a permission-only delta
+ok 41 - fully rehashed changed credential cannot be disguised as a permission-only delta
+  ---
+  duration_ms: 302.252892
+  type: 'test'
+  ...
+# Subtest: fully rehashed changed login-alias cannot be disguised as a permission-only delta
+ok 42 - fully rehashed changed login-alias cannot be disguised as a permission-only delta
+  ---
+  duration_ms: 301.038034
+  type: 'test'
+  ...
+# Subtest: fully rehashed changed owner-flag cannot be disguised as a permission-only delta
+ok 43 - fully rehashed changed owner-flag cannot be disguised as a permission-only delta
+  ---
+  duration_ms: 307.150669
+  type: 'test'
+  ...
+# Subtest: fully rehashed changed display-name cannot be disguised as a permission-only delta
+ok 44 - fully rehashed changed display-name cannot be disguised as a permission-only delta
+  ---
+  duration_ms: 277.154169
+  type: 'test'
+  ...
+# Subtest: fully rehashed changed contact-phone cannot be disguised as a permission-only delta
+ok 45 - fully rehashed changed contact-phone cannot be disguised as a permission-only delta
+  ---
+  duration_ms: 274.378052
+  type: 'test'
+  ...
+# Subtest: fully rehashed changed new-user cannot be disguised as a permission-only delta
+ok 46 - fully rehashed changed new-user cannot be disguised as a permission-only delta
+  ---
+  duration_ms: 280.070359
+  type: 'test'
+  ...
+# Subtest: fully rehashed changed company-definition cannot be disguised as a permission-only delta
+ok 47 - fully rehashed changed company-definition cannot be disguised as a permission-only delta
+  ---
+  duration_ms: 269.637555
+  type: 'test'
+  ...
+# (node:15833) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sealed v2 adopts exact parent-first cost centers and warehouse link in the existing definition transaction without access grants
+ok 48 - sealed v2 adopts exact parent-first cost centers and warehouse link in the existing definition transaction without access grants
+  ---
+  duration_ms: 534.405186
+  type: 'test'
+  ...
+# Subtest: cost-center cycle rejects without canonical partial definitions
+ok 49 - cost-center cycle rejects without canonical partial definitions
+  ---
+  duration_ms: 337.617039
+  type: 'test'
+  ...
+# Subtest: cost-center cross-parent rejects without canonical partial definitions
+ok 50 - cost-center cross-parent rejects without canonical partial definitions
+  ---
+  duration_ms: 352.74742
+  type: 'test'
+  ...
+# Subtest: cost-center missing-parent rejects without canonical partial definitions
+ok 51 - cost-center missing-parent rejects without canonical partial definitions
+  ---
+  duration_ms: 369.343366
+  type: 'test'
+  ...
+# Subtest: cost-center inactive-parent rejects without canonical partial definitions
+ok 52 - cost-center inactive-parent rejects without canonical partial definitions
+  ---
+  duration_ms: 290.307553
+  type: 'test'
+  ...
+# Subtest: cost-center duplicate-id rejects without canonical partial definitions
+ok 53 - cost-center duplicate-id rejects without canonical partial definitions
+  ---
+  duration_ms: 274.315931
+  type: 'test'
+  ...
+# Subtest: cost-center duplicate-code rejects without canonical partial definitions
+ok 54 - cost-center duplicate-code rejects without canonical partial definitions
+  ---
+  duration_ms: 268.812759
+  type: 'test'
+  ...
+# Subtest: cost-center invalid-type rejects without canonical partial definitions
+ok 55 - cost-center invalid-type rejects without canonical partial definitions
+  ---
+  duration_ms: 279.665181
+  type: 'test'
+  ...
+# Subtest: cost-center long-name rejects without canonical partial definitions
+ok 56 - cost-center long-name rejects without canonical partial definitions
+  ---
+  duration_ms: 278.602687
+  type: 'test'
+  ...
+# Subtest: cost-center source-company rejects without canonical partial definitions
+ok 57 - cost-center source-company rejects without canonical partial definitions
+  ---
+  duration_ms: 288.855864
+  type: 'test'
+  ...
+# Subtest: cost-center source-id rejects without canonical partial definitions
+ok 58 - cost-center source-id rejects without canonical partial definitions
+  ---
+  duration_ms: 270.607107
+  type: 'test'
+  ...
+# Subtest: cost-center source-name rejects without canonical partial definitions
+ok 59 - cost-center source-name rejects without canonical partial definitions
+  ---
+  duration_ms: 284.483673
+  type: 'test'
+  ...
+# Subtest: cost-center source-active rejects without canonical partial definitions
+ok 60 - cost-center source-active rejects without canonical partial definitions
+  ---
+  duration_ms: 268.131166
+  type: 'test'
+  ...
+# Subtest: cost-center source-parent rejects without canonical partial definitions
+ok 61 - cost-center source-parent rejects without canonical partial definitions
+  ---
+  duration_ms: 271.730814
+  type: 'test'
+  ...
+# Subtest: cost-center source-creator rejects without canonical partial definitions
+ok 62 - cost-center source-creator rejects without canonical partial definitions
+  ---
+  duration_ms: 270.603337
+  type: 'test'
+  ...
+# Subtest: cost-center legacy-pending rejects without canonical partial definitions
+ok 63 - cost-center legacy-pending rejects without canonical partial definitions
+  ---
+  duration_ms: 267.327596
+  type: 'test'
+  ...
+# Subtest: cost-center invalid-creator rejects without canonical partial definitions
+ok 64 - cost-center invalid-creator rejects without canonical partial definitions
+  ---
+  duration_ms: 308.401511
+  type: 'test'
+  ...
+# Subtest: cost-center missing-branch rejects without canonical partial definitions
+ok 65 - cost-center missing-branch rejects without canonical partial definitions
+  ---
+  duration_ms: 272.971091
+  type: 'test'
+  ...
+# Subtest: cost-center inactive-branch rejects without canonical partial definitions
+ok 66 - cost-center inactive-branch rejects without canonical partial definitions
+  ---
+  duration_ms: 274.165279
+  type: 'test'
+  ...
+# Subtest: cost-center wrong-branch-type rejects without canonical partial definitions
+ok 67 - cost-center wrong-branch-type rejects without canonical partial definitions
+  ---
+  duration_ms: 274.37341
+  type: 'test'
+  ...
+# Subtest: cost-center cross-company-branch rejects without canonical partial definitions
+ok 68 - cost-center cross-company-branch rejects without canonical partial definitions
+  ---
+  duration_ms: 273.009358
+  type: 'test'
+  ...
+# Subtest: cost-center v1-extra-field rejects without canonical partial definitions
+ok 69 - cost-center v1-extra-field rejects without canonical partial definitions
+  ---
+  duration_ms: 287.640884
+  type: 'test'
+  ...
+# Subtest: cost-center existing-target rejects without canonical partial definitions
+ok 70 - cost-center existing-target rejects without canonical partial definitions
+  ---
+  duration_ms: 275.524953
+  type: 'test'
+  ...
+# Subtest: cost-center audit failure rolls back centers, canonical warehouse/chart/company and receipt; staged exact retry succeeds
+ok 71 - cost-center audit failure rolls back centers, canonical warehouse/chart/company and receipt; staged exact retry succeeds
+  ---
+  duration_ms: 271.195244
+  type: 'test'
+  ...
+# Subtest: v1 receipt remains unchanged and a later v2 manifest cannot overwrite its immutable binding
+ok 72 - v1 receipt remains unchanged and a later v2 manifest cannot overwrite its immutable binding
+  ---
+  duration_ms: 273.907282
+  type: 'test'
+  ...
+# Subtest: iterative center validation supports a deep neutral hierarchy without recursive stack overflow
+ok 73 - iterative center validation supports a deep neutral hierarchy without recursive stack overflow
+  ---
+  duration_ms: 32.378915
+  type: 'test'
+  ...
+# (node:15842) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: encrypted chunks stay noncanonical until an atomic definition commit, preserving IDs and currency support without grants
+ok 74 - encrypted chunks stay noncanonical until an atomic definition commit, preserving IDs and currency support without grants
+  ---
+  duration_ms: 628.111686
+  type: 'test'
+  ...
+# Subtest: audit failure rolls back every canonical definition while keeping durable chunks for an exact retry
+ok 75 - audit failure rolls back every canonical definition while keeping durable chunks for an exact retry
+  ---
+  duration_ms: 395.525639
+  type: 'test'
+  ...
+# Subtest: definition cycle is rejected without partial writes or overwritten target rows
+ok 76 - definition cycle is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 362.863275
+  type: 'test'
+  ...
+# Subtest: definition cross-company-parent is rejected without partial writes or overwritten target rows
+ok 77 - definition cross-company-parent is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 321.948086
+  type: 'test'
+  ...
+# Subtest: definition posting-parent is rejected without partial writes or overwritten target rows
+ok 78 - definition posting-parent is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 346.386813
+  type: 'test'
+  ...
+# Subtest: definition duplicate-code is rejected without partial writes or overwritten target rows
+ok 79 - definition duplicate-code is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 299.7921
+  type: 'test'
+  ...
+# Subtest: definition wrong-inventory is rejected without partial writes or overwritten target rows
+ok 80 - definition wrong-inventory is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 300.708438
+  type: 'test'
+  ...
+# Subtest: definition cost-center is rejected without partial writes or overwritten target rows
+ok 81 - definition cost-center is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 347.213442
+  type: 'test'
+  ...
+# Subtest: definition existing-company-code is rejected without partial writes or overwritten target rows
+ok 82 - definition existing-company-code is rejected without partial writes or overwritten target rows
+  ---
+  duration_ms: 329.511736
+  type: 'test'
+  ...
+# Subtest: staging is bound to owner, identity, digest and index; transfer changes cannot replace an accepted workspace
+ok 83 - staging is bound to owner, identity, digest and index; transfer changes cannot replace an accepted workspace
+  ---
+  duration_ms: 302.374045
+  type: 'test'
+  ...
+# Subtest: a chart larger than the old single identity envelope transfers in bounded chunks without dropping definitions
+ok 84 - a chart larger than the old single identity envelope transfers in bounded chunks without dropping definitions
+  ---
+  duration_ms: 629.43026
+  type: 'test'
+  ...
+# (node:15850) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 079 appends to a real v78 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+ok 85 - 079 appends to a real v78 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+  ---
+  duration_ms: 1107.520246
+  type: 'test'
+  ...
+# (node:15857) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: encrypted private native import commits exact existing identities once, rolls back atomically and never releases quarantine
+ok 86 - encrypted private native import commits exact existing identities once, rolls back atomically and never releases quarantine
+  ---
+  duration_ms: 1025.461296
+  type: 'test'
+  ...
+# (node:15869) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 078 appends to a real v77 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+ok 87 - 078 appends to a real v77 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+  ---
+  duration_ms: 799.693493
+  type: 'test'
+  ...
+# (node:15876) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sealed identity preview is read-only; selected canonical login/contact change preserves IDs, grants and immutable imports
+ok 88 - sealed identity preview is read-only; selected canonical login/contact change preserves IDs, grants and immutable imports
+  ---
+  duration_ms: 505.113182
+  type: 'test'
+  ...
+# Subtest: login change revokes actual access and refresh families; historical replay cannot revoke newly issued sessions or roll back later identity changes
+ok 89 - login change revokes actual access and refresh families; historical replay cannot revoke newly issued sessions or roll back later identity changes
+  ---
+  duration_ms: 1897.364171
+  type: 'test'
+  ...
+# Subtest: credential delta is boolean only in preview, immutable receipt and audit; atomic update revokes sessions without exposing verifier
+ok 90 - credential delta is boolean only in preview, immutable receipt and audit; atomic update revokes sessions without exposing verifier
+  ---
+  duration_ms: 1109.062207
+  type: 'test'
+  ...
+# Subtest: contact-only change does not revoke sessions or grant phone ownership
+ok 91 - contact-only change does not revoke sessions or grant phone ownership
+  ---
+  duration_ms: 712.94981
+  type: 'test'
+  ...
+# Subtest: identity reconciliation foreign-workspace rejects without mutation
+ok 92 - identity reconciliation foreign-workspace rejects without mutation
+  ---
+  duration_ms: 366.443064
+  type: 'test'
+  ...
+# Subtest: identity reconciliation wrong-owner rejects without mutation
+ok 93 - identity reconciliation wrong-owner rejects without mutation
+  ---
+  duration_ms: 275.051225
+  type: 'test'
+  ...
+# Subtest: identity reconciliation new-user-id rejects without mutation
+ok 94 - identity reconciliation new-user-id rejects without mutation
+  ---
+  duration_ms: 305.025779
+  type: 'test'
+  ...
+# Subtest: identity reconciliation owner-promotion rejects without mutation
+ok 95 - identity reconciliation owner-promotion rejects without mutation
+  ---
+  duration_ms: 285.871282
+  type: 'test'
+  ...
+# Subtest: identity reconciliation unselected-unknown-id rejects without mutation
+ok 96 - identity reconciliation unselected-unknown-id rejects without mutation
+  ---
+  duration_ms: 279.292216
+  type: 'test'
+  ...
+# Subtest: identity reconciliation duplicate-target rejects without mutation
+ok 97 - identity reconciliation duplicate-target rejects without mutation
+  ---
+  duration_ms: 318.984841
+  type: 'test'
+  ...
+# Subtest: identity reconciliation unsorted-target rejects without mutation
+ok 98 - identity reconciliation unsorted-target rejects without mutation
+  ---
+  duration_ms: 271.576002
+  type: 'test'
+  ...
+# Subtest: identity reconciliation empty-target rejects without mutation
+ok 99 - identity reconciliation empty-target rejects without mutation
+  ---
+  duration_ms: 256.062421
+  type: 'test'
+  ...
+# Subtest: identity reconciliation unknown-field rejects without mutation
+ok 100 - identity reconciliation unknown-field rejects without mutation
+  ---
+  duration_ms: 257.225712
+  type: 'test'
+  ...
+# Subtest: identity reconciliation missing-confirmation rejects without mutation
+ok 101 - identity reconciliation missing-confirmation rejects without mutation
+  ---
+  duration_ms: 268.595596
+  type: 'test'
+  ...
+# Subtest: identity reconciliation proof rejects without mutation
+ok 102 - identity reconciliation proof rejects without mutation
+  ---
+  duration_ms: 276.408079
+  type: 'test'
+  ...
+# Subtest: identity reconciliation edited-delta rejects without mutation
+ok 103 - identity reconciliation edited-delta rejects without mutation
+  ---
+  duration_ms: 314.11427
+  type: 'test'
+  ...
+# Subtest: identity reconciliation stale-target rejects without mutation
+ok 104 - identity reconciliation stale-target rejects without mutation
+  ---
+  duration_ms: 267.94746
+  type: 'test'
+  ...
+# Subtest: identity reconciliation new-session rejects without mutation
+ok 105 - identity reconciliation new-session rejects without mutation
+  ---
+  duration_ms: 617.632957
+  type: 'test'
+  ...
+# Subtest: identity reconciliation expired-proof rejects without mutation
+ok 106 - identity reconciliation expired-proof rejects without mutation
+  ---
+  duration_ms: 343.42032
+  type: 'test'
+  ...
+# Subtest: identity reconciliation no-change rejects without mutation
+ok 107 - identity reconciliation no-change rejects without mutation
+  ---
+  duration_ms: 286.117251
+  type: 'test'
+  ...
+# Subtest: identity reconciliation alias-collision rejects without mutation
+ok 108 - identity reconciliation alias-collision rejects without mutation
+  ---
+  duration_ms: 291.470941
+  type: 'test'
+  ...
+# Subtest: identity reconciliation numeric-phone-collision rejects without mutation
+ok 109 - identity reconciliation numeric-phone-collision rejects without mutation
+  ---
+  duration_ms: 272.170511
+  type: 'test'
+  ...
+# Subtest: audit failure rolls back credentials, contacts, session revocation and reconciliation receipt
+ok 110 - audit failure rolls back credentials, contacts, session revocation and reconciliation receipt
+  ---
+  duration_ms: 647.039637
+  type: 'test'
+  ...
+# Subtest: last effective active company manager cannot be suspended by identity reconciliation
+ok 111 - last effective active company manager cannot be suspended by identity reconciliation
+  ---
+  duration_ms: 344.890018
+  type: 'test'
+  ...
+# Subtest: suspension and reactivation never resurrect old access or refresh sessions
+ok 112 - suspension and reactivation never resurrect old access or refresh sessions
+  ---
+  duration_ms: 1009.88643
+  type: 'test'
+  ...
+# Subtest: immutable identity reconciliation receipts cannot be changed or deleted
+ok 113 - immutable identity reconciliation receipts cannot be changed or deleted
+  ---
+  duration_ms: 286.799346
+  type: 'test'
+  ...
+# (node:15891) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 082 appends to a real v81 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+ok 114 - 082 appends to a real v81 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+  ---
+  duration_ms: 759.557148
+  type: 'test'
+  ...
+# (node:15898) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sealed permission reconciliation preserves exact company sets, isolates role labels, and keeps suspended users and all business endpoints blocked
+ok 115 - sealed permission reconciliation preserves exact company sets, isolates role labels, and keeps suspended users and all business endpoints blocked
+  ---
+  duration_ms: 534.086902
+  type: 'test'
+  ...
+# Subtest: lost acknowledgment replay is write-free and never restores revoked permissions
+ok 116 - lost acknowledgment replay is write-free and never restores revoked permissions
+  ---
+  duration_ms: 367.507085
+  type: 'test'
+  ...
+# Subtest: catalog growth never broadens historical owners or silently creates a second permission plan
+ok 117 - catalog growth never broadens historical owners or silently creates a second permission plan
+  ---
+  duration_ms: 393.940099
+  type: 'test'
+  ...
+# Subtest: audit failure atomically rolls back private roles, access, grants and receipt; retry succeeds
+ok 118 - audit failure atomically rolls back private roles, access, grants and receipt; retry succeeds
+  ---
+  duration_ms: 368.099451
+  type: 'test'
+  ...
+# Subtest: permission catalog rejects without modifying identity or authority metadata
+ok 119 - permission catalog rejects without modifying identity or authority metadata
+  ---
+  duration_ms: 325.81806
+  type: 'test'
+  ...
+# Subtest: permission identity rejects without modifying identity or authority metadata
+ok 120 - permission identity rejects without modifying identity or authority metadata
+  ---
+  duration_ms: 311.616268
+  type: 'test'
+  ...
+# Subtest: permission definitions rejects without modifying identity or authority metadata
+ok 121 - permission definitions rejects without modifying identity or authority metadata
+  ---
+  duration_ms: 322.772116
+  type: 'test'
+  ...
+# Subtest: permission hash rejects without modifying identity or authority metadata
+ok 122 - permission hash rejects without modifying identity or authority metadata
+  ---
+  duration_ms: 339.332458
+  type: 'test'
+  ...
+# Subtest: permission owner rejects without modifying identity or authority metadata
+ok 123 - permission owner rejects without modifying identity or authority metadata
+  ---
+  duration_ms: 298.184919
+  type: 'test'
+  ...
+# Subtest: permission confirmed rejects without modifying identity or authority metadata
+ok 124 - permission confirmed rejects without modifying identity or authority metadata
+  ---
+  duration_ms: 313.267212
+  type: 'test'
+  ...
+# Subtest: permission plan-injection rejects without modifying identity or authority metadata
+ok 125 - permission plan-injection rejects without modifying identity or authority metadata
+  ---
+  duration_ms: 311.138517
+  type: 'test'
+  ...
+# Subtest: permission workspace rejects without modifying identity or authority metadata
+ok 126 - permission workspace rejects without modifying identity or authority metadata
+  ---
+  duration_ms: 287.977836
+  type: 'test'
+  ...
+# Subtest: permission existing-grant rejects without modifying identity or authority metadata
+ok 127 - permission existing-grant rejects without modifying identity or authority metadata
+  ---
+  duration_ms: 284.78827
+  type: 'test'
+  ...
+# Subtest: permission user-status rejects without modifying identity or authority metadata
+ok 128 - permission user-status rejects without modifying identity or authority metadata
+  ---
+  duration_ms: 286.591318
+  type: 'test'
+  ...
+# Subtest: permission company-status rejects without modifying identity or authority metadata
+ok 129 - permission company-status rejects without modifying identity or authority metadata
+  ---
+  duration_ms: 285.917374
+  type: 'test'
+  ...
+# Subtest: permission missing-definitions rejects without modifying identity or authority metadata
+ok 130 - permission missing-definitions rejects without modifying identity or authority metadata
+  ---
+  duration_ms: 286.435357
+  type: 'test'
+  ...
+# Subtest: unknown persisted source permissions are not silently discarded or aliased
+ok 131 - unknown persisted source permissions are not silently discarded or aliased
+  ---
+  duration_ms: 0.433339
+  type: 'test'
+  ...
+# Subtest: identical admin labels do not broaden a regular source user, including empty sets
+ok 132 - identical admin labels do not broaden a regular source user, including empty sets
+  ---
+  duration_ms: 0.167584
+  type: 'test'
+  ...
+# (node:15907) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 080 appends to a real v79 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+ok 133 - 080 appends to a real v79 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+  ---
+  duration_ms: 821.974332
+  type: 'test'
+  ...
+# (node:15914) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: read-only sealed preview followed by independent CAS restores only selected original binding on nonempty canonical target
+ok 134 - read-only sealed preview followed by independent CAS restores only selected original binding on nonempty canonical target
+  ---
+  duration_ms: 572.628632
+  type: 'test'
+  ...
+# Subtest: historical reconciliation replay never restores a later revocation; a NEW preview and separate consent may restore it
+ok 135 - historical reconciliation replay never restores a later revocation; a NEW preview and separate consent may restore it
+  ---
+  duration_ms: 380.120614
+  type: 'test'
+  ...
+# Subtest: reconciliation proof rejects without side effects
+ok 136 - reconciliation proof rejects without side effects
+  ---
+  duration_ms: 365.129128
+  type: 'test'
+  ...
+# Subtest: reconciliation count rejects without side effects
+ok 137 - reconciliation count rejects without side effects
+  ---
+  duration_ms: 365.066601
+  type: 'test'
+  ...
+# Subtest: reconciliation target-hash rejects without side effects
+ok 138 - reconciliation target-hash rejects without side effects
+  ---
+  duration_ms: 329.164242
+  type: 'test'
+  ...
+# Subtest: reconciliation scope rejects without side effects
+ok 139 - reconciliation scope rejects without side effects
+  ---
+  duration_ms: 317.920321
+  type: 'test'
+  ...
+# Subtest: reconciliation challenge rejects without side effects
+ok 140 - reconciliation challenge rejects without side effects
+  ---
+  duration_ms: 334.190359
+  type: 'test'
+  ...
+# Subtest: reconciliation source-hash rejects without side effects
+ok 141 - reconciliation source-hash rejects without side effects
+  ---
+  duration_ms: 386.118561
+  type: 'test'
+  ...
+# Subtest: reconciliation identity-change rejects without side effects
+ok 142 - reconciliation identity-change rejects without side effects
+  ---
+  duration_ms: 307.877636
+  type: 'test'
+  ...
+# Subtest: reconciliation duplicate-target rejects without side effects
+ok 143 - reconciliation duplicate-target rejects without side effects
+  ---
+  duration_ms: 309.684171
+  type: 'test'
+  ...
+# Subtest: reconciliation unconfirmed rejects without side effects
+ok 144 - reconciliation unconfirmed rejects without side effects
+  ---
+  duration_ms: 322.011834
+  type: 'test'
+  ...
+# Subtest: reconciliation empty-target rejects without side effects
+ok 145 - reconciliation empty-target rejects without side effects
+  ---
+  duration_ms: 286.830703
+  type: 'test'
+  ...
+# Subtest: reconciliation foreign-user rejects without side effects
+ok 146 - reconciliation foreign-user rejects without side effects
+  ---
+  duration_ms: 292.305497
+  type: 'test'
+  ...
+# Subtest: reconciliation inactive-source rejects without side effects
+ok 147 - reconciliation inactive-source rejects without side effects
+  ---
+  duration_ms: 303.818519
+  type: 'test'
+  ...
+# Subtest: reconciliation foreign-company rejects without side effects
+ok 148 - reconciliation foreign-company rejects without side effects
+  ---
+  duration_ms: 332.453121
+  type: 'test'
+  ...
+# Subtest: reconciliation credential-target rejects without side effects
+ok 149 - reconciliation credential-target rejects without side effects
+  ---
+  duration_ms: 298.169391
+  type: 'test'
+  ...
+# Subtest: reconciliation foreign-role rejects without side effects
+ok 150 - reconciliation foreign-role rejects without side effects
+  ---
+  duration_ms: 303.471884
+  type: 'test'
+  ...
+# Subtest: reconciliation changed-role-permissions rejects without side effects
+ok 151 - reconciliation changed-role-permissions rejects without side effects
+  ---
+  duration_ms: 294.874
+  type: 'test'
+  ...
+# Subtest: reconciliation suspended-owner rejects without side effects
+ok 152 - reconciliation suspended-owner rejects without side effects
+  ---
+  duration_ms: 289.138791
+  type: 'test'
+  ...
+# Subtest: reconciliation company-inactive rejects without side effects
+ok 153 - reconciliation company-inactive rejects without side effects
+  ---
+  duration_ms: 292.489846
+  type: 'test'
+  ...
+# Subtest: reconciliation lost-membership rejects without side effects
+ok 154 - reconciliation lost-membership rejects without side effects
+  ---
+  duration_ms: 318.626486
+  type: 'test'
+  ...
+# Subtest: reconciliation aba-target rejects without side effects
+ok 155 - reconciliation aba-target rejects without side effects
+  ---
+  duration_ms: 293.902624
+  type: 'test'
+  ...
+# Subtest: missing membership can be restored deliberately with its original private binding, never from stale preview
+ok 156 - missing membership can be restored deliberately with its original private binding, never from stale preview
+  ---
+  duration_ms: 294.185498
+  type: 'test'
+  ...
+# Subtest: audit failure rolls back bindings, membership and reconciliation receipt; stale proof cannot be retried as silent repair
+ok 157 - audit failure rolls back bindings, membership and reconciliation receipt; stale proof cannot be retried as silent repair
+  ---
+  duration_ms: 290.793407
+  type: 'test'
+  ...
+# (node:15914) ExperimentalWarning: The MockTimers API is an experimental feature and might change at any time
+# Subtest: expired authentic preview cannot authorize a commit
+ok 158 - expired authentic preview cannot authorize a commit
+  ---
+  duration_ms: 296.027065
+  type: 'test'
+  ...
+# (node:15922) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 081 appends to a real v80 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+ok 159 - 081 appends to a real v80 metadata file without changing existing accounts, verifiers, scopes or migration checksums
+  ---
+  duration_ms: 753.084957
+  type: 'test'
+  ...
+# (node:15929) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: existing service revokes exact imported user/company role only; original receipt replay cannot restore it
+ok 160 - existing service revokes exact imported user/company role only; original receipt replay cannot restore it
+  ---
+  duration_ms: 503.800083
+  type: 'test'
+  ...
+# Subtest: foreign-user cannot revoke an imported role or reassign it
+ok 161 - foreign-user cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 353.770454
+  type: 'test'
+  ...
+# Subtest: foreign-company cannot revoke an imported role or reassign it
+ok 162 - foreign-company cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 341.013966
+  type: 'test'
+  ...
+# Subtest: forged-code cannot revoke an imported role or reassign it
+ok 163 - forged-code cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 386.770585
+  type: 'test'
+  ...
+# Subtest: built-in-admin cannot revoke an imported role or reassign it
+ok 164 - built-in-admin cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 300.233568
+  type: 'test'
+  ...
+# Subtest: missing-actor-access cannot revoke an imported role or reassign it
+ok 165 - missing-actor-access cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 294.414434
+  type: 'test'
+  ...
+# Subtest: split-permissions cannot revoke an imported role or reassign it
+ok 166 - split-permissions cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 282.438984
+  type: 'test'
+  ...
+# Subtest: revoked-actor cannot revoke an imported role or reassign it
+ok 167 - revoked-actor cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 282.947936
+  type: 'test'
+  ...
+# Subtest: suspended-actor cannot revoke an imported role or reassign it
+ok 168 - suspended-actor cannot revoke an imported role or reassign it
+  ---
+  duration_ms: 284.446654
+  type: 'test'
+  ...
+# Subtest: last real effective manager is protected on role and membership removal, regardless of role label
+ok 169 - last real effective manager is protected on role and membership removal, regardless of role label
+  ---
+  duration_ms: 297.012757
+  type: 'test'
+  ...
+# Subtest: second active manager permits one revocation but cannot itself be removed as the last manager
+ok 170 - second active manager permits one revocation but cannot itself be removed as the last manager
+  ---
+  duration_ms: 298.987713
+  type: 'test'
+  ...
+# Subtest: inactive imported members remain visible and revocable without activating account or allowing ordinary inactive membership
+ok 171 - inactive imported members remain visible and revocable without activating account or allowing ordinary inactive membership
+  ---
+  duration_ms: 273.176718
+  type: 'test'
+  ...
+# Subtest: suspended manager does not substitute for last active manager and failure audits cannot leave partial revocation
+ok 172 - suspended manager does not substitute for last active manager and failure audits cannot leave partial revocation
+  ---
+  duration_ms: 278.458494
+  type: 'test'
+  ...
+# (node:15938) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: phone normalization never guesses country and rejects malformed identifiers
+ok 173 - phone normalization never guesses country and rejects malformed identifiers
+  ---
+  duration_ms: 1.621307
+  type: 'test'
+  ...
+# Subtest: real HTTP extends unchanged auth, profiles and sessions without contact-based identity merging
+ok 174 - real HTTP extends unchanged auth, profiles and sessions without contact-based identity merging
+  ---
+  duration_ms: 3490.366357
+  type: 'test'
+  ...
+# (node:15950) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: full AppModule boots with the additive wait controller; private authority stays quarantined
+ok 175 - full AppModule boots with the additive wait controller; private authority stays quarantined
+  ---
+  duration_ms: 473.518214
+  type: 'test'
+  ...
+# (node:15958) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: synchronous effect and acknowledgement commit together with service transaction calls unchanged
+ok 176 - synchronous effect and acknowledgement commit together with service transaction calls unchanged
+  ---
+  duration_ms: 2.697265
+  type: 'test'
+  ...
+# Subtest: failure after domain COMMIT but before acknowledgement rolls back the effect
+ok 177 - failure after domain COMMIT but before acknowledgement rolls back the effect
+  ---
+  duration_ms: 0.83828
+  type: 'test'
+  ...
+# Subtest: failure inside a service transaction does not persist an effect or an ack
+ok 178 - failure inside a service transaction does not persist an effect or an ack
+  ---
+  duration_ms: 0.595594
+  type: 'test'
+  ...
+# Subtest: existing command-local savepoints and recoverable nested rollbacks preserve original semantics
+ok 179 - existing command-local savepoints and recoverable nested rollbacks preserve original semantics
+  ---
+  duration_ms: 0.931153
+  type: 'test'
+  ...
+# Subtest: multiple synchronous service commits remain inside one atomic envelope
+ok 180 - multiple synchronous service commits remain inside one atomic envelope
+  ---
+  duration_ms: 0.608904
+  type: 'test'
+  ...
+# Subtest: async callbacks are rejected before invocation and custom thenables cannot commit
+ok 181 - async callbacks are rejected before invocation and custom thenables cannot commit
+  ---
+  duration_ms: 0.476369
+  type: 'test'
+  ...
+# Subtest: unbalanced service transaction is rolled back and the connection remains usable
+ok 182 - unbalanced service transaction is rolled back and the connection remains usable
+  ---
+  duration_ms: 0.675373
+  type: 'test'
+  ...
+# Subtest: outer transaction ownership is not stolen or rolled back
+ok 183 - outer transaction ownership is not stolen or rolled back
+  ---
+  duration_ms: 0.43096
+  type: 'test'
+  ...
+# Subtest: reentrant scope, bare COMMIT and compound transaction control fail closed
+ok 184 - reentrant scope, bare COMMIT and compound transaction control fail closed
+  ---
+  duration_ms: 0.898805
+  type: 'test'
+  ...
+# Subtest: comment-prefixed control and opaque exec cannot escape the envelope
+ok 185 - comment-prefixed control and opaque exec cannot escape the envelope
+  ---
+  duration_ms: 0.86339
+  type: 'test'
+  ...
+# Subtest: connection method descriptors are restored exactly after success and failure
+ok 186 - connection method descriptors are restored exactly after success and failure
+  ---
+  duration_ms: 0.541306
+  type: 'test'
+  ...
+# Subtest: audited domain allowlist excludes network/assistant and unknown operations before dispatch
+ok 187 - audited domain allowlist excludes network/assistant and unknown operations before dispatch
+  ---
+  duration_ms: 0.190335
+  type: 'test'
+  ...
+# (node:15966) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: real HTTP workspace scope is current, account-bound and read-only; no ownership by matching text
+ok 188 - real HTTP workspace scope is current, account-bound and read-only; no ownership by matching text
+  ---
+  duration_ms: 596.700716
+  type: 'test'
+  ...
+1..188
+# tests 188
+# suites 0
+# pass 188
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 78999.095138

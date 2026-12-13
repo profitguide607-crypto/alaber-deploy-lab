@@ -1,0 +1,33 @@
+{
+  "stage": "done",
+  "checks": {
+    "owner_signed_in": true,
+    "no_binary_upload_in_local": true,
+    "explicit_device_only_notice": true,
+    "retention_policy_visible": true,
+    "muted_persists": true,
+    "sound_off_persists": true,
+    "local_assistant_answer_visible": true,
+    "clear_only_removes_visible_exchange": true,
+    "second_company_provisioning_requires_license": true,
+    "no_page_errors": true,
+    "no_external_requests": true,
+    "no_missing_assets": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [],
+  "source_commit": "bd1f442dc1626e31b18b0a84b85a0751e3e89257",
+  "main_js_sha256": "de3f24ac31ccb470d18619438b052cc1d044fc01f3ced97af018ce65f7597e4c",
+  "limits": {
+    "profile_build": true,
+    "optimization": 0,
+    "local_only": true,
+    "physical_android": false,
+    "external_sync": false,
+    "business_transactions_created": false,
+    "fixture_injection": false,
+    "cross_company_ui": "not tested: second company requires eligible license"
+  },
+  "ok": true
+}

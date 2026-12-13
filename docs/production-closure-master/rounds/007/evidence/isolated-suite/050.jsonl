@@ -1,0 +1,27 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":24150,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1866}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":10,"line":null,"column":null,"url":null},"type":"group","time":1868}
+{"test":{"id":3,"name":"local customers cannot edit shared network settings even with forged administrative flags","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":23,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart"},"type":"testStart","time":1869}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1886}
+{"test":{"id":4,"name":"administrative route matrix is evaluated inside the requested company","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":58,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart"},"type":"testStart","time":1887}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1892}
+{"test":{"id":5,"name":"same-company requirements do not combine permissions across companies","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":140,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart"},"type":"testStart","time":1893}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1895}
+{"test":{"id":6,"name":"device routes require the local-only administrator contract","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":165,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart"},"type":"testStart","time":1895}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1899}
+{"test":{"id":7,"name":"local administrator store, cart, and banks remain company-scoped","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":198,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart"},"type":"testStart","time":1899}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1901}
+{"test":{"id":8,"name":"unregistered administrative routes fail closed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":247,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart"},"type":"testStart","time":1901}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1904}
+{"test":{"id":9,"name":"legacy account permission screen is restricted to authorized admins","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":271,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart"},"type":"testStart","time":1904}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1909}
+{"test":{"id":10,"name":"store, cart and order screens require the matching company permission","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":332,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart"},"type":"testStart","time":1910}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1913}
+{"test":{"id":11,"name":"screen permissions are not borrowed across company scopes","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":393,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart"},"type":"testStart","time":1913}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1916}
+{"test":{"id":12,"name":"deep-link and missing-company resolution never selects an arbitrary scope","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":410,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/permission_policy_test.dart"},"type":"testStart","time":1916}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1919}
+{"success":true,"type":"done","time":1936}

@@ -1,0 +1,104 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>تقدم R18 — الحجز والقراءة</title><style>body{font:16px Tahoma,sans-serif;background:#f3f6fa;color:#18344a;max-width:1120px;margin:30px auto;padding:24px;line-height:1.9}section{background:white;border-radius:12px;padding:24px;margin:18px 0}h1,h2{color:#164c68}.warning{border-right:6px solid #b87400}li{margin:12px 0}pre{white-space:pre-wrap;direction:ltr;text-align:left}code{overflow-wrap:anywhere;direction:ltr;unicode-bidi:embed}</style><h1>R18 — حجز سلامة المخزون وقراءة ربط الدفع</h1><section class="warning"><b>القبول15/38=39.5% ثابت،G3 مفتوحة والإنتاج محجوب.</b><p>تقدم مصدر ومكونات فقط؛ لا إغلاق FR08.5C/FR08.5B/FR08.5/R18.</p></section><section><h2>التحقق والمصدر</h2><p>مصدر التنفيذ:<code>1b127213934ade04f49ea53e0ad9d3a4aeb41be4</code><br>خط الأساس:<code>a46ee504af414669a0900408f70b789cec95876c</code></p><p>637=116جديدة+521رجوعًا في تشغيل واحد؛Dartنظيف وTypeScriptبدونemit ناجح.18ملف مصدر/اختبار:11معدلًا و7جديدة.أكبر ملف متغير391سطرًا،وبصمات3489ملفًا سابقًا ثابتة.لا قاعدة أوخادم أوAPIمالي أوبناء.</p></section><section><h2>المنفذ</h2><ul><li>المخزون: سجل سلامة محلي inventory_command_attempt في entity_records الحالية، دون ترحيل مخطط جديد. يسجل المفتاح الأصلي والحمولة والشركة والمستودع والممثل والعملة ونقطة API قبل أول إرسال، داخل transaction محروسة وقراءة مطابقة بعد الكتابة. ليس حركة مخزون أو قيدًا أو outbox جديدًا.</li><li>إعادة فتح اللوحة تفحص سجل السلامة والمسودات السابقة وجميع عمليات inventory_receipt/inventory_adjustment غير applied؛ يشمل sending وconflict وdead_letter والمحاولات المؤجلة، دون حد عرض يخفي حالة. البيانات الملتبسة تفشل بإغلاق آمن.</li><li>نفس الحاجز يفحص ثانية داخل transaction قبل الإرسال؛ لا يكفي تجاوز زر واجهة. تحتفظ النتيجة غير المؤكدة أو pending أو unposted_local أو الفشل بالحجز؛ لا حذف أو إعادة إرسال أو استبدال مفتاح. الرد المطابق فقط يضيف response_verified مع بقاء السجل والمفتاح، وأي outbox معلق يظل مانعًا.</li><li>لا يُضاف سجل الحاجز إلى المزامنة العامة؛ descriptor محلي بلا sync/create/update/delete عامة. لا تغيير أدوار مستخدم أو صلاحيات أو restore_review_required أو أقفال. حارس loading/error/السياق/الصيانة قائم.</li><li>الدفع: GET محمي بالصلاحية الموجودة payments:write وبـAccessTokenGuard وCache-Control:no-store. قراءة SELECT واحدة مقيدة بالشركة والإثبات تربط سجل الإثبات بالسند والقيد وتقرأ مرجع الكشف والمراجع ووجهة البنك/المحفظة ومجاميع القيد، دون SQL كتابة.</li><li>يقرأ العميل قبل قبول الإثبات ثم بعد إقرار POST. يُثبت methodId وهوية وجهة البنك/المحفظة من القائمة المعروضة، ويطابق المراجع ومرجع الكشف ورقم السند وهويته ومصدر القيد ومجاميعه والعملة. تغيّر الوجهة أو فقد القراءة أو السياق لا يصبح رسالة نجاح ولا يستدعي POST ثانية.</li><li>يبقى الرفض بعقده المنفصل بلا اشتراط سند. محرك review/الترحيل القائم في PaymentsService من بداية review إلى نهاية الملف مطابق حرفيًا لخط الأساس؛ PaymentReceiptService ومحرك الترحيل المحلي والترحيلات067/068 محفوظة ببصماتها.</li></ul></section><section><h2>حدود الدليل والأعمال المفتوحة</h2><ul><li>637 اختبار مكونات معزولة=116جديدة(45سياسة حاجز+71قراءة ربط)+521رجوعًا؛ الخرائط خاملة وليست معاملات أو أدلة مصرفية. لا SQLite مفتوح ولا استعلام قاعدة منفذ ولا API مالي أو خادم مشغل ولا شاشة كاملة مجربة.</li><li>دوام الحجز أضيف في المصدر فقط؛ اختبارات JSON تعيد بناء قيم الحاجز ولا تثبت flush أو crash recovery أو commit/rollback/lease في SQLite/IndexedDB. قبول إعادة فتح التطبيق والأجهزة والاستعادة ما زال مفتوحًا.</li><li>المصالحة الحالية تمنع المفتاح البديل وتقرأ outbox دون تعديله. لا توجد واجهة اعتماد/فك حجز أو آلية مصالحة مالية دائمة مقبولة. الحجز غير المحسوم قد يحجب المستودع تحفظيًا حتى مراجعة أصلية معتمدة؛ لا تحذف السجل أو صف pending لفك الحظر.</li><li>الحاجز محلي لهذا workspace، وليس تنسيقًا بين أجهزة متعددة أو خوادم مختلفة. لا تستخدم وجوده كضمان منع تكرار عابر للأجهزة. يفشل المصدر القديم أو ذو المفتاح المكرر بإغلاق آمن، ولا يبدل المفتاح.</li><li>القراءة المستقلة طلب GET لاحق من مصدر قاعدة الخادم نفسه؛ ليست استقلالًا مصرفيًا أو دليل صرف أصليًا أو تحقق وصول خارجي. لا تحقق كامل لتوزيع حسابات سطور القيد أو انعكاسات/إلغاء لاحق أو تسوية كامل دورة البيع.</li><li>SQL القراءة الجديد فُحص ساكنًا فقط؛ TypeScript noEmit ناجح لكنه لا يثبت صحة الاستعلام على قاعدة حقيقية أو قيد الشركة في تجربة عدائية. لا اختبارات خادم أعمال قديمة أو قواعد موازية.</li><li>عميل الدفع الجديد يتطلب مسار readback وحقول وجهة القائمة من مصدر الخادم الموافق. الخادم الأقدم/404 أو بيانات قائمة ناقصة يمنع POST قبل البدء. لا رجوع تلقائي للعقد القديم؛ يلزم توافق ونشر معتمد لاحقًا وليس في هذه الجولة.</li><li>علامة مراجعة الدفع في ذاكرة اللوحة ما زالت تحتاج مسار استئناف صريح بعد فقد الرد/إعادة الفتح. يمنع pre-read الإثبات غير pending لكن ليس واجهة مصالحة مستخدم مكتملة. لا تعِد POST لمجرد فشل GET بعد السند.</li><li>تكافؤ النشر المحلي والاستيراد الجماعي/الصور وتصادم تعديلSKU والوسائط ومرشحو الحفظ باقية. النشر المحلي المبسط ما زال محجوبًا عمدًا. FR08.5C/FR08.5B/FR08.5/R18 وG1–G6 لا إغلاق جديد لها.</li></ul></section><section><h2>المهام التالية</h2><ul><li><b>FR08.5C-durable-runtime</b>: قبول دوام سجل الحاجز وقراءة outbox عند إعادة فتح/انهيار/flush/rollback/lease والاستعادة من الواجهة المصرح بها بعد اكتمال الخطة؛ لا قاعدة موازية أو معاملات نصية.</li><li><b>FR08.5C-reconciliation-UI</b>: تصميم/استكمال عرض مراجعة أصلي معزول ومصالحة approved لحجز المخزون، بلا حذف pending أو تبديل المفتاح أو منح صلاحية؛ مصدر فتح الحظر لم ينفذ.</li><li><b>FR08.5C-readback-runtime</b>: قبول GET المصرح به وربط الشركة/الوجهة/المراجع/مرجع الكشف/السند/القيد على الخادم المطابق والواجهة الحقيقية، مع حالات فقد الرد والوجهة المتغيرة. لا تعتبر قاعدة الخادم دليل بنك مستقلًا.</li><li><b>FR08.5B-followups</b>: تكافؤ النشر المحلي والاستيراد الجماعي وحالات فقد الرد والصور وتصادمSKU/المخبأ؛ أبق النشر المبسط محجوبًا.</li><li><b>G1-G6</b>: قبول تشغيل التخزين والخادم والمبيعات والمرتجع والمخزون والمصالحة والتقارير والتكامل وفق البيئة والتفويض والأدلة الأصلية. لا إعادةG5.2.</li></ul></section><section><h2>نقطة الاستمرارية</h2><p style="white-space:pre-wrap">نقطة الاستمرارية — R18/FR08.5C: حجز سلامة محلي وقراءة دفع لاحقة (جزئي)
+المستودع: https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026.git
+مصدر التنفيذ المدفوع: 1b127213934ade04f49ea53e0ad9d3a4aeb41be4
+خط الأساس: a46ee504af414669a0900408f70b789cec95876c
+HEAD التوثيقي النهائي في بيان التسليم والنص المسلم؛ تحقق من النظافة وتطابق البعيد وأن الفرق عن مصدر التنفيذ توثيق وأدلة فقط.
+
+اقرأ AGENTS.md ثم docs/quality-round18-durable-readback/:
+CONTINUE-R18.txt، developer-tasks.json، remaining-work.json، verification.json، semantic-save-review.json، save-candidate-disposition.json، open-acceptance-matrix.json، gate-register.json.
+الأدلة الأقدم مرجع محفوظ لا تعدله. القبول ثابت15/38=39.5%،G3مفتوحة والإنتاج محجوب؛ FR08.5C/FR08.5B/FR08.5/R18 غير مغلقة.
+
+التحقق: تحليلDart نظيف وTypeScript --noEmit --incremental false بلا ملاحظات؛637اختبار مكونات في تشغيل واحد=116جديدة(45سياسة حاجز+71قراءة ربط وترتيب callbacks)+521رجوعًا. أول مجموعة109ناجحة ثم7حواف إضافية. لا قواعد أو استعلامات منفذة أو API مالي أو خادم شُغل أو معاملات أو تجربة شاشة كاملة. أكبر مصدر متغير391سطرًا؛3489ملفًا سابقًا ثابت البصمات؛21تحذير حد سطر سابقة دون تجاوز500.
+
+المنفذ بالمصدر:
+1) سجل inventory_command_attempt محلي في entity_records الحالية، بلا مزامنة عامة أو ترحيل مخطط. transaction محروسة تسجل المفتاح والحمولة والسياق وتقرأها قبل الإرسال. الحجز باقٍ عند crash/فقد رد/pending/unposted_local/فشل؛ لا تبديل مفتاح أو حذف أو replay.
+2) اللوحة المعاد فتحها تفحص الحاجز والمسودات وكل outbox غيرapplied، بما فيهsending/conflict/dead_letter/المؤجل. الحاجز يعاد فحصه ذريًا داخل المستودع؛ response_verified يضاف فقط بعد إقرار مطابق مع حفظ السجل؛ outboxالمعلق يظل مانعًا.
+3) قراءة GET محمية payments:write وAccessTokenGuard وبـno-store،SELECTواحدة مقيدة بالشركة والإثبات تربط السند بالقيد والمراجع ومرجع الكشف والوجهة. العميل يقرأ قبلPOSTوبعده ويطابق methodIdوالبنك/المحفظة المعروضين ورقم السند ومجاميع القيد. لا إعادةPOSTعند فشلGETلاحق. الرفض مستقل بلا سند، ومحرك review/الترحيل القائم محفوظ.
+
+حدود مهمة:
+دوام الحجز مصدر فقط؛ اختباراتJSONلا تثبتSQLite/IndexedDBflush/crash/reopen/rollback/lease. الحاجز لهذاworkspaceلا تنسيق متعدد أجهزة. لا واجهة فك حجز/مصالحة معتمدة منفذة؛ قد يبقى المستودع محجوبًا تحفظيًا،ولا تحذفpendingأو الحجز لفكّه. القراءة المستقلة من قاعدة الخادم نفسها،ليست دليل بنك أو صرف أصلي. SQLفُحص ساكنًا فقط. العميل الجديد يتطلبGETوحقول الوجهة من الخادم الموافق؛404/بيانات ناقصة يمنعPOSTولا fallbackقديم. قبول توافق النشر والخادم لاحقًا،ولا بناء/نشر الآن. علامة مراجعة الدفع الذاكرية ومسار استئناف المستخدم بعد فقد الرد مفتوحان.
+
+التالي:
+FR08.5C-durable-runtime: قبول دوام/إعادة فتح/flush/قفل/استعادة من الواجهة المصرح بها بعد اكتمال الخطة دون قاعدة موازية.
+FR08.5C-reconciliation-UI: عرض مراجعة معزول ومصالحة مفوضة،بلا حذفصفوف أو تبديل مفتاح أو إرسال فعلي.
+FR08.5C-readback-runtime: قبولGETوربطالشركة/الوجهة/المراجع/مرجعالكشف/السند/القيد علىالخادم الموافق والواجهة،لا تعتبره دليلًا مصرفيًا مستقلًا.
+FR08.5B: تكافؤ النشر المحلي والاستيراد الجماعي والصور وفقد الرد وتصادمSKU/المخبأ؛النشر المبسط ما زال محجوبًا.68ملفًا حصر لفظي لا مهام مغلقة.
+ثم G1–G6 وفق البيئة والتفويض والأدلة الأصلية،ولا إعادةG5.2.
+
+الممنوعات ثابتة:لا معاملات فعلية أوAPIمالي أوSQLتجاري أو قاعدةموازية،لا تغييرصلاحيات أوكلماتمرور أو استعادة/مزامنة/بناء/نشر أو تجاوزأقفال أو توقيعمؤقت.225ر.ي مرجعحجزتاريخي لم يُعدفحصه وليس دليلصرف.حافظ على067/068 وروابطالبنك والمحفظة والأدلة.لامسحrestore_review_required.
+الموارد:بدأ172MiB؛أزيل133900712بايت فقط من مخبأاختبارات مولدغيرمتتبع وغيرنشط،موثقcache-reclamation.json؛لا حذفبياناتمستخدم أوأدلة أوحزمسابقة.متاحقبلالتغليفنحو217MiB؛قسالفعليقبلأي اختباراتموسعة.
+Cairoعناوين وNotoنصوص/أزرار؛Outfitخارجالأصول وSomarGXيحتاجمصدرًاوترخيصًا.بصماتSHA256ليستتوقيعإصدار.سلّمكلدفعةبالمصدر والتقرير والبصمات ونقطةاستمرارية دونرفعالقبول بلا دليل.
+</p></section><section><h2>بصمات المصدر</h2><pre>{
+  &quot;app/lib/core/database/local_database.dart&quot;: {
+    &quot;sha256&quot;: &quot;91d235b1b68cff487cbf26afdb29445f816cb24b2444140db5e6c576d2f295f8&quot;,
+    &quot;lines&quot;: 391
+  },
+  &quot;app/lib/core/database/local_database_inventory_review.dart&quot;: {
+    &quot;sha256&quot;: &quot;c7465337be75e30f032987bb7928b9c1b4a6dc6ccadfa3940c059bb63a327562&quot;,
+    &quot;lines&quot;: 16
+  },
+  &quot;app/lib/core/database/local_entity_registry.dart&quot;: {
+    &quot;sha256&quot;: &quot;611ac73938a840514023e3b795fd908c28472728c3f52972c42f4ad2339e409d&quot;,
+    &quot;lines&quot;: 159
+  },
+  &quot;app/lib/features/catalog/inventory_admin_repository.dart&quot;: {
+    &quot;sha256&quot;: &quot;09c074ea9df056bb685ab04790ba057a083b9600a924a09b4d075d1fa34728b1&quot;,
+    &quot;lines&quot;: 373
+  },
+  &quot;app/lib/features/catalog/inventory_attempt_barrier.dart&quot;: {
+    &quot;sha256&quot;: &quot;89d61eb00ebab0d4c453135e46dcc4eea1c64036478c153bfe3ea60d07b08945&quot;,
+    &quot;lines&quot;: 122
+  },
+  &quot;app/lib/features/catalog/inventory_attempt_persistence.dart&quot;: {
+    &quot;sha256&quot;: &quot;844728d9be1360ba60b440c2bb81de3b55211bedfd2c577271e6427d2aa6382a&quot;,
+    &quot;lines&quot;: 69
+  },
+  &quot;app/lib/features/catalog/inventory_command_scope.dart&quot;: {
+    &quot;sha256&quot;: &quot;6ad600b66087e76fcf6d99a7138c5eb993101d0b8bfa0166554bf77395af0290&quot;,
+    &quot;lines&quot;: 160
+  },
+  &quot;app/lib/features/catalog/inventory_operations_panel.dart&quot;: {
+    &quot;sha256&quot;: &quot;ef8c94c813cb9cee8f485d284b69433dfbe96dbd63eb11257151d0080ed7af7a&quot;,
+    &quot;lines&quot;: 265
+  },
+  &quot;app/lib/features/payments/payment_proof_readback.dart&quot;: {
+    &quot;sha256&quot;: &quot;f8abd52cd3fa194697277a926aa22fd0721383f6c16db7de966153b9e6de5aea&quot;,
+    &quot;lines&quot;: 185
+  },
+  &quot;app/lib/features/payments/payment_proof_review_panel.dart&quot;: {
+    &quot;sha256&quot;: &quot;fe981c7ee1c6cfb88d01a67becdce13ffac53881fc9beb7bbcc1618dcab257f9&quot;,
+    &quot;lines&quot;: 282
+  },
+  &quot;app/lib/features/payments/payment_proofs_repository.dart&quot;: {
+    &quot;sha256&quot;: &quot;01ec833ad20fc33a3e1d1b1a7a405aefc90124c5b356887b230ea2ee87ec19d0&quot;,
+    &quot;lines&quot;: 308
+  },
+  &quot;app/lib/features/payments/payment_review_acknowledgement.dart&quot;: {
+    &quot;sha256&quot;: &quot;fd70d55bf6faf90c9359638139ab59c1110c06bdadce9e5a321eacf49119fe32&quot;,
+    &quot;lines&quot;: 283
+  },
+  &quot;app/lib/features/payments/payment_review_work.dart&quot;: {
+    &quot;sha256&quot;: &quot;3541aa52c89b35cd9811d2141747b1145c6c798b1f527c1a4fac54b0c23ca924&quot;,
+    &quot;lines&quot;: 145
+  },
+  &quot;app/test/features/catalog/r18_inventory_barrier_readonly_test.dart&quot;: {
+    &quot;sha256&quot;: &quot;8a21f144ec0f0cc879283bc9052cba2232648c2bfb92b66be4d2f785d85979f9&quot;,
+    &quot;lines&quot;: 296
+  },
+  &quot;app/test/features/payments/r18_independent_readback_readonly_test.dart&quot;: {
+    &quot;sha256&quot;: &quot;d034172903d6d3b69b6a48ba43671dc7c7cf1ba58d01b605ac425b1b0bf11062&quot;,
+    &quot;lines&quot;: 304
+  },
+  &quot;server/src/payments/payment-proof-readback.ts&quot;: {
+    &quot;sha256&quot;: &quot;5ae89e4744983d677013795a6fa481ebe7fab80cb9ee306902bfae3fad6eb806&quot;,
+    &quot;lines&quot;: 23
+  },
+  &quot;server/src/payments/payments.controller.ts&quot;: {
+    &quot;sha256&quot;: &quot;74201b2f99e679e870a4616a55d224b701cc2aef5f53f206fe2bd46d40e21f6d&quot;,
+    &quot;lines&quot;: 56
+  },
+  &quot;server/src/payments/payments.service.ts&quot;: {
+    &quot;sha256&quot;: &quot;a60eaa98beb7b61a3fbcd3751043387c02cd2628575badd2459cf7723c9ecf21&quot;,
+    &quot;lines&quot;: 299
+  }
+}</pre></section></html>

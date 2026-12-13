@@ -1,0 +1,20 @@
+{
+  "release": "v25-review-24cd346568f5eada",
+  "version": "3.1.0+37",
+  "purpose": "user_authorized_local_review_build",
+  "source_commit": "6c7f3ae00d1272daf00dfe987729845d977948d1",
+  "main_js_sha256": "24cd346568f5eada6c1896fbca43159aa9b388db0b804315b8e5943fd04a4244",
+  "packaging_changes_compiled_dart": false,
+  "local_offline_review": true,
+  "production_ready": false,
+  "release_allowed": false,
+  "backend_deployed": false,
+  "accepted_gates": null,
+  "total_gates": null,
+  "deferred_acceptance": "docs/quality-round18-build-stage/deferred-work.json",
+  "storage_notice": "Browser data belongs to this origin; older site data is not migrated or deleted.",
+  "packaging_adjustments": [
+    "preload URL matches versioned mainJsPath; compiled Dart unchanged"
+  ],
+  "preload_duplicate_request_fixed": true
+}

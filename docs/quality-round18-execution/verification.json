@@ -1,0 +1,48 @@
+{
+  "implementation_commit": "3b2a14bc190a73ca41ed5d9ccbd6c76672587a64",
+  "analysis_passed": true,
+  "affected_tests_passed": true,
+  "affected_test_count": 35,
+  "test_scopes": {
+    "presentation_and_queries": 15,
+    "responsive_purchase_controls_and_layout": 5,
+    "fiscal_readonly_evidence": 6,
+    "actual_product_screen_and_cards_isolated": 7,
+    "actual_store_screen_isolated": 2
+  },
+  "database_opened_by_tests": false,
+  "business_documents_generated": 0,
+  "full_app_commercial_UI_acceptance": false,
+  "tests_use_readonly_retained_evidence_or_isolated_presentation_fixtures": true,
+  "new_gate_acceptance_count": 0,
+  "accepted_gate_count": 14,
+  "gate_count": 38,
+  "acceptance_percent": 36.8,
+  "product_completion_percent": null,
+  "product_completion_reason": "لا توجد أوزان مقيسة ومعتمدة تسمح بنسبة اكتمال منتج؛ 36.8% تخص البوابات وحدها",
+  "source_gates": [
+    {
+      "evidence": "company-commerce-source.txt",
+      "passed": true
+    },
+    {
+      "evidence": "cart-user-guards-source.txt",
+      "passed": true
+    },
+    {
+      "evidence": "clean-product-source.txt",
+      "passed": true
+    }
+  ],
+  "historical_evidence_preserved": true,
+  "retained_evidence": [
+    {
+      "path": "docs/quality-round17-closure-progress/reconciliation.json",
+      "sha256": "091508ea270c01ab31269acffa821864b105b45cf9b746263d0857e27dc802c7"
+    },
+    {
+      "path": "docs/quality-round17-closure-progress/backup-roundtrip-comparison.json",
+      "sha256": "a1e6ded5b06096382b1fb29c05fae6c0696edc036c55a1727136b9d7666b97c0"
+    }
+  ]
+}

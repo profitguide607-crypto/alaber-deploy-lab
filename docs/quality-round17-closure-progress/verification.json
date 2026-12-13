@@ -1,0 +1,360 @@
+{
+  "baseline_commit": "3020031de595dbb7a25b9b50dbd2a67252cff6ab",
+  "source_commit": "e776774ee841a936ef3d428be28ecdd4a01636fa",
+  "checks": [
+    {
+      "name": "analyze",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "typescript",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "line-limits",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "diff-check",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "backup-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "company-commerce-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "address-outbox-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "cart-user-guards-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "commerce-replay-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "recovery-feature-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "cloud-delivery-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "aftercare-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "command-decisions-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "commercial-settings-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "local-sales-tax-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "sales-tax-report-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "sync-delivery-safety-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "operation-version-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "stock-valuation-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "purchase-posting-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "cost-basis-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "clean-product-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "supplier-monetary-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "foreign-cash-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "cash-preview-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "supplier-cash-link-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "direct-cash-purchase-source",
+      "passed": true,
+      "detail": {
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "historical-evidence-and-migrations-preserved",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "trial-balance-exact-rows",
+      "passed": true,
+      "detail": {
+        "1160": {
+          "debitMinor": 1160,
+          "creditMinor": 522,
+          "amountMinor": 638
+        },
+        "1110": {
+          "debitMinor": 650,
+          "creditMinor": 486,
+          "amountMinor": 164
+        },
+        "5320": {
+          "debitMinor": 110,
+          "creditMinor": 0,
+          "amountMinor": 110
+        },
+        "5220": {
+          "debitMinor": 24,
+          "creditMinor": 24,
+          "amountMinor": 0
+        },
+        "5210": {
+          "debitMinor": 4,
+          "creditMinor": 52,
+          "amountMinor": -48
+        },
+        "2110": {
+          "debitMinor": 198,
+          "creditMinor": 198,
+          "amountMinor": 0
+        },
+        "1310": {
+          "debitMinor": 225,
+          "creditMinor": 110,
+          "amountMinor": 115
+        },
+        "5341": {
+          "debitMinor": 12,
+          "creditMinor": 3,
+          "amountMinor": 9
+        },
+        "5342": {
+          "debitMinor": 1,
+          "creditMinor": 1,
+          "amountMinor": 0
+        },
+        "5343": {
+          "debitMinor": 12,
+          "creditMinor": 0,
+          "amountMinor": 12
+        },
+        "3100": {
+          "debitMinor": 0,
+          "creditMinor": 1000,
+          "amountMinor": -1000
+        }
+      }
+    },
+    {
+      "name": "trial-balance-total-2396",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual-journal-count-28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "supplier-revaluation-and-explicit-reclassification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nonzero-rounding-then-release",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "weighted-stock-count-ledger",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "detailed-supplier-statement-reconciles",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "profit-loss-and-balance-sheet",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "paid-duplicate-refund-rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "direct-duplicate-refund-rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "encrypted-SQLite-roundtrip-all-222-entities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual-SQLite-integrity-and-media",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "trial-balance-during-outage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "trial-balance-repeated-offline",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "resume-no-new-journals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report-capture-no-page-errors",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prefill-scope-guard-source",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "backup-password-not-in-evidence",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "verification_gate_count": 46,
+  "source_contract_count": 809,
+  "all_executed_verification_checks_passed": true,
+  "new_UI_documents": 10,
+  "UI_journals_total": 28,
+  "encrypted_SQLite_restore_accepted_for_observed_scope": true,
+  "all_financial_acceptance_complete": false,
+  "second_tab_lock_UI_accepted": false,
+  "remote_sync_accepted": false,
+  "S06_closed": false,
+  "S07_closed": false,
+  "S08_closed": false,
+  "S09_closed": false,
+  "release_allowed": false
+}

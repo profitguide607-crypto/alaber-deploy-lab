@@ -1,0 +1,126 @@
+{
+  "review_id": "FR08.5C-durable-readback",
+  "accepted": false,
+  "source_commit": "1b127213934ade04f49ea53e0ad9d3a4aeb41be4",
+  "implemented": [
+    "المخزون: سجل سلامة محلي inventory_command_attempt في entity_records الحالية، دون ترحيل مخطط جديد. يسجل المفتاح الأصلي والحمولة والشركة والمستودع والممثل والعملة ونقطة API قبل أول إرسال، داخل transaction محروسة وقراءة مطابقة بعد الكتابة. ليس حركة مخزون أو قيدًا أو outbox جديدًا.",
+    "إعادة فتح اللوحة تفحص سجل السلامة والمسودات السابقة وجميع عمليات inventory_receipt/inventory_adjustment غير applied؛ يشمل sending وconflict وdead_letter والمحاولات المؤجلة، دون حد عرض يخفي حالة. البيانات الملتبسة تفشل بإغلاق آمن.",
+    "نفس الحاجز يفحص ثانية داخل transaction قبل الإرسال؛ لا يكفي تجاوز زر واجهة. تحتفظ النتيجة غير المؤكدة أو pending أو unposted_local أو الفشل بالحجز؛ لا حذف أو إعادة إرسال أو استبدال مفتاح. الرد المطابق فقط يضيف response_verified مع بقاء السجل والمفتاح، وأي outbox معلق يظل مانعًا.",
+    "لا يُضاف سجل الحاجز إلى المزامنة العامة؛ descriptor محلي بلا sync/create/update/delete عامة. لا تغيير أدوار مستخدم أو صلاحيات أو restore_review_required أو أقفال. حارس loading/error/السياق/الصيانة قائم.",
+    "الدفع: GET محمي بالصلاحية الموجودة payments:write وبـAccessTokenGuard وCache-Control:no-store. قراءة SELECT واحدة مقيدة بالشركة والإثبات تربط سجل الإثبات بالسند والقيد وتقرأ مرجع الكشف والمراجع ووجهة البنك/المحفظة ومجاميع القيد، دون SQL كتابة.",
+    "يقرأ العميل قبل قبول الإثبات ثم بعد إقرار POST. يُثبت methodId وهوية وجهة البنك/المحفظة من القائمة المعروضة، ويطابق المراجع ومرجع الكشف ورقم السند وهويته ومصدر القيد ومجاميعه والعملة. تغيّر الوجهة أو فقد القراءة أو السياق لا يصبح رسالة نجاح ولا يستدعي POST ثانية.",
+    "يبقى الرفض بعقده المنفصل بلا اشتراط سند. محرك review/الترحيل القائم في PaymentsService من بداية review إلى نهاية الملف مطابق حرفيًا لخط الأساس؛ PaymentReceiptService ومحرك الترحيل المحلي والترحيلات067/068 محفوظة ببصماتها."
+  ],
+  "limits": [
+    "637 اختبار مكونات معزولة=116جديدة(45سياسة حاجز+71قراءة ربط)+521رجوعًا؛ الخرائط خاملة وليست معاملات أو أدلة مصرفية. لا SQLite مفتوح ولا استعلام قاعدة منفذ ولا API مالي أو خادم مشغل ولا شاشة كاملة مجربة.",
+    "دوام الحجز أضيف في المصدر فقط؛ اختبارات JSON تعيد بناء قيم الحاجز ولا تثبت flush أو crash recovery أو commit/rollback/lease في SQLite/IndexedDB. قبول إعادة فتح التطبيق والأجهزة والاستعادة ما زال مفتوحًا.",
+    "المصالحة الحالية تمنع المفتاح البديل وتقرأ outbox دون تعديله. لا توجد واجهة اعتماد/فك حجز أو آلية مصالحة مالية دائمة مقبولة. الحجز غير المحسوم قد يحجب المستودع تحفظيًا حتى مراجعة أصلية معتمدة؛ لا تحذف السجل أو صف pending لفك الحظر.",
+    "الحاجز محلي لهذا workspace، وليس تنسيقًا بين أجهزة متعددة أو خوادم مختلفة. لا تستخدم وجوده كضمان منع تكرار عابر للأجهزة. يفشل المصدر القديم أو ذو المفتاح المكرر بإغلاق آمن، ولا يبدل المفتاح.",
+    "القراءة المستقلة طلب GET لاحق من مصدر قاعدة الخادم نفسه؛ ليست استقلالًا مصرفيًا أو دليل صرف أصليًا أو تحقق وصول خارجي. لا تحقق كامل لتوزيع حسابات سطور القيد أو انعكاسات/إلغاء لاحق أو تسوية كامل دورة البيع.",
+    "SQL القراءة الجديد فُحص ساكنًا فقط؛ TypeScript noEmit ناجح لكنه لا يثبت صحة الاستعلام على قاعدة حقيقية أو قيد الشركة في تجربة عدائية. لا اختبارات خادم أعمال قديمة أو قواعد موازية.",
+    "عميل الدفع الجديد يتطلب مسار readback وحقول وجهة القائمة من مصدر الخادم الموافق. الخادم الأقدم/404 أو بيانات قائمة ناقصة يمنع POST قبل البدء. لا رجوع تلقائي للعقد القديم؛ يلزم توافق ونشر معتمد لاحقًا وليس في هذه الجولة.",
+    "علامة مراجعة الدفع في ذاكرة اللوحة ما زالت تحتاج مسار استئناف صريح بعد فقد الرد/إعادة الفتح. يمنع pre-read الإثبات غير pending لكن ليس واجهة مصالحة مستخدم مكتملة. لا تعِد POST لمجرد فشل GET بعد السند.",
+    "تكافؤ النشر المحلي والاستيراد الجماعي/الصور وتصادم تعديلSKU والوسائط ومرشحو الحفظ باقية. النشر المحلي المبسط ما زال محجوبًا عمدًا. FR08.5C/FR08.5B/FR08.5/R18 وG1–G6 لا إغلاق جديد لها."
+  ],
+  "next": [
+    {
+      "id": "FR08.5C-durable-runtime",
+      "status": "open_no_live_acceptance",
+      "task": "قبول دوام سجل الحاجز وقراءة outbox عند إعادة فتح/انهيار/flush/rollback/lease والاستعادة من الواجهة المصرح بها بعد اكتمال الخطة؛ لا قاعدة موازية أو معاملات نصية."
+    },
+    {
+      "id": "FR08.5C-reconciliation-UI",
+      "status": "open_no_automatic_release",
+      "task": "تصميم/استكمال عرض مراجعة أصلي معزول ومصالحة approved لحجز المخزون، بلا حذف pending أو تبديل المفتاح أو منح صلاحية؛ مصدر فتح الحظر لم ينفذ."
+    },
+    {
+      "id": "FR08.5C-readback-runtime",
+      "status": "open_SQL_server_UI_and_version_compatibility",
+      "task": "قبول GET المصرح به وربط الشركة/الوجهة/المراجع/مرجع الكشف/السند/القيد على الخادم المطابق والواجهة الحقيقية، مع حالات فقد الرد والوجهة المتغيرة. لا تعتبر قاعدة الخادم دليل بنك مستقلًا."
+    },
+    {
+      "id": "FR08.5B-followups",
+      "status": "open",
+      "task": "تكافؤ النشر المحلي والاستيراد الجماعي وحالات فقد الرد والصور وتصادمSKU/المخبأ؛ أبق النشر المبسط محجوبًا."
+    },
+    {
+      "id": "G1-G6",
+      "status": "open_internal_and_external",
+      "task": "قبول تشغيل التخزين والخادم والمبيعات والمرتجع والمخزون والمصالحة والتقارير والتكامل وفق البيئة والتفويض والأدلة الأصلية. لا إعادةG5.2."
+    }
+  ],
+  "source_paths": {
+    "app/lib/core/database/local_database.dart": {
+      "sha256": "91d235b1b68cff487cbf26afdb29445f816cb24b2444140db5e6c576d2f295f8",
+      "lines": 391
+    },
+    "app/lib/core/database/local_database_inventory_review.dart": {
+      "sha256": "c7465337be75e30f032987bb7928b9c1b4a6dc6ccadfa3940c059bb63a327562",
+      "lines": 16
+    },
+    "app/lib/core/database/local_entity_registry.dart": {
+      "sha256": "611ac73938a840514023e3b795fd908c28472728c3f52972c42f4ad2339e409d",
+      "lines": 159
+    },
+    "app/lib/features/catalog/inventory_admin_repository.dart": {
+      "sha256": "09c074ea9df056bb685ab04790ba057a083b9600a924a09b4d075d1fa34728b1",
+      "lines": 373
+    },
+    "app/lib/features/catalog/inventory_attempt_barrier.dart": {
+      "sha256": "89d61eb00ebab0d4c453135e46dcc4eea1c64036478c153bfe3ea60d07b08945",
+      "lines": 122
+    },
+    "app/lib/features/catalog/inventory_attempt_persistence.dart": {
+      "sha256": "844728d9be1360ba60b440c2bb81de3b55211bedfd2c577271e6427d2aa6382a",
+      "lines": 69
+    },
+    "app/lib/features/catalog/inventory_command_scope.dart": {
+      "sha256": "6ad600b66087e76fcf6d99a7138c5eb993101d0b8bfa0166554bf77395af0290",
+      "lines": 160
+    },
+    "app/lib/features/catalog/inventory_operations_panel.dart": {
+      "sha256": "ef8c94c813cb9cee8f485d284b69433dfbe96dbd63eb11257151d0080ed7af7a",
+      "lines": 265
+    },
+    "app/lib/features/payments/payment_proof_readback.dart": {
+      "sha256": "f8abd52cd3fa194697277a926aa22fd0721383f6c16db7de966153b9e6de5aea",
+      "lines": 185
+    },
+    "app/lib/features/payments/payment_proof_review_panel.dart": {
+      "sha256": "fe981c7ee1c6cfb88d01a67becdce13ffac53881fc9beb7bbcc1618dcab257f9",
+      "lines": 282
+    },
+    "app/lib/features/payments/payment_proofs_repository.dart": {
+      "sha256": "01ec833ad20fc33a3e1d1b1a7a405aefc90124c5b356887b230ea2ee87ec19d0",
+      "lines": 308
+    },
+    "app/lib/features/payments/payment_review_acknowledgement.dart": {
+      "sha256": "fd70d55bf6faf90c9359638139ab59c1110c06bdadce9e5a321eacf49119fe32",
+      "lines": 283
+    },
+    "app/lib/features/payments/payment_review_work.dart": {
+      "sha256": "3541aa52c89b35cd9811d2141747b1145c6c798b1f527c1a4fac54b0c23ca924",
+      "lines": 145
+    },
+    "app/test/features/catalog/r18_inventory_barrier_readonly_test.dart": {
+      "sha256": "8a21f144ec0f0cc879283bc9052cba2232648c2bfb92b66be4d2f785d85979f9",
+      "lines": 296
+    },
+    "app/test/features/payments/r18_independent_readback_readonly_test.dart": {
+      "sha256": "d034172903d6d3b69b6a48ba43671dc7c7cf1ba58d01b605ac425b1b0bf11062",
+      "lines": 304
+    },
+    "server/src/payments/payment-proof-readback.ts": {
+      "sha256": "5ae89e4744983d677013795a6fa481ebe7fab80cb9ee306902bfae3fad6eb806",
+      "lines": 23
+    },
+    "server/src/payments/payments.controller.ts": {
+      "sha256": "74201b2f99e679e870a4616a55d224b701cc2aef5f53f206fe2bd46d40e21f6d",
+      "lines": 56
+    },
+    "server/src/payments/payments.service.ts": {
+      "sha256": "a60eaa98beb7b61a3fbcd3751043387c02cd2628575badd2459cf7723c9ecf21",
+      "lines": 299
+    }
+  }
+}

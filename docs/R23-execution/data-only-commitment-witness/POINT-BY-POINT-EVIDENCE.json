@@ -1,0 +1,54 @@
+{
+  "evidence_log": "evidence/witness-final-tests.txt",
+  "points": [
+    {
+      "point": 1,
+      "name": "شاهد الالتزام",
+      "status": "INACTIVE_SERVER_CANDIDATE_IMPLEMENTED_AND_UNIT_VERIFIED",
+      "cases": 11,
+      "proof": "Opaque-only independent encrypted file journal, pinned Ed25519 client/server identities, compare-and-swap sequence/head, signed nonce-bound fresh reads, exclusive no-steal lock and atomic file replacement with fsync. No HTTP/DI/production enrollment.",
+      "not_proven": "Existing deployed server binding, real owner device enrollment, server rollback-resilience and production host filesystem guarantees."
+    },
+    {
+      "point": 2,
+      "name": "بروتوكول الحفظ",
+      "status": "REFERENCE_CLIENT_PROTOCOL_VERIFIED_NOT_PRODUCTION_CLIENT",
+      "cases": 9,
+      "proof": "Data-only client reference encrypts JSON before witness, validates reviewed intent, stages audited pending state, gets witness commitment then validates completion. Audit/persistence failure before witness file publication preserves byte-identical original checkpoint. No ciphertext/plaintext payload sent to witness.",
+      "not_proven": "Client pending/audit storage is in-memory test reference, NOT actual Flutter durable atomic storage. No cross-store ACID claim."
+    },
+    {
+      "point": 3,
+      "name": "التعافي من الانقطاع",
+      "status": "REFERENCE_CRASH_WINDOWS_VERIFIED_REMAINING_OPERATIONAL_GATES",
+      "cases": 16,
+      "proof": "Before witness commit: fresh approval required. After witness commit/timeout: fresh signed status query finalizes only exact pending command, no duplicate mutation or false rollback. Local rollback/empty restored client/altered receipts rejected; encrypted witness reopen tested.",
+      "not_proven": "Forced OS/power-loss fault injection, stale lock operator recovery, actual durable client restart and recovery enrollment. Independent server full rollback remains open."
+    },
+    {
+      "point": 4,
+      "name": "الفصل الفعلي للتخزين",
+      "status": "INDEPENDENT_FILE_STORE_VERIFIED_NOT_SQL_CONNECTION_ACTIVATION",
+      "cases": 5,
+      "proof": "Separate encrypted file format/root with no SQLite/DatabaseService, schema migrations, old chat or accounting connection. Required canonical forbidden roots reject nesting, equality, symlink aliases, missing roots and public-readable root.",
+      "not_proven": "This is a file-store schema, not a new SQL connection or final chat database. Production process-level ACL/isolation and configured real paths remain unverified."
+    },
+    {
+      "point": 5,
+      "name": "فصل المفاتيح بالدليل",
+      "status": "VALUE_LEVEL_TEST_KEY_PROOF_NOT_LIVE_KEY_ATTESTATION",
+      "cases": 9,
+      "proof": "Byte-level equality rejects reused AES/HMAC/Ed25519 seed roots, including accounting/chat reference roots. Separate server/device public identities enforced. Wrong encryption/audit roots fail journal read; witness audit/signature keys cannot decrypt client JSON.",
+      "not_proven": "Only ephemeral isolated test roots used. No production accounting/chat/witness keys were read, compared, generated, exported or attested."
+    },
+    {
+      "point": 6,
+      "name": "اختبارات القبول",
+      "status": "ISOLATED_SOURCE_ACCEPTANCE_ONLY_NOT_DEVICE_OR_RELEASE_ACCEPTANCE",
+      "cases": 14,
+      "proof": "64 total selected source tests pass, including 63 functional/rejection cases and ONE diagnostic proving independent server rollback is still a limitation. TypeScript --noEmit and unified Flutter analysis clean.",
+      "not_proven": "Independent reviews (0/2), written final release approval, real client/server/network/device acceptance and complete P0 closure."
+    }
+  ],
+  "no_independent_audit_claimed": true
+}

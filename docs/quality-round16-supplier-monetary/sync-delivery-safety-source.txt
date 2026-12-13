@@ -1,0 +1,79 @@
+{
+  "static_only": true,
+  "multi_device_acceptance": false,
+  "checks": [
+    {
+      "name": "Generic acknowledgements match stable operation and entity identities",
+      "passed": true
+    },
+    {
+      "name": "Acknowledgement must be explicitly applied with exact version and result",
+      "passed": true
+    },
+    {
+      "name": "Server conflict wrapper decoded before retaining remote evidence",
+      "passed": true
+    },
+    {
+      "name": "Unknown remote existence is recorded honestly, not overwritten with an empty success",
+      "passed": true
+    },
+    {
+      "name": "Malformed acknowledgement is held for review without a new command",
+      "passed": true
+    },
+    {
+      "name": "Remote list does not silently drop malformed records",
+      "passed": true
+    },
+    {
+      "name": "Wire entity identity version payload and deletion shape are strict",
+      "passed": true
+    },
+    {
+      "name": "Network pull cursor is bounded and cannot regress",
+      "passed": true
+    },
+    {
+      "name": "Custom transport cannot apply another entity acknowledgement",
+      "passed": true
+    },
+    {
+      "name": "All entity types preserve newer local versions before authoritative projection",
+      "passed": true
+    },
+    {
+      "name": "Pulled page entities conflicts and cursor are one SQLite transaction",
+      "passed": true
+    },
+    {
+      "name": "Counters advance only after full pull page commit",
+      "passed": true
+    },
+    {
+      "name": "Page limits and invalid remote versions fail closed",
+      "passed": true
+    },
+    {
+      "name": "Existing restore quarantine maintenance and identity fence still block sync",
+      "passed": true
+    },
+    {
+      "name": "Existing canonical commerce and address send claims are retained",
+      "passed": true
+    },
+    {
+      "name": "Regression tests use only technical probes, never generated business transactions",
+      "passed": true
+    },
+    {
+      "name": "Generic send claim is conditional and respects unresolved conflicts",
+      "passed": true
+    },
+    {
+      "name": "Retry exhaustion uses the actual claimed send count",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,38 @@
+{
+  "phase": "R15",
+  "state": "SOURCE_ONLY_NOT_RELEASED",
+  "release_allowed": false,
+  "source_static_gate": true,
+  "migrations_pending_acceptance": [
+    "064_delivery_checkout_contract",
+    "065_aftercare_settlement",
+    "066_command_decisions"
+  ],
+  "schema_acceptance": false,
+  "owner_approval": false,
+  "all_backlog_closed": false,
+  "recovery_sync_accepted": false,
+  "matching_client_server_required": true,
+  "new_provider_configuration_required": [
+    "PAYMENT_WEBHOOK_PROVIDER",
+    "PAYMENT_WEBHOOK_SECRET"
+  ],
+  "opened_database": false,
+  "business_transactions_executed": false,
+  "business_tests_executed": false,
+  "ui_acceptance_executed": false,
+  "migrations_executed": false,
+  "builds_executed": false,
+  "deployed": false,
+  "sqlite_data_backup_created": false,
+  "restore_review_cleared": false,
+  "historical_reconciliation_complete": false,
+  "whole_plan_completed": false,
+  "production_ready": false,
+  "all_repository_guards_complete": false,
+  "external_provider_transfer_initiated": false,
+  "external_refund_provider_integration_complete": false,
+  "runtime_command_decisions_accepted": false,
+  "provider_intent_ledger_linking_complete": false,
+  "payment_launch_hold_release_contract_complete": false
+}

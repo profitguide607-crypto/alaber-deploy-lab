@@ -1,0 +1,50 @@
+{
+  "implemented": [
+    "Existing chunked definition pipeline conditionally emits manifest v2 with original cost-center IDs, names, types, company, hierarchy, active flag, creator and source payload. When no centers exist, v1 JSON bytes/hash/commit are identical to baseline.",
+    "Source scoping, ambiguous/pending legacy flags, duplicate codes/IDs, invalid or inactive parents, cycles and warehouse-to-active-branch links fail closed before transfer. Server independently validates the complete graph and source/projection consistency.",
+    "Iterative parent-first center insertion is in the SAME company/chart/warehouse/audit/receipt transaction. Different existing target rows are rejected, never overwritten; no new table, SQL migration, dependency, HTTP endpoint or screen.",
+    "Existing owner mapping panel uses the SAME validated source projection to display human-readable center names, parent and warehouse links; existing consent includes center count and explicit no-access-grants notice.",
+    "Cost-center changes invalidate source consent; v2 receipt counts must match. Atomic audit rollback, durable chunks and exact lost-ack replay remain supported without IDs/data/outbox changes.",
+    "Actual Dart service and sealed transport through native-host-entry/AppModule/temporary SQLite run BOTH v1 and v2 definitions then permission import/replay; auth still HTTP 423. Cost-center access is not granted.",
+    "Shared Widget harness replaces repeated setup/open/wait scaffolding in original definition, permission and new cost-center tests. Existing named regression cases are retained."
+  ],
+  "verified": {
+    "flutter_passed": 642,
+    "flutter_files": 43,
+    "new_cost_center_flutter_tests": 26,
+    "server_selected_passed": 108,
+    "server_files": 18,
+    "new_cost_center_server_tests": 26,
+    "failed": 0,
+    "skipped": 0,
+    "prior_flutter_names_retained": true,
+    "prior_82_server_test_names_retained": true,
+    "changed_dart_files_clean": 13,
+    "full_project_analysis_passed": false,
+    "typescript_analysis_and_compile": true,
+    "source_gate_passed": true,
+    "line_limits_passed": true,
+    "previous_migrations_byte_identical": 80,
+    "new_migrations": 0,
+    "new_dependencies": 0,
+    "legacy_v1_bytes_hash_and_commit_identical_to_baseline": true,
+    "deep_graph_server_centers": 2500,
+    "deep_graph_client_centers": 1502
+  },
+  "boundaries": {
+    "first_adoption": "This implements previously missing canonical center definitions during FIRST atomic definition adoption. Existing different committed manifests/targets still require explicit reconciliation; no receipt or historical row is overwritten.",
+    "access": "Center definitions and warehouse links only. No cost_center_access grants, source access/assignment activation, journal/financial transaction creation, native business authority or quarantine release.",
+    "timestamps": "Original created_at and other unprojected metadata, if present, remain exactly in source chunks. Canonical created_at retains schema insertion-time semantics; this is not completed historical timestamp migration.",
+    "tests": "Actual sealed metadata HTTP plus actual Dart/native-host-entry transfer in temporary SQLite; real Widgets with mocked native process. Not real-user data migration, physical-device/signed-package ready-app acceptance or production deployment.",
+    "compatibility_probe": "One additional isolated test compiled the preserved baseline v1 builder temporarily and compared bytes/hash/commit; temporary source copies were removed and are not shipped. It is separate from the 642 permanent-suite tests."
+  },
+  "remaining": [
+    "Explicit changed-source/credential/permission and nonempty-target reconciliation and separately approved grant/edit/regrant policy. Previously committed v1 receipts are NOT silently upgraded to v2; the differing manifest is rejected pending that workflow.",
+    "Accounting system-key mapping and remaining company policy/profile/media definitions; source creation timestamps and extra fields remain in immutable source chunks, not generally promoted to canonical original-history fields.",
+    "Atomic business/history/media/outbox reconciliation and actual ready-app customer/cart/order/payment/receipt and business cycle acceptance.",
+    "Secure enrollment, device keys, biometric/passkey challenge/revocation/recovery; full chat share/forward/voice, assistant reference artwork and cross-app copy/dead-code/duplicate audit.",
+    "Full-project Flutter analysis remains unpassed. This checkpoint has clean thirteen-file analysis only, not whole-project analysis.",
+    "Real native/signed-package/multi-device LAN/TLS/sync acceptance; actual SQLite+images backup/restore and file verification; production server/domain/licensing/store/deployment/owner-environment gates."
+  ],
+  "production_accepted": false
+}

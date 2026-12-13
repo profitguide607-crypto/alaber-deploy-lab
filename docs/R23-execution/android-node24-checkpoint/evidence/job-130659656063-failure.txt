@@ -1,0 +1,547 @@
+ï»¿2026-11-11T16:36:35.4592454Z Current runner version: '2.338.2'
+2026-11-11T16:36:35.4615595Z ##[group]Runner Image Provisioner
+2026-11-11T16:36:35.4616773Z Hosted Compute Agent
+2026-11-11T16:36:35.4617470Z Version: 20261028.624
+2026-11-11T16:36:35.4618235Z Commit: 54898b74c23fde5556c9b3c3a2290865feef0dfe
+2026-11-11T16:36:35.4619041Z Build Date: 2026-10-28T21:51:42Z
+2026-11-11T16:36:35.4619909Z Worker ID: {8e0e6b5f-f4fc-4dad-8076-0f1170951277}
+2026-11-11T16:36:35.4620813Z Region: eastus2
+2026-11-11T16:36:35.4621533Z Cloud: Azure
+2026-11-11T16:36:35.4622170Z ##[endgroup]
+2026-11-11T16:36:35.4624079Z ##[group]Operating System
+2026-11-11T16:36:35.4624915Z Ubuntu
+2026-11-11T16:36:35.4625547Z 26.04.1
+2026-11-11T16:36:35.4626276Z LTS
+2026-11-11T16:36:35.4626958Z ##[endgroup]
+2026-11-11T16:36:35.4627608Z ##[group]Runner Image
+2026-11-11T16:36:35.4628810Z Image: ubuntu-26.04
+2026-11-11T16:36:35.4629541Z Version: 20261101.186.1
+2026-11-11T16:36:35.4631104Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261101.186/images/ubuntu/Ubuntu2604-Readme.md
+2026-11-11T16:36:35.4632939Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261101.186
+2026-11-11T16:36:35.4634106Z ##[endgroup]
+2026-11-11T16:36:35.4635446Z ##[group]GITHUB_TOKEN Permissions
+2026-11-11T16:36:35.4638190Z Contents: read
+2026-11-11T16:36:35.4638892Z Metadata: read
+2026-11-11T16:36:35.4639514Z ##[endgroup]
+2026-11-11T16:36:35.4642180Z Secret source: Actions
+2026-11-11T16:36:35.4643212Z Cache mode: write
+2026-11-11T16:36:35.4644411Z Prepare workflow directory
+2026-11-11T16:36:35.5091292Z Prepare all required actions
+2026-11-11T16:36:35.5148708Z Getting action download info
+2026-11-11T16:36:35.7094438Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-11T16:36:36.0466584Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-11-11T16:36:36.2512791Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
+2026-11-11T16:36:36.7809416Z Download action repository 'subosito/flutter-action@v2' (SHA:1a449444c387b1966244ae4d4f8c696479add0b2)
+2026-11-11T16:36:36.9107149Z Download action repository 'reactivecircus/android-emulator-runner@v2' (SHA:a421e43855164a8197daf9d8d40fe71c6996bb0d)
+2026-11-11T16:36:37.3672316Z Getting action download info
+2026-11-11T16:36:37.4481127Z Download action repository 'actions/cache@v5' (SHA:caa296126883cff596d87d8935842f9db880ef25)
+2026-11-11T16:36:37.6827952Z Complete job name: runtime_probe
+2026-11-11T16:36:37.7916617Z ##[group]Run actions/checkout@v4
+2026-11-11T16:36:37.7917695Z with:
+2026-11-11T16:36:37.7918433Z   ref: e3829e4c664021dca098977494cfd688dd8eea4d
+2026-11-11T16:36:37.7919465Z   repository: worldtoday2026-coder/alaberphbgen27.9.2026
+2026-11-11T16:36:37.7925601Z   token: ***
+2026-11-11T16:36:37.7926423Z   ssh-strict: true
+2026-11-11T16:36:37.7927111Z   ssh-user: git
+2026-11-11T16:36:37.7927829Z   persist-credentials: true
+2026-11-11T16:36:37.7928592Z   clean: true
+2026-11-11T16:36:37.7929336Z   sparse-checkout-cone-mode: true
+2026-11-11T16:36:37.7930139Z   fetch-depth: 1
+2026-11-11T16:36:37.7930820Z   fetch-tags: false
+2026-11-11T16:36:37.7931523Z   show-progress: true
+2026-11-11T16:36:37.7932222Z   lfs: false
+2026-11-11T16:36:37.7932879Z   submodules: false
+2026-11-11T16:36:37.7933591Z   set-safe-directory: true
+2026-11-11T16:36:37.7934384Z   allow-unsafe-pr-checkout: false
+2026-11-11T16:36:37.7935343Z env:
+2026-11-11T16:36:37.7936101Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:36:37.7936892Z ##[endgroup]
+2026-11-11T16:36:38.3149010Z Syncing repository: worldtoday2026-coder/alaberphbgen27.9.2026
+2026-11-11T16:36:38.3150926Z ##[group]Getting Git version info
+2026-11-11T16:36:38.3151588Z Working directory is '/home/runner/work/alaberphbgen27.9.2026/alaberphbgen27.9.2026'
+2026-11-11T16:36:38.3226946Z [command]/usr/bin/git version
+2026-11-11T16:36:38.3280778Z git version 2.56.0
+2026-11-11T16:36:38.3337219Z ##[endgroup]
+2026-11-11T16:36:38.3360995Z Temporarily overriding HOME='/home/runner/work/_temp/efe752fd-60c0-4115-9bb0-80bdf0ecea8b' before making global git config changes
+2026-11-11T16:36:38.3363176Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-11T16:36:38.3364702Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/alaberphbgen27.9.2026/alaberphbgen27.9.2026
+2026-11-11T16:36:38.3610777Z Deleting the contents of '/home/runner/work/alaberphbgen27.9.2026/alaberphbgen27.9.2026'
+2026-11-11T16:36:38.3614023Z ##[group]Initializing the repository
+2026-11-11T16:36:38.3628318Z [command]/usr/bin/git init /home/runner/work/alaberphbgen27.9.2026/alaberphbgen27.9.2026
+2026-11-11T16:36:38.3899131Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-11T16:36:38.3908947Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-11T16:36:38.3929259Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-11T16:36:38.3947304Z hint: call:
+2026-11-11T16:36:38.3962391Z hint:
+2026-11-11T16:36:38.3963156Z hint: 	git config --global init.defaultBranch <name>
+2026-11-11T16:36:38.3963773Z hint:
+2026-11-11T16:36:38.3964725Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-11T16:36:38.3965655Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-11T16:36:38.3966789Z hint:
+2026-11-11T16:36:38.3967261Z hint: 	git branch -m <name>
+2026-11-11T16:36:38.3967752Z hint:
+2026-11-11T16:36:38.3968473Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-11T16:36:38.3972790Z Initialized empty Git repository in /home/runner/work/alaberphbgen27.9.2026/alaberphbgen27.9.2026/.git/
+2026-11-11T16:36:38.3975586Z [command]/usr/bin/git remote add origin https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026
+2026-11-11T16:36:38.3993695Z ##[endgroup]
+2026-11-11T16:36:38.3994450Z ##[group]Disabling automatic garbage collection
+2026-11-11T16:36:38.3995211Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-11T16:36:38.4037347Z ##[endgroup]
+2026-11-11T16:36:38.4038350Z ##[group]Setting up auth
+2026-11-11T16:36:38.4040067Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-11T16:36:38.4073079Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-11T16:36:38.4567479Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-11T16:36:38.4609580Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-11T16:36:38.5010519Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-11T16:36:38.5054493Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-11T16:36:38.5419119Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-11T16:36:38.5498854Z ##[endgroup]
+2026-11-11T16:36:38.5510907Z ##[group]Fetching the repository
+2026-11-11T16:36:38.5533154Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin e3829e4c664021dca098977494cfd688dd8eea4d
+2026-11-11T16:36:41.6779115Z From https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026
+2026-11-11T16:36:41.6780491Z  * branch            e3829e4c664021dca098977494cfd688dd8eea4d -> FETCH_HEAD
+2026-11-11T16:36:41.6796757Z ##[endgroup]
+2026-11-11T16:36:41.6797879Z ##[group]Determining the checkout info
+2026-11-11T16:36:41.6798935Z ##[endgroup]
+2026-11-11T16:36:41.6799578Z [command]/usr/bin/git sparse-checkout disable
+2026-11-11T16:36:41.6971580Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-11T16:36:41.7184266Z ##[group]Checking out the ref
+2026-11-11T16:36:41.7235417Z [command]/usr/bin/git checkout --progress --force e3829e4c664021dca098977494cfd688dd8eea4d
+2026-11-11T16:36:42.2507350Z Note: switching to 'e3829e4c664021dca098977494cfd688dd8eea4d'.
+2026-11-11T16:36:42.2536675Z
+2026-11-11T16:36:42.2545841Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-11-11T16:36:42.2546892Z changes and commit them, and you can discard any commits you make in this
+2026-11-11T16:36:42.2547540Z state without impacting any branches by switching back to a branch.
+2026-11-11T16:36:42.2547896Z
+2026-11-11T16:36:42.2548177Z If you want to create a new branch to retain commits you create, you may
+2026-11-11T16:36:42.2548728Z do so (now or later) by using -c with the switch command. Example:
+2026-11-11T16:36:42.2549081Z
+2026-11-11T16:36:42.2555868Z   git switch -c <new-branch-name>
+2026-11-11T16:36:42.2556664Z
+2026-11-11T16:36:42.2556937Z Or undo this operation with:
+2026-11-11T16:36:42.2557215Z
+2026-11-11T16:36:42.2557424Z   git switch -
+2026-11-11T16:36:42.2557867Z
+2026-11-11T16:36:42.2558174Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-11-11T16:36:42.2558606Z
+2026-11-11T16:36:42.2559157Z HEAD is now at e3829e4 feat(android): integrate pinned Node 24 runtime in private lifecycle-owned host service
+2026-11-11T16:36:42.2560930Z ##[endgroup]
+2026-11-11T16:36:42.2598264Z [command]/usr/bin/git log -1 --format=%H
+2026-11-11T16:36:42.2615790Z e3829e4c664021dca098977494cfd688dd8eea4d
+2026-11-11T16:36:42.2817434Z ##[group]Run test "$(git rev-parse HEAD)" = "$EXPECTED_SHA" && test -z "$(git status --porcelain)"
+2026-11-11T16:36:42.2818001Z [36;1mtest "$(git rev-parse HEAD)" = "$EXPECTED_SHA" && test -z "$(git status --porcelain)"[0m
+2026-11-11T16:36:42.2864081Z shell: /usr/bin/bash -e {0}
+2026-11-11T16:36:42.2864327Z env:
+2026-11-11T16:36:42.2864508Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:36:42.2864762Z   EXPECTED_SHA: e3829e4c664021dca098977494cfd688dd8eea4d
+2026-11-11T16:36:42.2865056Z ##[endgroup]
+2026-11-11T16:36:42.5125384Z ##[group]Run actions/setup-node@v4
+2026-11-11T16:36:42.5125623Z with:
+2026-11-11T16:36:42.5125790Z   node-version: 22
+2026-11-11T16:36:42.5126230Z   always-auth: false
+2026-11-11T16:36:42.5126428Z   check-latest: false
+2026-11-11T16:36:42.5128351Z   token: ***
+2026-11-11T16:36:42.5128528Z env:
+2026-11-11T16:36:42.5128703Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:36:42.5128917Z ##[endgroup]
+2026-11-11T16:36:42.7690802Z (node:2081) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-11T16:36:42.7692722Z Found in cache @ /opt/hostedtoolcache/node/22.23.4/x64
+2026-11-11T16:36:42.7693597Z ##[group]Environment details
+2026-11-11T16:36:42.7695608Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-11T16:36:43.8704907Z node: v22.23.4
+2026-11-11T16:36:43.8706241Z npm: 10.9.9
+2026-11-11T16:36:43.8706921Z yarn: 1.22.22
+2026-11-11T16:36:43.8711156Z ##[endgroup]
+2026-11-11T16:36:43.8889573Z ##[group]Run actions/setup-java@v4
+2026-11-11T16:36:43.8889808Z with:
+2026-11-11T16:36:43.8889972Z   distribution: temurin
+2026-11-11T16:36:43.8890156Z   java-version: 21
+2026-11-11T16:36:43.8890325Z   java-package: jdk
+2026-11-11T16:36:43.8890500Z   check-latest: false
+2026-11-11T16:36:43.8890679Z   server-id: github
+2026-11-11T16:36:43.8890857Z   server-username: GITHUB_ACTOR
+2026-11-11T16:36:43.8891063Z   server-password: GITHUB_TOKEN
+2026-11-11T16:36:43.8891268Z   overwrite-settings: true
+2026-11-11T16:36:43.8891460Z   job-status: success
+2026-11-11T16:36:43.8893326Z   token: ***
+2026-11-11T16:36:43.8893495Z env:
+2026-11-11T16:36:43.8893659Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:36:43.8893871Z ##[endgroup]
+2026-11-11T16:36:44.3273531Z ##[warning]setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
+2026-11-11T16:36:44.3281322Z ##[group]Installed distributions
+2026-11-11T16:36:44.3331202Z (node:2113) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-11T16:36:44.3331809Z Resolved Java 21.0.13+9 from tool-cache
+2026-11-11T16:36:44.3332267Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-11T16:36:44.3332631Z Setting Java 21.0.13+9 as the default
+2026-11-11T16:36:44.3336803Z Creating toolchains.xml for JDK version 21 from temurin
+2026-11-11T16:36:44.3394603Z Writing to /home/runner/.m2/toolchains.xml
+2026-11-11T16:36:44.3395170Z
+2026-11-11T16:36:44.3395681Z Java configuration:
+2026-11-11T16:36:44.3396448Z   Distribution: temurin
+2026-11-11T16:36:44.3396976Z   Version: 21.0.13+9
+2026-11-11T16:36:44.3397717Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:36:44.3398404Z
+2026-11-11T16:36:44.3398922Z ##[endgroup]
+2026-11-11T16:36:44.3425689Z Creating settings.xml with server-id: github
+2026-11-11T16:36:44.3452822Z Writing to /home/runner/.m2/settings.xml
+2026-11-11T16:36:44.3774972Z ##[group]Run subosito/flutter-action@v2
+2026-11-11T16:36:44.3775327Z with:
+2026-11-11T16:36:44.3775565Z   flutter-version: 3.47.8
+2026-11-11T16:36:44.3775845Z   channel: stable
+2026-11-11T16:36:44.3776211Z   cache: true
+2026-11-11T16:36:44.3776437Z   architecture: X64
+2026-11-11T16:36:44.3776699Z   pub-cache-path: default
+2026-11-11T16:36:44.3776965Z   dry-run: false
+2026-11-11T16:36:44.3777276Z   git-source: https://github.com/flutter/flutter.git
+2026-11-11T16:36:44.3777638Z env:
+2026-11-11T16:36:44.3777864Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:36:44.3778273Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:36:44.3778845Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:36:44.3779289Z ##[endgroup]
+2026-11-11T16:36:44.3847157Z ##[start-action display=Make yq tool available on Windows runners;id=__subosito_flutter-action.__run]
+2026-11-11T16:36:44.3860440Z ##[end-action id=__subosito_flutter-action.__run;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-11T16:36:44.3862770Z ##[start-action display=Make setup script executable;id=__subosito_flutter-action.__run_2]
+2026-11-11T16:36:44.3893482Z ##[group]Run chmod +x "$GITHUB_ACTION_PATH/setup.sh"
+2026-11-11T16:36:44.3893951Z [36;1mchmod +x "$GITHUB_ACTION_PATH/setup.sh"[0m
+2026-11-11T16:36:44.3972029Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-11T16:36:44.3972307Z env:
+2026-11-11T16:36:44.3972480Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:36:44.3972772Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:36:44.3973150Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:36:44.3973442Z ##[endgroup]
+2026-11-11T16:36:44.4084813Z ##[end-action id=__subosito_flutter-action.__run_2;outcome=success;conclusion=success;duration_ms=22]
+2026-11-11T16:36:44.4087140Z ##[start-action display=Set action inputs;id=__subosito_flutter-action.flutter-action]
+2026-11-11T16:36:44.4117991Z ##[group]Run $GITHUB_ACTION_PATH/setup.sh -p \
+2026-11-11T16:36:44.4118322Z [36;1m$GITHUB_ACTION_PATH/setup.sh -p \[0m
+2026-11-11T16:36:44.4118567Z [36;1m  -n '3.47.8' \[0m
+2026-11-11T16:36:44.4118757Z [36;1m  -f '' \[0m
+2026-11-11T16:36:44.4118924Z [36;1m  -a 'X64' \[0m
+2026-11-11T16:36:44.4119101Z [36;1m  -k '' \[0m
+2026-11-11T16:36:44.4119259Z [36;1m  -c '' \[0m
+2026-11-11T16:36:44.4119413Z [36;1m  -l '' \[0m
+2026-11-11T16:36:44.4119583Z [36;1m  -d 'default' \[0m
+2026-11-11T16:36:44.4119831Z [36;1m  -g 'https://github.com/flutter/flutter.git' \[0m
+2026-11-11T16:36:44.4120089Z [36;1m  stable[0m
+2026-11-11T16:36:44.4163534Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-11T16:36:44.4163821Z env:
+2026-11-11T16:36:44.4163992Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:36:44.4164286Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:36:44.4164691Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:36:44.4165193Z ##[endgroup]
+2026-11-11T16:36:44.9506993Z ##[end-action id=__subosito_flutter-action.flutter-action;outcome=success;conclusion=success;duration_ms=541]
+2026-11-11T16:36:44.9511155Z ##[start-action display=Cache Flutter;id=__subosito_flutter-action.cache-flutter]
+2026-11-11T16:36:44.9546691Z ##[group]Run actions/cache@v5
+2026-11-11T16:36:44.9546908Z with:
+2026-11-11T16:36:44.9547125Z   path: /opt/hostedtoolcache/flutter/stable-3.47.8-x64
+2026-11-11T16:36:44.9547492Z   key: flutter-linux-stable-3.47.8-x64-737ba8f885dc774b53b442759999a312c9461e4e
+2026-11-11T16:36:44.9547828Z   enableCrossOsArchive: false
+2026-11-11T16:36:44.9548035Z   fail-on-cache-miss: false
+2026-11-11T16:36:44.9548227Z   lookup-only: false
+2026-11-11T16:36:44.9548402Z   save-always: false
+2026-11-11T16:36:44.9548564Z env:
+2026-11-11T16:36:44.9548724Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:36:44.9549007Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:36:44.9549619Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:36:44.9549926Z ##[endgroup]
+2026-11-11T16:36:45.2025487Z Cache hit for: flutter-linux-stable-3.47.8-x64-737ba8f885dc774b53b442759999a312c9461e4e
+2026-11-11T16:36:46.2584014Z Received 239075328 of 1725271187 (13.9%), 228.0 MBs/sec
+2026-11-11T16:36:47.2561156Z Received 515899392 of 1725271187 (29.9%), 245.6 MBs/sec
+2026-11-11T16:36:48.2718781Z Received 767557632 of 1725271187 (44.5%), 242.6 MBs/sec
+2026-11-11T16:36:49.3087080Z Received 943718400 of 1725271187 (54.7%), 224.0 MBs/sec
+2026-11-11T16:36:50.2811445Z Received 1082130432 of 1725271187 (62.7%), 205.3 MBs/sec
+2026-11-11T16:36:51.3217603Z Received 1207959552 of 1725271187 (70.0%), 189.9 MBs/sec
+2026-11-11T16:36:52.3228105Z Received 1371537408 of 1725271187 (79.5%), 185.0 MBs/sec
+2026-11-11T16:36:53.3240343Z Received 1505755136 of 1725271187 (87.3%), 177.9 MBs/sec
+2026-11-11T16:36:54.3266337Z Received 1610612736 of 1725271187 (93.4%), 169.3 MBs/sec
+2026-11-11T16:36:55.3153514Z Received 1725271187 of 1725271187 (100.0%), 163.5 MBs/sec
+2026-11-11T16:36:55.3154621Z Cache Size: ~1645 MB (1725271187 B)
+2026-11-11T16:36:55.3336108Z [command]/usr/bin/tar -xf /home/runner/work/_temp/bb3b1230-50dc-45a3-9e77-e67ab99c0ecf/cache.tzst -P -C /home/runner/work/alaberphbgen27.9.2026/alaberphbgen27.9.2026 --use-compress-program unzstd
+2026-11-11T16:37:22.2391946Z Cache restored successfully
+2026-11-11T16:37:22.3135004Z Cache restored from key: flutter-linux-stable-3.47.8-x64-737ba8f885dc774b53b442759999a312c9461e4e
+2026-11-11T16:37:22.3378941Z ##[end-action id=__subosito_flutter-action.cache-flutter;outcome=success;conclusion=success;duration_ms=37386]
+2026-11-11T16:37:22.3381311Z ##[start-action display=Cache pub dependencies;id=__subosito_flutter-action.cache-pub]
+2026-11-11T16:37:22.6414639Z ##[group]Run actions/cache@v5
+2026-11-11T16:37:22.6414853Z with:
+2026-11-11T16:37:22.6415035Z   path: /home/runner/.pub-cache
+2026-11-11T16:37:22.6415640Z   key: flutter-pub-linux-stable-3.47.8-x64-737ba8f885dc774b53b442759999a312c9461e4e-b37fd00e55edb638e4bbff7fd65aa3180cc710bbd21659d24d5aa92ed20fcaf4
+2026-11-11T16:37:22.6416910Z   enableCrossOsArchive: false
+2026-11-11T16:37:22.6417224Z   fail-on-cache-miss: false
+2026-11-11T16:37:22.6417481Z   lookup-only: false
+2026-11-11T16:37:22.6417668Z   save-always: false
+2026-11-11T16:37:22.6417834Z env:
+2026-11-11T16:37:22.6417999Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:37:22.6418281Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:37:22.6418679Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:37:22.6418984Z ##[endgroup]
+2026-11-11T16:37:22.8408591Z Cache hit for: flutter-pub-linux-stable-3.47.8-x64-737ba8f885dc774b53b442759999a312c9461e4e-b37fd00e55edb638e4bbff7fd65aa3180cc710bbd21659d24d5aa92ed20fcaf4
+2026-11-11T16:37:23.5172594Z Received 73090485 of 73090485 (100.0%), 109.8 MBs/sec
+2026-11-11T16:37:23.5173448Z Cache Size: ~70 MB (73090485 B)
+2026-11-11T16:37:23.5197748Z [command]/usr/bin/tar -xf /home/runner/work/_temp/eddf7fa0-9a2d-4440-a2bb-8f803373a44f/cache.tzst -P -C /home/runner/work/alaberphbgen27.9.2026/alaberphbgen27.9.2026 --use-compress-program unzstd
+2026-11-11T16:37:25.1902288Z Cache restored successfully
+2026-11-11T16:37:25.1994745Z Cache restored from key: flutter-pub-linux-stable-3.47.8-x64-737ba8f885dc774b53b442759999a312c9461e4e-b37fd00e55edb638e4bbff7fd65aa3180cc710bbd21659d24d5aa92ed20fcaf4
+2026-11-11T16:37:25.2150957Z ##[end-action id=__subosito_flutter-action.cache-pub;outcome=success;conclusion=success;duration_ms=2876]
+2026-11-11T16:37:25.2153965Z ##[start-action display=Run setup script;id=__subosito_flutter-action.__run_3]
+2026-11-11T16:37:25.2229004Z ##[group]Run $GITHUB_ACTION_PATH/setup.sh \
+2026-11-11T16:37:25.2229465Z [36;1m$GITHUB_ACTION_PATH/setup.sh \[0m
+2026-11-11T16:37:25.2229789Z [36;1m  -n '3.47.8' \[0m
+2026-11-11T16:37:25.2230061Z [36;1m  -a 'x64' \[0m
+2026-11-11T16:37:25.2230606Z [36;1m  -c '/opt/hostedtoolcache/flutter/stable-3.47.8-x64' \[0m
+2026-11-11T16:37:25.2230942Z [36;1m  -d '/home/runner/.pub-cache' \[0m
+2026-11-11T16:37:25.2231177Z [36;1m  stable[0m
+2026-11-11T16:37:25.2280306Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-11T16:37:25.2280601Z env:
+2026-11-11T16:37:25.2280790Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:37:25.2281099Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:37:25.2281515Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:37:25.2281835Z ##[endgroup]
+2026-11-11T16:37:25.3990804Z ##[end-action id=__subosito_flutter-action.__run_3;outcome=success;conclusion=success;duration_ms=183]
+2026-11-11T16:37:25.4413364Z ##[group]Run npm ci --no-audit --no-fund && npx tsc --noEmit
+2026-11-11T16:37:25.4413755Z [36;1mnpm ci --no-audit --no-fund && npx tsc --noEmit[0m
+2026-11-11T16:37:25.4458574Z shell: /usr/bin/bash -e {0}
+2026-11-11T16:37:25.4458810Z env:
+2026-11-11T16:37:25.4459011Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:37:25.4459305Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:37:25.4459696Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:37:25.4460082Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T16:37:25.4460384Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T16:37:25.4460606Z ##[endgroup]
+2026-11-11T16:37:29.3468989Z
+2026-11-11T16:37:29.3469820Z added 114 packages in 4s
+2026-11-11T16:37:34.8144021Z ##[group]Run flutter pub get && flutter analyze --no-pub
+2026-11-11T16:37:34.8144588Z [36;1mflutter pub get && flutter analyze --no-pub[0m
+2026-11-11T16:37:34.8225010Z shell: /usr/bin/bash -e {0}
+2026-11-11T16:37:34.8225338Z env:
+2026-11-11T16:37:34.8225601Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:37:34.8226272Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:37:34.8226921Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:37:34.8227599Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T16:37:34.8228094Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T16:37:34.8228439Z ##[endgroup]
+2026-11-11T16:37:35.0182001Z Resolving dependencies...
+2026-11-11T16:37:35.1917530Z Downloading packages...
+2026-11-11T16:37:35.2783701Z   archive 4.5.2 (4.6.0 available)
+2026-11-11T16:37:35.2784349Z   code_assets 2.1.0 (2.2.0 available)
+2026-11-11T16:37:35.2784994Z   cross_file 0.3.5+5 (0.4.0 available)
+2026-11-11T16:37:35.2785576Z   csv_plus 1.12.1 (1.13.0 available)
+2026-11-11T16:37:35.2786227Z   cupertino_icons 1.0.9 (2.0.0 available)
+2026-11-11T16:37:35.2786889Z   cupertino_ui 1.1.5 (1.1.6 available)
+2026-11-11T16:37:35.2787383Z   dbus 0.7.15 (0.8.0 available)
+2026-11-11T16:37:35.2787858Z   excel_plus 2.29.1 (2.29.2 available)
+2026-11-11T16:37:35.2788348Z   flutter_riverpod 3.4.3 (3.5.0 available)
+2026-11-11T16:37:35.2788869Z   flutter_secure_storage 10.3.4 (11.2.0 available)
+2026-11-11T16:37:35.2789784Z   flutter_secure_storage_darwin 0.3.2 (0.4.3 available)
+2026-11-11T16:37:35.2790350Z   go_router 18.1.2 (18.1.4 available)
+2026-11-11T16:37:35.2790901Z   gsettings 0.2.8 (0.2.9 available)
+2026-11-11T16:37:35.2791367Z   image_cropper 8.1.0 (13.0.0 available)
+2026-11-11T16:37:35.2791876Z   image_cropper_for_web 6.1.0 (8.0.1 available)
+2026-11-11T16:37:35.2792469Z   image_cropper_platform_interface 7.2.0 (9.0.0 available)
+2026-11-11T16:37:35.2793097Z   image_picker_ios 0.8.13+14 (0.8.13+15 available)
+2026-11-11T16:37:35.2793609Z   jni 1.1.1 (1.1.2 available)
+2026-11-11T16:37:35.2794143Z   material_color_utilities 0.13.0 (0.13.1 available)
+2026-11-11T16:37:35.2794685Z   material_ui 1.9.0 (1.11.0 available)
+2026-11-11T16:37:35.2795227Z   native_toolchain_c 0.19.5 (0.19.6 available)
+2026-11-11T16:37:35.2795785Z   objective_c 9.6.2 (9.6.3 available)
+2026-11-11T16:37:35.2796483Z   qr 3.0.3 (4.0.1 available)
+2026-11-11T16:37:35.2797076Z ! riverpod 3.4.3 from path third_party/riverpod (overridden)
+2026-11-11T16:37:35.2797710Z   sqlite3 3.8.0 (3.9.1 available)
+2026-11-11T16:37:35.2798206Z   test_api 0.7.12 (0.7.15 available)
+2026-11-11T16:37:35.2798723Z   vector_math 2.4.0 (2.4.4 available)
+2026-11-11T16:37:35.2799240Z Got dependencies!
+2026-11-11T16:37:35.2799972Z 26 packages have newer versions incompatible with dependency constraints.
+2026-11-11T16:37:35.2800733Z Try `flutter pub outdated` for more information.
+2026-11-11T16:38:05.0167978Z Analyzing app...
+2026-11-11T16:38:05.0197012Z No issues found! (ran in 28.8s)
+2026-11-11T16:38:05.0322114Z ##[group]Run python3 scripts/check-line-limits.py
+2026-11-11T16:38:05.0322647Z [36;1mpython3 scripts/check-line-limits.py[0m
+2026-11-11T16:38:05.0323069Z [36;1mnode scripts/check-clean-product-source.mjs[0m
+2026-11-11T16:38:05.0323756Z [36;1mpython3 scripts/prepare-native-sqlite.py --app-dir app --report "$RUNNER_TEMP/flutter-sqlite.json"[0m
+2026-11-11T16:38:05.0387064Z shell: /usr/bin/bash -e {0}
+2026-11-11T16:38:05.0387442Z env:
+2026-11-11T16:38:05.0387710Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:38:05.0388180Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:38:05.0388796Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:38:05.0389402Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T16:38:05.0389876Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T16:38:05.0390198Z ##[endgroup]
+2026-11-11T16:38:05.2947853Z WARNING: app/lib/app/app.dart has 499 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.2967274Z WARNING: app/lib/core/localization/app_strings.dart has 496 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.2981155Z WARNING: app/lib/features/account/company_admin_repository.dart has 462 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.2993971Z WARNING: app/lib/features/account/currency_settings_repository.dart has 484 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.2995349Z WARNING: app/lib/features/account/permissions_screen.dart has 480 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.2997057Z WARNING: app/lib/features/accounting/local_sales_accounting.dart has 473 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3004011Z WARNING: app/lib/features/accounting/manual_sales_screen.dart has 491 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3005428Z WARNING: app/lib/features/accounting/sales_aftercare_posting.dart has 490 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3007064Z WARNING: app/lib/features/catalog/amazon/catalog_editor_screen.dart has 461 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3008446Z WARNING: app/lib/features/catalog/amazon/catalog_models.dart has 484 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3010215Z WARNING: app/lib/features/catalog/catalog_admin_screen.dart has 453 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3011483Z WARNING: app/lib/features/catalog/catalog_hub_screen.dart has 475 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3012806Z WARNING: app/lib/features/catalog/catalog_repository_implementation.dart has 494 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3014074Z WARNING: app/lib/features/catalog/store_screen.dart has 494 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3015460Z WARNING: app/lib/features/catalog/storefront_admin_screen.dart has 454 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3016885Z WARNING: app/lib/features/orders/local_order_workflow.dart has 483 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3018099Z WARNING: app/lib/features/orders/order_desk_screens.dart has 454 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3019376Z WARNING: app/lib/features/orders/sales_aftercare_settlement_ui.dart has 463 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3020715Z WARNING: app/lib/features/payments/local_payment_service.dart has 474 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3022035Z WARNING: app/lib/features/purchasing/purchasing_screen.dart has 490 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3023566Z WARNING: app/lib/features/reports/financial_reports_screen.dart has 465 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3025040Z WARNING: app/lib/modules/assistant/chat_engine/presentation/chat_engine_view.dart has 488 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3026684Z WARNING: app/lib/modules/assistant/presentation/local_assistant_chat.dart has 480 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3028146Z WARNING: app/lib/modules/messaging/presentation/messaging_screen.dart has 477 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3029564Z WARNING: app/test/core/printing/document_preview_actions_test.dart has 469 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3030903Z WARNING: app/test/features/catalog/r18_product_contract_readonly_test.dart has 489 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3032152Z WARNING: server/src/accounting/accounting.service.ts has 462 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3033424Z WARNING: server/test/api.test.mjs has 494 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3034536Z WARNING: server/test/commerce.test.mjs has 485 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3051573Z WARNING: server/test/phase-ext.test.mjs has 451 lines (review/refactor; warning threshold is >=450).
+2026-11-11T16:38:05.3052434Z Line-limit check passed with 30 warning(s); files remain below 500 lines.
+2026-11-11T16:38:05.3587369Z {
+2026-11-11T16:38:05.3587773Z   "static_only": true,
+2026-11-11T16:38:05.3588672Z   "inspected_runtime_files": 866,
+2026-11-11T16:38:05.3589416Z   "opened_database": false,
+2026-11-11T16:38:05.3590307Z   "executed_business_transactions": false,
+2026-11-11T16:38:05.3591123Z   "built_or_deployed": false,
+2026-11-11T16:38:05.3591933Z   "passed": true,
+2026-11-11T16:38:05.3592738Z   "errors": []
+2026-11-11T16:38:05.3593487Z }
+2026-11-11T16:38:05.7478677Z {
+2026-11-11T16:38:05.7488769Z   "sqlite3_version": "3.8.0",
+2026-11-11T16:38:05.7582840Z   "release_tag": "sqlite3-3.8.0",
+2026-11-11T16:38:05.7583518Z   "assets": [
+2026-11-11T16:38:05.7584247Z     {
+2026-11-11T16:38:05.7584961Z       "asset": "libsqlite3.arm.android.so",
+2026-11-11T16:38:05.7585598Z       "sha256": "d0d6eeaf4fa1e833c9344dafce3f8cb00c952f633175e1ec224bd6d05fceecf3",
+2026-11-11T16:38:05.7586369Z       "bytes": 1899528,
+2026-11-11T16:38:05.7587013Z       "source": "official_release_https",
+2026-11-11T16:38:05.7588089Z       "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.8.0/libsqlite3.arm.android.so",
+2026-11-11T16:38:05.7588711Z       "upstream_checksum_preserved": true,
+2026-11-11T16:38:05.7589103Z       "attempt": 1
+2026-11-11T16:38:05.7589778Z     },
+2026-11-11T16:38:05.7590398Z     {
+2026-11-11T16:38:05.7591122Z       "asset": "libsqlite3.arm64.android.so",
+2026-11-11T16:38:05.7591733Z       "sha256": "3e6fb0d96f0848a42a023311b4ced7cfb58007ff6aadc7307b2ad5a44e1dc7d1",
+2026-11-11T16:38:05.7592247Z       "bytes": 1849568,
+2026-11-11T16:38:05.7592981Z       "source": "official_release_https",
+2026-11-11T16:38:05.7593740Z       "url": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-3.8.0/libsqlite3.arm64.android.so",
+2026-11-11T16:38:05.7594324Z       "upstream_checksum_preserved": true,
+2026-11-11T16:38:05.7594912Z       "attempt": 1
+2026-11-11T16:38:05.7595550Z     }
+2026-11-11T16:38:05.7596344Z   ],
+2026-11-11T16:38:05.7597559Z   "integrity_check_bypassed": false,
+2026-11-11T16:38:05.7597967Z   "package_modified": false,
+2026-11-11T16:38:05.7599348Z   "database_opened": false
+2026-11-11T16:38:05.7600401Z }
+2026-11-11T16:38:05.7684951Z ##[group]Run python3 scripts/prepare-mobile-host.py --abis x86_64 --report "$RUNNER_TEMP/mobile-runtime.json"
+2026-11-11T16:38:05.7685579Z [36;1mpython3 scripts/prepare-mobile-host.py --abis x86_64 --report "$RUNNER_TEMP/mobile-runtime.json"[0m
+2026-11-11T16:38:05.7686451Z [36;1mecho "ALABER_MOBILE_HOST_MANIFEST_SHA256=$(jq -r .manifest_sha256 "$RUNNER_TEMP/mobile-runtime.json")" >> "$GITHUB_ENV"[0m
+2026-11-11T16:38:05.7730785Z shell: /usr/bin/bash -e {0}
+2026-11-11T16:38:05.7731002Z env:
+2026-11-11T16:38:05.7731177Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:38:05.7731485Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:38:05.7732079Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:38:05.7732472Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T16:38:05.7732780Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T16:38:05.7732996Z ##[endgroup]
+2026-11-11T16:38:15.4538121Z
+2026-11-11T16:38:15.4538916Z added 106 packages in 2s
+2026-11-11T16:38:17.9340254Z {
+2026-11-11T16:38:17.9340882Z   "source_commit": "e3829e4c664021dca098977494cfd688dd8eea4d",
+2026-11-11T16:38:17.9341671Z   "manifest_sha256": "74cf215be593493e639bbb5bbfdc49bc444430c7f15492e803c85be7c36967bb",
+2026-11-11T16:38:17.9342249Z   "abis": [
+2026-11-11T16:38:17.9342552Z     "x86_64"
+2026-11-11T16:38:17.9342841Z   ],
+2026-11-11T16:38:17.9343144Z   "node_version": "v24.20.0",
+2026-11-11T16:38:17.9343752Z   "archive_sha256": "f5ffbaf4f2679fa9180b0758c637c2f8fc8828300f95129badf213a028fb37bb",
+2026-11-11T16:38:17.9344442Z   "runtime_execution_verified": false,
+2026-11-11T16:38:17.9344860Z   "production_ready": false,
+2026-11-11T16:38:17.9345231Z   "native_libraries": {
+2026-11-11T16:38:17.9345564Z     "x86_64": {
+2026-11-11T16:38:17.9346218Z       "sha256": "a77db71e4ee79bd59101dcc3daaaa0685409d534fd4ce845b6bb43be6dcd9d82",
+2026-11-11T16:38:17.9346822Z       "bytes": 85885640
+2026-11-11T16:38:17.9347138Z     }
+2026-11-11T16:38:17.9347430Z   }
+2026-11-11T16:38:17.9347710Z }
+2026-11-11T16:38:17.9528977Z ##[group]Run SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+2026-11-11T16:38:17.9529301Z [36;1mSDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"[0m
+2026-11-11T16:38:17.9529741Z [36;1m"$SDK/cmdline-tools/latest/bin/sdkmanager" "ndk;28.2.13676358" "cmake;3.22.1" "platforms;android-37"[0m
+2026-11-11T16:38:17.9530289Z [36;1mecho 'org.gradle.jvmargs=-Xmx3072m -XX:MaxMetaspaceSize=1024m' >> app/android/gradle.properties[0m
+2026-11-11T16:38:17.9590042Z shell: /usr/bin/bash -e {0}
+2026-11-11T16:38:17.9590376Z env:
+2026-11-11T16:38:17.9590640Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:38:17.9591126Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:38:17.9591760Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:38:17.9592597Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T16:38:17.9593079Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T16:38:17.9593747Z   ALABER_MOBILE_HOST_MANIFEST_SHA256: 74cf215be593493e639bbb5bbfdc49bc444430c7f15492e803c85be7c36967bb
+2026-11-11T16:38:17.9594335Z ##[endgroup]
+2026-11-11T16:38:24.2597204Z Loading package information...
+2026-11-11T16:38:24.3496294Z Loading local repository...
+2026-11-11T16:38:24.3497693Z [                                       ] 3% Loading local repository...
+2026-11-11T16:38:25.1017849Z [                                       ] 3% Fetch remote repository...
+2026-11-11T16:38:25.7896673Z [=                                      ] 3% Fetch remote repository...
+2026-11-11T16:38:25.8601910Z [=                                      ] 4% Fetch remote repository...
+2026-11-11T16:38:25.8927091Z [=                                      ] 5% Fetch remote repository...
+2026-11-11T16:38:25.9587608Z [==                                     ] 5% Fetch remote repository...
+2026-11-11T16:38:26.0381526Z [==                                     ] 6% Fetch remote repository...
+2026-11-11T16:38:26.2787424Z [==                                     ] 7% Fetch remote repository...
+2026-11-11T16:38:26.2788431Z [==                                     ] 7% Computing updates...
+2026-11-11T16:38:26.2957233Z [===                                    ] 8% Computing updates...
+2026-11-11T16:38:26.2987158Z Warning: Failed to find package 'platforms;android-37'
+2026-11-11T16:38:26.2987860Z [===                                    ] 10% Computing updates...
+2026-11-11T16:38:26.2996921Z
+2026-11-11T16:38:26.3269861Z [===                                    ] 10% Computing updates...
+2026-11-11T16:38:26.3274336Z ##[error]Process completed with exit code 1.
+2026-11-11T16:38:26.3312674Z ##[group]Run test ! -f "$RUNNER_TEMP/mobile-runtime.json" || cat "$RUNNER_TEMP/mobile-runtime.json"
+2026-11-11T16:38:26.3313225Z [36;1mtest ! -f "$RUNNER_TEMP/mobile-runtime.json" || cat "$RUNNER_TEMP/mobile-runtime.json"[0m
+2026-11-11T16:38:26.3313789Z [36;1mfind app/build/outputs/androidTest-results -name 'TEST-*.xml' -maxdepth 5 -type f -exec cat '{}' \; 2>/dev/null || true[0m
+2026-11-11T16:38:26.3314386Z [36;1mecho 'production_ready=false; identity_data_authority=false; physical_device_acceptance=false'[0m
+2026-11-11T16:38:26.3360556Z shell: /usr/bin/bash -e {0}
+2026-11-11T16:38:26.3360782Z env:
+2026-11-11T16:38:26.3360962Z   ALABER_OFFLINE_REVIEW: true
+2026-11-11T16:38:26.3361265Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:38:26.3361669Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+2026-11-11T16:38:26.3362068Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.47.8-x64/flutter
+2026-11-11T16:38:26.3362403Z   PUB_CACHE: /home/runner/.pub-cache
+2026-11-11T16:38:26.3362784Z   ALABER_MOBILE_HOST_MANIFEST_SHA256: 74cf215be593493e639bbb5bbfdc49bc444430c7f15492e803c85be7c36967bb
+2026-11-11T16:38:26.3363164Z ##[endgroup]
+2026-11-11T16:38:26.3451589Z {
+2026-11-11T16:38:26.3452043Z   "source_commit": "e3829e4c664021dca098977494cfd688dd8eea4d",
+2026-11-11T16:38:26.3452753Z   "manifest_sha256": "74cf215be593493e639bbb5bbfdc49bc444430c7f15492e803c85be7c36967bb",
+2026-11-11T16:38:26.3453285Z   "abis": [
+2026-11-11T16:38:26.3453526Z     "x86_64"
+2026-11-11T16:38:26.3453756Z   ],
+2026-11-11T16:38:26.3454013Z   "node_version": "v24.20.0",
+2026-11-11T16:38:26.3454589Z   "archive_sha256": "f5ffbaf4f2679fa9180b0758c637c2f8fc8828300f95129badf213a028fb37bb",
+2026-11-11T16:38:26.3455179Z   "runtime_execution_verified": false,
+2026-11-11T16:38:26.3455534Z   "production_ready": false,
+2026-11-11T16:38:26.3455848Z   "native_libraries": {
+2026-11-11T16:38:26.3456552Z     "x86_64": {
+2026-11-11T16:38:26.3457043Z       "sha256": "a77db71e4ee79bd59101dcc3daaaa0685409d534fd4ce845b6bb43be6dcd9d82",
+2026-11-11T16:38:26.3457392Z       "bytes": 85885640
+2026-11-11T16:38:26.3457571Z     }
+2026-11-11T16:38:26.3457736Z   }
+2026-11-11T16:38:26.3457885Z }
+2026-11-11T16:38:26.3473549Z production_ready=false; identity_data_authority=false; physical_device_acceptance=false
+2026-11-11T16:38:26.3595243Z Post job cleanup.
+2026-11-11T16:38:26.3599042Z ##[start-action display=Cache pub dependencies;id=__d00c5037-8fcf-4b23-ad9c-f543586d9c50.cache-pub]
+2026-11-11T16:38:26.3600811Z ##[end-action id=__d00c5037-8fcf-4b23-ad9c-f543586d9c50.cache-pub;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-11T16:38:26.3602271Z ##[start-action display=Cache Flutter;id=__d00c5037-8fcf-4b23-ad9c-f543586d9c50.cache-flutter]
+2026-11-11T16:38:26.3603811Z ##[end-action id=__d00c5037-8fcf-4b23-ad9c-f543586d9c50.cache-flutter;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-11-11T16:38:26.3652877Z Post job cleanup.
+2026-11-11T16:38:26.4830583Z (node:2786) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-11T16:38:26.4832085Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-11T16:38:26.5056765Z Post job cleanup.
+2026-11-11T16:38:26.6220631Z [command]/usr/bin/git version
+2026-11-11T16:38:26.6328008Z git version 2.56.0
+2026-11-11T16:38:26.6332582Z Temporarily overriding HOME='/home/runner/work/_temp/913107e3-e6d8-4b7e-9a5d-1e10785e4db0' before making global git config changes
+2026-11-11T16:38:26.6334054Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-11T16:38:26.6335308Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/alaberphbgen27.9.2026/alaberphbgen27.9.2026
+2026-11-11T16:38:26.6390129Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-11T16:38:26.6443299Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-11T16:38:26.6822706Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-11T16:38:26.6869292Z http.https://github.com/.extraheader
+2026-11-11T16:38:26.6872104Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-11T16:38:26.7004923Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-11T16:38:26.7358422Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-11T16:38:26.7382959Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-11T16:38:26.7817675Z Cleaning up orphan processes
+2026-11-11T16:38:26.8119913Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,39 @@
+{
+  "baseline_commit": "b1873ed1d469bb78046af4f5ccdd54795c2712dc",
+  "source_commit": "6917822b0137a02b6f45e54903ae6f9b0767330d",
+  "optimized_attempts": [
+    {
+      "optimization": "O2",
+      "result": "FAILED",
+      "compiler_exit": -9,
+      "log": "returns-build-O2.txt"
+    },
+    {
+      "optimization": "O1",
+      "result": "FAILED",
+      "compiler_exit": -9,
+      "log": "returns-build-O1.txt"
+    }
+  ],
+  "failure_classification": "compiler process killed by signal; resource cause suspected but not independently proven",
+  "ui_build": {
+    "mode": "release -O0",
+    "passed": true,
+    "production": false,
+    "uses_loopback_test_backend": true,
+    "log": "returns-build-final-UI-only.txt"
+  },
+  "target_platform_directories": [
+    "android",
+    "ios"
+  ],
+  "native_build_executed": false,
+  "surge_v24_deployed": false,
+  "public_web_url": null,
+  "encrypted_SQLite_created": false,
+  "restore_tested_from_UI": false,
+  "password_issued": false,
+  "source_snapshot_requested": true,
+  "source_snapshot_is_final_release": false,
+  "reason_no_final_release": "accounting and S08 acceptance gates remain open; do not publish test artifacts as production"
+}

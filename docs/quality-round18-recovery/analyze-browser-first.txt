@@ -1,0 +1,5 @@
+Analyzing app...                                                
+
+  error • The getter 'toJS' isn't defined for the type 'List<String>'. Try importing the library that defines 'toJS', correcting the name to the name of an existing getter, or defining a getter or field named 'toJS' • test/core/r18_batched_vfs_browser_test.dart:39:53 • undefined_getter
+
+1 issue found. (ran in 2.6s)

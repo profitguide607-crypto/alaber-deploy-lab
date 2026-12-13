@@ -1,0 +1,65 @@
+{
+  "version": "3.1.0+54",
+  "source_commit": "75a70a536acc28f37c25b348a69992a6c396f70a",
+  "clean": true,
+  "production_ready": false,
+  "web_url": "https://alaber-v25.surge.sh/",
+  "release_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/tag/alaber-chat-b54",
+  "release_assets": {
+    "AlABER-Android-3.1.0-b54-arm64.apk": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/AlABER-Android-3.1.0-b54-arm64.apk",
+    "AlABER-Android-3.1.0-b54-armv7.apk": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/AlABER-Android-3.1.0-b54-armv7.apk",
+    "AlABER-Local-Server-b54.zip": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/AlABER-Local-Server-b54.zip",
+    "AlABER-Web-3.1.0-b54.zip": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/AlABER-Web-3.1.0-b54.zip",
+    "ANDROID-B54-STATUS.json": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/ANDROID-B54-STATUS.json",
+    "CI-RUN.json": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/CI-RUN.json",
+    "DEPLOYMENT.json": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/DEPLOYMENT.json",
+    "OWNER-CHECKLIST-AR.txt": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/OWNER-CHECKLIST-AR.txt",
+    "PIN.json": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/PIN.json",
+    "REPORT-AR.txt": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/REPORT-AR.txt",
+    "SHA256-MANIFEST.json": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/SHA256-MANIFEST.json",
+    "UI-ACCEPTANCE.json": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/UI-ACCEPTANCE.json",
+    "Verification-Evidence.zip": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-chat-b54/Verification-Evidence.zip"
+  },
+  "web_main_sha256": "c11de2a3b607d58314f7a06dd9a112ffbb36d82dbe4a7a23cc917d7585b60e68",
+  "same_source_web_and_android": true,
+  "android_owner_signature_verified": true,
+  "ci": {
+    "run": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42850942647",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": {
+      "verify": {
+        "status": "completed",
+        "conclusion": "success"
+      },
+      "android": {
+        "status": "completed",
+        "conclusion": "success"
+      },
+      "web": {
+        "status": "completed",
+        "conclusion": "success"
+      }
+    }
+  },
+  "flutter_targeted_tests": 40,
+  "server_chat_security_tests": 46,
+  "browser_acceptance": {
+    "success": true,
+    "version": "3.1.0+54",
+    "checks": [
+      "live_new_build_personal_assistant_question_and_archived_local_answer",
+      "archive_survives_navigation_without_resending",
+      "mobile_390_real_keyboard_input_and_explicit_send",
+      "company_scoped_personal_archive_isolated"
+    ],
+    "errors": [],
+    "real_browser_ui": true,
+    "direct_database_access": false,
+    "financial_transactions_created": false,
+    "public_backend_accepted": false
+  },
+  "owner_acceptance_file": "OWNER-CHECKLIST-AR.txt",
+  "backend_deployed": false,
+  "post_build_changes": "Documentation/task register only; compiled artifacts remain pinned to source_commit"
+}

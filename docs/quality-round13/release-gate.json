@@ -1,0 +1,20 @@
+{
+  "phase": "R13",
+  "current_state": "SOURCE_ONLY_NOT_RELEASED",
+  "release_allowed": false,
+  "production_ready": false,
+  "owner_approval": false,
+  "all_backlog_closed": false,
+  "source_static_gate": true,
+  "new_migration": "064_delivery_checkout_contract",
+  "migration_applied": false,
+  "matching_client_server_required": true,
+  "schema_acceptance": false,
+  "ready_app_UI_acceptance": false,
+  "backup_sqlite_and_images_verified": false,
+  "recovery_sync_accepted": false,
+  "external_integrations_accepted": false,
+  "security_license_privacy_review_accepted": false,
+  "rollback_and_rollout_accepted": false,
+  "rule": "No builds, runtime bootstrap, migrations, business tests, API business execution or deployment during this source-only round."
+}

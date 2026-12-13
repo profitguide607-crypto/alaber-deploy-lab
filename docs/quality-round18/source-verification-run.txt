@@ -1,0 +1,141 @@
+{
+  "baseline": "b0ef61d71f5f5d66ffa320e02e04c6c575259029",
+  "checks": [
+    {
+      "name": "typescript",
+      "passed": true,
+      "exit_code": 0,
+      "evidence": "typescript.txt",
+      "kind": "static_source_or_typecheck_not_accounting_acceptance"
+    },
+    {
+      "name": "line-limits",
+      "passed": true,
+      "exit_code": 0,
+      "evidence": "line-limits.txt",
+      "kind": "static_source_or_typecheck_not_accounting_acceptance"
+    },
+    {
+      "name": "check-purchase-posting-source",
+      "passed": true,
+      "exit_code": 0,
+      "evidence": "check-purchase-posting-source.txt",
+      "kind": "static_source_or_typecheck_not_accounting_acceptance"
+    },
+    {
+      "name": "check-supplier-monetary-source",
+      "passed": true,
+      "exit_code": 0,
+      "evidence": "check-supplier-monetary-source.txt",
+      "kind": "static_source_or_typecheck_not_accounting_acceptance"
+    },
+    {
+      "name": "check-foreign-cash-source",
+      "passed": true,
+      "exit_code": 0,
+      "evidence": "check-foreign-cash-source.txt",
+      "kind": "static_source_or_typecheck_not_accounting_acceptance"
+    },
+    {
+      "name": "check-sync-delivery-safety-source",
+      "passed": true,
+      "exit_code": 0,
+      "evidence": "check-sync-delivery-safety-source.txt",
+      "kind": "static_source_or_typecheck_not_accounting_acceptance"
+    },
+    {
+      "name": "check-company-commerce-source",
+      "passed": true,
+      "exit_code": 0,
+      "evidence": "check-company-commerce-source.txt",
+      "kind": "static_source_or_typecheck_not_accounting_acceptance"
+    },
+    {
+      "name": "check-clean-product-source",
+      "passed": true,
+      "exit_code": 0,
+      "evidence": "check-clean-product-source.txt",
+      "kind": "static_source_or_typecheck_not_accounting_acceptance"
+    },
+    {
+      "name": "fiscal_read_only_no_writes",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "fiscal_explicit_not_close_or_open_document",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "fiscal_no_synthetic_entry",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "fiscal_safe_integers_and_bigint",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "fiscal_dates_validate_round_trip",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "fiscal_year_end_blocks_real_clock",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "fiscal_current_positions_not_historical_snapshot",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "fiscal_FX_zero_net_not_claimed_accepted",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "fiscal_live_identity_scope_and_permission",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "sync_serialize_across_engine_instances",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "sync_quarantine_not_removed",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "web_lock_no_steal_or_fallback",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "lock_error_not_network",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "server_balance_sheet_expense_reduces_equity",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    },
+    {
+      "name": "server_balance_sheet_company_scoped_lines_and_entries",
+      "passed": true,
+      "kind": "static_source_contract_not_runtime_acceptance"
+    }
+  ],
+  "check_count": 23,
+  "all_passed": true,
+  "new_business_documents_created": 0,
+  "all_accounting_acceptance_complete": false,
+  "release_allowed": false
+}

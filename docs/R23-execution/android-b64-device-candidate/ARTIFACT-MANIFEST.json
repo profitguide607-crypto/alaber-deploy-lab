@@ -1,0 +1,46 @@
+{
+  "source_commit": "f391d0fd9a7749d5b52dca437213b369d43256db",
+  "build_run": {
+    "source_commit": "f391d0fd9a7749d5b52dca437213b369d43256db",
+    "run_id": 44245741140,
+    "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/44245741140",
+    "production_ready": false,
+    "no_publication": true,
+    "signing": "existing_owner_R20_not_test_key",
+    "version": "3.1.0+64",
+    "job_started_before_gate_restoration": true
+  },
+  "apk": {
+    "source_commit": "f391d0fd9a7749d5b52dca437213b369d43256db",
+    "file": "Yemen-fast-R23-b64-owner-signed-arm64.apk",
+    "bytes": 42256355,
+    "sha256": "04ef050e90337ff56f04a6ca2134ac753590e76dad75959f863bb8d48bed12ba",
+    "independent_apksigner_passed": true,
+    "owner_certificate_sha256": "fc713edbc2caf9df472bc987f8adca969e29b9e01d69b9a51e25e2182c36db32",
+    "owner_key_not_debug_test_key": true,
+    "package": "com.alaber.app",
+    "version": "3.1.0+64",
+    "ABI": "arm64-v8a",
+    "release_mode": true,
+    "PREVIEW": false,
+    "LOCAL_OFFLINE_REVIEW": true,
+    "production_ready": false,
+    "actual_device_installation_tested": false,
+    "draft_release_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/untagged-2c45b1c39004835553c8",
+    "draft_release_id": 449578505,
+    "public_deployment": false,
+    "production_activation": false
+  },
+  "native": {
+    "source_commit": "f391d0fd9a7749d5b52dca437213b369d43256db",
+    "apk_sha256": "04ef050e90337ff56f04a6ca2134ac753590e76dad75959f863bb8d48bed12ba",
+    "compiled_dart_sha256": "c1a1079067e603591864732bebe75a1ce7b40fb28e602b0f4381307afcf46dfe",
+    "native_bridge_in_dex": true,
+    "new_missing_key_error_in_dex": true,
+    "native_kotlin_compilation_passed": true,
+    "bundled_pointycastle_and_convert_notices": true,
+    "notices_sha256": "f4579f31f8a7a2c32cd35d457c4e213212aca919938e0df87246096acaf2c785",
+    "device_hardware_tested": false,
+    "aot_behavior_proven_by_string_search": false
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "02c32f8229a519fdc1abe1810879c7a1bf06b05e",
+  "scope": "R23_COMPLEMENTARY_PLAN_NOT_PRODUCTION_ACCEPTANCE",
+  "production_ready": false,
+  "functional_production_ready": false,
+  "readiness_percent": null,
+  "new_task_ids": [
+    "R23-PRODUCT-COPY",
+    "R23-SOURCE-HYGIENE",
+    "R23-CHAT-REFERRAL-REWARDS"
+  ],
+  "register_main_tasks": 29,
+  "register_total_csv_entries": 48,
+  "deduplication": [
+    {
+      "request": "الشخصيات والترحيب والزر",
+      "existing": "UENTRY-ASSISTANT",
+      "action": "إضافة معايير فرعية، لا محرك أو مهمة مكررة"
+    },
+    {
+      "request": "مشاركة وإعادة توجيه الرسائل",
+      "existing": "R34-05 + R34-15",
+      "action": "إعادة استخدام الرد/التوجيه النصي ومسارات العرض الحالية؛ فحص مشاركة النظام ومشاركة الوسائط بعد الربط، لا نسخ أعمى لسجل خاص"
+    },
+    {
+      "request": "الصوت",
+      "existing": "R34-13",
+      "action": "استكمال التسجيل والإذن والإلغاء والحدود والرفع الخاص والتشغيل؛ لا blob في القاعدة ولا ادعاء أن backend types تكفي"
+    },
+    {
+      "request": "v26",
+      "existing": "UENTRY-WEB-ACCEPTANCE",
+      "action": "تفويض معاينة اختبار منفصلة؛ لا إعلان إنتاج أو حزم جديدة"
+    },
+    {
+      "request": "الهوية والتسجيل والبيومتري",
+      "existing": "SMART-ID-P1..P5 + UENTRY-REGISTRATION",
+      "action": "الإبقاء على المهام ونواقص التنفيذ، لا تكرار أو إعادة حساب نجاح سابق"
+    }
+  ],
+  "execution_priority": [
+    "0. تثبيت خطة السجل أولاً وتوثيق استمرار منع الإصدارات حتى قبول فعلي؛ نسبة 95 ليست تقديراً بصرياً",
+    "1. إغلاق مشاركة المحادثات التلقائية: منع تخزين رسالة جديدة أو إرسال قديم آلياً؛ حفظ السجلات القديمة دون حذف",
+    "2. ربط سلطة هوية/بيانات المساحة المحلية وإكمال P1 ثم التسجيل والبيومتري بالاعتماديات القائمة",
+    "3. تنظيف نصوص المنتج دون تضليل، وفحص المراجع/التكرار وحدود الملفات ومخلفات البناء بالتوازي حيث لا يغير سلطة الأعمال",
+    "4. بعد الربط: تحسين الترحيب والاقتراحات ونوافذ الدردشة ومشاركة/توجيه/صوت من محرك R34 الحالي",
+    "5. بعد بوابات الهوية والأعمال: سياسة مكافآت الإحالة وحساب الخصم وربطه بالمحاسبة القائمة واختبارات عدم الازدواج",
+    "6. فحص مصدر وWidgets ثم بناء اختبار v26 وتحقق نشره، دون المساس بالبيانات القائمة؛ لا حزم عامة أو متاجر",
+    "7. اعتماد بنود السجل تباعاً بدليل؛ الناقص برمجياً لا يتحول لعائق بيئة، ولا إعلان إغلاق لمجرد الإغلاق"
+  ],
+  "reward_policy_proposal": {
+    "enabled_by_default": false,
+    "proposed_rate_basis_points": 100,
+    "owner_editable_versioned": true,
+    "base": "eligible_net_goods_minor_excluding_tax_shipping_and_cancelled_or_refunded_amounts",
+    "cash_or_credit_settlement_policy": "must use existing cash/credit and payment approval policies; no reward from chat claim alone",
+    "posting": "existing immutable accounting/discount ledger only after approved adapter; not implemented by this plan",
+    "invitation_alone_creates_credit": false
+  },
+  "reference_review": {
+    "characters": "https://www.genspark.ai/api/files/s/SF9DP1w7",
+    "layout_only": [
+      "https://www.genspark.ai/api/files/s/4SfsVyKa",
+      "https://www.genspark.ai/api/files/s/rRUZdtYU"
+    ],
+    "references_read": true,
+    "do_not_copy_role_picker_as_permission_grant": true,
+    "media_generated": false
+  },
+  "release_policy": {
+    "source_pushes_allowed": true,
+    "source_archives_in_chat": false,
+    "release_package_uploads": false,
+    "stores": false,
+    "web_preview_channel": "v26",
+    "web_preview_authorized": true,
+    "test_builds_only": true,
+    "readiness_95_claim_requires": "accepted implementation and functional gates with declared denominator; no fabricated percent"
+  },
+  "readiness_method": {
+    "method": "gated_acceptance_not_test_count_ratio",
+    "percentage_until_matrix_agreed_and_verified": null,
+    "any_unimplemented_critical_identity_or_money_gate_blocks_production": true,
+    "physical_acceptance_deferred_by_owner_not_falsely_passed": true
+  }
+}

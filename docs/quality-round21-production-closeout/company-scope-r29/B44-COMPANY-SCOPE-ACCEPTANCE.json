@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "version": "3.1.0+44",
+  "checks": [
+    "four_companies_independently_selectable_catalog_counts_53_40_0_0_purchase_currency_YER_YER_SAR_EUR",
+    "store_selected_company2_does_not_show_company1_published_product_or_its_own_unpublished_drafts",
+    "company2_catalog_excel_and_images_exported_via_real_ui",
+    "reproduced_P0_all_company_filter_fixed_manager_union_remains_40_not_93_only_one_company_option",
+    "company_manager_denied_workspace_backup_users_and_company_creation",
+    "owner_same_credentials_restored_after_independent_manager_login"
+  ],
+  "errors": [],
+  "db_or_api_state_injection": false,
+  "transactions_created": false,
+  "production_ready": false,
+  "pre_auth_company_selection": "offline directory empty; select company after authentication, not claimed supported before login",
+  "backup_scope": "workspace_all_companies_owner_only",
+  "manager_role": "company-scoped operational manager, not delegated workspace owner"
+}

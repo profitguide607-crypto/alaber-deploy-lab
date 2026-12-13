@@ -1,0 +1,21 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":20577,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1796}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":null,"column":null,"url":null},"type":"group","time":1798}
+{"test":{"id":3,"name":"atomic secure-store refresh loses to a queued logout","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart"},"type":"testStart","time":1799}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1818}
+{"test":{"id":4,"name":"atomic secure-store refresh cannot replace another signed-in account","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":74,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart"},"type":"testStart","time":1819}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1823}
+{"test":{"id":5,"name":"logout queued after refresh still clears the final credential record","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":87,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart"},"type":"testStart","time":1823}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1826}
+{"test":{"id":6,"name":"late former-user refresh cannot overwrite cleared session","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":101,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart"},"type":"testStart","time":1826}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1879}
+{"test":{"id":7,"name":"late former-user refresh cannot overwrite another customer","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":101,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart"},"type":"testStart","time":1880}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1886}
+{"test":{"id":8,"name":"delayed former-account response is not delivered into new customer context","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":138,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart"},"type":"testStart","time":1887}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1893}
+{"test":{"id":9,"name":"delayed anonymous response is not delivered into new customer context","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":138,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/customer_session_transport_readonly_test.dart"},"type":"testStart","time":1893}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1897}
+{"success":true,"type":"done","time":1915}

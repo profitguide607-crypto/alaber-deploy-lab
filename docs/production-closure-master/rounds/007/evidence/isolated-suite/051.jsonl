@@ -1,0 +1,11 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":24198,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":11,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1958}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":null,"column":null,"url":null},"type":"group","time":1960}
+{"test":{"id":3,"name":"model preserves unique login phone separately from shared contact","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":37,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart"},"type":"testStart","time":1961}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1978}
+{"test":{"id":4,"name":"offline phone alias uses only the bound existing credential and never the shared contact","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":66,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/phone_identity_session_readonly_test.dart"},"type":"testStart","time":1979}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3184}
+{"success":true,"type":"done","time":3203}

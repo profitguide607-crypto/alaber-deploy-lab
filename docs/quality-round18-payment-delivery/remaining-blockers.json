@@ -1,0 +1,90 @@
+{
+  "inherited_from": "docs/quality-round18/remaining-blockers.json",
+  "inherited_software_and_environment_blockers_not_closed": [
+    {
+      "id": "R18-P0-FISCAL",
+      "kind": "software_and_unaccepted_financial_workflow",
+      "impact": "مانع S06/S07 والإصدار",
+      "missing": "عقد إقفال وافتتاح وانتقال فروق غير محققة، مع لقطات نهاية السنة وإعادة تصنيف/عكس مدعومة ومقبولة من الواجهة",
+      "new_source_review_is_not_resolution": true
+    },
+    {
+      "id": "R18-P0-LEGACY",
+      "kind": "software",
+      "impact": "مانع قبول التاريخ المحاسبي الشامل",
+      "missing": "معالجة مخصصة للسداد التاريخي بعد إعادة التقييم دون إعادة تفسير البصمات"
+    },
+    {
+      "id": "R18-P0-SALES",
+      "kind": "software_and_acceptance",
+      "impact": "مانع إغلاق المبيعات والمتجر",
+      "missing": "مصالحة قرارات التجارة التاريخية وربط مزود الدفع والسندات والمرتجعات وقبول دورة البيع والتقارير"
+    },
+    {
+      "id": "R18-P0-SYNC",
+      "kind": "software_acceptance_and_environment",
+      "impact": "مانع S08",
+      "missing": "هوية وخادم معتمدان وقبول push/pull والتعارض وإعادة المحاولة؛ يبقى حجر نسخة التجربة ولا يمسح"
+    },
+    {
+      "id": "R18-P0-WEB",
+      "kind": "environment_and_release_gate",
+      "impact": "مانع S09 وSurge",
+      "missing": "عامل بناء بذاكرة مناسبة أو CI معتمد؛ غياب API credential وعدم اعتماد بوابات القبول. لم يكرر O1/O2 المحكوم عليهما بنفاد الذاكرة"
+    },
+    {
+      "id": "R18-P0-ANDROID",
+      "kind": "environment",
+      "impact": "مانع تسليم Android موقع",
+      "missing": "keystore إنتاجي وكلمات مروره واسم alias في مخزن أسرار معتمد"
+    },
+    {
+      "id": "R18-PLATFORM",
+      "kind": "environment_conditional",
+      "impact": "مانع للمنصة/التكامل المعني، لا يمنع تعديل وظائف مستقلة",
+      "missing": "macOS وXcode وتوقيع Apple عند شمول iOS، وأجهزة طباعة/مسح/هواتف وخدمات مزودين فعلية"
+    },
+    {
+      "id": "R18-P0-REGRESSION",
+      "kind": "acceptance",
+      "impact": "مانع إعلان قبول الإصلاحات الجديدة بالكامل",
+      "missing": "تشغيل نسخة تطبيق كاملة متوافقة واختبار الواجهات المتأثرة؛ اختبار وحدة القفل لا يغطيها"
+    }
+  ],
+  "newly_confirmed_acceptance_requirements": [
+    "تنفيذ الإقفال والافتتاح وانتقال الفروق فعلياً؛ فحص استمرارية الأرصدة لا يفي بها",
+    "اختبار مصدر المخزون والسعر والمنتجات الموقوفة من التطبيق الكامل ببيانات معتمدة",
+    "قبول إضافة السلة وإنشاء الطلب والدفع والبيع والمرتجع وربطها بالمخزون والأستاذ",
+    "اختبار تغيرات السعر والمخزون والجلسة أثناء التنفيذ الحقيقي دون مضاعفة الأثر",
+    "المتغيرات المحلية بلا سجل مخزون مسجل ومطابق تُعرض بتوفر غير مؤكد ولا يُفترض لها رصيد",
+    "قياس أداء كامل التطبيق والخدمة والوصول بلوحة المفاتيح وقارئات الشاشة؛ الاختبار المعزول ليس قياس إنتاج"
+  ],
+  "known_environment_failures_retried": false,
+  "restore_quarantine_removed": false,
+  "new_configuration_blockers": [
+    {
+      "id": "R18-SHIPPING-CONFIG",
+      "kind": "missing_approved_company_configuration",
+      "blocking": true,
+      "affects": [
+        "G3.2",
+        "G3.3",
+        "G3.4",
+        "G3.5"
+      ],
+      "required": "فئة توصيل مفعلة ومعتمدة من إدارة الشحن بعملة الطلب، لا رسوم مصطنعة أو اختيار صفري تلقائي.",
+      "evidence": "ui/checkout-accessibility.txt"
+    },
+    {
+      "id": "R18-PAYMENT-CONFIG",
+      "kind": "missing_approved_company_configuration",
+      "blocking": true,
+      "affects": [
+        "G3.4"
+      ],
+      "required": "نشر بنك أو محفظة شركة مفعلة مع حساب محاسبي وعملة مطابقة؛ وصول أموال مثبت ثم مراجع مستقل عن العميل.",
+      "evidence": "ui/bank-checkout-inspected.png"
+    }
+  ],
+  "latest_guard_not_full_UI_accepted": true
+}

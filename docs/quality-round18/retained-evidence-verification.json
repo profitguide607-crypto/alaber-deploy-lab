@@ -1,0 +1,39 @@
+{
+  "kind": "read_only_reconciliation_of_R17_UI_evidence_not_new_server_acceptance",
+  "baseline_journal_count": 28,
+  "debit_minor": 2396,
+  "credit_minor": 2396,
+  "net_income_minor": -83,
+  "recorded_net_income_minor": -83,
+  "assets_minor": 917,
+  "capital_plus_income_plus_liabilities_minor": 917,
+  "corrected_formula_matches_retained_UI": true,
+  "retained_evidence": [
+    {
+      "path": "docs/quality-round17-closure-progress/closure-decision.json",
+      "unchanged": true
+    },
+    {
+      "path": "docs/quality-round17-closure-progress/verification.json",
+      "unchanged": true
+    },
+    {
+      "path": "docs/quality-round17-closure-progress/reconciliation.json",
+      "unchanged": true
+    },
+    {
+      "path": "docs/quality-round16/acceptance-matrix.json",
+      "unchanged": true
+    },
+    {
+      "path": "docs/quality-round15/closure-dashboard.json",
+      "unchanged": true
+    }
+  ],
+  "R17_backup_file_sha256": "647ad5c0c5069263ffc29a923b23a605a87f01ec7d21e6ae60e0dc52036ae55f",
+  "backup_matches_previously_restored_file": true,
+  "backup_restore_repeated": false,
+  "new_business_documents_created": 0,
+  "historical_records_written": false,
+  "all_passed": true
+}

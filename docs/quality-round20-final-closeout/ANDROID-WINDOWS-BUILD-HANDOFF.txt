@@ -1,0 +1,18 @@
+Alaber B2B 3.1 — Native build handoff (candidate, not production)
+Reference Flutter SDK: 3.47.8 / Dart 3.13.7. Keep pubspec.lock. Application ID com.alaber.app.
+
+Android on a sufficiently large Linux/Windows runner:
+1. Use the checked-in Android SDK requirements and Java 21 host (target Java 17).
+2. flutter pub get; flutter analyze --no-pub; run the approved read-only baseline.
+3. For an OWNER-SIGNED LOCAL CANDIDATE only, set ALABER_OFFLINE_REVIEW=true and ALABER_OWNER_CANDIDATE_SIGNING=true. Read keystore file, passwords and alias from the offline owner vault or encrypted CI secret variables; never commit them.
+4. flutter build apk --release --split-per-abi --target-platform android-arm,android-arm64 --build-name=3.1.0 --build-number=32 --dart-define=API_BASE_URL=http://127.0.0.1:3000/v1 --dart-define=LOCAL_OFFLINE_REVIEW=true
+5. Verify apksigner --verbose --print-certs. Expected new owner certificate SHA256 fc713edbc2caf9df472bc987f8adca969e29b9e01d69b9a51e25e2182c36db32.
+6. New key cannot upgrade a differently signed APK. Do not uninstall before a verified UI data export. Future versions require higher versionCode, same package and same key.
+CI memory profile: -Xmx3072m -XX:MaxMetaspaceSize=1024m -XX:ReservedCodeCacheSize=256m, workers.max=1. Use it only on a runner with adequate memory, not this 2GiB workspace.
+
+Windows on a Windows machine with the Flutter desktop C++ toolchain:
+flutter pub get
+flutter build windows --release --build-name=3.1.0 --build-number=32 --dart-define=API_BASE_URL=http://127.0.0.1:3000/v1 --dart-define=LOCAL_OFFLINE_REVIEW=true
+Keep the ENTIRE app/build/windows/x64/runner/Release directory (EXE, DLLs, data). Sign the owner EXE with SHA256 using the separate owner PFX. Verify Authenticode and thumbprint 8323A995CCBCF8EEB90876431D4FB2FF75812F61. The certificate is self-signed; default Windows trust is NOT established. This package has no trusted timestamp. Do not disable OS protections. Native install/upgrade on a real clean Windows machine remains a separate acceptance task.
+
+PRODUCTION is a separate protected workflow. These loopback/local flags are not production connectivity. Do not copy candidate approval into ALABER_RELEASES_APPROVED or enable protected production flags without actual business evidence. Signed policy files are not runtime activation entitlements; the owner must issue an actual workspace-bound file. No automatic native updater is claimed.

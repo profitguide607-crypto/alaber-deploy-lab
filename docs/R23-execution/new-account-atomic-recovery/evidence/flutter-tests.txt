@@ -1,0 +1,33 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: accepts only build-pinned process with launch proof and loopback endpoint
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {launchProof: forged} and confirms stop
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {manifestPin: forged} and confirms stop
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {authorityReady: true} and confirms stop
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {endpoint: http://192.168.1.5:3000/v1/} and confirms stop
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {endpoint: http://127.0.0.1:49191/v1/?secret=x} and confirms stop
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {runtimeVerified: false} and confirms stop
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: rejects forged or unsafe native reply {pid: -1} and confirms stop
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: failed native stop retains ownership and prevents a replacement host
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart: invalid workspace/pin never reaches native bridge
+00:00 +10: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart: native signed-build pin is read without launching a process
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart: invalid build metadata never enables native host {manifestPin: , platform: android, authorityReady: false}
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart: invalid build metadata never enables native host {manifestPin: bad, platform: android, authorityReady: false}
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart: invalid build metadata never enables native host {manifestPin: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, platform: ios, authorityReady: false}
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart: invalid build metadata never enables native host {manifestPin: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, platform: android, authorityReady: true}
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart: older client without bundled runtime stays safely disabled
+00:00 +16: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_process_readonly_test.dart
+00:01 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_process_readonly_test.dart: device credentials cannot cross authority, account or company
+00:01 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_process_readonly_test.dart: actual bundled Node boots private schema, blocks business and stops
+00:01 +17 ~1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_process_readonly_test.dart: manifest tampering fails before any process or data directory is created
+00:01 +17 ~2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/network_defaults_test.dart
+00:02 +17 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/network_defaults_test.dart: the application defaults to offline-only and requires explicit network mode
+00:02 +18 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/network_defaults_test.dart: automatic sync must be explicitly enabled
+00:02 +19 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/network_defaults_test.dart: effective endpoint follows the device role and management policy
+00:02 +20 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/network_defaults_test.dart: invalid endpoint values fall back safely and ApiClient rejects unsafe URLs
+00:02 +21 ~2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_server_package_readonly_test.dart
+00:03 +21 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_server_package_readonly_test.dart: original b56 archive is pinned and never claims a running host
+00:03 +22 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_server_package_readonly_test.dart: tampered bytes and manifest are rejected without extraction
+00:03 +23 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_server_package_readonly_test.dart: package is in the actual Flutter asset bundle
+00:03 +24 ~2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/local_server_package_readonly_test.dart: explicit local link applies to main and customer roles without grants
+00:03 +25 ~2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart

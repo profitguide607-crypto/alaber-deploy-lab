@@ -1,0 +1,21 @@
+{
+  "round": "R105",
+  "biometric_admin": "provisionally_accepted",
+  "biometric_customer": "provisionally_accepted",
+  "basis": "Owner decision after a previously successful sign-in test; recorded as provisional, not production acceptance.",
+  "preserved_paths": [
+    "admin biometric sign-in",
+    "customer biometric sign-in",
+    "separate admin vs customer identity",
+    "session/permission review after auth"
+  ],
+  "reverification_required_on": [
+    "final signed production candidate",
+    "real device"
+  ],
+  "not_granted_by_biometric_success": [
+    "no role escalation",
+    "no long-lived secret reuse"
+  ],
+  "note": "No code change was made to the biometric paths this round; only status was recorded."
+}

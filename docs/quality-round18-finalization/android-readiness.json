@@ -1,0 +1,23 @@
+{
+  "source_commit": "5355228442921648284d1c5b515ad5d0dec4b934",
+  "owner_authorized_android_attempt": true,
+  "attempt": "Gradle offline :app:assembleRelease --dry-run with production signing mode; configuration failed before execution",
+  "official_build_result": "blocked_not_built",
+  "APK_generated": false,
+  "keystore_or_password_created_or_changed": false,
+  "debug_signing_substituted_for_official": false,
+  "required_secure_inputs": {
+    "owner_release_keystore_file": false,
+    "owner_keystore_password": false,
+    "owner_key_alias": false,
+    "owner_key_password": false,
+    "production_api_url": false,
+    "production_api_allowlist": false,
+    "protected_release_approval": false
+  },
+  "release_validator_exit": 1,
+  "gradle_preflight_exit": 1,
+  "user_instructions": "Configure signing values through the protected production environment; never paste private keys or passwords into chat. No temporary signing key was created.",
+  "G3_closed": false,
+  "production_release_allowed": false
+}

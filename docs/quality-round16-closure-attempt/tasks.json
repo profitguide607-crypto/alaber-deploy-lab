@@ -1,0 +1,42 @@
+{
+  "baseline_commit": "26a6d0585b05b28ac258894e605a896bfbef750a",
+  "inherits": "../quality-round16-supplier-cash-link/tasks.json",
+  "prior_logs_preserved": true,
+  "tasks": [
+    {
+      "id": "CL01",
+      "requirement": "الشراء النقدي الأجنبي المباشر",
+      "status": "IMPLEMENTED_AND_UI_DOCUMENT_ACCEPTED",
+      "scope": "دفع2EUR، وحدتا مخزون، قيد32، لا ذمة؛ مردوده غير مقبول."
+    },
+    {
+      "id": "CL02",
+      "requirement": "مردود المورد بعد السداد وإعادة التقييم",
+      "status": "FAILED_ACCEPTANCE_SOFTWARE_OPEN"
+    },
+    {
+      "id": "CL03",
+      "requirement": "الجرد وفروق التكلفة والتقريب",
+      "status": "NOT_ACCEPTED_UI_COUNT_ATTEMPT_INCOMPLETE"
+    },
+    {
+      "id": "CL04",
+      "requirement": "انتقال السنوات والأقفال",
+      "status": "SOFTWARE_OPEN_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "CL05",
+      "requirement": "تحويل عملتين أجنبيتين",
+      "status": "UI_DOCUMENT_AND_LEDGER_ACCEPTED"
+    },
+    {
+      "id": "CL06",
+      "requirement": "البناء النهائي والنشر وZIP وSQLite والاستعادة",
+      "status": "NOT_STARTED_BLOCKED_BY_CLOSURE_DECISION"
+    }
+  ],
+  "S06_closed": false,
+  "S07_closed": false,
+  "S08_closed": false,
+  "S09_closed": false
+}

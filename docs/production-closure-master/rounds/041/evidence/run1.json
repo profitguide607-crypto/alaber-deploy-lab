@@ -1,0 +1,20 @@
+{
+  "stage": "probed",
+  "checks": {
+    "ownerLogin": true,
+    "changedPassword": true,
+    "chooserAccepted": true,
+    "restored": true,
+    "company-0": "Profile address not independently confirmed",
+    "company-1": "Profile address not independently confirmed",
+    "company-2": "Profile address not independently confirmed",
+    "company-3": "Profile address not independently confirmed",
+    "delivery-1": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByText('توصيل تجريبي داخل المدينة', { exact: true }) to be visible\n",
+    "delivery-2": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByText('توصيل تجريبي بين المناطق', { exact: true }) to be visible\n",
+    "owner-export": true
+  },
+  "errors": [],
+  "failedRequests": [],
+  "bundleSha": "cd537af2e6e7afa00a839b58f64d86b592e925785cc1abc9b3fd815464e96ed4",
+  "backupSha": "ca3c99188e93731a4c17f6a4f5e2d6a7350201cd1e9d705101cd0d4cd347bda5"
+}

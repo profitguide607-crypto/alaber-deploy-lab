@@ -1,0 +1,4 @@
+java/emulator: /dev/kvm absent (ls: No such file or directory); /proc/cpuinfo vmx|svm count = 0
+android-sdk present: build-tools cmdline-tools platforms platform-tools (no AVD, no emulator binary run)
+second host: none in sandbox; Render not reachable from this round
+conclusion: device/emulator/second-host criteria cannot be executed here

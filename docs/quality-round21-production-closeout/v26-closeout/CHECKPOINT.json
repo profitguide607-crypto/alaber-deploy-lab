@@ -1,0 +1,18 @@
+{
+  "continued_from": "474c2f8c4f1356fcf8a718965f2c7d48ccbd79b6",
+  "candidate_version": "3.1.0+38",
+  "date_utc": "2026-11-09",
+  "tasks": 123,
+  "flutter_tests_passed": 62,
+  "node_tests_passed": 26,
+  "analysis": "No issues found",
+  "root_cause": "Account address stored under warehouse namespace, leaving empty disabled dropdown after changing storefront warehouse",
+  "fix": "Readonly owner/company compatibility view; canonical local address namespace excludes warehouse; edits preserve original namespace; remote protocol and cart/order isolation unchanged",
+  "database_migrations_modified": false,
+  "business_transactions_via_script": false,
+  "ui_acceptance": "PENDING_B38_RESTORE_AND_REAL_CYCLE",
+  "physical_device": "adb devices empty; no /dev/kvm",
+  "production_allowed": false,
+  "source_archive_created": false,
+  "next_assistant_round_started": false
+}

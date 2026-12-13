@@ -1,0 +1,75 @@
+{
+  "mode": "partial",
+  "reference": "R16-USD-RENT-REVALUED-01",
+  "before_UI": "الرئيسية علامة التبويب 1 من 5\nالتصنيفات علامة التبويب 2 من 5\nطلباتي علامة التبويب 3 من 5\nالسلة علامة التبويب 4 من 5\nحسابي علامة التبويب 5 من 5\nمحلي / دون اتصال محلي / دون اتصال\nالبحث الشامل\nرجوع\nالعملة الوظيفية وأسعار الصرف\nالمراكز النقدية الأجنبية والصرف والتحويل\n1110 · USD الكمية: 1000 · الدفترية: 120 YER (وحدات صغرى)\nعملية النقد الأجنبي اقتناء / تحويل عملة\nحساب النقد المصدر\nعملة النقد المصدر YER\nحساب النقد المستلم\nعملة النقد المستلم YER\nمعاينة سند النقد والدفترية\nمعاينة عكس آخر سند نقد\nexchange · R16-TRANSFER-01 القيد: cash:local-admin-company:cash-1793715415099000 السبب: تحويل تجريبي من رصيد سند قبض موثق\nexchange · R16-USD-ACQUIRE-01 القيد: cash:local-admin-company:cash-1793715907176000 السبب: اقتناء نقد أجنبي تجريبي من رصيد سند القبض\ndisbursement · R16-USD-RENT-01 القيد: cash:local-admin-company:cash-1793716023783000 السبب: صرف جزء من النقد الأجنبي لمصروف إيجار تجريبي\nexchange · R16-USD-FULL-01 القيد: cash:local-admin-company:cash-1793716056066000 السبب: تصريف كامل الكمية الأجنبية المتبقية مقابل النقد الوظيفي\nrevaluation · R16-USD-REVALUE-12-01 القيد: cash:local-admin-company:cash-1793717745013000 السبب: إعادة تقييم الرصيد التجريبي بسعر معتمد جديد اثنا عشر\nreversal · R16-USD-REVERSE-FULL-01 القيد: cash:local-admin-company:cash-reverse-1793717718647000 السبب: عكس سند التصريف الأخير لإثبات رجوع الدفترية دون تعديل التاريخ\nالعملة الوظيفية المصدر: local · آخر تحديث: غير متاح · الحالة: محلي فقط تُحفظ العملية محليًا أولًا ويمكن مزامنتها لاحقًا. العملة YER — ريال يمني",
+  "selected_UI": "الرئيسية علامة التبويب 1 من 5\nالتصنيفات علامة التبويب 2 من 5\nطلباتي علامة التبويب 3 من 5\nالسلة علامة التبويب 4 من 5\nحسابي علامة التبويب 5 من 5\nمحلي / دون اتصال محلي / دون اتصال\nالبحث الشامل\nرجوع\nالعملة الوظيفية وأسعار الصرف\nالمراكز النقدية الأجنبية والصرف والتحويل\n1110 · USD الكمية: 1000 · الدفترية: 120 YER (وحدات صغرى)\nعملية النقد الأجنبي سند صرف مصروف\nحساب النقد المصدر 1110 · بنك رقم 1\nعملة النقد المصدر USD\nحساب المصروف 5320 · الإيجارات\nمعاينة سند النقد والدفترية\nمعاينة عكس آخر سند نقد\nexchange · R16-TRANSFER-01 القيد: cash:local-admin-company:cash-1793715415099000 السبب: تحويل تجريبي من رصيد سند قبض موثق\nexchange · R16-USD-ACQUIRE-01 القيد: cash:local-admin-company:cash-1793715907176000 السبب: اقتناء نقد أجنبي تجريبي من رصيد سند القبض\ndisbursement · R16-USD-RENT-01 القيد: cash:local-admin-company:cash-1793716023783000 السبب: صرف جزء من النقد الأجنبي لمصروف إيجار تجريبي\nexchange · R16-USD-FULL-01 القيد: cash:local-admin-company:cash-1793716056066000 السبب: تصريف كامل الكمية الأجنبية المتبقية مقابل النقد الوظيفي\nrevaluation · R16-USD-REVALUE-12-01 القيد: cash:local-admin-company:cash-1793717745013000 السبب: إعادة تقييم الرصيد التجريبي بسعر معتمد جديد اثنا عشر\nreversal · R16-USD-REVERSE-FULL-01 القيد: cash:local-admin-company:cash-reverse-1793717718647000 السبب: عكس سند التصريف الأخير لإثبات رجوع الدفترية دون تعديل التاريخ\nحفظ العملة الوظيفية\nأسعار الصرف اليدوية الوحدة: 1 من العملة الأجنبية = قيمة من YER.",
+  "preview_UI": "الرئيسية علامة التبويب 1 من 5\nالتصنيفات علامة التبويب 2 من 5\nطلباتي علامة التبويب 3 من 5\nالسلة علامة التبويب 4 من 5\nحسابي علامة التبويب 5 من 5\nمحلي / دون اتصال محلي / دون اتصال\nالبحث الشامل\nرجوع\nالعملة الوظيفية وأسعار الصرف\nالمراكز النقدية الأجنبية والصرف والتحويل\n1110 · USD الكمية: 1000 · الدفترية: 120 YER (وحدات صغرى)\nعملية النقد الأجنبي سند صرف مصروف\nحساب النقد المصدر 1110 · بنك رقم 1\nعملة النقد المصدر USD\nحساب المصروف 5320 · الإيجارات\nمعاينة سند النقد والدفترية\nمعاينة عكس آخر سند نقد\n1110 مدين 0 · دائن 60 YER\n5320 مدين 60 · دائن 0 YER\n5220 مدين 10 · دائن 0 YER\n5210 مدين 0 · دائن 10 YER\nاعتماد سند النقد المعاين\nexchange · R16-TRANSFER-01 القيد: cash:local-admin-company:cash-1793715415099000 السبب: تحويل تجريبي من رصيد سند قبض موثق\nexchange · R16-USD-ACQUIRE-01 القيد: cash:local-admin-company:cash-1793715907176000 السبب: اقتناء نقد أجنبي تجريبي من رصيد سند القبض\ndisbursement · R16-USD-RENT-01 القيد: cash:local-admin-company:cash-1793716023783000 السبب: صرف جزء من النقد الأجنبي لمصروف إيجار تجريبي",
+  "request_trace": {
+    "request": {
+      "company_id": "local-admin-company",
+      "kind": "disbursement",
+      "from_account": "1110",
+      "from_currency": "USD",
+      "from_minor": 500,
+      "to_account": "5320",
+      "to_currency": "YER",
+      "to_minor": 0,
+      "to_rate_micro": 12000000,
+      "at": "2026-11-03T14:57:05.477Z"
+    },
+    "stage": "validated",
+    "validation_passed": true,
+    "journal_written": false,
+    "cash_event_written": false,
+    "exchange_snapshot": {
+      "from_currency": "USD",
+      "to_currency": "YER",
+      "numerator": 3,
+      "denominator": 25,
+      "from_minor_unit": 2,
+      "to_minor_unit": 0,
+      "rate_micro_display": 12000000,
+      "source_rate_id": "local-admin-company:USD:2026-11-03T14:55:36.498Z",
+      "valid_from": "2026-11-03T14:55:36.498Z",
+      "as_of": "2026-11-03T14:57:05.477Z",
+      "rounding": "line_component_half_up"
+    },
+    "funds": {
+      "company_id": "local-admin-company",
+      "account": "1110",
+      "currency": "USD",
+      "functional_currency": "YER",
+      "as_of": "2026-11-03T14:57:05.477Z",
+      "functional_ledger_minor": 220,
+      "attributed_foreign_carrying_minor": 120,
+      "unattributed_functional_minor": 100,
+      "available_currency_minor": 1000,
+      "journal_ids": [
+        "cash:local-admin-company:cash-1793715415099000",
+        "cash:local-admin-company:cash-1793715907176000",
+        "cash:local-admin-company:cash-1793716023783000",
+        "cash:local-admin-company:cash-1793716056066000",
+        "cash:local-admin-company:cash-1793717745013000",
+        "cash:local-admin-company:cash-reverse-1793717718647000"
+      ],
+      "cash_event_ids": [
+        "cash:local-admin-company:cash-1793715415099000",
+        "cash:local-admin-company:cash-1793715907176000",
+        "cash:local-admin-company:cash-1793716023783000",
+        "cash:local-admin-company:cash-1793716056066000",
+        "cash:local-admin-company:cash-1793717745013000",
+        "cash:local-admin-company:cash-reverse-1793717718647000"
+      ],
+      "evidence_valid": true,
+      "amount_units": "minor_units_not_natural_currency"
+    },
+    "reference": "R16-USD-RENT-REVALUED-01",
+    "authorization_at_preview": true
+  },
+  "preview_approval_button_count": 1,
+  "approval_clicked_once": true,
+  "page_errors": [],
+  "full_S06_S07_acceptance": false,
+  "after_UI": "الرئيسية علامة التبويب 1 من 5\nالتصنيفات علامة التبويب 2 من 5\nطلباتي علامة التبويب 3 من 5\nالسلة علامة التبويب 4 من 5\nحسابي علامة التبويب 5 من 5\nمحلي / دون اتصال محلي / دون اتصال\nالبحث الشامل\nرجوع\nالعملة الوظيفية وأسعار الصرف\nحساب المصروف 5320 · الإيجارات\nمعاينة سند النقد والدفترية\nمعاينة عكس آخر سند نقد\nexchange · R16-TRANSFER-01 القيد: cash:local-admin-company:cash-1793715415099000 السبب: تحويل تجريبي من رصيد سند قبض موثق\nexchange · R16-USD-ACQUIRE-01 القيد: cash:local-admin-company:cash-1793715907176000 السبب: اقتناء نقد أجنبي تجريبي من رصيد سند القبض\ndisbursement · R16-USD-RENT-01 القيد: cash:local-admin-company:cash-1793716023783000 السبب: صرف جزء من النقد الأجنبي لمصروف إيجار تجريبي\nexchange · R16-USD-FULL-01 القيد: cash:local-admin-company:cash-1793716056066000 السبب: تصريف كامل الكمية الأجنبية المتبقية مقابل النقد الوظيفي\nrevaluation · R16-USD-REVALUE-12-01 القيد: cash:local-admin-company:cash-1793717745013000 السبب: إعادة تقييم الرصيد التجريبي بسعر معتمد جديد اثنا عشر\ndisbursement · R16-USD-RENT-REVALUED-01 القيد: cash:local-admin-company:cash-1793717825590000 السبب: صرف جزئي من رصيد معاد تقييمه مع إعادة تصنيف الربح المحقق\nreversal · R16-USD-REVERSE-FULL-01 القيد: cash:local-admin-company:cash-reverse-1793717718647000 السبب: عكس سند التصريف الأخير لإثبات رجوع الدفترية دون تعديل التاريخ\nحفظ العملة الوظيفية\nأرقام موجبة، حتى 6 منازل عشرية\nحفظ معدل SAR\nأرقام موجبة، حتى 6 منازل عشرية\nحفظ معدل USD",
+  "approval_button_after": 0
+}

@@ -1,0 +1,166 @@
+TAP version 13
+# Subtest: manual offline owner candidate passes its narrow policy
+ok 1 - manual offline owner candidate passes its narrow policy
+  ---
+  duration_ms: 1.704833
+  type: 'test'
+  ...
+# Subtest: rejects push trigger
+ok 2 - rejects push trigger
+  ---
+  duration_ms: 0.287532
+  type: 'test'
+  ...
+# Subtest: rejects missing approval
+ok 3 - rejects missing approval
+  ---
+  duration_ms: 0.182414
+  type: 'test'
+  ...
+# Subtest: rejects production escalation
+ok 4 - rejects production escalation
+  ---
+  duration_ms: 0.21108
+  type: 'test'
+  ...
+# Subtest: rejects business tests
+ok 5 - rejects business tests
+  ---
+  duration_ms: 0.149803
+  type: 'test'
+  ...
+# Subtest: rejects business server
+ok 6 - rejects business server
+  ---
+  duration_ms: 0.122563
+  type: 'test'
+  ...
+# Subtest: rejects missing offline
+ok 7 - rejects missing offline
+  ---
+  duration_ms: 0.228232
+  type: 'test'
+  ...
+# Subtest: rejects unapproved flutter suite
+ok 8 - rejects unapproved flutter suite
+  ---
+  duration_ms: 0.129301
+  type: 'test'
+  ...
+# Subtest: rejects unknown node suite
+ok 9 - rejects unknown node suite
+  ---
+  duration_ms: 0.302025
+  type: 'test'
+  ...
+# Subtest: v25 manual signed candidate preserves separate production authority
+ok 10 - v25 manual signed candidate preserves separate production authority
+  ---
+  duration_ms: 1.558024
+  type: 'test'
+  ...
+# Subtest: v25 rejects missing approval
+ok 11 - v25 rejects missing approval
+  ---
+  duration_ms: 0.219861
+  type: 'test'
+  ...
+# Subtest: v25 rejects push trigger
+ok 12 - v25 rejects push trigger
+  ---
+  duration_ms: 0.120953
+  type: 'test'
+  ...
+# Subtest: v25 rejects commercial test
+ok 13 - v25 rejects commercial test
+  ---
+  duration_ms: 0.096295
+  type: 'test'
+  ...
+# Subtest: v25 rejects production escalation
+ok 14 - v25 rejects production escalation
+  ---
+  duration_ms: 0.086326
+  type: 'test'
+  ...
+# Subtest: v25 rejects wrong signature
+ok 15 - v25 rejects wrong signature
+  ---
+  duration_ms: 0.166664
+  type: 'test'
+  ...
+# Subtest: V26 is manually approved signed offline review and keeps V25 separate
+ok 16 - V26 is manually approved signed offline review and keeps V25 separate
+  ---
+  duration_ms: 0.233604
+  type: 'test'
+  ...
+# Subtest: V26 rejects missing approval
+ok 17 - V26 rejects missing approval
+  ---
+  duration_ms: 0.199658
+  type: 'test'
+  ...
+# Subtest: V26 rejects automatic push
+ok 18 - V26 rejects automatic push
+  ---
+  duration_ms: 0.157972
+  type: 'test'
+  ...
+# Subtest: V26 rejects production escalation
+ok 19 - V26 rejects production escalation
+  ---
+  duration_ms: 0.147627
+  type: 'test'
+  ...
+# Subtest: V26 rejects V25 replacement
+ok 20 - V26 rejects V25 replacement
+  ---
+  duration_ms: 0.19679
+  type: 'test'
+  ...
+# Subtest: V26 rejects unapproved business tests
+ok 21 - V26 rejects unapproved business tests
+  ---
+  duration_ms: 0.151049
+  type: 'test'
+  ...
+# Subtest: V26 rejects missing channel
+ok 22 - V26 rejects missing channel
+  ---
+  duration_ms: 0.164771
+  type: 'test'
+  ...
+# Subtest: V26 rejects hardcoded build number
+ok 23 - V26 rejects hardcoded build number
+  ---
+  duration_ms: 0.158529
+  type: 'test'
+  ...
+# Subtest: V26 rejects missing Android version proof
+ok 24 - V26 rejects missing Android version proof
+  ---
+  duration_ms: 0.158518
+  type: 'test'
+  ...
+# Subtest: V26 rejects early publication
+ok 25 - V26 rejects early publication
+  ---
+  duration_ms: 0.242055
+  type: 'test'
+  ...
+# Subtest: V26 rejects missing draft staging
+ok 26 - V26 rejects missing draft staging
+  ---
+  duration_ms: 0.173597
+  type: 'test'
+  ...
+1..26
+# tests 26
+# suites 0
+# pass 26
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 81.089503

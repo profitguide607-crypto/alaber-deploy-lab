@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "source_commit": "c8379a634f26941a0dda6cc07bc1aadde73ecff9",
+  "real_browser_ui": true,
+  "checks": [
+    "account_exposes_existing_secure_change_password_route",
+    "assistant_settings_persist_after_real_reload",
+    "actual_named_greeting_and_approvals_screen_context",
+    "approval_suggestions_are_context_specific",
+    "suggestion_populates_real_dom_editor_without_automatic_send",
+    "account_link_opens_existing_change_password_controls",
+    "neutral_customer_directory_reachable_without_trial_transactions",
+    "account_layout_observed_320_390_900"
+  ],
+  "errors": [],
+  "commercial_transactions_created": false,
+  "database_direct_access": false,
+  "ui_scope": "new neutral review-origin owner account, settings, assistant greeting/context and account link; not a commercial cycle",
+  "production_ready": false
+}

@@ -1,0 +1,71 @@
+{
+  "version": "3.1.0+58",
+  "source_commit": "b2ddacc802e94c2051f8e3193ba98ade9b3892e6",
+  "production_ready": false,
+  "source_remote_verified": true,
+  "linux_x64_runtime": {
+    "status": "VERIFIED_REAL_PROCESS_FROM_FLUTTER_TEST",
+    "node": "v22.23.4",
+    "includes_runtime_and_production_dependencies": true,
+    "requires_download_on_user_device": false,
+    "manifest_sha256": "66e592c1802fff44f5aa8c15271f223baca9d4a2db9463483f41fb2db483ba1e",
+    "native_process_health_verified": true,
+    "business_routes_rejected_423": true,
+    "stop_verified": true,
+    "cross_workspace_rebind_rejected": true,
+    "manifest_tamper_rejected": true
+  },
+  "identity_binding": {
+    "status": "VERIFIED_CURRENT_SERVER_ACCOUNT_COMPANY_DEVICE_ONLY",
+    "local_identity_to_new_server_authority": "NOT_ACCEPTED",
+    "existing_business_data_import": "NOT_IMPLEMENTED_NOT_SILENTLY_CONVERTED"
+  },
+  "secure_pairing": {
+    "status": "SOURCE_AND_IDENTITY_METADATA_TESTS_VERIFIED",
+    "one_use_invitation": true,
+    "expiry_minutes": 5,
+    "bound_to_account_company_and_device": true,
+    "revocable_device_credential": true,
+    "does_not_grant_human_permissions": true,
+    "trusted_tls_required_outside_loopback": true,
+    "real_lan_acceptance": false
+  },
+  "tests": {
+    "flutter_focused": 17,
+    "server_identity_device": 5,
+    "financial_operations_created": 0,
+    "real_user_database_opened": false,
+    "test_databases": "empty schemas and identity/device metadata only"
+  },
+  "production_blockers": [
+    "Android/iOS native runtime not embedded; desktop support is not phone acceptance",
+    "Existing Flutter entity_records and local Argon2 credentials are not a verified shared relational-server authority",
+    "No silent import of existing companies/catalog/inventory/orders/ledgers or password conversion",
+    "Trusted LAN certificate/discovery/pairing acceptance not performed",
+    "All-domain change feed and multi-device conflict/business-UI cycle not accepted",
+    "Native desktop candidate build/UI acceptance and owner production approval remain separate"
+  ],
+  "published_sites_modified": false,
+  "paid_services_added": false,
+  "standalone_node_server_rewritten": false,
+  "existing_migration_checksums_modified": false,
+  "build_state": "CI_REVIEW_NOT_PRODUCTION; validate source/version artifacts before delivery",
+  "previous_failures": [
+    "First offline build lacked a cached npm tarball; dependency was fetched at build time only",
+    "First runtime capsule omitted mandatory printing fonts; fixed before successful real process acceptance",
+    "Initial Flutter HTTP test interception was isolated to the real loopback test; no application TLS relaxation"
+  ],
+  "ci_run_reference": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42974688623",
+  "ci_observation": {
+    "web_compile": "SUCCEEDED_UPLOAD_FAILED_STORAGE_QUOTA",
+    "linux_compile": "SUCCEEDED_UPLOAD_FAILED_STORAGE_QUOTA",
+    "android": "IN_PROGRESS_NOT_COLLECTED",
+    "artifacts_collected": false,
+    "workflow_definition_head": "3a46c77c9c0ed82e4869734ab66e214cf7f515d1",
+    "checked_out_source": "b2ddacc802e94c2051f8e3193ba98ade9b3892e6",
+    "workflow_command_build_number": 57,
+    "source_declared_build_number": 58,
+    "binary_version_parity_accepted": false,
+    "production_ready": false
+  }
+}

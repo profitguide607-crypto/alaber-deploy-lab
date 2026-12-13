@@ -1,0 +1,131 @@
+{
+  "baseline_commit": "acd98aa8f1c46504ae94cd55f07cc2b1ef02831c",
+  "new_display_name": "Yemen fast",
+  "only_display_string_replacements": true,
+  "business_logic_changed": false,
+  "owner_data_changed": false,
+  "application_ids_changed": false,
+  "storage_names_changed": false,
+  "accounting_proposal_applied": false,
+  "new_migrations": 0,
+  "migration_083_approved": false,
+  "pubspec_version_changed": false,
+  "web_compile_override": "3.1.0+64",
+  "changes": [
+    {
+      "file": "app/lib/app/app_root.dart",
+      "before_sha256": "68209464106dcc1be9ac6beab4583d47e3552ce24d396ab061a6aecc98462cc2",
+      "after_sha256": "6379016560ba42bfbdb3ab2b459e856e46b937af4e3d5ca35e7a7f53b75bff66",
+      "replacements": [
+        [
+          "title: 'AlABER'",
+          "title: 'Yemen fast'"
+        ]
+      ]
+    },
+    {
+      "file": "app/lib/features/auth/sign_in_screen.dart",
+      "before_sha256": "4c11be73a3844cf73855082cdced813ec548470b9258698e1950a4a55d6a629e",
+      "after_sha256": "e5a24a4cb21049bf7541fd8a480cf654ebe7531075475ddf10cc65d809f27084",
+      "replacements": [
+        [
+          "'AlABER'",
+          "'Yemen fast'"
+        ]
+      ]
+    },
+    {
+      "file": "app/lib/features/auth/sign_in_portal_widgets.dart",
+      "before_sha256": "63f97731f23232828a362b88b8dd0931a23903633a766270b7336884c613750b",
+      "after_sha256": "f943f2ac74d591f56dbbbccf486a9feba8c6f8cd3fdb218ea9f0006489fcd126",
+      "replacements": [
+        [
+          "'AlABER'",
+          "'Yemen fast'"
+        ]
+      ]
+    },
+    {
+      "file": "app/lib/features/catalog/store_screen.dart",
+      "before_sha256": "5e4df7dadf172256931ad5f904f4d9a42de88faf04915b55ddafbc754ef4dc94",
+      "after_sha256": "0e44d0c12a053cc750fc14edf82e7a88b83a3ddefc05549ed738dba108e5a61c",
+      "replacements": [
+        [
+          "'AlABER'",
+          "'Yemen fast'"
+        ]
+      ]
+    },
+    {
+      "file": "app/lib/features/catalog/store_browse_widgets.dart",
+      "before_sha256": "34071cdbbff69b4468761db796baca1d68b428ed00f05d9388beb589daa6f414",
+      "after_sha256": "36e6e04cccd276e7144ec9ffdb8e17feb4ddffe621a909745fd6969d35c0f9ed",
+      "replacements": [
+        [
+          "'ALABER'",
+          "'Yemen fast'"
+        ]
+      ]
+    },
+    {
+      "file": "app/lib/features/catalog/storefront_cards.dart",
+      "before_sha256": "5af4c673cdc254a673dc21c5ac6b0e1102375131448420834764412e039e6ed6",
+      "after_sha256": "6fbf7253a7db71a9669d20539de80ccdccafda6ea9d38c351412d18342fea14d",
+      "replacements": [
+        [
+          "companyName.isEmpty ? 'ALABER' : companyName",
+          "companyName.isEmpty ? 'Yemen fast' : companyName"
+        ]
+      ]
+    },
+    {
+      "file": "app/web/index.html",
+      "before_sha256": "3c0f0eed5dd0803baadc7d48356e9590585fed655e5eff10d00f16cf373f84f9",
+      "after_sha256": "2a7ce63d83231421da722ba42c208cb97e62d3934151e738f0fa5ce5763233bd",
+      "replacements": [
+        [
+          "content=\"AlABER — منصة التجارة وإدارة الأعمال.\"",
+          "content=\"Yemen fast — منصة التجارة وإدارة الأعمال.\""
+        ],
+        [
+          "content=\"AlABER\"",
+          "content=\"Yemen fast\""
+        ],
+        [
+          "<title>AlABER</title>",
+          "<title>Yemen fast</title>"
+        ],
+        [
+          "<div class=\"logo\">AlABER</div>",
+          "<div class=\"logo\">Yemen fast</div>"
+        ]
+      ]
+    },
+    {
+      "file": "app/web/manifest.json",
+      "before_sha256": "251c867e8faa5c463bfd67c26f9a7a93b20b2b32680293752734930c1470412b",
+      "after_sha256": "5eaff821344e486c3b7c143a499ce0501a7e33f83f13aefeda43aec832359074",
+      "replacements": [
+        [
+          "\"AlABER\"",
+          "\"Yemen fast\""
+        ],
+        [
+          "AlABER —",
+          "Yemen fast —"
+        ]
+      ]
+    },
+    {
+      "file": "scripts/prepare-review-web.mjs",
+      "before_sha256": "7b075152fe12a10c840f2c9bc31c8c312b827d3ec73c7fae5b0c033672020179",
+      "after_sha256": "92873ca3f6a85bceab500bc1905cb8290794bc796707a456cad02ec5997cfc8e",
+      "replacements": [
+        [
+          "'<title>AlABER</title>'",
+          "'<title>Yemen fast</title>'"
+        ]
+      ]
+    }
+  ]
+}

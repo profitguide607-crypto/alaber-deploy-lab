@@ -1,0 +1,57 @@
+[
+  {
+    "id": "R10-01",
+    "status": "closed",
+    "description": "Review existing order tracking, posting, identity and scopes before additions"
+  },
+  {
+    "id": "R10-02",
+    "status": "closed",
+    "description": "Separate tracking and customer receipt screens using existing order providers"
+  },
+  {
+    "id": "R10-03",
+    "status": "closed",
+    "description": "Paid, partial and credit receipt validation against actual payment ledger"
+  },
+  {
+    "id": "R10-04",
+    "status": "closed",
+    "description": "Deferred revenue, advances, transit stock and receipt COGS; preserve legacy journals"
+  },
+  {
+    "id": "R10-05",
+    "status": "closed",
+    "description": "Guest-token and authenticated receipt endpoints with typed sync action"
+  },
+  {
+    "id": "R10-06",
+    "status": "closed",
+    "description": "Phone or email, scoped autofill, explicit duplicate registration acknowledgement"
+  },
+  {
+    "id": "R10-07",
+    "status": "closed",
+    "description": "Atomic local storage, company isolation, permissions, rollback and idempotency"
+  },
+  {
+    "id": "R10-08",
+    "status": "closed",
+    "description": "Automated and widget interactions, responsive screenshots and code review"
+  },
+  {
+    "id": "R10-09",
+    "status": "blocked_by_round_scope",
+    "description": "Physical-device acceptance and new Android/Web runtime: no build authorized"
+  },
+  {
+    "id": "R10-10",
+    "status": "not_implemented",
+    "description": "Outbound email/SMS tracking link and secure OTP recovery integration"
+  },
+  {
+    "id": "R10-11",
+    "status": "continuation",
+    "description": "Dedicated return/refund for an unrecognized failed-delivery order"
+  }
+]

@@ -1,0 +1,38 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: real profile source stages and reviews without canonical writes then commits once with original dates/evidence over full AppModule
+00:02 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: real tax source stages and reviews without canonical writes then commits once with original dates/evidence over full AppModule
+00:04 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: profile pending consent rejects changed source before transport
+00:06 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: profile pending consent rejects changed company before transport
+00:07 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: profile pending consent rejects changed credential before transport
+00:09 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: profile pending consent rejects changed cancel before transport
+00:11 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: tax pending consent rejects changed source before transport
+00:13 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: tax pending consent rejects changed company before transport
+00:15 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: tax pending consent rejects changed credential before transport
+00:16 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: tax pending consent rejects changed cancel before transport
+00:18 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: tax snapshot binds storage audit IDs without rewriting payloads or including unrelated company events
+00:20 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: tax snapshot rejects mismatching payload and storage IDs before transport
+00:21 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: differing private logo is preserved as a deferred reference and never becomes a server/public URL
+00:23 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: audit failure rolls historical tax rows, settings head and all receipts back
+00:25 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: two profile revisions remain accepted in the definition overlay without changing source data
+00:27 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: settings refuses altered authenticated workspace review before owner consent
+00:29 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: settings refuses altered authenticated target review before owner consent
+00:30 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: settings refuses altered authenticated page review before owner consent
+00:32 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: settings refuses altered authenticated preflight review before owner consent
+00:34 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: altered source_hash receipt stays unconfirmed without automatic replay or false rollback
+00:36 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: altered command_hash receipt stays unconfirmed without automatic replay or false rollback
+00:38 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: altered target_hash receipt stays unconfirmed without automatic replay or false rollback
+00:39 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: altered owner_confirmations_required receipt stays unconfirmed without automatic replay or false rollback
+00:41 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: altered settings_reconciled receipt stays unconfirmed without automatic replay or false rollback
+00:43 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: altered authority_activated receipt stays unconfirmed without automatic replay or false rollback
+00:45 +25: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart
+00:47 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: (setUpAll)
+00:47 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: ar profile dialog reviews exact metadata at 390px and requires one final owner consent
+00:57 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: en profile dialog reviews exact metadata at 390px and requires one final owner consent
+01:05 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: profile cancel after preflight never applies metadata or consent
+01:11 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: profile source change disables visible consent without replay
+01:18 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: ar tax dialog reviews exact metadata at 390px and requires one final owner consent
+01:26 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: en tax dialog reviews exact metadata at 390px and requires one final owner consent
+01:33 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: tax cancel after preflight never applies metadata or consent
+01:40 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: tax source change disables visible consent without replay
+01:47 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: (tearDownAll)
+01:47 +33: All tests passed!

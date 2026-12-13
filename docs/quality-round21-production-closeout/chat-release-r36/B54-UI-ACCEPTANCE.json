@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "version": "3.1.0+54",
+  "checks": [
+    "live_new_build_personal_assistant_question_and_archived_local_answer",
+    "archive_survives_navigation_without_resending",
+    "mobile_390_real_keyboard_input_and_explicit_send",
+    "company_scoped_personal_archive_isolated"
+  ],
+  "errors": [],
+  "real_browser_ui": true,
+  "direct_database_access": false,
+  "financial_transactions_created": false,
+  "public_backend_accepted": false
+}

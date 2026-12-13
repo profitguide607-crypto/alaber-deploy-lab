@@ -1,0 +1,18 @@
+{
+  "scope": "CURRENT_EXECUTION_SANDBOX_ONLY_NOT_DEPLOYED_SERVER",
+  "method": "Read-only command availability and device-path existence; no installation/provisioning/TPM writes/network login.",
+  "tools": {
+    "tpm2_nvread": false,
+    "tpm2_nvincrement": false,
+    "tpm2_getcap": false
+  },
+  "devices": {
+    "/dev/tpm0": false,
+    "/dev/tpmrm0": false,
+    "/sys/class/tpm": false
+  },
+  "deployed_server_identity_or_readonly_session_available": false,
+  "deployed_server_inspected": false,
+  "existing_recorded_deployed_witness_connected": false,
+  "conclusion": "No actual non-rollback provider or deployed-host attestation was verified. Local absence does NOT establish remote-host absence."
+}

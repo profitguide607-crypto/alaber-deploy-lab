@@ -1,0 +1,55 @@
+{
+  "inventory_test_files": 325,
+  "serial": {
+    "passed_observed": 102,
+    "failed_observed": 6,
+    "skipped_observed": 0,
+    "not_executed": null,
+    "timed_out_test_count": null,
+    "exit": 124,
+    "complete": false,
+    "errors": [
+      {
+        "test": "دورات البيع على الحسابات التحليلية تحويل عملة: يُطبَّق سعر الصرف عند الترحيل فقط ويبقى متوازناً",
+        "error": "Bad state: foreign_monetary_position_required"
+      },
+      {
+        "test": "new warehouse hint keys exist in AR and EN",
+        "error": "Expected: true"
+      },
+      {
+        "test": "الرد التلقائي يغطي الأسعار والتوصيل والمرتجعات",
+        "error": "Expected: contains 'ريال يمني'"
+      },
+      {
+        "test": "debounced contextual suggestions select a real record and preserve phone",
+        "error": "Test failed. See exception logs above."
+      },
+      {
+        "test": "magnifier opens separate locked contextual screen and returns result",
+        "error": "Test failed. See exception logs above."
+      },
+      {
+        "test": "inventory screen projects existing stock book without duplicating stock or companies",
+        "error": "Bad state: stock_posting_account_invalid"
+      }
+    ]
+  },
+  "concurrency_2": {
+    "passed_observed": 46,
+    "failed_observed": 1,
+    "skipped_observed": 0,
+    "not_executed": null,
+    "timed_out_test_count": null,
+    "exit": null,
+    "complete": false,
+    "errors": [
+      {
+        "test": "دورات البيع على الحسابات التحليلية تحويل عملة: يُطبَّق سعر الصرف عند الترحيل فقط ويبقى متوازناً",
+        "error": "Bad state: foreign_monetary_position_required"
+      }
+    ]
+  },
+  "hosted_run": 45881988365,
+  "oom": "Linux killed dart:frontend_s at 19:10:27 and 19:12:00; no full pass proven"
+}

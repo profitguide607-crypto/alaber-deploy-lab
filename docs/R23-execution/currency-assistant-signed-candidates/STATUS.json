@@ -1,0 +1,329 @@
+{
+  "date": "2026-11-13",
+  "source_commit": "0b53d8ea0554c6bb8ae9c3c75128826859ad57f9",
+  "version": "3.1.0+60",
+  "repository": "https://github.com/yemenfasterb/Yemenfast11.11.2026",
+  "production_ready": false,
+  "all_project_gaps_closed": false,
+  "architecture_redesigned": false,
+  "application_identity_changed": false,
+  "new_signing_keys_generated": false,
+  "paid_ai_services_used": false,
+  "billing_settings_changed": false,
+  "flutter_currency_assistant_tests": 71,
+  "flutter_native_sync_tests": 65,
+  "flutter_skipped_native_integration": 2,
+  "server_security_and_metadata_tests": 50,
+  "packaging_tests": 13,
+  "workflow_policy_tests": 26,
+  "release_delivery_tests": 9,
+  "flutter_analysis_clean": true,
+  "typescript_clean": true,
+  "runtime_npm_audit_reported_vulnerabilities": 0,
+  "secret_pattern_scope": "tracked text paths only; not proof of total absence in archives/history",
+  "tracked_secret_pattern_matches": 0,
+  "real_currency_ui_verified": true,
+  "real_assistant_privacy_and_refusal_ui_verified": true,
+  "messaging_inbox_ui_verified": true,
+  "peer_to_peer_chat_delivery_verified": false,
+  "ui_compiled_source": "4131c679e7bee8798ab46316c91ea75216dc8037",
+  "ui_current_app_lib_assets_web_identical": true,
+  "android_arm64_node_elf_load_align": "0x4000; runtime library only, not all APK libraries or device acceptance",
+  "signed_candidate_set_verified": true,
+  "build": {
+    "repository": "yemenfasterb/Yemenfast11.11.2026",
+    "workflow": "r23-review-candidates.yml",
+    "source_commit": "0b53d8ea0554c6bb8ae9c3c75128826859ad57f9",
+    "dispatch_accepted": true,
+    "remote_verified": true,
+    "signer_identity_changed": false,
+    "billing_settings_changed": false,
+    "paid_ai_service_used": false,
+    "production_ready": false,
+    "purpose": "original_signed_acceptance_candidates_not_production_approval",
+    "run_id": 43142149762,
+    "run_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/43142149762",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 130931415125,
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success",
+        "active_steps": [],
+        "failed_steps": []
+      },
+      {
+        "id": 130932130508,
+        "name": "native_linux",
+        "status": "completed",
+        "conclusion": "success",
+        "active_steps": [],
+        "failed_steps": []
+      },
+      {
+        "id": 130932130578,
+        "name": "web",
+        "status": "completed",
+        "conclusion": "success",
+        "active_steps": [],
+        "failed_steps": []
+      },
+      {
+        "id": 130932130617,
+        "name": "android",
+        "status": "completed",
+        "conclusion": "success",
+        "active_steps": [],
+        "failed_steps": []
+      },
+      {
+        "id": 130932130771,
+        "name": "native_windows",
+        "status": "completed",
+        "conclusion": "success",
+        "active_steps": [],
+        "failed_steps": []
+      },
+      {
+        "id": 130948361703,
+        "name": "publish_review",
+        "status": "completed",
+        "conclusion": "success",
+        "active_steps": [],
+        "failed_steps": []
+      }
+    ]
+  },
+  "release": {
+    "source_commit": "0b53d8ea0554c6bb8ae9c3c75128826859ad57f9",
+    "tag": "alaber-review-b60-0b53d8ea0554",
+    "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/alaber-review-b60-0b53d8ea0554",
+    "draft": false,
+    "prerelease": true,
+    "production_ready": false,
+    "checked_delivery_manifests": [
+      "android",
+      "web",
+      "native",
+      "windows"
+    ],
+    "all_four_platform_manifests_verified": true,
+    "assets": [
+      {
+        "name": "AlABER-Android-3.1.0-b60-arm64.apk",
+        "bytes": 66731194,
+        "digest": "sha256:e1c3444e4b7a42244888ab91b7dc9c904ae4fe180f11298d655de11c755639ec",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/AlABER-Android-3.1.0-b60-arm64.apk"
+      },
+      {
+        "name": "AlABER-Android-3.1.0-b60-arm64.apk.signing.txt",
+        "bytes": 1053,
+        "digest": "sha256:10967b982612ceecc889a872ff78b822c17b3a72ff2647f746b6f426f96fcffc",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/AlABER-Android-3.1.0-b60-arm64.apk.signing.txt"
+      },
+      {
+        "name": "AlABER-Android-3.1.0-b60-armv7.apk",
+        "bytes": 66074692,
+        "digest": "sha256:ddfb8532e2f95790c8964826cf37e6867180b48f59b3c11e35deeb03a89752bf",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/AlABER-Android-3.1.0-b60-armv7.apk"
+      },
+      {
+        "name": "AlABER-Android-3.1.0-b60-armv7.apk.signing.txt",
+        "bytes": 1053,
+        "digest": "sha256:10967b982612ceecc889a872ff78b822c17b3a72ff2647f746b6f426f96fcffc",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/AlABER-Android-3.1.0-b60-armv7.apk.signing.txt"
+      },
+      {
+        "name": "AlABER-Android-3.1.0-b60.aab",
+        "bytes": 136847325,
+        "digest": "sha256:c87c7fffd04db151a315a5b2e3ee836f2cc34bc5cb2b27004cbf69adca9ffdf8",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/AlABER-Android-3.1.0-b60.aab"
+      },
+      {
+        "name": "AlABER-Android-3.1.0-b60.aab.signing.txt",
+        "bytes": 810,
+        "digest": "sha256:913e235b8616f8470ddbb7c89635adc5e4ad0b592bbcf3a054dbecf70e06548d",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/AlABER-Android-3.1.0-b60.aab.signing.txt"
+      },
+      {
+        "name": "AlABER-Android-3.1.0-b60.aab.verify.txt",
+        "bytes": 74561,
+        "digest": "sha256:7b440ddf108c54b9a8fce3e1c202814b1f6b277372b6602d86610c9c062560e6",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/AlABER-Android-3.1.0-b60.aab.verify.txt"
+      },
+      {
+        "name": "AlABER-Currency-Assistant-Security-Evidence.zip",
+        "bytes": 757080,
+        "digest": "sha256:6ae6ef32a01ed85e308c9b6f9b069ac554de47a11344fd906b5cac3b1dcdcdc1",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/AlABER-Currency-Assistant-Security-Evidence.zip"
+      },
+      {
+        "name": "AlABER-Linux-3.1.0-b60-review.tar.gz",
+        "bytes": 80313509,
+        "digest": "sha256:442d16f5a7dfc0d559d90f80a3b1cacb547e5dcad4d99b3315b258e321323cdc",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/AlABER-Linux-3.1.0-b60-review.tar.gz"
+      },
+      {
+        "name": "AlABER-Source-3.1.0-b60.zip",
+        "bytes": 95148746,
+        "digest": "sha256:b59ae0fd23d8767bc788e8ad9603b6c40626bf0a9985eeaf38b78acab851d6bd",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/AlABER-Source-3.1.0-b60.zip"
+      },
+      {
+        "name": "AlABER-Web-V26-3.1.0-b60.zip",
+        "bytes": 18783370,
+        "digest": "sha256:437918e3d3ef2ccfb38e07a99ed152cc3e71721b13c515d8317859aa7824757e",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/AlABER-Web-V26-3.1.0-b60.zip"
+      },
+      {
+        "name": "AlABER-Windows-3.1.0-b60-review.zip",
+        "bytes": 77448236,
+        "digest": "sha256:3de34edf98e43403fe7eefe06866382dd9db0b2a17178db9249f7d3c4425f07f",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/AlABER-Windows-3.1.0-b60-review.zip"
+      },
+      {
+        "name": "android-DELIVERY-MANIFEST.json",
+        "bytes": 2012,
+        "digest": "sha256:2baeace563ad52604580a1d8fdee14788d61a81c8ad9974414da2ddd5b2b1087",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/android-DELIVERY-MANIFEST.json"
+      },
+      {
+        "name": "android-SHA256SUMS.txt",
+        "bytes": 297,
+        "digest": "sha256:39afe3e8e409e30c9abf48fbdb3bc48e760472499029784995e4d3d3753b5671",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/android-SHA256SUMS.txt"
+      },
+      {
+        "name": "android-SOURCE-REVIEW.json",
+        "bytes": 133,
+        "digest": "sha256:9561fbf92c2f3f38bf4d99cfd559d7ff9aa16fd4214cfd62d5687d92e12f24ec",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/android-SOURCE-REVIEW.json"
+      },
+      {
+        "name": "android-VERSION-VERIFIED.json",
+        "bytes": 180,
+        "digest": "sha256:f69b72f9a10392fa5a8263f96d7e47eb5c439c53c6b35ca5889abad7d7d23e5f",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/android-VERSION-VERIFIED.json"
+      },
+      {
+        "name": "mobile-runtime.json",
+        "bytes": 691,
+        "digest": "sha256:fe068fe816e8e18a9179fe903d088dc4f7462e18d03966b1086dbe4420836e42",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/mobile-runtime.json"
+      },
+      {
+        "name": "native-capsule.json",
+        "bytes": 393,
+        "digest": "sha256:042e53be505ec3191332795385d77d8a80f7be181ecbbbb00158b6cbad39e322",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/native-capsule.json"
+      },
+      {
+        "name": "native-DELIVERY-MANIFEST.json",
+        "bytes": 891,
+        "digest": "sha256:1c17f548d90afe8be6795be06edc046feeb39e56f212a5495925eb4e4a2a02da",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/native-DELIVERY-MANIFEST.json"
+      },
+      {
+        "name": "native-SHA256SUMS.txt",
+        "bytes": 103,
+        "digest": "sha256:5e2e620951c990043d660fe8ba3fc440622e3fa71420ab1ff2dce944cc786ff7",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/native-SHA256SUMS.txt"
+      },
+      {
+        "name": "native-SOURCE-REVIEW.json",
+        "bytes": 158,
+        "digest": "sha256:7f505688fa436a1101b2f563328aab4015d17982302a655ad96f5877d4d4bb5e",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/native-SOURCE-REVIEW.json"
+      },
+      {
+        "name": "native-VERSION-VERIFIED.json",
+        "bytes": 182,
+        "digest": "sha256:67d1564bb4e395329dd70992340fe54119750f038604e4e0c7a75ae7f4a12923",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/native-VERSION-VERIFIED.json"
+      },
+      {
+        "name": "sqlite-native-verification.json",
+        "bytes": 951,
+        "digest": "sha256:caee38b1cd2a1215d776f53571c8b6ef4bd0c3a2e91ea7adc37b1d1c068c706d",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/sqlite-native-verification.json"
+      },
+      {
+        "name": "web-DELIVERY-MANIFEST.json",
+        "bytes": 452,
+        "digest": "sha256:ea96af2b1e0ed60e17d4f347d304ab28d77563622668ebc6178a371c07a04404",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/web-DELIVERY-MANIFEST.json"
+      },
+      {
+        "name": "web-VERSION-VERIFIED.json",
+        "bytes": 175,
+        "digest": "sha256:cb3d53b92669a607770ec5f0f950513e18b5db5583b0fb090b03716ca1ce6a12",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/web-VERSION-VERIFIED.json"
+      },
+      {
+        "name": "windows-DELIVERY-MANIFEST.json",
+        "bytes": 330,
+        "digest": "sha256:73a2304a16873344427a805dbce2c7da0aa943e9cf707643477b1c9d24d2786a",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/windows-DELIVERY-MANIFEST.json"
+      },
+      {
+        "name": "Yemenfast-Current-Source-and-Reports-6c50e86dd315.zip",
+        "bytes": 95913641,
+        "digest": "sha256:9cce28cc8a6bc422de4a6ed380cd69336ca95e0a6e0975e589c0408d280b198a",
+        "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/download/alaber-review-b60-0b53d8ea0554/Yemenfast-Current-Source-and-Reports-6c50e86dd315.zip"
+      }
+    ]
+  },
+  "remaining_production_gates": [
+    {
+      "id": "P0-AUTHORITY",
+      "state": "OPEN_SOURCE_GAP",
+      "reason": "ربط الهوية المحلية والبيانات القائمة بسلطة الخادم غير منفذ/مقبول؛ الحجر 423 محفوظ ولا يُفتح خادم فارغ كسلطة بديلة."
+    },
+    {
+      "id": "P0-LAN",
+      "state": "OPEN_INTEGRATION",
+      "reason": "اكتشاف LAN واقتران TLS موثوق من الواجهة والعودة بين الأجهزة غير معتمد؛ loopback لا يثبت LAN."
+    },
+    {
+      "id": "P0-FULL-DOMAIN",
+      "state": "OPEN_INTEGRATION",
+      "reason": "لم يثبت انتقال كل المجالات وتطبيق قرارات التعارض بين أجهزة فعلية؛ الغلاف الذري يغطي المجالات المتزامنة المقبولة فقط."
+    },
+    {
+      "id": "P0-BUSINESS-UI",
+      "state": "AWAITING_APPROVED_UI",
+      "reason": "لا دورة مالية أو تحصيل أو إرجاع فعلية في هذه الجولة؛ يمنع اختلاق بيانات أعمال أو اختبارها عبر API."
+    },
+    {
+      "id": "P0-NATIVE-ANDROID",
+      "state": "ARM_DEVICE_ACCEPTANCE_OPEN",
+      "reason": "نجاح محاكي x86_64 السابق لا يثبت ARM الحقيقي أو الخلفية؛ تأجيل الأجهزة غير مانع لجولة المصدر فقط."
+    },
+    {
+      "id": "P0-BACKUP-RESTORE",
+      "state": "UI_ACCEPTANCE_OPEN",
+      "reason": "لم ينفذ تصدير SQLite والصور واستعادته والتحقق من المحتوى من الواجهة في هذه الجولة."
+    },
+    {
+      "id": "P0-STORES-DEPLOYMENT",
+      "state": "STORE_PUBLICATION_EXCLUDED_BY_OWNER",
+      "reason": "نشر المتاجر مستبعد بتوجيه المالك؛ ليس مانعاً لحفظ الحزم. اتصال LAN الآمن يبقى بوابة برمجية مستقلة.",
+      "blocking_for_private_package_archive": false
+    },
+    {
+      "id": "P0-NATIVE-IOS",
+      "state": "OPEN_PREVIOUS_SCOPE",
+      "reason": "غير مدرج في حزم Android/Windows/Web المطلوبة حالياً، لكنه يظل فجوة سابقة ولم يُعلن تنفيذه."
+    }
+  ],
+  "private_package_archive_ready": true,
+  "private_package_repository": "https://github.com/yemenfasterb/Yemenfast-Private-Packages",
+  "private_package_release": "https://github.com/yemenfasterb/Yemenfast-Private-Packages/releases/tag/alaber-b60-0b53d8ea0554",
+  "stores_published": false,
+  "store_publication_in_scope": false,
+  "functional_production_ready": false,
+  "embedded_server_included": true,
+  "b60_review_auto_server_start_enabled": false
+}

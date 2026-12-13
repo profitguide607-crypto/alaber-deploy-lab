@@ -1,0 +1,31 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":22658,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":4}
+{"count":1,"time":12,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1846}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":12,"line":null,"column":null,"url":null},"type":"group","time":1849}
+{"test":{"id":3,"name":"selected changed-source preview explicitly includes full definition proof and exact add/remove delta, then independent commit","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":13,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"testStart","time":1849}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2342}
+{"test":{"id":4,"name":"before-unknown permission delta cannot become consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":55,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"testStart","time":2343}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2536}
+{"test":{"id":5,"name":"after-mismatch permission delta cannot become consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":55,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"testStart","time":2537}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2722}
+{"test":{"id":6,"name":"duplicate permission delta cannot become consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":55,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"testStart","time":2723}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2911}
+{"test":{"id":7,"name":"unsorted permission delta cannot become consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":55,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"testStart","time":2913}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3086}
+{"test":{"id":8,"name":"added permission delta cannot become consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":55,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"testStart","time":3086}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3253}
+{"test":{"id":9,"name":"removed permission delta cannot become consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":55,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"testStart","time":3254}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3430}
+{"test":{"id":10,"name":"mode permission delta cannot become consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":55,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"testStart","time":3430}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3595}
+{"test":{"id":11,"name":"count permission delta cannot become consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":55,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"testStart","time":3595}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3756}
+{"test":{"id":12,"name":"source changes after preview cancel policy commit without local fallback","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":99,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"testStart","time":3757}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3926}
+{"test":{"id":13,"name":"matching current and source policy is a no-op","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":120,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"testStart","time":3927}
+{"testID":13,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4096}
+{"test":{"id":14,"name":"committed changed-source policy must carry the correct policy receipt flag","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":135,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart"},"type":"testStart","time":4096}
+{"testID":14,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4264}
+{"success":true,"type":"done","time":4283}

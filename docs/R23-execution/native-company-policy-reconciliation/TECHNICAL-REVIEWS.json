@@ -1,0 +1,29 @@
+{
+  "independent_human_audit_claimed": false,
+  "owner_requirement": "Assistant technical reviews are authorized, and only one current owner confirmation is required. Original mapping actor metadata is not a fabricated new owner approval.",
+  "passes": [
+    {
+      "name": "Source/ownership/transport technical pass",
+      "performed_by": "Assistant code inspection and targeted metadata rejection cases",
+      "result": "PASS_WITH_STATED_SCOPE",
+      "checks": [
+        "Exact typed source keys, same-company scope, original revision/evidence and dedicated distinct active expense accounts with original role and functional currency.",
+        "Two signed independent-purpose checks; no hidden source/target writes in preview, pages or preflight; source/history/current context checked before and after awaits.",
+        "All review pages and hashes must be read before preflight/commit; origin/private-frame/MAC route boundaries remain inherited from existing transport.",
+        "Private payload/credentials are not placed in receipt, history journal or UI; only policy data, hashes and original policy evidence are retained."
+      ]
+    },
+    {
+      "name": "Target/transaction/integration technical pass",
+      "performed_by": "Assistant separate evidence and preservation review plus regression suites",
+      "result": "PASS_FOR_FISCAL_COST_METADATA_NOT_FULL_PRODUCTION",
+      "checks": [
+        "257 server and 228 Flutter cases pass, including 67 new policy metadata cases and 25 real full-AppModule/UI cases.",
+        "Audit, fiscal write, mutable receipt or immutable seal failure rolls the full operation back; stale/old/missing approvals cannot write.",
+        "Original source revision 7 and mapping revision 3 are preserved separately from target revision 1; normal audited fiscal revision changes preserve mappings.",
+        "Missing audit/receipt and coordinated changes fail against existing immutable 079 seals; account/currency drift and unauthorized readers fail closed.",
+        "No migration/manifest v2/transport-size change; all 83 migration bytes and protected source hashes verified; no business transactions or publication."
+      ]
+    }
+  ]
+}

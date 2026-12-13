@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "source_commit": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+  "version": "3.1.0+59",
+  "real_browser_ui": true,
+  "isolated_neutral_browser": true,
+  "checks": [
+    "fresh_neutral_browser_forces_password_change",
+    "original_server_asset_visible_with_verified_integrity",
+    "runtime_and_business_authority_not_falsely_presented_as_ready",
+    "local_owner_not_promoted_to_remote_server_identity",
+    "existing_account_password_route_preserved",
+    "account_ui_observed_320_390_900"
+  ],
+  "errors": [],
+  "commercial_transactions_created": false,
+  "direct_database_access": false,
+  "production_ready": false
+}

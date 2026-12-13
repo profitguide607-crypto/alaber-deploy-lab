@@ -1,0 +1,36 @@
+{
+  "implemented_and_tested": [
+    "Explicit existing local owner password verification and separate transfer confirmation inside the existing local-server package panel",
+    "Real atomic INSERT into canonical users/account_contacts, exact existing user IDs and login aliases, compatible existing Argon2id verifiers; no password reset, synthetic owner or merged contact identities",
+    "Original persisted company-role/permission snapshots retained immutably for later exact reconciliation; NO active company access or grants applied",
+    "Native-only endpoint requires loopback/no browser Origin or Fetch context and a valid MAC+AES-256-GCM frame bound to the private launch secret and workspace; raw launch secret NEVER sent over HTTP",
+    "Directional HMAC authenticates request and receipt; unknown/forged server or re-bound port cannot extract existing verifiers from the encrypted body or forge confirmation",
+    "Immutable receipt and identity audit commit with all imported users/contacts in one transaction; audit failure rolls back all inserts",
+    "Same source manifest/hash/operation survives a discarded acknowledgment; re-encryption can use a fresh IV without duplicate identities or audit",
+    "Existing accounts in target are not overwritten or merged; exact two closed disabled migration placeholders are preserved, never deleted; malformed, changed-source, cross-workspace or conflicting import fails closed",
+    "Context/credential snapshots rechecked before and after transfer; no local entity, session, credential, network, sync flag, outbox or restore-quarantine writes"
+  ],
+  "test_scope": {
+    "real_cross_runtime": "Dart AES-GCM/HMAC -> actual server/scripts/native-host-entry.mjs -> production AppModule with a temporary isolated metadata SQLite file. Imported exact IDs, same-key replay verified, normal /auth/login still HTTP 423.",
+    "imposter": "A test loopback server copied the PUBLIC health launchProof; captured request had ciphertext only, no plaintext verifier/password/login identifier/private nonce, and its forged receipt was rejected.",
+    "server": "Real HTTP import, atomic audit-failure rollback, retained contacts with shared phone, preserved verifiers, no role/permission promotion, immutable receipt; scratch v77->v78 preserves all old identities/checksums.",
+    "widgets": "5 actual Widget tap/layout tests: owner verification, separate confirmation, cancel, scope change and 390px ar/en. Mock process for Widgets, not published-web/device acceptance.",
+    "no_business_fixtures": true,
+    "physical_android_ios_native_acceptance": false,
+    "signed_runtime_capsule_acceptance": false,
+    "real_user_workspace_migrated": false
+  },
+  "open_software": [
+    "Company/account/warehouse ID reconciliation into canonical tables and least-privilege activation of preserved scope sets",
+    "Atomic import/reconciliation of existing business/history/media/outbox and durable unknown-result/conflict handling across all current domains",
+    "Guest cart/order/history/receipt/activation acceptance through actual original UI paths",
+    "Name+phone secure device enrollment, key challenge/revocation, biometric recovery and Passkeys",
+    "Complete chat share/forward/voice/media integration, reference-based assistant artwork and complete copy/dead-code audit"
+  ],
+  "open_acceptance": [
+    "Full project analyzer still unpassed due previously evidenced heap limit; 17 changed files clean is NOT full analysis",
+    "Actual owner UI commercial cycle; LAN/TLS two-device full-domain sync; verified SQLite+images backup/restore",
+    "Production environment, signed new candidates and accepted release/deployment gates"
+  ],
+  "production_accepted": false
+}

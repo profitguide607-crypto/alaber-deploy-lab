@@ -1,0 +1,22 @@
+{
+  "required_independent_reviews": 2,
+  "completed_independent_reviews": 0,
+  "approved_independent_reviews": 0,
+  "attempted_submissions": 1,
+  "executing_reviewer_tasks": 0,
+  "second_review_submitted": false,
+  "submission_result": {
+    "status": "BLOCKED_BEFORE_SUBMISSION",
+    "code": "free_plan_block",
+    "description": "Independent reviewer service refused submission under account plan/credit requirement. No review task ran. No retry through another identity/provider."
+  },
+  "reviewed_release_sha": null,
+  "self_inspection_is_not_independent_review": true,
+  "activation_allowed": false,
+  "candidate_source_sha256": {
+    "app/lib/core/media/private_media_crypto.dart": "97c0fbc1a5f74aca9c9cc4f2df31e52f8bb6209f99b0983f7abdd4b8f98d272f",
+    "app/lib/core/media/private_media_keys.dart": "1a1d5a1b1dfbd037a2a13388eff7da680dd2b7b85953deab23fb9b652adeec6e",
+    "app/lib/core/media/private_media_ledger.dart": "46416bc75702fc05fcdb9279294a35c0e456a9e9974a4d6aa858ebd6c120cd5c",
+    "app/lib/core/media/private_media_vault.dart": "6b8c365ffa5ebeedfa09734aa22c20450e0d428a33074c50ea14c325920b2c54"
+  }
+}

@@ -1,0 +1,414 @@
+{
+  "baseline_commit": "d54bfbfb05d42465408e3ae0476c14af78adea89",
+  "approved_by_user": true,
+  "baseline_accepted": 14,
+  "total_gates": 38,
+  "acceptance_percent": 36.8,
+  "product_completion_percent": null,
+  "product_completion_reason": "لا توجد أوزان نطاق منتج مقيسة ومعتمدة؛ نسبة البوابات ليست نسبة اكتمال المنتج",
+  "baseline_sha256": "9e7f44ea7af609767762d6a258be0cf05dc73ec6320bb37173bd14e21e6c551b",
+  "gates": [
+    {
+      "id": "G1.1",
+      "title": "نتيجة الفترة المحلية ومصالحتها في R17",
+      "accepted": true,
+      "evidence": "docs/quality-round17-closure-progress/reconciliation.json",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G1.2",
+      "title": "الإقفال السنوي الفعلي",
+      "accepted": false,
+      "evidence": "غير منفذ؛ المراجعة قراءة فقط",
+      "implementation_commit": "da584571102c7cfcbba30d876218fc05634f6ab7",
+      "new_evidence": [
+        "affected-tests-final.txt",
+        "flutter-analyze.txt"
+      ],
+      "status": "implemented_partial_not_gate_accepted",
+      "implementation_note": "كشف بقايا نتيجة السنوات السابقة والتحقق الحسابي، لا تنفيذ الإقفال السنوي"
+    },
+    {
+      "id": "G1.3",
+      "title": "الافتتاح الفعلي ومطابقة الأرصدة",
+      "accepted": false,
+      "evidence": "لم يثبت بمستندات افتتاح وإقفال",
+      "implementation_commit": "da584571102c7cfcbba30d876218fc05634f6ab7",
+      "new_evidence": [
+        "affected-tests-final.txt",
+        "flutter-analyze.txt"
+      ],
+      "status": "implemented_partial_not_gate_accepted",
+      "implementation_note": "تحقق افتتاحي + حركة = ختامي، لا مستند افتتاح جديد"
+    },
+    {
+      "id": "G1.4",
+      "title": "انتقال الفروق غير المحققة",
+      "accepted": false,
+      "evidence": "حواجز السنوات ما زالت فعالة",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G1.5",
+      "title": "العكس وإعادة التصنيف بين السنوات",
+      "accepted": false,
+      "evidence": "لم يقبل عبر الواجهة",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G1.6",
+      "title": "قبول منع الترحيل إلى فترة مغلقة في المسار النهائي",
+      "accepted": false,
+      "evidence": "فحص المصدر ليس قبول واجهة",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G2.1",
+      "title": "مردود قبل السداد",
+      "accepted": true,
+      "evidence": "docs/quality-round17-closure-progress/before-return-run.txt",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G2.2",
+      "title": "مردود بعد سداد جزئي",
+      "accepted": true,
+      "evidence": "docs/quality-round17-closure-progress/partial-return-run.txt",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G2.3",
+      "title": "مردود بعد السداد الكامل واسترداد نقدي مرتبط",
+      "accepted": true,
+      "evidence": "docs/quality-round16-return-finance/",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G2.4",
+      "title": "مردود بعد إعادة تقييم الذمة ضمن السنة",
+      "accepted": true,
+      "evidence": "docs/quality-round17-closure-progress/revalued-return-run.txt",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G2.5",
+      "title": "نقص جرد بالتكلفة المرجحة",
+      "accepted": true,
+      "evidence": "docs/quality-round17-closure-progress/reconciliation.json",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G2.6",
+      "title": "حركات تقريب غير صفري مع أثر متوازن",
+      "accepted": true,
+      "evidence": "docs/quality-round17-closure-progress/rounding-return-run.txt",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G2.7",
+      "title": "تحويل USD إلى EUR",
+      "accepted": true,
+      "evidence": "docs/quality-round16-closure-attempt/",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G2.8",
+      "title": "التاريخ القديم للسداد بعد إعادة التقييم",
+      "accepted": false,
+      "evidence": "حارس المراجعة ما زال مانعاً",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "source_implemented_financial_acceptance_pending",
+      "latest_implementation_commit": "ba39ef9bc450f94ecff9f610696f302811195a3f",
+      "followup_note": "مسار تصحيح مستقل مرتبط بالسداد وإعادة تصنيف في السداد الجديد؛ الفواتير القائمة المقروءة لا تحتوي تصحيحاً مفقوداً، ولم تُنشأ معاملة بديلة لإظهار نجاح."
+    },
+    {
+      "id": "G3.1",
+      "title": "الكتالوج والبحث والتصفية وتطابق العرض",
+      "accepted": false,
+      "evidence": "عرض منتج سابق لا يغطي دورة قبول المتجر",
+      "implementation_commit": "3fa123c02fc6937a2d231ca880844d02feee36b9",
+      "new_evidence": [
+        "affected-tests-final.txt",
+        "flutter-analyze.txt",
+        "docs/quality-round18-payment-delivery/actual-ui-verification.json",
+        "docs/quality-round18-payment-delivery/transfer-evidence-tests.txt"
+      ],
+      "status": "partial_implementation_and_UI_observation_not_gate_accepted",
+      "implementation_note": "فتح المنتج القائم فعلياً وقراءة السعر والتوفر؛ لا يثبت اكتمال البحث والتصفية والمتغيرات.",
+      "previous_implementation_commit": "3b2a14bc190a73ca41ed5d9ccbd6c76672587a64"
+    },
+    {
+      "id": "G3.2",
+      "title": "إنشاء الطلب وحجز المخزون دون تكرار",
+      "accepted": false,
+      "evidence": "لم ينفذ قبول R18",
+      "implementation_commit": "3fa123c02fc6937a2d231ca880844d02feee36b9",
+      "new_evidence": [
+        "affected-tests-final.txt",
+        "flutter-analyze.txt",
+        "docs/quality-round18-payment-delivery/actual-ui-verification.json",
+        "docs/quality-round18-payment-delivery/transfer-evidence-tests.txt"
+      ],
+      "status": "partial_implementation_and_UI_observation_not_gate_accepted",
+      "implementation_note": "نجحت إضافة سطر واحد للسلة وبقاؤه بعد إعادة الفتح؛ لم ينشأ طلب، التوصيل بلا فئة معتمدة بعملة الطلب.",
+      "previous_implementation_commit": "89c3d8932c819b235d8aeaaf797545bb5e7fb871",
+      "followup_note": "فئات التوصيل فارغة في إدارة الشحن؛ سجلات البنوك والمحافظ وطرق الدفع فارغة. لا بيانات تجارية معتمدة لاستكمال النشر، ولا مبلغ وصول حقيقي للتحقق."
+    },
+    {
+      "id": "G3.3",
+      "title": "انتقالات التعديل والإلغاء والتسليم",
+      "accepted": false,
+      "evidence": "قرارات تاريخية دون مصالحة مكتملة",
+      "implementation_commit": "c9c7a9e3617a618abbc26578ec2b540824d95006",
+      "new_evidence": [
+        "docs/quality-round18-payment-delivery/actual-ui-verification.json",
+        "docs/quality-round18-payment-delivery/transfer-evidence-tests.txt"
+      ],
+      "status": "partial_implementation_and_UI_observation_not_gate_accepted",
+      "previous_implementation_commit": null,
+      "implementation_note": "حماية الموافقة والتجهيز والشحن من تحويل غير موثق أضيفت للمصدر؛ قبول دورة الانتقالات غير منفذ."
+    },
+    {
+      "id": "G3.4",
+      "title": "البيع النقدي والآجل والتحصيل",
+      "accepted": false,
+      "evidence": "لم يثبت القبول الشامل",
+      "implementation_commit": "c9c7a9e3617a618abbc26578ec2b540824d95006",
+      "new_evidence": [
+        "docs/quality-round18-payment-delivery/actual-ui-verification.json",
+        "docs/quality-round18-payment-delivery/transfer-evidence-tests.txt"
+      ],
+      "status": "partial_implementation_and_UI_observation_not_gate_accepted",
+      "previous_implementation_commit": null,
+      "implementation_note": "اشتراط التحقق اليدوي المستقل وربط السند والعميل والقيد الفعلي؛ 24 تحققاً للقراءة فقط لا تثبت تحصيلاً فعلياً.",
+      "followup_note": "فئات التوصيل فارغة في إدارة الشحن؛ سجلات البنوك والمحافظ وطرق الدفع فارغة. لا بيانات تجارية معتمدة لاستكمال النشر، ولا مبلغ وصول حقيقي للتحقق."
+    },
+    {
+      "id": "G3.5",
+      "title": "مرتجع البيع والاسترداد وتكلفة البضاعة",
+      "accepted": false,
+      "evidence": "الربط بالمزود والدفتر غير مكتمل",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G3.6",
+      "title": "العملاء والعناوين وسجل الطلبات",
+      "accepted": false,
+      "evidence": "لم يثبت القبول الشامل",
+      "implementation_commit": "3fa123c02fc6937a2d231ca880844d02feee36b9",
+      "new_evidence": [
+        "affected-tests-final.txt",
+        "flutter-analyze.txt",
+        "docs/quality-round18-payment-delivery/actual-ui-verification.json",
+        "docs/quality-round18-payment-delivery/transfer-evidence-tests.txt"
+      ],
+      "status": "partial_implementation_and_UI_observation_not_gate_accepted",
+      "implementation_note": "تمييز الآجل المعتمد عن النقدي غير المحصل؛ لا قبول للعناوين والخرائط ودورة حساب العميل.",
+      "previous_implementation_commit": "89c3d8932c819b235d8aeaaf797545bb5e7fb871"
+    },
+    {
+      "id": "G4.1",
+      "title": "ميزان المراجعة المحلي",
+      "accepted": true,
+      "evidence": "docs/quality-round17-closure-progress/ui/trial-balance.csv",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G4.2",
+      "title": "القوائم المالية المحلية",
+      "accepted": true,
+      "evidence": "docs/quality-round17-closure-progress/reconciliation.json",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G4.3",
+      "title": "كشف المورد ومطابقته مع السيطرة",
+      "accepted": true,
+      "evidence": "docs/quality-round17-closure-progress/statement-run.txt",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G4.4",
+      "title": "كشف العملاء وأعمار الذمم",
+      "accepted": false,
+      "evidence": "لا قبول شامل متاح",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "source_hardened_UI_financial_acceptance_pending",
+      "latest_implementation_commit": "25730c2990df07be819f1778b2bb2c79a463c48e"
+    },
+    {
+      "id": "G4.5",
+      "title": "تقارير المبيعات والفلاتر والتصدير",
+      "accepted": false,
+      "evidence": "لا قبول شامل متاح",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G4.6",
+      "title": "إصلاح ميزانية الخادم عبر الخدمة والواجهة",
+      "accepted": false,
+      "evidence": "أصلحت الصيغة؛ تم تحقق عددي من أدلة سابقة فقط",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G5.1",
+      "title": "القراءة المحلية والحجر بعد الاستعادة",
+      "accepted": true,
+      "evidence": "docs/quality-round17-closure-progress/verification.json",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G5.2",
+      "title": "رسالة قفل التبويب الثاني في التطبيق الكامل",
+      "accepted": true,
+      "evidence": "docs/quality-round18-followup/full-app-lock-acceptance.json",
+      "implementation_commit": "fb0684df03e129bcf85ac186d57ec20feefe04f4",
+      "new_evidence": [
+        "docs/quality-round18-followup/ui/lock-second-tab-rejected.png",
+        "docs/quality-round18-followup/ui/lock-first-tab-still-active.png",
+        "docs/quality-round18-followup/ui/lock-new-owner-after-natural-close.png",
+        "docs/quality-round18-followup/ui-full-app-lock-final.txt"
+      ],
+      "status": "accepted_actual_full_app_UI",
+      "acceptance_date": "2026-11-04",
+      "previous_evidence": "نجح اختبار الوحدة فقط"
+    },
+    {
+      "id": "G5.3",
+      "title": "push/pull مع خادم وهوية معتمدين",
+      "accepted": false,
+      "evidence": "الحجر لم يرفع ولا توجد جلسة خدمة معتمدة",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G5.4",
+      "title": "التعارض وإعادة المحاولة ومنع الكتابة المكررة",
+      "accepted": false,
+      "evidence": "تحسين المصدر ليس قبول خادم",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G5.5",
+      "title": "استئناف محركي مزامنة والجلسات",
+      "accepted": false,
+      "evidence": "أضيف تسلسل مشترك؛ قبول التشغيل معلق",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G5.6",
+      "title": "الأجهزة والمزودات الخارجية",
+      "accepted": false,
+      "evidence": "لا أجهزة أو اعتماد مزود فعلي",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G6.1",
+      "title": "Web محسن إنتاجي",
+      "accepted": false,
+      "evidence": "OOM مثبت؛ لم تكرر المحاولة نفسها",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G6.2",
+      "title": "Android موقع إنتاجياً",
+      "accepted": false,
+      "evidence": "ملف التوقيع المعتمد غير متاح",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G6.3",
+      "title": "iOS عند شمول المنصة",
+      "accepted": false,
+      "evidence": "Linux دون أدوات وتوقيع Apple",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G6.4",
+      "title": "Surge V24 والتحقق من التشغيل",
+      "accepted": false,
+      "evidence": "بوابة الإصدار غير مجتازة؛ لا رابط جديد",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "G6.5",
+      "title": "حزمة مصدر نظيفة ذات بصمة",
+      "accepted": true,
+      "evidence": "SOURCE-SNAPSHOT-INTEGRITY.json",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    },
+    {
+      "id": "G6.6",
+      "title": "SQLite مشفرة مجتازة الاستعادة ومحفوظة",
+      "accepted": true,
+      "evidence": "docs/quality-round17-closure-progress/backup-roundtrip-comparison.json",
+      "implementation_commit": null,
+      "new_evidence": [],
+      "status": "accepted_retained"
+    }
+  ],
+  "implementation_commit": "3b2a14bc190a73ca41ed5d9ccbd6c76672587a64",
+  "accepted_count": 14,
+  "newly_accepted_gates": 0,
+  "all_groups_closed": false,
+  "update_source_commit": "fb0684df03e129bcf85ac186d57ec20feefe04f4",
+  "previous_register_sha256": "b4390426454a3814a01803c51d7e284297956037c05762a29affe1855e28c933",
+  "accepted_gate_count": 15,
+  "total_named_gates": 38,
+  "gate_acceptance_percent": 39.5
+}

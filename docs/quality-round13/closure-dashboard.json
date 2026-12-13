@@ -1,0 +1,66 @@
+{
+  "phase": "R13",
+  "status": "static_source_integrated_NOT_runtime_accepted",
+  "historical_tasks": 211,
+  "new_tasks": 21,
+  "cloud_delivery_source_integrated": true,
+  "cloud_delivery_runtime_accepted": false,
+  "historical_followup": {
+    "R12-18": {
+      "original_status_retained": true,
+      "new_evidence": "R13 source integration and 56 new source assertions",
+      "source_followup": "implemented_not_behaviorally_accepted",
+      "runtime_and_release_status": "blocked_pending_matching_schema_client_server_UI_acceptance"
+    },
+    "R12-16": {
+      "source_followup": "still_pending_real_data_reconciliation"
+    },
+    "R12-17": {
+      "source_followup": "still_not_executed"
+    },
+    "R12-21": {
+      "source_followup": "restore_quarantine_still_active"
+    }
+  },
+  "release_blockers": [
+    {
+      "id": "R13-16",
+      "status": "pending_behavioral_and_migration_acceptance",
+      "priority": "P0",
+      "title": "قبول ترحيل 064 والخادم والعميل المتطابقين، ثم سيناريوهات الواجهة الحقيقية للخصم والضريبة الشاملة/غير الشاملة وفقد التأكيد والاستلام والمرتجعات؛ لم يُنفذ شيء منها."
+    },
+    {
+      "id": "R13-17",
+      "status": "pending_real_data_reconciliation",
+      "priority": "P0",
+      "title": "مصالحة العمليات القديمة غير المؤكدة والتعارضات ونيات إدارة الشحن التي يرفضها الخادم بأدلة مناسبة؛ لا حذف ولا رفع لحظر الاستعادة."
+    },
+    {
+      "id": "R13-18",
+      "status": "pending_failed_delivery_and_cash_refund",
+      "priority": "P0",
+      "title": "إكمال دورة فشل التوصيل قبل الاعتراف المالي مع رد المدفوعات الفعلية ومراجعة الدفع. المردود الحالي رصيد دائن/تخفيض ذمم وليس إثبات تحويل نقدي للعميل."
+    },
+    {
+      "id": "R13-19",
+      "status": "pending_full_repository_and_feature_acceptance",
+      "priority": "P1",
+      "title": "تغطية بقية مستودعات الحفظ المؤجل وقبول الحسابات والعملات والدفع والكتالوج والبحث وواتساب والتقارير وجميع المتطلبات الموروثة؛ لا اعتماد شامل للمنصة."
+    },
+    {
+      "id": "R13-20",
+      "status": "pending_external_configuration",
+      "priority": "P1",
+      "title": "ضبط واعتماد حسابات Meta وwebhook والتخزين وخدمات الدفع والتوقيع والتسويات ومراجعة الخصوصية والتراخيص؛ لا بيانات اعتماد أو أرقام وهمية."
+    },
+    {
+      "id": "R13-21",
+      "status": "blocked_manual_release",
+      "priority": "P0",
+      "title": "بعد اكتمال الخطة واعتماد البوابات: تجربة واجهة جاهزة فقط وSQLite حقيقي مع الصور وقبول التعافي والتزامن ثم بناءات ويب/تطبيق/محلي نظيفة وإصدار مرحلي؛ لا بناء أو نشر الآن."
+    }
+  ],
+  "whole_plan_completed": false,
+  "production_ready": false,
+  "actual_reconciliation_performed": false
+}

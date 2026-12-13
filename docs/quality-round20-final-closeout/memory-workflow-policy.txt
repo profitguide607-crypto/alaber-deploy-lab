@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: manual offline owner candidate passes its narrow policy
+ok 1 - manual offline owner candidate passes its narrow policy
+  ---
+  duration_ms: 2.18045
+  type: 'test'
+  ...
+# Subtest: rejects push trigger
+ok 2 - rejects push trigger
+  ---
+  duration_ms: 0.30234
+  type: 'test'
+  ...
+# Subtest: rejects missing approval
+ok 3 - rejects missing approval
+  ---
+  duration_ms: 0.165145
+  type: 'test'
+  ...
+# Subtest: rejects production escalation
+ok 4 - rejects production escalation
+  ---
+  duration_ms: 0.154194
+  type: 'test'
+  ...
+# Subtest: rejects business tests
+ok 5 - rejects business tests
+  ---
+  duration_ms: 0.199442
+  type: 'test'
+  ...
+# Subtest: rejects business server
+ok 6 - rejects business server
+  ---
+  duration_ms: 0.170767
+  type: 'test'
+  ...
+# Subtest: rejects missing offline
+ok 7 - rejects missing offline
+  ---
+  duration_ms: 0.190686
+  type: 'test'
+  ...
+# Subtest: rejects unapproved flutter suite
+ok 8 - rejects unapproved flutter suite
+  ---
+  duration_ms: 0.19374
+  type: 'test'
+  ...
+# Subtest: rejects unknown node suite
+ok 9 - rejects unknown node suite
+  ---
+  duration_ms: 0.354789
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 67.45927

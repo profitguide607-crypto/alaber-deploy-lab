@@ -1,0 +1,22 @@
+{
+  "continued_from": "b6d69a6ffd59c7c8a911aad5583caaab7db9ad4c",
+  "version": "3.1.0+36",
+  "tests_passed": 45,
+  "node_contracts_passed": 25,
+  "changes": [
+    "short route-owned cart overlay; no snackbar queue",
+    "desktop light unselected labels gold, mobile unchanged",
+    "notification header reuses authorized inbox; assistant omitted on narrow display",
+    "header title21to20; search icon20",
+    "visible multi-currency create selection and edit action, guarded same-account persistence",
+    "native browser zoom viewport restored; ctrl-wheel default not canceled",
+    "startup cache cleanup timeout1200ms without deleting private storage"
+  ],
+  "remaining": "Real UI recheck and trial setup/cycle after candidate build; physical touch/Android/printers still pending",
+  "production_allowed": false,
+  "source_archive_created": false,
+  "reason_policy": "Optional inventory note; immutable actor, before/after, stock journal and replay guards retained",
+  "tests_current_passed": 22,
+  "node_current_passed": 25,
+  "build_status": "clean candidate build next"
+}

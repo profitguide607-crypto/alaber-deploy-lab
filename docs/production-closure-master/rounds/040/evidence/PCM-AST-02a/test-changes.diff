@@ -1,0 +1,114 @@
+diff --git a/app/test/core/assistant_repository_company_boundaries_readonly_test.dart b/app/test/core/assistant_repository_company_boundaries_readonly_test.dart
+index cc3a02b..8455b76 100644
+--- a/app/test/core/assistant_repository_company_boundaries_readonly_test.dart
++++ b/app/test/core/assistant_repository_company_boundaries_readonly_test.dart
+@@ -88,69 +88,65 @@ Future<String> _approved(
+ }
+ 
+ void main() {
+-  final debugError = isA<AssertionError>().having(
+-    (x) => '$x',
+-    'assertion',
+-    contains('A provider cannot depend on itself'),
++  test(
++    'draft save succeeds and retry with the same ID keeps one row',
++    () async {
++      final f = GuestProbeFixture();
++      addTearDown(f.close);
++      await _init(f);
++      var service = (await _select(f, guestCompany))!;
++      await service.saveDraft(_question, 'retry marker', draftId: 'request-1');
++      service = (await _select(f, guestCompany))!;
++      await service.saveDraft(_question, 'retry marker', draftId: 'request-1');
++      final row = f.store.listScoped('assistant_faq', guestCompany).single;
++      expect(row['question'], _question);
++      expect(row['approved'], false);
++      expect(row['revision'], 1);
++      expect(f.db.pendingSyncCount(), 0);
++      expect(f.adapter.seen, isEmpty);
++    },
+   );
+ 
+-  test('known Debug finding: failed draft feedback follows persistence and retry duplicates', () async {
++  test('review persists without an exception', () async {
+     final f = GuestProbeFixture();
+     addTearDown(f.close);
+     await _init(f);
++    final id = await _approved(f, guestCompany, 'review marker');
+     final service = (await _select(f, guestCompany))!;
+-    for (var i = 1; i <= 2; i++) {
+-      await expectLater(
+-        service.saveDraft(_question, 'retry marker'),
+-        throwsA(debugError),
+-      );
+-      final rows = f.store.listScoped('assistant_faq', guestCompany);
+-      expect(rows, hasLength(i));
+-      expect(
+-        rows.every(
+-          (row) => row['question'] == _question && row['approved'] == false,
+-        ),
+-        true,
+-      );
+-      expect(rows.map((row) => row['id']).toSet(), hasLength(i));
+-      await Future<void>.delayed(const Duration(milliseconds: 2));
+-    }
+-    expect(f.db.pendingSyncCount(), 0);
+-    expect(f.adapter.seen, isEmpty);
++    await service.review(id, approve: false);
++    expect(
++      f.store.getScoped('assistant_faq', guestCompany, id)?['approved'],
++      false,
++    );
+   });
+ 
+   test(
+-    'known Debug finding: review persists despite failure feedback',
++    'settings save normally; live permission revocation prevents writes',
+     () async {
+       final f = GuestProbeFixture();
+       addTearDown(f.close);
+       await _init(f);
+-      final id = await _approved(f, guestCompany, 'review marker');
+-      final service = (await _select(f, guestCompany))!;
+-      await expectLater(
+-        service.review(id, approve: false),
+-        throwsA(debugError),
++      var service = (await _select(f, guestCompany))!;
++      await service.configure(
++        AssistantSettings.fromJson({'enabled': true, 'memory_minutes': 15}),
+       );
+-      expect(
+-        f.store.getScoped('assistant_faq', guestCompany, id)?['approved'],
+-        false,
++      service = (await _select(f, guestCompany))!;
++      f.store.put(
++        type: 'session_user',
++        id: _owner.id,
++        payload: {..._restricted.toJson(), 'id': _owner.id},
++      );
++      await expectLater(
++        service.saveDraft(_question, 'must not persist'),
++        throwsA(isA<StateError>()),
+       );
+-    },
+-  );
+-
+-  test(
+-    'known Debug finding: settings persist despite failure feedback',
+-    () async {
+-      final f = GuestProbeFixture();
+-      addTearDown(f.close);
+-      await _init(f);
+-      final service = (await _select(f, guestCompany))!;
+       await expectLater(
+         service.configure(
+-          AssistantSettings.fromJson({'enabled': true, 'memory_minutes': 15}),
++          AssistantSettings.fromJson({'enabled': true, 'memory_minutes': 30}),
+         ),
+-        throwsA(debugError),
++        throwsA(isA<StateError>()),
+       );
++      expect(f.store.listScoped('assistant_faq', guestCompany), isEmpty);
+       expect(
+         f.store.getScoped(
+           'assistant_config',

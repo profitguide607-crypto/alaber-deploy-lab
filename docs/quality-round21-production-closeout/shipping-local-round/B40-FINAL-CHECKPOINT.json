@@ -1,0 +1,103 @@
+{
+  "round": "R26 local shipping and sourcing closeout before separate assistant round",
+  "date_utc": "2026-11-09",
+  "candidate_version": "3.1.0+40",
+  "source_compiled_commit": "0c271e81bf21b49f665f24eb0a46358b061208aa",
+  "source_documentation_commit": "see outer DELIVERY-MANIFEST.json",
+  "local_scope_status": "CLOSED_DELIVERED_WITH_EXPLICIT_EXTERNAL_ACCEPTANCE_GATES",
+  "all_historical_tasks_closed": false,
+  "task_count": 142,
+  "production_ready": false,
+  "production_allowed": false,
+  "backend_deployed": false,
+  "assistant_code_added": false,
+  "assistant_round_started": false,
+  "flutter_analysis": "No issues found",
+  "flutter_readonly_tests_passed": 87,
+  "node_contract_tests_passed": 26,
+  "real_ui_checks": [
+    "repeated_explicit_account_setup_no_duplicate_accounts",
+    "order_created_ui_only:ORD-0003",
+    "cash_collection_recorded_ui_only",
+    "old_order_delivery_button_opens_local_consent_not_network",
+    "admin_delivery_button_uses_same_local_consent",
+    "accrual_count_two_no_duplicate_on_reload_no_cash_payout",
+    "two_commission_journals_balanced",
+    "source_archive_and_reactivate_without_delete",
+    "carrier_screen_390_900_1440_visual_captures"
+  ],
+  "web": {
+    "url": "https://alaber-v25.surge.sh/",
+    "source_commit": "0c271e81bf21b49f665f24eb0a46358b061208aa",
+    "main_js_sha256": "2f9ab78c585e319e1ec8e93f2fad3555c4f20d040581e24936a01558149aa270",
+    "remote_compiled_hash_verified": true,
+    "backend_deployed": false,
+    "production_ready": false,
+    "old_v24_modified": false
+  },
+  "android": {
+    "source_commit": "0c271e81bf21b49f665f24eb0a46358b061208aa",
+    "artifacts": [
+      {
+        "artifact": "Alaber-v25-owner-android-candidates",
+        "artifact_sha256": "ef8f2641b54ee99af680225d47b783d75a64713ef203045d235f4a61f1a8f728",
+        "github_digest_verified": true
+      }
+    ],
+    "apks": [
+      {
+        "name": "app-arm64-v8a-release.apk",
+        "bytes": 35842095,
+        "sha256": "5193f780939634cffc90e58023f802a522cb8772562127e61221a2f1528a7bcc",
+        "owner_signature_verified": true
+      },
+      {
+        "name": "app-armeabi-v7a-release.apk",
+        "bytes": 34680003,
+        "sha256": "84e496b39e0bcaaf25b6575ea11669c78edbdf242c8b05560988028f0068707e",
+        "owner_signature_verified": true
+      }
+    ],
+    "physical_device_acceptance": false,
+    "production_ready": false,
+    "run_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42551631479"
+  },
+  "backup": {
+    "file": "V25-B40-Trial-Workspace.alabersqlite",
+    "bytes": 15196427,
+    "sha256": "ca2b68552b52073a7fee226ea63f13b11a4e42259cc01cd65776af39badc903e",
+    "exported_via_ui": true,
+    "restored_via_ui": true,
+    "restored_products": 53,
+    "restored_carrier_accruals": 2,
+    "external_sync_quarantine_not_disabled": true
+  },
+  "commission": {
+    "frozen_order": "ORD-0002",
+    "frozen_rate_bps": 1000,
+    "future_rate_bps": 2000,
+    "first_minor": 50,
+    "second_order": "ORD-0003",
+    "second_minor": 100,
+    "currency": "YER",
+    "cash_paid_to_carrier": 0,
+    "post_receipt_service_not_automatically_reversed_on_goods_return": true
+  },
+  "external_gates": [
+    "Physical Android acceptance: no connected adb device",
+    "Physical printer/58-80mm acceptance",
+    "Physical mouse/touch zoom not established by headless simulation",
+    "Remaining historical import-failure rollback/cross-company/expanded-report acceptance tasks remain individually tracked"
+  ],
+  "scope_limits": [
+    "Local route/area text, not geographic routing optimization or external carrier API",
+    "Source SKU reference is descriptive; no automatic supplier import",
+    "No cloud backend deployed",
+    "No automatic cash payout to carriers"
+  ],
+  "runner_issues_resolved": [
+    "Incorrect import anchor corrected before source build",
+    "Missing transaction extension import and style lints corrected before build",
+    "Modal navigation and accessibility timing corrected in UI runner; no financial cycle replayed"
+  ]
+}

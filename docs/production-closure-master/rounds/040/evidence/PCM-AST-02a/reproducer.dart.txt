@@ -1,0 +1,72 @@
+import 'package:app/core/routing/app_preferences.dart';
+import 'package:app/core/session/session_providers.dart';
+import 'package:app/features/auth/auth_repository.dart';
+import 'package:app/modules/assistant/infrastructure/local_assistant_service.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'guest_authority_test_support.dart';
+
+final refresh = Provider<void Function()>((ref) {
+  return () => ref.invalidate(localAssistantServiceProvider);
+});
+
+void main() {
+  test(
+    'saving one draft must not report failure and prompt a duplicate retry',
+    () async {
+      final f = GuestProbeFixture();
+      addTearDown(f.close);
+      await f.initialize();
+      const owner = SessionUser(
+        id: 'r40c-owner',
+        email: '',
+        isLocalOnly: true,
+        isLocalAdmin: true,
+      );
+      (f.container.read(sessionProvider.notifier) as GuestProbeSession).replace(
+        owner,
+      );
+      f.store.put(type: 'session_user', id: owner.id, payload: owner.toJson());
+      f.store.put(
+        type: 'company',
+        id: guestCompany,
+        payload: {'id': guestCompany, 'local_only': true, 'is_active': true},
+      );
+      f.container.read(selectedCompanyProvider.notifier).select(guestCompany);
+      f.store.put(
+        type: "assistant_config",
+        id: "local-v1",
+        scope: guestCompany,
+        payload: {"enabled": true},
+      );
+      f.db.setSyncMetadata("local_session_user_id", "");
+      f.container.read(refresh)();
+      final service = (await f.container.read(
+        localAssistantServiceProvider.future,
+      ))!;
+      Future<void> save() =>
+          service.saveDraft('Regression question', 'Regression answer');
+      final errors = <Object>[];
+      try {
+        await save();
+      } catch (error) {
+        errors.add(error);
+        await Future<void>.delayed(const Duration(milliseconds: 2));
+        try {
+          await save();
+        } catch (error) {
+          errors.add(error);
+        }
+      }
+      final count = f.raw
+          .select(
+            "SELECT COUNT(*) AS n FROM entity_records WHERE entity_type='assistant_faq'",
+          )
+          .single['n'];
+      print('SELECT COUNT(*) = $count; error_count=${errors.length}');
+      expect(count, 1);
+      expect(errors, isEmpty);
+    },
+  );
+}

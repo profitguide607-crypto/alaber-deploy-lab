@@ -1,0 +1,18 @@
+{
+  "actual_final_web_binary_loaded": true,
+  "web_sha256": "855b69d78e37a07fbf39a663f59b4f89e4f2ba78ff6aee93cc7c8342709cf771",
+  "visual_inspection": "Assistant visually inspected final 390px Chromium screenshot; Preview — Not Production, Arabic P0 mitigated-not-closed, all three gates and original Yemen fast login visible. No credentials entered or transactions performed.",
+  "sizes": [
+    390,
+    1024
+  ],
+  "DOM_accessibility_probe_passed": false,
+  "DOM_probe_note": "Flutter canvas body innerText did not expose the texts; this is not misreported as an accessibility pass. Actual screenshot and widget assertions verify visible disclosure.",
+  "screenshots": {
+    "preview-390.png": "8a8e87b231253441a1faa62a5e5b57cf85d35b8190bc73c40a95c69c9c1a0b18",
+    "preview-1024.png": "de317c6e4745a7e0044e66ad112061599eb5065744a6161fc6303c01ece9c019"
+  },
+  "screenshots_stored_on_private_release": true,
+  "public_server_started": false,
+  "external_network_requests_blocked_in_browser": true
+}

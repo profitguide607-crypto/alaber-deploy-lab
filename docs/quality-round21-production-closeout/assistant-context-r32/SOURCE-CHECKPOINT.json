@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-10",
+  "baseline": "B47 compiled ac01b18 / evidence c440cb9",
+  "candidate": "3.1.0+49",
+  "flutter_tests": 207,
+  "web_contracts": 11,
+  "scope": [
+    "أسئلة سياقية حسب الشاشة والصلاحية",
+    "دردشة بيضاء وفقاعات ملونة وتجاوب ولوحة مفاتيح",
+    "تخصيص جلسة اختياري وفئات بلا نصوص أو قرص وبمدة 15 دقيقة",
+    "قراءة بيانات حديثة وتحديث صريح وإزالة قطع أول ألف منتج",
+    "فهم نيات تشغيلية ومتابعة صنف وحيد دون مرجع عابر للشركات",
+    "معرفة المخزون والمشتريات والتقارير والخصوصية من إرشادات منقحة",
+    "منع تجميد بيانات المنتجات والدفع المتغيرة في FAQ",
+    "مرشحا ويب وأندرويد من مصدر نظيف موحد",
+    "قبول واجهة وقطع شبكة وصلاحيات ونسخ واستعادة",
+    "نقطة استمرارية وأدلة وحدود الإنتاج"
+  ],
+  "privacy": "No disk/network preferences; consent required; intent categories only; <=15 min; clear on scope change/close/delete",
+  "read_strategy": "fresh authorized projections each query; no separate durable index; <=5 product projections retained while scanning current catalog",
+  "knowledge": "curated operational guides and approved company FAQ, not model training",
+  "production_ready": false,
+  "task_count": 183,
+  "references": [
+    "https://www.nngroup.com/articles/designing-use-case-prompt-suggestions/",
+    "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+    "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+  ],
+  "superseded_build_source": "02b3acdb1759f23ceacb836471c2068cbc5519bd",
+  "correction": "administrative catalog/accounting route contexts",
+  "ui_correction": "focus recognized intent evidence and preserve answer semantics; b48 web superseded, not final"
+}

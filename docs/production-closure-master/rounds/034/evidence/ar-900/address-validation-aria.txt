@@ -1,0 +1,16 @@
+- alertdialog:
+  - text: إضافة عنوان
+  - group:
+    - textbox "المستلم" [invalid]
+    - text: المستلم
+    - textbox "رقم الهاتف (اختياري)" [invalid]
+    - button "اختيار الدولة، YE ‪+967 ▾‬"
+    - text: تحقق من البلد ورقم الهاتف
+    - textbox "المدينة" [invalid]
+    - text: المدينة
+    - textbox "العنوان التفصيلي" [invalid]
+    - text: العنوان التفصيلي
+    - textbox "رمز الدولة (حرفان)" [invalid]
+    - text: رمز الدولة (حرفان) حرفان (2) متبقيان
+  - button "إلغاء"
+  - button "حفظ"

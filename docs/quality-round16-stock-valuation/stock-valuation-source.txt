@@ -1,0 +1,139 @@
+{
+  "static_only": true,
+  "business_transactions_executed": false,
+  "financial_acceptance": false,
+  "known_findings": {
+    "legacy_purchase_may_double_post_inventory": true
+  },
+  "checks": [
+    {
+      "name": "Movement format adds an exact value while retaining historical multiplication fallback",
+      "passed": true
+    },
+    {
+      "name": "Exact value is serialized and read from the existing movement record",
+      "passed": true
+    },
+    {
+      "name": "The same StockBook is extended, not replaced with a second stock repository",
+      "passed": true
+    },
+    {
+      "name": "Valuation is read-only and does not mutate or queue historical data",
+      "passed": true
+    },
+    {
+      "name": "Cost allocation uses BigInt numerator and denominator",
+      "passed": true
+    },
+    {
+      "name": "Complete depletion allocates the entire remaining exact carrying value",
+      "passed": true
+    },
+    {
+      "name": "Non-positive and excessive valued quantities are rejected",
+      "passed": true
+    },
+    {
+      "name": "Unit-cost display is not used as the exact carrying value",
+      "passed": true
+    },
+    {
+      "name": "Product-card cost is not used for shipment pricing",
+      "passed": true
+    },
+    {
+      "name": "Scope includes company warehouse product and currency",
+      "passed": true
+    },
+    {
+      "name": "Missing receipt does not manufacture opening carrying value from the product card",
+      "passed": true
+    },
+    {
+      "name": "Mixed historical cost currencies require a real conversion contract",
+      "passed": true
+    },
+    {
+      "name": "Unclassified stock movements are held, not treated as free stock",
+      "passed": true
+    },
+    {
+      "name": "Raw stock quantity sign is independently validated",
+      "passed": true
+    },
+    {
+      "name": "Integer precision bounds are enforced before and after aggregation",
+      "passed": true
+    },
+    {
+      "name": "Zero quantity with residual carrying value requires reconciliation",
+      "passed": true
+    },
+    {
+      "name": "Inventory reconciliation reads physical movements and independent journal lines",
+      "passed": true
+    },
+    {
+      "name": "Inventory account must be unique active posting asset in the currency",
+      "passed": true
+    },
+    {
+      "name": "Immutable journal evidence and declared totals must match actual lines",
+      "passed": true
+    },
+    {
+      "name": "Replay preserves prior shipment value instead of repricing against later stock",
+      "passed": true
+    },
+    {
+      "name": "Replay validates quantity warehouse currency and movement type",
+      "passed": true
+    },
+    {
+      "name": "Movement and its journal are committed through the existing transaction API",
+      "passed": true
+    },
+    {
+      "name": "Changed payload with an existing stock id is a conflict, not silent success",
+      "passed": true
+    },
+    {
+      "name": "Existing journal ids cannot be overwritten by a different new movement",
+      "passed": true
+    },
+    {
+      "name": "Posting account availability and currency are checked outside asserts",
+      "passed": true
+    },
+    {
+      "name": "Atomic write persistence is checked before reporting success",
+      "passed": true
+    },
+    {
+      "name": "Receipt recognition uses the stored exact shipment cost",
+      "passed": true
+    },
+    {
+      "name": "Partial-return cost uses cumulative allocation of the original shipment total",
+      "passed": true
+    },
+    {
+      "name": "Return source warehouse currency and invoiced quantity must match shipment",
+      "passed": true
+    },
+    {
+      "name": "Failed delivery restores the exact value actually shipped",
+      "passed": true
+    },
+    {
+      "name": "Action screen explains reconciliation opening currency and insufficient stock holds",
+      "passed": true
+    },
+    {
+      "name": "Discrepancy holds never manufacture a balancing journal",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

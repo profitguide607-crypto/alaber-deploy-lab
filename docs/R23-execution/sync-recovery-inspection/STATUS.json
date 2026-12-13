@@ -1,0 +1,47 @@
+{
+  "scope": "READ_ONLY_SOURCE_RECOVERY_INSPECTION_NOT_RUNTIME_REPAIR",
+  "source_commit": "7d4535919a296f4c871aadbb3398816e3dacc3a1",
+  "last_runtime_change_commit": "df3790f1e18b5b87d2b4ee4ae6952e53ac35d412",
+  "baseline_tag": "baseline-yemenfast-2026-11-11",
+  "production_ready": false,
+  "all_project_gaps_closed": false,
+  "p0_sync_recovery_status": "OPEN_SOURCE_GAP",
+  "runtime_source_changed": false,
+  "migration_fingerprints_changed": false,
+  "business_transactions_created": false,
+  "user_databases_opened": false,
+  "new_apk": false,
+  "new_web_build": false,
+  "new_deployment": false,
+  "actions_dispatched": false,
+  "private_repository_verified_via_api": true,
+  "actions_disabled_verified_via_api": true,
+  "billing_settings_changed": false,
+  "host_quarantine_changed": false,
+  "old_releases_changed": false,
+  "checks": {
+    "git_fsck": "PASS",
+    "existing_static_sync_guard": "18/18 PASS",
+    "flutter": "NOT_RUN",
+    "typescript": "NOT_RUN",
+    "server_business_tests": "NOT_RUN",
+    "device_acceptance": "NOT_RUN"
+  },
+  "migration_verification_receipt": "MISSING_NOT_COMPARED",
+  "recovery_implementation_blocked_pending_receipt": true,
+  "coverage": "Adapter labels inventoried; selected transaction owners inspected; complete transitive audit not claimed.",
+  "evidence": [
+    "evidence/baseline-verification.json",
+    "evidence/source-inspection.json",
+    "evidence/sync-delivery-static.json",
+    "evidence/git-fsck.txt",
+    "evidence/repository-policy.json"
+  ],
+  "next": [
+    "Obtain original owner MIGRATION-VERIFICATION.json and compare exact HEAD/tag/tree/count; do not fabricate a replacement receipt.",
+    "Complete per-route transaction and side-effect map including stable replay result, permissions and operation/hash scope.",
+    "Design explicit per-domain transaction participation and durable result linkage; no arbitrary nested BEGIN or async transaction spanning network awaits.",
+    "Use source/metadata-only fault probes; commercial acceptance remains from authorized ready application UI on two devices.",
+    "Keep P0-SYNC-RECOVERY and all production gates open until their required evidence is accepted."
+  ]
+}

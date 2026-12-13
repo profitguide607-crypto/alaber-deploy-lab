@@ -1,0 +1,205 @@
+{
+  "phase": "R16-delivery-progress",
+  "date": "2026-11-02",
+  "baseline_commit": "2d1c012f34a8c77dacaac347d9aa92f10b08849d",
+  "checks": [
+    {
+      "name": "dart-format",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "flutter-analyze",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "typescript",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "backup-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "company-commerce-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "address-outbox-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cart-user-guards-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "commerce-replay-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "recovery-feature-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cloud-delivery-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "aftercare-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "command-decisions-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "commercial-settings-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "local-sales-tax-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-tax-report-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "sync-delivery-safety-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "clean-product-source",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "line-limits",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "diff-check",
+      "category": "static",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "all-prior-migration-sources-preserved",
+      "category": "static",
+      "passed": true,
+      "count": 67
+    },
+    {
+      "name": "nonfinancial-sync-tests",
+      "category": "technical_regression",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-tax-readonly-schema",
+      "category": "readonly_schema_prepare",
+      "exit_code": 0,
+      "passed": true
+    }
+  ],
+  "static_gate_count": 20,
+  "source_contract_count": 482,
+  "nonfinancial_technical_tests_passed": 17,
+  "all_executed_checks_passed": true,
+  "readonly_schema_query_preparation": {
+    "schema_read_only": true,
+    "query_preparation_only": true,
+    "queries": [
+      {
+        "query": 1,
+        "prepared": true
+      },
+      {
+        "query": 2,
+        "prepared": true
+      },
+      {
+        "query": 3,
+        "prepared": true
+      },
+      {
+        "query": 4,
+        "prepared": true
+      },
+      {
+        "query": 5,
+        "prepared": true
+      },
+      {
+        "query": 6,
+        "prepared": true
+      },
+      {
+        "query": 7,
+        "prepared": true
+      },
+      {
+        "query": 8,
+        "prepared": true
+      }
+    ],
+    "source_sha256": "b0cfb0c549cc4b7b13588b0981a83b80ee17eccdecec4d1aef9a70339bad0293",
+    "isolated_database_main_file_unchanged": true,
+    "business_rows_read": false,
+    "business_rows_created": false,
+    "report_executed": false,
+    "migration_executed": false,
+    "historical_upgrade_accepted": false,
+    "financial_report_accepted": false,
+    "passed": true
+  },
+  "opened_inmemory_technical_probe_database": true,
+  "opened_isolated_schema_readonly": true,
+  "business_transactions_executed": false,
+  "business_cycle_accepted": false,
+  "ui_click_tests_executed": false,
+  "runtime_tax_results_verified": false,
+  "device_sync_accepted": false,
+  "migrations_executed": false,
+  "application_release_build_performed": false,
+  "deployment_performed": false,
+  "backup_or_restore_test_executed": false,
+  "source_contracts_are_not_functional_tests": true,
+  "production_ready": false,
+  "whole_plan_completed": false,
+  "release_allowed": false
+}

@@ -1,0 +1,9 @@
+Analyzing app...                                                
+
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/accounting/bank_accounts_methods.dart:101:7 • curly_braces_in_flow_control_structures
+   info • Use the null-aware marker '?' rather than a null check via an 'if'. Try using '?' • lib/features/purchasing/supplier_foreign_cash.dart:121:7 • use_null_aware_elements
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/purchasing/supplier_fx_reclassification.dart:106:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/purchasing/supplier_fx_reclassification.dart:148:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/purchasing/supplier_fx_reclassification.dart:199:9 • curly_braces_in_flow_control_structures
+
+5 issues found. (ran in 4.8s)

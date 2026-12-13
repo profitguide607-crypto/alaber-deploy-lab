@@ -1,0 +1,502 @@
+{
+  "files": [
+    {
+      "file": "ANDROID-WINDOWS-BUILD-HANDOFF.txt",
+      "bytes": 2433,
+      "sha256": "c0ef84c6983d43b394b405e4d21b902eb3b8e2989bddc66cdd45709f94a3676a"
+    },
+    {
+      "file": "CLOSURE-DECISION.json",
+      "bytes": 1797,
+      "sha256": "48f99cfe1424c3cbfb7271e3618cc4cf12ea4f2426e0ead0a3b4860e1259ae68"
+    },
+    {
+      "file": "COMPILED-THIRD-PARTY-NOTICES.txt",
+      "bytes": 1394418,
+      "sha256": "b97a2fdb33bfe8b54f1e86bb3c3b11ad6debe4ff48ee1028fc4669e09627f311"
+    },
+    {
+      "file": "CONTINUE-FINAL-R20.txt",
+      "bytes": 4877,
+      "sha256": "1b73fee05ea879a5073fcc866ea4e260800684f89baf5a14884871ea815321de"
+    },
+    {
+      "file": "FINAL-DELIVERY-REPORT.html",
+      "bytes": 6621,
+      "sha256": "56c51967e4741df0831d1dbdf33d7e21325d3fdb475c2c60f22258a87f032f72"
+    },
+    {
+      "file": "LICENSE-INVENTORY.json",
+      "bytes": 1236,
+      "sha256": "e66d3dfbafeb4019b499db2de0a8a9e29571e65da24b92597a5fe9b737840810"
+    },
+    {
+      "file": "LICENSE-RENEWAL-HANDOFF.json",
+      "bytes": 538,
+      "sha256": "7591bc3a5d119f2d07181227c3a1cff6d6e3c6feacb2fad48a74f458e5340a9b"
+    },
+    {
+      "file": "PRODUCT-LICENSE-POLICY-AR-EN.html",
+      "bytes": 2782,
+      "sha256": "03b4cf70bad26ef77aafa2bded99f9de8306a9f1b60c8182043a5a9f0d31e407"
+    },
+    {
+      "file": "PRODUCT-LICENSE-POLICY.json",
+      "bytes": 862,
+      "sha256": "d3a253877f3a17cb9b0f5c2abf4fa28f58c6a766ce6c314d50a3879fb472a4aa"
+    },
+    {
+      "file": "PRODUCT-POLICY-SIGNED-NOT-ACTIVATION.json",
+      "bytes": 1313,
+      "sha256": "471670ae99ce09f12c8742037087fae5736739a5e118b4e7ba93ca55b8739d91"
+    },
+    {
+      "file": "PROTECTED-HISTORICAL-SHA256.json",
+      "bytes": 611713,
+      "sha256": "ceb084b73a8948b6dfe2039f0b226cedcb2b785bdc1e1b64c87df8b98b0bd99a"
+    },
+    {
+      "file": "R20-FINAL-INSPECTION-PLAN.html",
+      "bytes": 9698,
+      "sha256": "385617467016c458c181d48917ccbc08467b0c1793c1c7f7d4df3ab15da93e9e"
+    },
+    {
+      "file": "R20-FINAL-TASK-REGISTER.csv",
+      "bytes": 3589,
+      "sha256": "20499d97977f5f083246dfd8957c4e94bc83b38618b4bf3cf7a4edbcea582462"
+    },
+    {
+      "file": "R20-FINAL-TASK-REGISTER.json",
+      "bytes": 18316,
+      "sha256": "8274fcbbe5bc9c81a58458bb6c093ae5719d4df62a56367d660f60d70e452483"
+    },
+    {
+      "file": "USER-MANUAL-AR-EN.html",
+      "bytes": 292755,
+      "sha256": "bdd9016966e4091a51b5ddc005ec8154eae31290b4ef7c7a46fab262648ad2ce"
+    },
+    {
+      "file": "USER-MANUAL-AR-EN.pdf",
+      "bytes": 290326,
+      "sha256": "59e2e4205a5903159295776066833a83984c51fec429c6ae15800357a5e1da1b"
+    },
+    {
+      "file": "analyze-final.txt",
+      "bytes": 96,
+      "sha256": "a74f2ea4c7e2272242f1cb1633f25d50d77ae72601bc3fca2ca7f0ef80cb60be"
+    },
+    {
+      "file": "analyze-first.txt",
+      "bytes": 3642,
+      "sha256": "090ed1234b6fa56536d59e466ac12f862245526c181f78d74f2dcf81ab5aaea7"
+    },
+    {
+      "file": "app-arm64-v8a-release.apk.badging.txt",
+      "bytes": 4300,
+      "sha256": "56ef257b006d617ec6d6d08e53c1c4135bf0d490ba8005a69572482fcf5d6ac0"
+    },
+    {
+      "file": "app-arm64-v8a-release.apk.local-signing.txt",
+      "bytes": 982,
+      "sha256": "53a16f8780d3767441aa8e793f8da882909c459f2a746e215205ff0313f45f79"
+    },
+    {
+      "file": "app-armeabi-v7a-release.apk.badging.txt",
+      "bytes": 4302,
+      "sha256": "ea12dea63d87847495eeec34855bde3c4143e0abd2ac6959b5048ca6d7c1ad5e"
+    },
+    {
+      "file": "app-armeabi-v7a-release.apk.local-signing.txt",
+      "bytes": 982,
+      "sha256": "53a16f8780d3767441aa8e793f8da882909c459f2a746e215205ff0313f45f79"
+    },
+    {
+      "file": "authorized-workspace-cleanup.json",
+      "bytes": 1880,
+      "sha256": "c213ea633146df3731409f918944f81a7b41f70283017c0786fe112f5d778921"
+    },
+    {
+      "file": "browser-live-log.txt",
+      "bytes": 2858,
+      "sha256": "619a53e2bac38eeb25f9cfb59a44fcb71eaad86be11ca0228b1dba37c573b015"
+    },
+    {
+      "file": "browser-local-log.txt",
+      "bytes": 2792,
+      "sha256": "0e49d6b1d11c3896c6f7446896bf7ddad32bd28c36b8da7e0b7d1e5667f8b34c"
+    },
+    {
+      "file": "candidate-approval-scope.json",
+      "bytes": 181,
+      "sha256": "b60233129f823da65c07ccef216f4c96871d5bb8bd9aa03881be46464768532b"
+    },
+    {
+      "file": "candidate-ci-first-run.json",
+      "bytes": 248,
+      "sha256": "ea5f746d1c29d2675c2d464b27cc86b7fe732692dd228e65b13c0fd484c7ed6b"
+    },
+    {
+      "file": "candidate-ci-metaspace-run.json",
+      "bytes": 248,
+      "sha256": "dad1aa45536e48d97051724e28383fd4bc296e464abac1348248e5f2e76ae50d"
+    },
+    {
+      "file": "candidate-ci-run.json",
+      "bytes": 248,
+      "sha256": "8cc6121658b8b372d359d9b39d3c20cbfe64bb35e86f2dfed6a4438e4ea17a99"
+    },
+    {
+      "file": "candidate-ci-second-run.json",
+      "bytes": 248,
+      "sha256": "9dd0d59d814019476fd321e7c1e5179b17783766e5d3dc5629d478be3a1830a1"
+    },
+    {
+      "file": "candidate-ci-status.json",
+      "bytes": 997,
+      "sha256": "aded5650c7293debf9ac41009abe55bdec3f801130fef31b3e299761fa239a90"
+    },
+    {
+      "file": "candidate-job-details.json",
+      "bytes": 7872,
+      "sha256": "06046a3523b8e200a5284340a1eab09b7e099c3c6e2f95a05ea7eee806dfe02f"
+    },
+    {
+      "file": "candidate-policy-check-0.txt",
+      "bytes": 8327,
+      "sha256": "a16018a64acbfe82820fa9148ef0f1168416a9e63aaf5e76a6d7dff9e645b6b6"
+    },
+    {
+      "file": "candidate-policy-check-1.txt",
+      "bytes": 195,
+      "sha256": "cc7d5fa4bb9eecb7a842f161992931a6e71400c7379220762df6e65c7f7c94e7"
+    },
+    {
+      "file": "candidate-policy-check-2.txt",
+      "bytes": 3053,
+      "sha256": "1aa21b2e2b4134ca051e20d2d202a44b6690d7e2be73e4d1e5b9cb898e2a11eb"
+    },
+    {
+      "file": "candidate-policy-check-3.txt",
+      "bytes": 104,
+      "sha256": "0356e8d40be3e6a3b936cd216ea27345f97a3a63e11f32d06f390da7212cd5af"
+    },
+    {
+      "file": "ci-check-second.txt",
+      "bytes": 3798,
+      "sha256": "ab6d77b8a56642c2a0d2799873aa69734a8355eadb3a0bebed62ad061704b5a3"
+    },
+    {
+      "file": "ci-failed-android.txt",
+      "bytes": 42679,
+      "sha256": "0a5833e86cc2343fae4c263087423769c1c3e5789d20c4f9226d2c67fd15a433"
+    },
+    {
+      "file": "ci-failed-verify.txt",
+      "bytes": 246605,
+      "sha256": "2de58d7992fdd9622d7757d86c3c25e9e1c8ae83423e75aa31e7b618f3386cf7"
+    },
+    {
+      "file": "ci-final-android.txt",
+      "bytes": 45385,
+      "sha256": "39b9d7647ec5d54703ccdc28da038fca6cf03af172e3bfd40e930a839fd7bd21"
+    },
+    {
+      "file": "ci-final-verify.txt",
+      "bytes": 249765,
+      "sha256": "a6bb19f394c12204035dc1594e6c62e9b70e485f87f2259dec74ed4cd25a8fe6"
+    },
+    {
+      "file": "ci-final-windows.txt",
+      "bytes": 36817,
+      "sha256": "41c7ddeabf21efb6347101e5cb3fbcf686685967d879a3c29c1aacb191a9590c"
+    },
+    {
+      "file": "ci-policy-failure.txt",
+      "bytes": 246605,
+      "sha256": "2de58d7992fdd9622d7757d86c3c25e9e1c8ae83423e75aa31e7b618f3386cf7"
+    },
+    {
+      "file": "collected-artifacts-42327012303.json",
+      "bytes": 549,
+      "sha256": "d69155335c3f1fb608f61d95c5dcc6c433f6bd8db4fcc419f31c9ca6cab21360"
+    },
+    {
+      "file": "collected-artifacts-42330982866.json",
+      "bytes": 1097,
+      "sha256": "f73adcde7e5010de62f1ef6aa67ccba1f649b6536f30433aefa6fd3a112a1dd8"
+    },
+    {
+      "file": "combined-local-final.txt",
+      "bytes": 164624,
+      "sha256": "652b524a0a52fec036bc97853ab21da3202e79c13911878bee6a6a5a97c8d58f"
+    },
+    {
+      "file": "company-style-fix.txt",
+      "bytes": 166,
+      "sha256": "46b2c32bde1f0df6c07558b63e9c6ec79c09dec295b17750e3588031a284624f"
+    },
+    {
+      "file": "deployment-and-retirement.json",
+      "bytes": 608,
+      "sha256": "1d6d46fbed1b1a52cdd311a4fdffa48269ceb4aff3722c8e6ca423c4ac512f73"
+    },
+    {
+      "file": "envelope-tests.txt",
+      "bytes": 542,
+      "sha256": "0792dd191c32acf37fbd62ec603286dafafaabc26b5be359bc098f1a3ca39c3a"
+    },
+    {
+      "file": "generated-platform-restoration.json",
+      "bytes": 1604,
+      "sha256": "b3caf30a5bbf3c97a094290b04308661e8c13ab595bc41cebd70c65be15479ed"
+    },
+    {
+      "file": "github-access-verified.json",
+      "bytes": 1358,
+      "sha256": "266c2502c4c9e97379955e6d29c40e2b0bf78aee9fa4952268d19bf99386a1a2"
+    },
+    {
+      "file": "github-access.json",
+      "bytes": 572,
+      "sha256": "bcbe109fd7b03f812b600e2fa119b7611d4ece3ea9cd924e5ef7fc01500083b8"
+    },
+    {
+      "file": "github-release-channel.json",
+      "bytes": 371,
+      "sha256": "aa1315805fcfb414efe22b5ec28a08ebafcd5ad18a01fcc0ca12b92f6f39fb07"
+    },
+    {
+      "file": "license-tests.txt",
+      "bytes": 1270,
+      "sha256": "86c254ba4ae7a3d15a95467578a6158f0459127605032cc8dd93092dff3bbe28"
+    },
+    {
+      "file": "line-limits-delivery.txt",
+      "bytes": 3053,
+      "sha256": "1aa21b2e2b4134ca051e20d2d202a44b6690d7e2be73e4d1e5b9cb898e2a11eb"
+    },
+    {
+      "file": "line-limits.txt",
+      "bytes": 3053,
+      "sha256": "1aa21b2e2b4134ca051e20d2d202a44b6690d7e2be73e4d1e5b9cb898e2a11eb"
+    },
+    {
+      "file": "live-browser.json",
+      "bytes": 2858,
+      "sha256": "619a53e2bac38eeb25f9cfb59a44fcb71eaad86be11ca0228b1dba37c573b015"
+    },
+    {
+      "file": "live-desktop-about-dom.json",
+      "bytes": 761,
+      "sha256": "abf647938f0ddc28d747591e1f7c238d0eaadfcc79513b3a8962ae337dac0bae"
+    },
+    {
+      "file": "live-desktop-about.png",
+      "bytes": 52201,
+      "sha256": "7778c79e180e0aedad13f0cadcd4d0e049686faf598960f878b9c4137d9e464b"
+    },
+    {
+      "file": "live-desktop-login.png",
+      "bytes": 485861,
+      "sha256": "6909d220d8e10348bc1cca09f2b6fc2c0e393485f0e077854c9002e2332030a7"
+    },
+    {
+      "file": "live-desktop-store.png",
+      "bytes": 98764,
+      "sha256": "5abd683358858a3d6a1cb0ee1202016fb37d687815112d6781eee4784880874f"
+    },
+    {
+      "file": "live-mobile-about-dom.json",
+      "bytes": 581,
+      "sha256": "6db240eef17dc3ba029ebfaa81a910d145cb2d5a31009e3f35d7a10cab99c3ad"
+    },
+    {
+      "file": "live-mobile-about.png",
+      "bytes": 44470,
+      "sha256": "3bd9d07ea535a7b0f17aff89207ff3d64055b595d940c9b101d2ca15ece21017"
+    },
+    {
+      "file": "live-mobile-login.png",
+      "bytes": 88575,
+      "sha256": "bae05797859e6fe6549b2e8049a56632a73d579fe657d16f789c9dd34c18ddca"
+    },
+    {
+      "file": "live-mobile-store.png",
+      "bytes": 69409,
+      "sha256": "26bc082be24c12481dc4e3b59c4dc2ee03a9a846dcd6abcbb6a028d4fc7f1453"
+    },
+    {
+      "file": "local-browser.json",
+      "bytes": 2792,
+      "sha256": "0e49d6b1d11c3896c6f7446896bf7ddad32bd28c36b8da7e0b7d1e5667f8b34c"
+    },
+    {
+      "file": "local-desktop-about-dom.json",
+      "bytes": 755,
+      "sha256": "a3f8feb74c18d1bcf3c14922943d160219cc5d7987a65b9e7562f3d23829653d"
+    },
+    {
+      "file": "local-desktop-about.png",
+      "bytes": 52201,
+      "sha256": "7778c79e180e0aedad13f0cadcd4d0e049686faf598960f878b9c4137d9e464b"
+    },
+    {
+      "file": "local-desktop-login.png",
+      "bytes": 485861,
+      "sha256": "6909d220d8e10348bc1cca09f2b6fc2c0e393485f0e077854c9002e2332030a7"
+    },
+    {
+      "file": "local-desktop-store.png",
+      "bytes": 98764,
+      "sha256": "5abd683358858a3d6a1cb0ee1202016fb37d687815112d6781eee4784880874f"
+    },
+    {
+      "file": "local-mobile-about-dom.json",
+      "bytes": 575,
+      "sha256": "009e71212b0f9da0e23bb95e9ff697cd58a1362acd50d5b2a34c59e41641eac9"
+    },
+    {
+      "file": "local-mobile-about.png",
+      "bytes": 44470,
+      "sha256": "3bd9d07ea535a7b0f17aff89207ff3d64055b595d940c9b101d2ca15ece21017"
+    },
+    {
+      "file": "local-mobile-login.png",
+      "bytes": 88575,
+      "sha256": "bae05797859e6fe6549b2e8049a56632a73d579fe657d16f789c9dd34c18ddca"
+    },
+    {
+      "file": "local-mobile-store.png",
+      "bytes": 69409,
+      "sha256": "26bc082be24c12481dc4e3b59c4dc2ee03a9a846dcd6abcbb6a028d4fc7f1453"
+    },
+    {
+      "file": "manual-render-preview.png",
+      "bytes": 182070,
+      "sha256": "a1847123068138c214a009c196cf6148579d2e1ac2f9b09fc3c191d2bf5d2511"
+    },
+    {
+      "file": "manual-verification.json",
+      "bytes": 187,
+      "sha256": "f7af5a6147a35547cc2be57c6787f693237c1fe6098869143dad491944b3d176"
+    },
+    {
+      "file": "memory-workflow-policy.txt",
+      "bytes": 1261,
+      "sha256": "c91e57c176367799cefaf46edb7caec28438b87e3390413f10ef3118313c92f3"
+    },
+    {
+      "file": "node-final.txt",
+      "bytes": 7172,
+      "sha256": "fadc316b085f095a0d973e9e242b95bbd24b1d6b33bdfeb7de52ca9f2be32c12"
+    },
+    {
+      "file": "owner-signing-public-record.json",
+      "bytes": 882,
+      "sha256": "a93a4ed2aa67b02e00594c920222d164be572857a3d80690c71f2eb55665ffb9"
+    },
+    {
+      "file": "owner-vault-handoff-verification.json",
+      "bytes": 405,
+      "sha256": "72f4b385ec452f11f52b39b19c5517300ad0250a255246ece72926c04ec50f3f"
+    },
+    {
+      "file": "prepare-web-final.txt",
+      "bytes": 665,
+      "sha256": "a511e5b4cf0f2a36d0476a10f44eac68d5eb7415b86d9fa68eeb5b093d956706"
+    },
+    {
+      "file": "pub-get.txt",
+      "bytes": 1327,
+      "sha256": "cdf3489d7427f1bc54a6ec208a806de0b1a17b9ef483ab2429fbe008f8ce1655"
+    },
+    {
+      "file": "release.json",
+      "bytes": 665,
+      "sha256": "a511e5b4cf0f2a36d0476a10f44eac68d5eb7415b86d9fa68eeb5b093d956706"
+    },
+    {
+      "file": "signature-verifier-install.txt",
+      "bytes": 1203,
+      "sha256": "fc0d284bb4193c2f8403fa5dc8827fbfcfef82f34214d2b6d8a33ab496514857"
+    },
+    {
+      "file": "signed-policy-verification.txt",
+      "bytes": 219,
+      "sha256": "7b04fc3f5633d27b8d41e2a0e38709281799aa57c9b2dd5b6ebb1616ecb21bdd"
+    },
+    {
+      "file": "source-integrity-and-secrets.json",
+      "bytes": 586,
+      "sha256": "1fa84c85355bda3127498fd7742cb8be56d50ba2e40f86e0c20e7725c0ba128c"
+    },
+    {
+      "file": "source-policy-final.txt",
+      "bytes": 195,
+      "sha256": "cc7d5fa4bb9eecb7a842f161992931a6e71400c7379220762df6e65c7f7c94e7"
+    },
+    {
+      "file": "style-fixes.txt",
+      "bytes": 310,
+      "sha256": "59e764ec963220a3fdb2d4dd29bed479fb362173eb65b97175d4497df03de51c"
+    },
+    {
+      "file": "surge-cleanup-preview.json",
+      "bytes": 203,
+      "sha256": "d066aca3d619dd61f5e6d349c45734d32e2535c0bbfd7dac3379739c0223cc98"
+    },
+    {
+      "file": "surge-deployment.txt",
+      "bytes": 3594,
+      "sha256": "c13ccc47de2d7a5f54bb57f9ff3e8b7d57c816d8e2cf23f30433013add09c42f"
+    },
+    {
+      "file": "surge-retire-alaber-v23.surge.sh.txt",
+      "bytes": 53,
+      "sha256": "95ea58913f443003dc0a5ca3b4c7b86f86475f1f18659c8d147a317c022756ff"
+    },
+    {
+      "file": "surge-sites-final.txt",
+      "bytes": 61,
+      "sha256": "427145c30ba2a57aa381dc4ee6cd95d5dbe33d6d527a342d99d877849d939742"
+    },
+    {
+      "file": "surge-sites-inventory.txt",
+      "bytes": 124,
+      "sha256": "11220544787f2368d85b9e12bc0e3a4bff6b208c4b4c0e156c229971a9276b46"
+    },
+    {
+      "file": "verification.json",
+      "bytes": 8885,
+      "sha256": "69d39204241ffd74144e27945eff1eba3c84a306138558c76f6d50fad8bbf5ea"
+    },
+    {
+      "file": "verified-native-artifacts.json",
+      "bytes": 3239,
+      "sha256": "e74d3e58644bfb9fa99efd9d76acc3d3f01535e4d7c9ca49903f66dfcfb48d50"
+    },
+    {
+      "file": "web-build.txt",
+      "bytes": 593,
+      "sha256": "5ce2418fbd51433044c7f6e92715935e967b849f724fcb93cff96487e29b901b"
+    },
+    {
+      "file": "windows-owner-public.pem",
+      "bytes": 1505,
+      "sha256": "d37b862b620e54dc64547e2dcd94dc479bcccc02f037a824bfc181215d9e1075"
+    },
+    {
+      "file": "windows-signature-final.txt",
+      "bytes": 1352,
+      "sha256": "8d433b6e25d856afdec2a08613859b172901b4cc5e2fdee57231ea8cdb633b9d"
+    },
+    {
+      "file": "windows-signature-independent.txt",
+      "bytes": 1352,
+      "sha256": "fc1df4fcfe7ebadc07e4948afea4d647eb998adc58028e88531b15a89979c436"
+    }
+  ],
+  "count": 99,
+  "contains_private_keys": false,
+  "claim_scope": "File integrity, not business acceptance"
+}

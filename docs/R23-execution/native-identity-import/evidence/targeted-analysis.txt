@@ -1,0 +1,29 @@
+{
+  "scope": "EXPLICIT_CHANGED_FILES_ONLY_NOT_FULL_PROJECT_ANALYSIS",
+  "heap_limit_mib": 1350,
+  "completed": true,
+  "roots": [
+    "lib/core/networking/native_host_android.dart",
+    "lib/core/networking/native_host_process_io.dart",
+    "lib/core/networking/native_host_process_stub.dart",
+    "lib/core/networking/native_identity_crypto.dart",
+    "lib/core/networking/native_identity_transport.dart",
+    "lib/core/networking/native_identity_transport_io.dart",
+    "lib/core/networking/native_identity_transport_stub.dart",
+    "lib/features/account/local_server_package_panel.dart",
+    "lib/features/account/native_identity_import_action.dart",
+    "lib/features/account/native_identity_import_service.dart",
+    "test/core/guest_authority_live_http_readonly_test.dart",
+    "test/core/guest_authority_test_support.dart",
+    "test/core/native_identity_import_readonly_test.dart",
+    "test/core/native_identity_live_http_readonly_test.dart",
+    "test/core/native_identity_test_support.dart",
+    "test/core/workspace_scope_test_support.dart",
+    "test/features/auth/native_identity_import_action_readonly_test.dart"
+  ],
+  "diagnostics": [],
+  "files_with_diagnostics_events": 17,
+  "exit_code": 0,
+  "duration_seconds": 10.18,
+  "full_project_analysis_passed": false
+}

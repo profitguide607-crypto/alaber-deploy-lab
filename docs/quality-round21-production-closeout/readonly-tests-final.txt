@@ -1,0 +1,53 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: unpublished zero-stock definition needs no warehouse, price or image
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: company ownership stays required
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: publication still requires a warehouse
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: nonzero stock cannot precede warehouse linking
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: drafts do not leak to storefront through missing status
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: CSV preflight has no warehouse and never rescales price
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: reject mixed case duplicate symbols before writes
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: invalid currency is not silently guessed
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: reject unsafe archive path ../c.csv
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: reject unsafe archive path /c.csv
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: reject unsafe archive path a/../c.csv
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: reject unsafe archive path a\c.csv
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: reject unsafe archive path a:c.csv
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: case-colliding archive names rejected before decoding
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: declared expansion limit rejected before output allocation
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: local importer uses guarded atomic definitions rather than cloud commands
+00:00 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: maintenance refresh does not close/reopen live SQLite provider
+00:00 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: neutral defaults are not a business-data generator
+00:00 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r21_import_safety_readonly_test.dart: external owner attachment preflight and export/import image roundtrip
+FILE_PHASE preview start 1ms
+FILE_PHASE preview done 13 176ms
+FILE_PHASE export done 379ms
+FILE_PHASE preview start 586ms
+FILE_PHASE preview done 40 1043ms
+FILE_PHASE export done 1148ms
+EXTERNAL_FILE_PREFLIGHT products=53 images=53; DB writes=0
+00:02 +19: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart
+00:03 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: CSV roundtrip preserves every variant and exact minor amounts
+00:03 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: XLSX roundtrip preserves every variant as literal cells
+00:03 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: multiple products remain separate without discarding variants
+00:03 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: conflicting nameAr cannot be silently merged for one SKU
+00:03 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: conflicting slug cannot be silently merged for one SKU
+00:03 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: conflicting categoryId cannot be silently merged for one SKU
+00:03 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: conflicting imageUrl cannot be silently merged for one SKU
+00:03 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: duplicate variant row is rejected rather than overwritten
+00:03 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: malformed or absent export variants null fails explicitly
+00:03 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: malformed or absent export variants [] fails explicitly
+00:03 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: malformed or absent export variants corrupt fails explicitly
+00:03 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: malformed or absent export variants [3] fails explicitly
+00:03 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: CSV quoted newlines commas and quotes remain exact
+00:03 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: duplicate server identity stops the remaining plan
+00:03 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: concurrent second start cannot send a second command
+00:03 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: network loss stops with no subsequent row or automatic resend
+00:03 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: cross-company company_id acknowledgement cannot advance the batch
+00:03 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: cross-company companyId acknowledgement cannot advance the batch
+00:03 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: cross-company _company acknowledgement cannot advance the batch
+00:03 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_import_exchange_readonly_test.dart: image reply URL mismatch retains product but no completed row
+00:03 +39: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_image_content_readonly_test.dart
+00:04 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_image_content_readonly_test.dart: valid PNG content is actually decoded without upload or persistence
+00:04 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_image_content_readonly_test.dart: signature-shaped but truncated image fails decoding
+00:04 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_image_content_readonly_test.dart: dimension limit rejects oversized decoded content
+00:05 +42: All tests passed!

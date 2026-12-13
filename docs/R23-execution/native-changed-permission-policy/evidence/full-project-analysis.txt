@@ -1,0 +1,166 @@
+{
+  "scope": "APP_ROOT_ANALYSIS_SERVER_NOT_FLUTTER_CLI",
+  "heap_limit_mib": 1350,
+  "completed": false,
+  "roots": [
+    "."
+  ],
+  "diagnostics": [
+    {
+      "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+      "severity": "INFO",
+      "type": "LINT",
+      "location": {
+        "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+        "offset": 1026,
+        "length": 38,
+        "startLine": 30,
+        "startColumn": 7,
+        "endLine": 30,
+        "endColumn": 45
+      },
+      "message": "Statements in an if should be enclosed in a block.",
+      "correction": "Try wrapping the statement in a block.",
+      "code": "curly_braces_in_flow_control_structures",
+      "url": "https://dart.dev/diagnostics/curly_braces_in_flow_control_structures",
+      "hasFix": false
+    },
+    {
+      "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+      "severity": "INFO",
+      "type": "LINT",
+      "location": {
+        "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+        "offset": 3973,
+        "length": 234,
+        "startLine": 124,
+        "startColumn": 9,
+        "endLine": 130,
+        "endColumn": 11
+      },
+      "message": "Statements in an if should be enclosed in a block.",
+      "correction": "Try wrapping the statement in a block.",
+      "code": "curly_braces_in_flow_control_structures",
+      "url": "https://dart.dev/diagnostics/curly_braces_in_flow_control_structures",
+      "hasFix": false
+    },
+    {
+      "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+      "severity": "INFO",
+      "type": "LINT",
+      "location": {
+        "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+        "offset": 4245,
+        "length": 55,
+        "startLine": 132,
+        "startColumn": 9,
+        "endLine": 132,
+        "endColumn": 64
+      },
+      "message": "Statements in an if should be enclosed in a block.",
+      "correction": "Try wrapping the statement in a block.",
+      "code": "curly_braces_in_flow_control_structures",
+      "url": "https://dart.dev/diagnostics/curly_braces_in_flow_control_structures",
+      "hasFix": false
+    },
+    {
+      "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+      "severity": "INFO",
+      "type": "LINT",
+      "location": {
+        "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+        "offset": 4410,
+        "length": 256,
+        "startLine": 135,
+        "startColumn": 9,
+        "endLine": 142,
+        "endColumn": 15
+      },
+      "message": "Statements in an if should be enclosed in a block.",
+      "correction": "Try wrapping the statement in a block.",
+      "code": "curly_braces_in_flow_control_structures",
+      "url": "https://dart.dev/diagnostics/curly_braces_in_flow_control_structures",
+      "hasFix": false
+    },
+    {
+      "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+      "severity": "INFO",
+      "type": "LINT",
+      "location": {
+        "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+        "offset": 6018,
+        "length": 311,
+        "startLine": 186,
+        "startColumn": 11,
+        "endLine": 194,
+        "endColumn": 17
+      },
+      "message": "Statements in an if should be enclosed in a block.",
+      "correction": "Try wrapping the statement in a block.",
+      "code": "curly_braces_in_flow_control_structures",
+      "url": "https://dart.dev/diagnostics/curly_braces_in_flow_control_structures",
+      "hasFix": false
+    },
+    {
+      "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+      "severity": "INFO",
+      "type": "LINT",
+      "location": {
+        "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+        "offset": 6374,
+        "length": 105,
+        "startLine": 196,
+        "startColumn": 11,
+        "endLine": 198,
+        "endColumn": 40
+      },
+      "message": "Statements in an if should be enclosed in a block.",
+      "correction": "Try wrapping the statement in a block.",
+      "code": "curly_braces_in_flow_control_structures",
+      "url": "https://dart.dev/diagnostics/curly_braces_in_flow_control_structures",
+      "hasFix": false
+    },
+    {
+      "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+      "severity": "INFO",
+      "type": "LINT",
+      "location": {
+        "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+        "offset": 6526,
+        "length": 109,
+        "startLine": 200,
+        "startColumn": 11,
+        "endLine": 202,
+        "endColumn": 42
+      },
+      "message": "Statements in an if should be enclosed in a block.",
+      "correction": "Try wrapping the statement in a block.",
+      "code": "curly_braces_in_flow_control_structures",
+      "url": "https://dart.dev/diagnostics/curly_braces_in_flow_control_structures",
+      "hasFix": false
+    },
+    {
+      "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+      "severity": "INFO",
+      "type": "LINT",
+      "location": {
+        "file": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart",
+        "offset": 6682,
+        "length": 363,
+        "startLine": 204,
+        "startColumn": 11,
+        "endLine": 213,
+        "endColumn": 13
+      },
+      "message": "Statements in an if should be enclosed in a block.",
+      "correction": "Try wrapping the statement in a block.",
+      "code": "curly_braces_in_flow_control_structures",
+      "url": "https://dart.dev/diagnostics/curly_braces_in_flow_control_structures",
+      "hasFix": false
+    }
+  ],
+  "files_with_diagnostics_events": 217,
+  "exit_code": 255,
+  "duration_seconds": 48.38,
+  "full_project_analysis_passed": false
+}

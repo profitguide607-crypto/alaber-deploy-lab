@@ -1,0 +1,377 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":117337,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":324,"time":10,"type":"allSuites"}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3861}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":12,"line":null,"column":null,"url":null},"type":"group","time":3863}
+{"test":{"id":3,"name":"حفظ كامل: 100% + ظهور في المتجر + إمكانية السلة","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":158,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"testStart","time":3863}
+{"testID":3,"messageType":"print","message":"PERCENT=100 PERSISTED=true ID=prd-ala-test-001-1795720195155","type":"print","time":3979}
+{"testID":3,"messageType":"print","message":"STORE_ROW price=15000 cost=9000 in_stock=true company=cmp-alaber wh=wh-main img=asset:assets/products/ALA-MCCM-001.jpg","type":"print","time":3984}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3989}
+{"test":{"id":4,"name":"الدورة الكاملة: مستودع حقيقي → حفظ → ظهور في المتجر → زر السلة","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":209,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"testStart","time":3990}
+{"testID":4,"messageType":"print","message":"WAREHOUSES=[wh-main]","type":"print","time":4022}
+{"testID":4,"messageType":"print","message":"STORE_VIEW name=كوكيتل الشعر price=15000 cur=YER inStock=true","type":"print","time":4032}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4036}
+{"test":{"id":5,"name":"البيع يخصم من المتاح ويُغلق زر السلة عند نفاد المخزون","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":268,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"testStart","time":4036}
+{"testID":5,"messageType":"print","message":"STOCK before=2 after=0","type":"print","time":4064}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4067}
+{"test":{"id":6,"name":"بدون شركة أو مستودع: لا حفظ ويُذكر السبب بدل التوقف عند 70%","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":316,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"testStart","time":4067}
+{"testID":6,"messageType":"print","message":"NO_COMPANY percent=90 blocked=[COMPANY_REQUIRED] msg=لم يُحفظ: اختر الشركة قبل إضافة أي منتج","type":"print","time":4082}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4083}
+{"test":{"id":7,"name":"الترحيل المحاسبي لحركة المخزون متوازن وغير قابل للتكرار","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":332,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"testStart","time":4083}
+{"testID":7,"messageType":"print","message":"TB={1310: 360000, 5199: -360000} DEBIT=360000 CREDIT=360000","type":"print","time":4104}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4106}
+{"test":{"id":8,"name":"التسعير: سعر البيع ≠ التكلفة والهامش صحيح","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":355,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"testStart","time":4107}
+{"testID":8,"messageType":"print","message":"EFFECTIVE=15,000 ر.ي MARGIN=40.0%","type":"print","time":4120}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4121}
+{"test":{"id":9,"name":"لوحة الأرقام: الإجماليات والتوازن","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":377,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"testStart","time":4121}
+{"testID":9,"messageType":"print","message":"DASH={total: 1, published: 1, outOfStock: 0, lowStock: 0, journalDebit: 360000, journalCredit: 360000, journalByCurrency: {YER: {debit: 360000, credit: 360000}}, balanced: true}","type":"print","time":4142}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4143}
+{"test":{"id":10,"name":"حارس النطاق: رفض صريح عند غياب صف الشركة (لا تجاوز، لا save)","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":394,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"testStart","time":4143}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4162}
+{"test":{"id":11,"name":"حارس النطاق: رفض المستودع التابع لشركة أخرى","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":411,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"testStart","time":4162}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4195}
+{"test":{"id":12,"name":"رفض حساب تسوية غير صالح دون ترحيل جزئي: missing","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":440,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"testStart","time":4195}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4212}
+{"test":{"id":13,"name":"رفض حساب تسوية غير صالح دون ترحيل جزئي: cmp-alaber:1310","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":440,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"testStart","time":4212}
+{"testID":13,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4226}
+{"test":{"id":14,"name":"حارس النطاق: نجاح كامل عند اكتمال شركة ومستودع صحيحين","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":463,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_engine_test.dart"},"type":"testStart","time":4226}
+{"testID":14,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4242}
+{"suite":{"id":15,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart"},"type":"suite","time":4259}
+{"test":{"id":16,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart","suiteID":15,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":4259}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":16,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":5843}
+{"group":{"id":17,"suiteID":15,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":8,"line":null,"column":null,"url":null},"type":"group","time":5845}
+{"test":{"id":18,"name":"(setUpAll)","suiteID":15,"groupIDs":[17],"metadata":{"skip":false,"skipReason":null},"line":85,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart"},"type":"testStart","time":5845}
+{"testID":18,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":5875}
+{"test":{"id":19,"name":"shared light and dark text colors meet 4.5:1 contrast","suiteID":15,"groupIDs":[17],"metadata":{"skip":false,"skipReason":null},"line":103,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart"},"type":"testStart","time":5877}
+{"testID":19,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5963}
+{"test":{"id":20,"name":"receipt identity follows edited company file and is scoped per company","suiteID":15,"groupIDs":[17],"metadata":{"skip":false,"skipReason":null},"line":118,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart"},"type":"testStart","time":5964}
+{"testID":20,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6085}
+{"test":{"id":21,"name":"long receipt prints all items over multiple pages without overflow","suiteID":15,"groupIDs":[17],"metadata":{"skip":false,"skipReason":null},"line":290,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart"},"type":"testStart","time":6086}
+{"testID":21,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6669}
+{"test":{"id":22,"name":"actual currency dropdown accepts published currencies and clears stale method","suiteID":15,"groupIDs":[17],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":318,"root_column":3,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart"},"type":"testStart","time":6669}
+{"testID":22,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7668}
+{"test":{"id":23,"name":"existing cart approvals and reports layouts at 390.0","suiteID":15,"groupIDs":[17],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":371,"root_column":5,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart"},"type":"testStart","time":7668}
+{"testID":23,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8329}
+{"test":{"id":24,"name":"existing cart approvals and reports layouts at 768.0","suiteID":15,"groupIDs":[17],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":371,"root_column":5,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart"},"type":"testStart","time":8329}
+{"testID":24,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8626}
+{"test":{"id":25,"name":"existing cart approvals and reports layouts at 1440.0","suiteID":15,"groupIDs":[17],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":371,"root_column":5,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart"},"type":"testStart","time":8627}
+{"testID":25,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8891}
+{"test":{"id":26,"name":"existing cart approvals and reports layouts at 412.0","suiteID":15,"groupIDs":[17],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":371,"root_column":5,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/quality_round2_test.dart"},"type":"testStart","time":8892}
+{"testID":26,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9143}
+{"test":{"id":27,"name":"(tearDownAll)","suiteID":15,"groupIDs":[17],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":9143}
+{"testID":27,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":9145}
+{"suite":{"id":28,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/receipt_visual_regression_test.dart"},"type":"suite","time":9165}
+{"test":{"id":29,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/receipt_visual_regression_test.dart","suiteID":28,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":9165}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":29,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":10269}
+{"group":{"id":30,"suiteID":28,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":null,"column":null,"url":null},"type":"group","time":10269}
+{"test":{"id":31,"name":"currency-aware totals never scale YER down by one thousand","suiteID":28,"groupIDs":[30],"metadata":{"skip":false,"skipReason":null},"line":27,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/receipt_visual_regression_test.dart"},"type":"testStart","time":10270}
+{"testID":31,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":10289}
+{"test":{"id":32,"name":"export actual revised Arabic receipt for rendered visual inspection","suiteID":28,"groupIDs":[30],"metadata":{"skip":false,"skipReason":null},"line":41,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/receipt_visual_regression_test.dart"},"type":"testStart","time":10290}
+{"testID":32,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":10727}
+{"suite":{"id":33,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_money_test.dart"},"type":"suite","time":10747}
+{"test":{"id":34,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_money_test.dart","suiteID":33,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":10747}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":34,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":11516}
+{"group":{"id":35,"suiteID":33,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":6,"line":null,"column":null,"url":null},"type":"group","time":11516}
+{"test":{"id":36,"name":"YER يعرض القيمة كما أُدخلت بلا كسور ولا ×100","suiteID":33,"groupIDs":[35],"metadata":{"skip":false,"skipReason":null},"line":5,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_money_test.dart"},"type":"testStart","time":11516}
+{"testID":36,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11531}
+{"test":{"id":37,"name":"parse لا يضرب ولا يقسم","suiteID":33,"groupIDs":[35],"metadata":{"skip":false,"skipReason":null},"line":13,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_money_test.dart"},"type":"testStart","time":11531}
+{"testID":37,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11533}
+{"test":{"id":38,"name":"JOD ثلاث خانات عشرية","suiteID":33,"groupIDs":[35],"metadata":{"skip":false,"skipReason":null},"line":20,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_money_test.dart"},"type":"testStart","time":11533}
+{"testID":38,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11535}
+{"test":{"id":39,"name":"الجمع بعملتين مختلفتين مرفوض","suiteID":33,"groupIDs":[35],"metadata":{"skip":false,"skipReason":null},"line":24,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_money_test.dart"},"type":"testStart","time":11535}
+{"testID":39,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11538}
+{"test":{"id":40,"name":"التحويل لا يغيّر سعر الكتالوج — يعيد مبلغاً جديداً فقط","suiteID":33,"groupIDs":[35],"metadata":{"skip":false,"skipReason":null},"line":29,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_money_test.dart"},"type":"testStart","time":11538}
+{"testID":40,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11540}
+{"test":{"id":41,"name":"الضرب بالكمية دقيق","suiteID":33,"groupIDs":[35],"metadata":{"skip":false,"skipReason":null},"line":38,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/catalog_money_test.dart"},"type":"testStart","time":11540}
+{"testID":41,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11542}
+{"suite":{"id":42,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"suite","time":11558}
+{"test":{"id":43,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart","suiteID":42,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":11559}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":43,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":12106}
+{"group":{"id":44,"suiteID":42,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":10,"line":null,"column":null,"url":null},"type":"group","time":12106}
+{"group":{"id":45,"suiteID":42,"parentID":44,"name":"الدليل الافتراضي","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":31,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"group","time":12106}
+{"test":{"id":46,"name":"الدليل الافتراضي يزرع الحسابات الأربعة مستويات ويصمد أمام التكرار","suiteID":42,"groupIDs":[44,45],"metadata":{"skip":false,"skipReason":null},"line":32,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"testStart","time":12106}
+{"testID":46,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12127}
+{"test":{"id":47,"name":"الدليل الافتراضي كل حساب ورقة له أب موجود وغير مرحّل، ونوعه مطابق","suiteID":42,"groupIDs":[44,45],"metadata":{"skip":false,"skipReason":null},"line":44,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"testStart","time":12128}
+{"testID":47,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12133}
+{"test":{"id":48,"name":"الدليل الافتراضي الأدوار المطلوبة موجودة ولا تتكرر","suiteID":42,"groupIDs":[44,45],"metadata":{"skip":false,"skipReason":null},"line":60,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"testStart","time":12134}
+{"testID":48,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12136}
+{"test":{"id":49,"name":"الدليل الافتراضي إعادة التسمية تعمل ولا تستبدل الأكواد ولا بقية الأسماء","suiteID":42,"groupIDs":[44,45],"metadata":{"skip":false,"skipReason":null},"line":90,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"testStart","time":12136}
+{"testID":49,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12140}
+{"test":{"id":50,"name":"الدليل الافتراضي أسماء ملائمة للتعديل: بنوك ومحافظ وعملاء نقد وآجل","suiteID":42,"groupIDs":[44,45],"metadata":{"skip":false,"skipReason":null},"line":107,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"testStart","time":12141}
+{"testID":50,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12143}
+{"group":{"id":51,"suiteID":42,"parentID":44,"name":"دورات البيع على الحسابات التحليلية","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":122,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"group","time":12143}
+{"test":{"id":52,"name":"دورات البيع على الحسابات التحليلية دفع عند التسليم عبر محفظة: متوازن ويصبّ في حساب المحفظة","suiteID":42,"groupIDs":[44,51],"metadata":{"skip":false,"skipReason":null},"line":123,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"testStart","time":12143}
+{"testID":52,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12148}
+{"test":{"id":53,"name":"دورات البيع على الحسابات التحليلية دفع عند التسليم عبر بنك + عميل آجل ثم تحصيل","suiteID":42,"groupIDs":[44,51],"metadata":{"skip":false,"skipReason":null},"line":153,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"testStart","time":12148}
+{"testID":53,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12151}
+{"test":{"id":54,"name":"دورات البيع على الحسابات التحليلية تحويل عملة: يُطبَّق سعر الصرف عند الترحيل فقط ويبقى متوازناً","suiteID":42,"groupIDs":[44,51],"metadata":{"skip":false,"skipReason":null},"line":200,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"testStart","time":12151}
+{"testID":54,"error":"Bad state: foreign_monetary_position_required","stackTrace":"package:app/features/accounting/local_journal.dart 175:3  fxEntry\ntest/default_chart_test.dart 202:31                       main.<fn>.<fn>\n","isFailure":false,"type":"error","time":12171}
+{"testID":54,"result":"error","skipped":false,"hidden":false,"type":"testDone","time":12172}
+{"test":{"id":55,"name":"دورات البيع على الحسابات التحليلية مرتجع بيع يعكس القيد على نفس الحسابات التحليلية","suiteID":42,"groupIDs":[44,51],"metadata":{"skip":false,"skipReason":null},"line":219,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"testStart","time":12173}
+{"testID":55,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12175}
+{"test":{"id":56,"name":"دورات البيع على الحسابات التحليلية بذر قاعدة المراجعة ما زال يعمل بعد استبدال الدليل","suiteID":42,"groupIDs":[44,51],"metadata":{"skip":false,"skipReason":null},"line":243,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/default_chart_test.dart"},"type":"testStart","time":12176}
+{"testID":56,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12178}
+{"suite":{"id":57,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/round7_responsive_forms_test.dart"},"type":"suite","time":12186}
+{"test":{"id":58,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/round7_responsive_forms_test.dart","suiteID":57,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":12186}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":58,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":14448}
+{"group":{"id":59,"suiteID":57,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":6,"line":null,"column":null,"url":null},"type":"group","time":14449}
+{"test":{"id":60,"name":"(setUpAll)","suiteID":57,"groupIDs":[59],"metadata":{"skip":false,"skipReason":null},"line":20,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round7_responsive_forms_test.dart"},"type":"testStart","time":14449}
+{"testID":60,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":14474}
+{"test":{"id":61,"name":"catalog responsive form keeps fields, values and fixed save action 390.0 dark=false","suiteID":57,"groupIDs":[59],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":29,"root_column":7,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round7_responsive_forms_test.dart"},"type":"testStart","time":14474}
+{"testID":61,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":16270}
+{"test":{"id":62,"name":"catalog responsive form keeps fields, values and fixed save action 390.0 dark=true","suiteID":57,"groupIDs":[59],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":29,"root_column":7,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round7_responsive_forms_test.dart"},"type":"testStart","time":16271}
+{"testID":62,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":16678}
+{"test":{"id":63,"name":"catalog responsive form keeps fields, values and fixed save action 768.0 dark=false","suiteID":57,"groupIDs":[59],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":29,"root_column":7,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round7_responsive_forms_test.dart"},"type":"testStart","time":16680}
+{"testID":63,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":17045}
+{"test":{"id":64,"name":"catalog responsive form keeps fields, values and fixed save action 768.0 dark=true","suiteID":57,"groupIDs":[59],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":29,"root_column":7,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round7_responsive_forms_test.dart"},"type":"testStart","time":17047}
+{"testID":64,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":17365}
+{"test":{"id":65,"name":"catalog responsive form keeps fields, values and fixed save action 1440.0 dark=false","suiteID":57,"groupIDs":[59],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":29,"root_column":7,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round7_responsive_forms_test.dart"},"type":"testStart","time":17365}
+{"testID":65,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":17622}
+{"test":{"id":66,"name":"catalog responsive form keeps fields, values and fixed save action 1440.0 dark=true","suiteID":57,"groupIDs":[59],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":29,"root_column":7,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round7_responsive_forms_test.dart"},"type":"testStart","time":17623}
+{"testID":66,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":17884}
+{"test":{"id":67,"name":"(tearDownAll)","suiteID":57,"groupIDs":[59],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":17884}
+{"testID":67,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":17892}
+{"suite":{"id":68,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/widget_test.dart"},"type":"suite","time":17916}
+{"test":{"id":69,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/widget_test.dart","suiteID":68,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":17916}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":69,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":19126}
+{"group":{"id":70,"suiteID":68,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":null,"column":null,"url":null},"type":"group","time":19126}
+{"test":{"id":71,"name":"AlABER theme exposes brand tokens and Material 3","suiteID":68,"groupIDs":[70],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":7,"root_column":3,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/widget_test.dart"},"type":"testStart","time":19126}
+{"testID":71,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":19650}
+{"test":{"id":72,"name":"unsaved guard blocks navigation until the user chooses leave","suiteID":68,"groupIDs":[70],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":21,"root_column":3,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/widget_test.dart"},"type":"testStart","time":19651}
+{"testID":72,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":19962}
+{"test":{"id":73,"name":"clean guard permits navigation without a confirmation dialog","suiteID":68,"groupIDs":[70],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":65,"root_column":3,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/widget_test.dart"},"type":"testStart","time":19963}
+{"testID":73,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":20000}
+{"suite":{"id":74,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_routing_safety_test.dart"},"type":"suite","time":20019}
+{"test":{"id":75,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_routing_safety_test.dart","suiteID":74,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":20020}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":75,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":21130}
+{"group":{"id":76,"suiteID":74,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":9,"line":null,"column":null,"url":null},"type":"group","time":21130}
+{"test":{"id":77,"name":"scoped order routing survives an outstanding operation without duplicate rows","suiteID":74,"groupIDs":[76],"metadata":{"skip":false,"skipReason":null},"line":104,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_routing_safety_test.dart"},"type":"testStart","time":21131}
+{"testID":77,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":21337}
+{"test":{"id":78,"name":"hold blocks workflow receipt cancellation and shipment; release enables balanced receipt","suiteID":74,"groupIDs":[76],"metadata":{"skip":false,"skipReason":null},"line":129,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_routing_safety_test.dart"},"type":"testStart","time":21337}
+{"testID":78,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":21414}
+{"test":{"id":79,"name":"guest and unprivileged session cannot change routing or hold","suiteID":74,"groupIDs":[76],"metadata":{"skip":false,"skipReason":null},"line":163,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_routing_safety_test.dart"},"type":"testStart","time":21415}
+{"testID":79,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":21456}
+{"test":{"id":80,"name":"online routing remains blocked until a server contract exists","suiteID":74,"groupIDs":[76],"metadata":{"skip":false,"skipReason":null},"line":185,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_routing_safety_test.dart"},"type":"testStart","time":21457}
+{"testID":80,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":21492}
+{"test":{"id":81,"name":"all new admin routes are registered and fail closed for no permissions","suiteID":74,"groupIDs":[76],"metadata":{"skip":false,"skipReason":null},"line":208,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_routing_safety_test.dart"},"type":"testStart","time":21492}
+{"testID":81,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":21538}
+{"test":{"id":82,"name":"voucher key reuse with a different amount cannot silently return old success","suiteID":74,"groupIDs":[76],"metadata":{"skip":false,"skipReason":null},"line":225,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_routing_safety_test.dart"},"type":"testStart","time":21538}
+{"testID":82,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":21577}
+{"test":{"id":83,"name":"existing codes under noncanonical ids prevent duplicate agent creation","suiteID":74,"groupIDs":[76],"metadata":{"skip":false,"skipReason":null},"line":250,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_routing_safety_test.dart"},"type":"testStart","time":21577}
+{"testID":83,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":21608}
+{"test":{"id":84,"name":"category overwrite cannot cross tenant boundaries and USD fee uses minor units","suiteID":74,"groupIDs":[76],"metadata":{"skip":false,"skipReason":null},"line":280,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_routing_safety_test.dart"},"type":"testStart","time":21608}
+{"testID":84,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":21636}
+{"test":{"id":85,"name":"voucher requires a supported currency and uses the edited account name","suiteID":74,"groupIDs":[76],"metadata":{"skip":false,"skipReason":null},"line":303,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_routing_safety_test.dart"},"type":"testStart","time":21636}
+{"testID":85,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":21665}
+{"suite":{"id":86,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/r92_localization_test.dart"},"type":"suite","time":21684}
+{"test":{"id":87,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/r92_localization_test.dart","suiteID":86,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":21684}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":87,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":22210}
+{"group":{"id":88,"suiteID":86,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":null,"column":null,"url":null},"type":"group","time":22210}
+{"test":{"id":89,"name":"AR/EN parity for 20 sampled localization keys","suiteID":86,"groupIDs":[88],"metadata":{"skip":false,"skipReason":null},"line":8,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/r92_localization_test.dart"},"type":"testStart","time":22210}
+{"testID":89,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":22234}
+{"test":{"id":90,"name":"new warehouse hint keys exist in AR and EN","suiteID":86,"groupIDs":[88],"metadata":{"skip":false,"skipReason":null},"line":21,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/r92_localization_test.dart"},"type":"testStart","time":22234}
+{"testID":90,"error":"Expected: true\n  Actual: <false>\nstockQuantityHint missing from AppStrings\n","stackTrace":"package:matcher                                     expect\npackage:flutter_test/src/widget_tester.dart 473:18  expect\ntest/r92_localization_test.dart 27:7                main.<fn>\n","isFailure":true,"type":"error","time":22252}
+{"testID":90,"result":"failure","skipped":false,"hidden":false,"type":"testDone","time":22252}
+{"test":{"id":91,"name":"warehouse screens hint inside fields, never below them","suiteID":86,"groupIDs":[88],"metadata":{"skip":false,"skipReason":null},"line":31,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/r92_localization_test.dart"},"type":"testStart","time":22253}
+{"testID":91,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":22257}
+{"test":{"id":92,"name":"no Arabic literal hardcoded into a warehouse hint","suiteID":86,"groupIDs":[88],"metadata":{"skip":false,"skipReason":null},"line":40,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/r92_localization_test.dart"},"type":"testStart","time":22258}
+{"testID":92,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":22261}
+{"test":{"id":93,"name":"other-category empty states are one sentence","suiteID":86,"groupIDs":[88],"metadata":{"skip":false,"skipReason":null},"line":50,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/r92_localization_test.dart"},"type":"testStart","time":22261}
+{"testID":93,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":22270}
+{"suite":{"id":94,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/local_database_backup_test.dart"},"type":"suite","time":22279}
+{"test":{"id":95,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/local_database_backup_test.dart","suiteID":94,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":22279}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":95,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":22812}
+{"group":{"id":96,"suiteID":94,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":null,"column":null,"url":null},"type":"group","time":22812}
+{"test":{"id":97,"name":"restore replaces business state atomically but preserves local identity","suiteID":94,"groupIDs":[96],"metadata":{"skip":false,"skipReason":null},"line":6,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/local_database_backup_test.dart"},"type":"testStart","time":22812}
+{"testID":97,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":22886}
+{"test":{"id":98,"name":"invalid backup is rejected before any current state changes","suiteID":94,"groupIDs":[96],"metadata":{"skip":false,"skipReason":null},"line":68,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/local_database_backup_test.dart"},"type":"testStart","time":22886}
+{"testID":98,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":22894}
+{"suite":{"id":99,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/whatsapp_cloud_test.dart"},"type":"suite","time":22903}
+{"test":{"id":100,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/whatsapp_cloud_test.dart","suiteID":99,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":22903}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":100,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":23403}
+{"group":{"id":101,"suiteID":99,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":8,"line":null,"column":null,"url":null},"type":"group","time":23403}
+{"test":{"id":102,"name":"رقم المالك 777 408 477 يُطبَّع إلى 967777408477","suiteID":99,"groupIDs":[101],"metadata":{"skip":false,"skipReason":null},"line":29,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/whatsapp_cloud_test.dart"},"type":"testStart","time":23403}
+{"testID":102,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":23419}
+{"test":{"id":103,"name":"الرمز لا يظهر كاملاً في الواجهة","suiteID":99,"groupIDs":[101],"metadata":{"skip":false,"skipReason":null},"line":36,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/whatsapp_cloud_test.dart"},"type":"testStart","time":23419}
+{"testID":103,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":23423}
+{"test":{"id":104,"name":"إرسال قالب OTP يبني payload Meta صحيحاً","suiteID":99,"groupIDs":[101],"metadata":{"skip":false,"skipReason":null},"line":44,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/whatsapp_cloud_test.dart"},"type":"testStart","time":23423}
+{"testID":104,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":23427}
+{"test":{"id":105,"name":"فشل Meta يُعاد كرمز خطأ بلا استثناء","suiteID":99,"groupIDs":[101],"metadata":{"skip":false,"skipReason":null},"line":59,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/whatsapp_cloud_test.dart"},"type":"testStart","time":23428}
+{"testID":105,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":23431}
+{"test":{"id":106,"name":"بلا إعدادات لا تُرسل أي طلب شبكي","suiteID":99,"groupIDs":[101],"metadata":{"skip":false,"skipReason":null},"line":66,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/whatsapp_cloud_test.dart"},"type":"testStart","time":23431}
+{"testID":106,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":23432}
+{"test":{"id":107,"name":"الرد التلقائي يغطي الأسعار والتوصيل والمرتجعات","suiteID":99,"groupIDs":[101],"metadata":{"skip":false,"skipReason":null},"line":74,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/whatsapp_cloud_test.dart"},"type":"testStart","time":23432}
+{"testID":107,"error":"Expected: contains 'ريال يمني'\n  Actual: 'تُعرض الأسعار والعملة المعتمدة لكل منتج في الكتالوج. حدّد المنتج المطلوب.'\n   Which: does not contain 'ريال يمني'\n","stackTrace":"package:matcher                                     expect\npackage:flutter_test/src/widget_tester.dart 473:18  expect\ntest/whatsapp_cloud_test.dart 75:5                  main.<fn>\n","isFailure":true,"type":"error","time":23449}
+{"testID":107,"result":"failure","skipped":false,"hidden":false,"type":"testDone","time":23450}
+{"test":{"id":108,"name":"تحقق webhook: يقبل الرمز الصحيح فقط","suiteID":99,"groupIDs":[101],"metadata":{"skip":false,"skipReason":null},"line":83,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/whatsapp_cloud_test.dart"},"type":"testStart","time":23450}
+{"testID":108,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":23453}
+{"test":{"id":109,"name":"قراءة رسالة واردة من جسم webhook","suiteID":99,"groupIDs":[101],"metadata":{"skip":false,"skipReason":null},"line":92,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/whatsapp_cloud_test.dart"},"type":"testStart","time":23453}
+{"testID":109,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":23455}
+{"suite":{"id":110,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart"},"type":"suite","time":23463}
+{"test":{"id":111,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart","suiteID":110,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":23463}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":111,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":24760}
+{"group":{"id":112,"suiteID":110,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":null,"column":null,"url":null},"type":"group","time":24760}
+{"test":{"id":113,"name":"debounced contextual suggestions select a real record and preserve phone","suiteID":110,"groupIDs":[112],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":88,"root_column":3,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart"},"type":"testStart","time":24760}
+{"testID":113,"messageType":"print","message":"══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════\nThe following TestFailure was thrown running a test:\nExpected: 'c1'\n  Actual: <null>\n   Which: not an <Instance of 'String'>\n\nWhen the exception was thrown, this was the stack:\n#4      main.<anonymous closure> (file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart:115:7)\n<asynchronous suspension>\n#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)\n<asynchronous suspension>\n#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)\n<asynchronous suspension>\n<asynchronous suspension>\n(elided one frame from package:stack_trace)\n\nThis was caught by the test expectation on the following line:\n  file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart line 115\nThe test description was:\n  debounced contextual suggestions select a real record and preserve phone\n════════════════════════════════════════════════════════════════════════════════════════════════════","type":"print","time":26073}
+{"testID":113,"error":"Test failed. See exception logs above.\nThe test description was: debounced contextual suggestions select a real record and preserve phone","stackTrace":"","isFailure":false,"type":"error","time":26078}
+{"testID":113,"result":"error","skipped":false,"hidden":false,"type":"testDone","time":26089}
+{"test":{"id":114,"name":"magnifier opens separate locked contextual screen and returns result","suiteID":110,"groupIDs":[112],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":121,"root_column":3,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart"},"type":"testStart","time":26089}
+{"testID":114,"messageType":"print","message":"══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════\nThe following TestFailure was thrown running a test:\nExpected: 'Product one'\n  Actual: ''\n   Which: is different. Both strings start the same, but the actual value is missing the following\ntrailing characters: Product on ...\n\nWhen the exception was thrown, this was the stack:\n#4      main.<anonymous closure> (file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart:138:7)\n<asynchronous suspension>\n#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)\n<asynchronous suspension>\n#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1968:5)\n<asynchronous suspension>\n<asynchronous suspension>\n(elided one frame from package:stack_trace)\n\nThis was caught by the test expectation on the following line:\n  file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart line 138\nThe test description was:\n  magnifier opens separate locked contextual screen and returns result\n════════════════════════════════════════════════════════════════════════════════════════════════════","type":"print","time":26587}
+{"testID":114,"error":"Test failed. See exception logs above.\nThe test description was: magnifier opens separate locked contextual screen and returns result","stackTrace":"","isFailure":false,"type":"error","time":26588}
+{"testID":114,"result":"error","skipped":false,"hidden":false,"type":"testDone","time":26589}
+{"test":{"id":115,"name":"rapid input, clear and disposal cancel pending suggestions","suiteID":110,"groupIDs":[112],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":143,"root_column":3,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart"},"type":"testStart","time":26589}
+{"testID":115,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":26756}
+{"test":{"id":116,"name":"SearchSelect never commits free text as an ID","suiteID":110,"groupIDs":[112],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":162,"root_column":3,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart"},"type":"testStart","time":26756}
+{"testID":116,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":26833}
+{"test":{"id":117,"name":"global search fits width 390.0 with 130% text","suiteID":110,"groupIDs":[112],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":182,"root_column":5,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart"},"type":"testStart","time":26833}
+{"testID":117,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":26972}
+{"test":{"id":118,"name":"global search fits width 768.0 with 130% text","suiteID":110,"groupIDs":[112],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":182,"root_column":5,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart"},"type":"testStart","time":26976}
+{"testID":118,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":27101}
+{"test":{"id":119,"name":"global search fits width 1440.0 with 130% text","suiteID":110,"groupIDs":[112],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":182,"root_column":5,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_widgets_test.dart"},"type":"testStart","time":27101}
+{"testID":119,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":27217}
+{"suite":{"id":120,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/v21_inventory_projection_test.dart"},"type":"suite","time":27237}
+{"test":{"id":121,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/v21_inventory_projection_test.dart","suiteID":120,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":27237}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":121,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":28004}
+{"group":{"id":122,"suiteID":120,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":null,"column":null,"url":null},"type":"group","time":28005}
+{"test":{"id":123,"name":"inventory screen projects existing stock book without duplicating stock or companies","suiteID":120,"groupIDs":[122],"metadata":{"skip":false,"skipReason":null},"line":9,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/v21_inventory_projection_test.dart"},"type":"testStart","time":28005}
+{"testID":123,"error":"Bad state: stock_posting_account_invalid","stackTrace":"package:app/features/catalog/engine/catalog_stock.dart 306:7     StockBook._postWithEntry\npackage:app/features/catalog/engine/catalog_stock.dart 225:40    StockBook.postWithEntry.<fn>\ndart:async                                                       runZoned\npackage:app/core/database/local_database_transaction.dart 13:22  LocalDatabaseTransaction.transaction\npackage:app/features/catalog/engine/catalog_stock.dart 225:22    StockBook.postWithEntry\npackage:app/features/catalog/engine/catalog_stock.dart 220:12    StockBook.post\ntest/v21_inventory_projection_test.dart 19:22                    main.<fn>\n","isFailure":false,"type":"error","time":28067}
+{"testID":123,"result":"error","skipped":false,"hidden":false,"type":"testDone","time":28067}
+{"suite":{"id":124,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_closing_cycles_test.dart"},"type":"suite","time":28075}
+{"test":{"id":125,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_closing_cycles_test.dart","suiteID":124,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":28075}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":125,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":29314}
+{"group":{"id":126,"suiteID":124,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":10,"line":null,"column":null,"url":null},"type":"group","time":29314}
+{"test":{"id":127,"name":"agent accounts seed once and are never duplicated","suiteID":124,"groupIDs":[126],"metadata":{"skip":false,"skipReason":null},"line":67,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_closing_cycles_test.dart"},"type":"testStart","time":29315}
+{"testID":127,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":29436}
+{"test":{"id":128,"name":"renamed agent account keeps its name on reseed","suiteID":124,"groupIDs":[126],"metadata":{"skip":false,"skipReason":null},"line":93,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_closing_cycles_test.dart"},"type":"testStart","time":29436}
+{"testID":128,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":29475}
+{"test":{"id":129,"name":"receipt voucher posts a balanced entry to the chosen destination","suiteID":124,"groupIDs":[126],"metadata":{"skip":false,"skipReason":null},"line":108,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_closing_cycles_test.dart"},"type":"testStart","time":29476}
+{"testID":129,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":29514}
+{"test":{"id":130,"name":"receipt voucher is idempotent and rejects zero amount","suiteID":124,"groupIDs":[126],"metadata":{"skip":false,"skipReason":null},"line":135,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_closing_cycles_test.dart"},"type":"testStart","time":29515}
+{"testID":130,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":29534}
+{"test":{"id":131,"name":"collection routes to cash account without converting the invoice currency","suiteID":124,"groupIDs":[126],"metadata":{"skip":false,"skipReason":null},"line":168,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_closing_cycles_test.dart"},"type":"testStart","time":29534}
+{"testID":131,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":29581}
+{"test":{"id":132,"name":"foreign currency invoice accepts a bank receipt without mid-posting conversion","suiteID":124,"groupIDs":[126],"metadata":{"skip":false,"skipReason":null},"line":193,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_closing_cycles_test.dart"},"type":"testStart","time":29581}
+{"testID":132,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":29606}
+{"test":{"id":133,"name":"invoice hold blocks collection until released","suiteID":124,"groupIDs":[126],"metadata":{"skip":false,"skipReason":null},"line":214,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_closing_cycles_test.dart"},"type":"testStart","time":29606}
+{"testID":133,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":29630}
+{"test":{"id":134,"name":"routing rejects a non-posting or unknown account role","suiteID":124,"groupIDs":[126],"metadata":{"skip":false,"skipReason":null},"line":259,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_closing_cycles_test.dart"},"type":"testStart","time":29630}
+{"testID":134,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":29657}
+{"test":{"id":135,"name":"delivery categories are admin-created and archived not deleted","suiteID":124,"groupIDs":[126],"metadata":{"skip":false,"skipReason":null},"line":278,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_closing_cycles_test.dart"},"type":"testStart","time":29657}
+{"testID":135,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":29676}
+{"test":{"id":136,"name":"journal reader derives a readable description from the operation","suiteID":124,"groupIDs":[126],"metadata":{"skip":false,"skipReason":null},"line":318,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round5_closing_cycles_test.dart"},"type":"testStart","time":29676}
+{"testID":136,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":29691}
+{"suite":{"id":137,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/v21_company_profile_restoration_test.dart"},"type":"suite","time":29714}
+{"test":{"id":138,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/v21_company_profile_restoration_test.dart","suiteID":137,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":29714}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":138,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":31270}
+{"group":{"id":139,"suiteID":137,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":null,"column":null,"url":null},"type":"group","time":31270}
+{"test":{"id":140,"name":"company profile initializes Restorable controllers only after restoration registration","suiteID":137,"groupIDs":[139],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":11,"root_column":3,"root_url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/v21_company_profile_restoration_test.dart"},"type":"testStart","time":31270}
+{"testID":140,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":32436}
+{"suite":{"id":141,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/store_scope_guard_test.dart"},"type":"suite","time":32458}
+{"test":{"id":142,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/store_scope_guard_test.dart","suiteID":141,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":32458}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":142,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":33235}
+{"group":{"id":143,"suiteID":141,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":null,"column":null,"url":null},"type":"group","time":33235}
+{"test":{"id":144,"name":"العميل لا يفتح أي شاشة إدارة","suiteID":141,"groupIDs":[143],"metadata":{"skip":false,"skipReason":null},"line":7,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/store_scope_guard_test.dart"},"type":"testStart","time":33235}
+{"testID":144,"messageType":"print","message":"CUSTOMER /admin/catalog → false","type":"print","time":33247}
+{"testID":144,"messageType":"print","message":"CUSTOMER /store-reports → false","type":"print","time":33251}
+{"testID":144,"messageType":"print","message":"CUSTOMER /admin/users → false","type":"print","time":33252}
+{"testID":144,"messageType":"print","message":"CUSTOMER /permissions → false","type":"print","time":33252}
+{"testID":144,"messageType":"print","message":"CUSTOMER /bank-accounts → false","type":"print","time":33252}
+{"testID":144,"messageType":"print","message":"CUSTOMER /wallet-accounts → false","type":"print","time":33252}
+{"testID":144,"messageType":"print","message":"CUSTOMER /chart-of-accounts → false","type":"print","time":33252}
+{"testID":144,"messageType":"print","message":"CUSTOMER /inventory → false","type":"print","time":33252}
+{"testID":144,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":33253}
+{"test":{"id":145,"name":"العميل يفتح المتجر والسلة والطلبات والحساب فقط","suiteID":141,"groupIDs":[143],"metadata":{"skip":false,"skipReason":null},"line":25,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/store_scope_guard_test.dart"},"type":"testStart","time":33253}
+{"testID":145,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":33255}
+{"test":{"id":146,"name":"الإدارة تفتح كل المسارات","suiteID":141,"groupIDs":[143],"metadata":{"skip":false,"skipReason":null},"line":31,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/store_scope_guard_test.dart"},"type":"testStart","time":33256}
+{"testID":146,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":33257}
+{"test":{"id":147,"name":"الزائر لا يصل لبيانات الإدارة أيضاً","suiteID":141,"groupIDs":[143],"metadata":{"skip":false,"skipReason":null},"line":36,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/store_scope_guard_test.dart"},"type":"testStart","time":33257}
+{"testID":147,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":33259}
+{"test":{"id":148,"name":"حجب حقول التكلفة والهامش عن العميل","suiteID":141,"groupIDs":[143],"metadata":{"skip":false,"skipReason":null},"line":41,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/store_scope_guard_test.dart"},"type":"testStart","time":33259}
+{"testID":148,"messageType":"print","message":"STRIPPED={name: كوكيتل الشعر, price: 15000}","type":"print","time":33262}
+{"testID":148,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":33265}
+{"test":{"id":149,"name":"ألبوم الصور: تنقّل دائري وتسمية صحيحة","suiteID":141,"groupIDs":[143],"metadata":{"skip":false,"skipReason":null},"line":54,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/store_scope_guard_test.dart"},"type":"testStart","time":33265}
+{"testID":149,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":33268}
+{"test":{"id":150,"name":"ترتيب المتجر: سعر تصاعدي/تنازلي وتوفّر فقط","suiteID":141,"groupIDs":[143],"metadata":{"skip":false,"skipReason":null},"line":68,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/store_scope_guard_test.dart"},"type":"testStart","time":33268}
+{"testID":150,"messageType":"print","message":"ASC=[أ, ج, ب]","type":"print","time":33272}
+{"testID":150,"messageType":"print","message":"AVAILABLE_ONLY=[ب, ج]","type":"print","time":33272}
+{"testID":150,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":33273}
+{"suite":{"id":151,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_remote_test.dart"},"type":"suite","time":33281}
+{"test":{"id":152,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_remote_test.dart","suiteID":151,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":33281}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":152,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":34275}
+{"group":{"id":153,"suiteID":151,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":null,"column":null,"url":null},"type":"group","time":34276}
+{"test":{"id":154,"name":"offline search never invokes the network interceptor","suiteID":151,"groupIDs":[153],"metadata":{"skip":false,"skipReason":null},"line":7,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_remote_test.dart"},"type":"testStart","time":34276}
+{"testID":154,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":34301}
+{"test":{"id":155,"name":"explicit server search uses encoded company path typed topic filters pagination","suiteID":151,"groupIDs":[153],"metadata":{"skip":false,"skipReason":null},"line":28,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_remote_test.dart"},"type":"testStart","time":34301}
+{"testID":155,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":34317}
+{"test":{"id":156,"name":"unknown topic cannot construct arbitrary endpoint","suiteID":151,"groupIDs":[153],"metadata":{"skip":false,"skipReason":null},"line":75,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/round9_search_remote_test.dart"},"type":"testStart","time":34317}
+{"testID":156,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":34320}
+{"suite":{"id":157,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/chart_report_test.dart"},"type":"suite","time":34338}
+{"test":{"id":158,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/chart_report_test.dart","suiteID":157,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":34338}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":158,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":34909}
+{"group":{"id":159,"suiteID":157,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":6,"line":null,"column":null,"url":null},"type":"group","time":34910}
+{"group":{"id":160,"suiteID":157,"parentID":159,"name":"ميزان المراجعة","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":13,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/chart_report_test.dart"},"type":"group","time":34910}
+{"test":{"id":161,"name":"ميزان المراجعة صف لكل ورقة بلا دمج في الأب","suiteID":157,"groupIDs":[159,160],"metadata":{"skip":false,"skipReason":null},"line":14,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/chart_report_test.dart"},"type":"testStart","time":34910}
+{"testID":161,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":34932}
+{"test":{"id":162,"name":"ميزان المراجعة قيد شركة أخرى لا يظهر","suiteID":157,"groupIDs":[159,160],"metadata":{"skip":false,"skipReason":null},"line":63,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/chart_report_test.dart"},"type":"testStart","time":34932}
+{"testID":162,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":34936}
+{"test":{"id":163,"name":"ميزان المراجعة قائمة الدخل: مبيعات وشحن صفّان وصافي ربح صحيح","suiteID":157,"groupIDs":[159,160],"metadata":{"skip":false,"skipReason":null},"line":97,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/chart_report_test.dart"},"type":"testStart","time":34936}
+{"testID":163,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":34941}
+{"test":{"id":164,"name":"ميزان المراجعة مرتجع يخفض الإيراد والتكلفة","suiteID":157,"groupIDs":[159,160],"metadata":{"skip":false,"skipReason":null},"line":125,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/chart_report_test.dart"},"type":"testStart","time":34941}
+{"testID":164,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":34944}
+{"group":{"id":165,"suiteID":157,"parentID":159,"name":"حارس الترحيل","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":163,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/chart_report_test.dart"},"type":"group","time":34944}
+{"test":{"id":166,"name":"حارس الترحيل قيد على حساب رئيسي يُرفض","suiteID":157,"groupIDs":[159,165],"metadata":{"skip":false,"skipReason":null},"line":164,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/chart_report_test.dart"},"type":"testStart","time":34944}
+{"testID":166,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":34950}
+{"test":{"id":167,"name":"حارس الترحيل قيد على الأوراق يُقبل","suiteID":157,"groupIDs":[159,165],"metadata":{"skip":false,"skipReason":null},"line":184,"column":5,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/chart_report_test.dart"},"type":"testStart","time":34950}
+{"testID":167,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":34955}
+{"suite":{"id":168,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/local_data_backup_service_test.dart"},"type":"suite","time":34964}
+{"test":{"id":169,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/local_data_backup_service_test.dart","suiteID":168,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":34964}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":169,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":35498}
+{"group":{"id":170,"suiteID":168,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":null,"column":null,"url":null},"type":"group","time":35498}
+{"test":{"id":171,"name":"encrypted backup round-trips without exposing business text","suiteID":168,"groupIDs":[170],"metadata":{"skip":false,"skipReason":null},"line":9,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/local_data_backup_service_test.dart"},"type":"testStart","time":35498}
+{"testID":171,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":36184}
+{"test":{"id":172,"name":"encryption rejects short passphrases and oversized archives","suiteID":168,"groupIDs":[170],"metadata":{"skip":false,"skipReason":null},"line":32,"column":3,"url":"file:///home/user/Alaber-A26.20.206-2026-11-20/app/test/local_data_backup_service_test.dart"},"type":"testStart","time":36185}
+{"testID":172,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":37419}
+{"suite":{"id":173,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/local_backup_roundtrip_test.dart"},"type":"suite","time":37456}
+{"test":{"id":174,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/local_backup_roundtrip_test.dart","suiteID":173,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":37456}
+{"testID":174,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":97648}
+{"suite":{"id":175,"platform":"vm","path":"/home/user/Alaber-A26.20.206-2026-11-20/app/test/bulk_permissions_test.dart"},"type":"suite","time":97649}
+{"test":{"id":176,"name":"loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/bulk_permissions_test.dart","suiteID":175,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":97649}

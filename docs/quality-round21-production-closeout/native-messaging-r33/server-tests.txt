@@ -1,0 +1,96 @@
+TAP version 13
+# (node:49107) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: support contact is explicit and never forwards AI transcript
+ok 1 - support contact is explicit and never forwards AI transcript
+  ---
+  duration_ms: 8.93257
+  type: 'test'
+  ...
+# Subtest: group invitation exposes no history before acceptance or afterward for pre-join messages
+ok 2 - group invitation exposes no history before acceptance or afterward for pre-join messages
+  ---
+  duration_ms: 3.144991
+  type: 'test'
+  ...
+# Subtest: cross-company and unauthorized customer discovery are denied
+ok 3 - cross-company and unauthorized customer discovery are denied
+  ---
+  duration_ms: 2.493169
+  type: 'test'
+  ...
+# Subtest: idempotent retry never duplicates or changes a stored message
+ok 4 - idempotent retry never duplicates or changes a stored message
+  ---
+  duration_ms: 1.690114
+  type: 'test'
+  ...
+# Subtest: revocation is rechecked on reads and sends, even with an old room ID
+ok 5 - revocation is rechecked on reads and sends, even with an old room ID
+  ---
+  duration_ms: 1.352008
+  type: 'test'
+  ...
+# Subtest: labels are private and do not mutate payment or order records
+ok 6 - labels are private and do not mutate payment or order records
+  ---
+  duration_ms: 1.470272
+  type: 'test'
+  ...
+# Subtest: feature gate, input length, direction spoofing and rate limits fail closed
+ok 7 - feature gate, input length, direction spoofing and rate limits fail closed
+  ---
+  duration_ms: 5.409213
+  type: 'test'
+  ...
+# Subtest: emits the full baseline header set on every response
+ok 8 - emits the full baseline header set on every response
+  ---
+  duration_ms: 1.59558
+  type: 'test'
+  ...
+# Subtest: never sends HSTS outside production to avoid poisoning localhost
+ok 9 - never sends HSTS outside production to avoid poisoning localhost
+  ---
+  duration_ms: 0.182812
+  type: 'test'
+  ...
+# Subtest: locks down every powerful browser capability asked about in the audit
+ok 10 - locks down every powerful browser capability asked about in the audit
+  ---
+  duration_ms: 0.258081
+  type: 'test'
+  ...
+# Subtest: the API policy forbids document, script, font and image loading
+ok 11 - the API policy forbids document, script, font and image loading
+  ---
+  duration_ms: 0.22872
+  type: 'test'
+  ...
+# Subtest: report-only mode keeps the same policy but does not enforce it
+ok 12 - report-only mode keeps the same policy but does not enforce it
+  ---
+  duration_ms: 0.132687
+  type: 'test'
+  ...
+# Subtest: the Flutter Web policy allows wasm only where SQLite needs it
+ok 13 - the Flutter Web policy allows wasm only where SQLite needs it
+  ---
+  duration_ms: 0.111065
+  type: 'test'
+  ...
+# Subtest: applies headers through the fastify onSend hook
+ok 14 - applies headers through the fastify onSend hook
+  ---
+  duration_ms: 0.334358
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 348.351875

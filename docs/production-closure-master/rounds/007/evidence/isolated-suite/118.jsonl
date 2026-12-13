@@ -1,0 +1,15 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":27974,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/owner_biometric_button_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/owner_biometric_button_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3412}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":null,"column":null,"url":null},"type":"group","time":3415}
+{"test":{"id":3,"name":"administrator has one compact activation button and cancellation creates no binding (variant: TargetPlatform.android)","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":35,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/owner_biometric_button_readonly_test.dart"},"type":"testStart","time":3415}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4525}
+{"test":{"id":4,"name":"guest or limited customer cannot see administrator biometric activation (variant: TargetPlatform.android)","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":57,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/owner_biometric_button_readonly_test.dart"},"type":"testStart","time":4526}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4570}
+{"test":{"id":5,"name":"unsupported platform never advertises a fake activation button (variant: TargetPlatform.linux)","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":72,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/owner_biometric_button_readonly_test.dart"},"type":"testStart","time":4570}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4626}
+{"test":{"id":6,"name":"switching accounts while password modal is open aborts activation (variant: TargetPlatform.android)","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":80,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/owner_biometric_button_readonly_test.dart"},"type":"testStart","time":4627}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4846}
+{"success":true,"type":"done","time":4873}

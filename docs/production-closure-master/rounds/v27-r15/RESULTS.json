@@ -1,0 +1,28 @@
+{
+  "round": "v27-r15",
+  "testedSource": "6b3d22da82cacae527ccde4d9aa7c539137b8e1f",
+  "bundleSha": "f75d2a885994f208d8363e76576276b8b7dd9598501e523acb15c08a02b3a2d7",
+  "environment": "isolated browser, local-only review, restored workspace, owner account",
+  "restoration": {
+    "ownerLogin": true,
+    "changedPassword": true,
+    "chooserAccepted": true,
+    "preview470": true,
+    "restoreCompleted": true,
+    "companiesAfterReload": true
+  },
+  "warehouse": {
+    "submitted": true,
+    "visibilityVerified": false,
+    "companySwitchIsolationVerified": false,
+    "attempts": 2,
+    "observed": "locator.waitFor: Timeout 28000ms exceeded.\nCall log:\n  - waiting for getByText(/QA-R15-ONLY/).last() to be visible\n",
+    "classification": "INCONCLUSIVE_WRITE_OUTCOME"
+  },
+  "pageErrors": [],
+  "originalArchiveUnchanged": true,
+  "productionAccepted": false,
+  "androidBiometricAcceptanceUnchanged": true,
+  "buildsOrPublication": false,
+  "next": "Capture save acknowledgement and verify warehouse presence in the originating company before testing independent company accounts; product sync remains open."
+}

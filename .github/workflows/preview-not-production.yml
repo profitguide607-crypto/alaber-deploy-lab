@@ -1,0 +1,137 @@
+name: Owner Preview — Not Production
+on:
+  workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: Exact approved preview derivative source SHA
+        type: string
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: preview-not-production-${{ github.ref }}
+  cancel-in-progress: false
+env:
+  PREVIEW_RELEASE_ID: '448028516'
+  ALABER_PRODUCTION_RELEASE: 'false'
+  ALABER_OWNER_CANDIDATE_SIGNING: 'false'
+  ALABER_OFFLINE_REVIEW: 'true'
+  ALABER_MOBILE_HOST_MANIFEST_SHA256: ''
+jobs:
+  web:
+    if: vars.ALABER_CANDIDATES_APPROVED == 'true' && vars.PREVIEW_14D8_APPROVED == 'true' && inputs.expected_sha != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.expected_sha }}
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+      - name: Source and static verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "${{ inputs.expected_sha }}"
+          mkdir -p preview-delivery
+          node scripts/check-clean-product-source.mjs > preview-delivery/clean-source.json
+          python3 scripts/check-line-limits.py > preview-delivery/line-limits.txt
+          cd app
+          flutter pub get > ../preview-delivery/pub-get.txt 2>&1
+          git diff --exit-code -- pubspec.yaml pubspec.lock
+          flutter analyze --no-pub > ../preview-delivery/flutter-analyze.txt 2>&1
+      - name: Compile web with measured resource use, no deployment
+        shell: bash
+        run: |
+          set -euo pipefail
+          free -h > preview-delivery/web-memory-before.txt
+          (cat /sys/fs/cgroup/memory.events || true) >> preview-delivery/web-memory-before.txt
+          cd app
+          /usr/bin/time -v -o ../preview-delivery/web-resource-usage.txt flutter build web --release --dart2js-optimization=O1 --no-pub --no-wasm-dry-run --no-web-resources-cdn --pwa-strategy=none --build-name=3.1.0 --build-number=60 --dart-define=PREVIEW=true --dart-define=API_BASE_URL=http://127.0.0.1:3000/v1 --dart-define=LOCAL_OFFLINE_REVIEW=true --dart-define=WEB_ACCESSIBILITY_SEMANTICS=true > ../preview-delivery/web-build.txt 2>&1
+          cd ..
+          free -h > preview-delivery/web-memory-after.txt
+          (cat /sys/fs/cgroup/memory.events || true) >> preview-delivery/web-memory-after.txt
+          node scripts/check-production-artifacts.mjs --web-dir app/build/web > preview-delivery/web-artifact-scan.txt
+          printf '{"label":"Preview — Not Production","base_source":"14d8e57e73eb5d46a3869f5f7e03609d2f0e4c65","preview_source":"%s","production_ready":false,"P0":"mitigated_not_closed","live_transport_accepted":false,"actual_secure_storage_accepted":false,"deployed_host_accepted":false,"no_production_activation":true}\n' "$GITHUB_SHA" > app/build/web/PREVIEW-STATUS.json
+          (cd app/build/web && zip -qr ../../../preview-delivery/Yemen-fast-Preview-Not-Production-Web.zip .)
+          sha256sum preview-delivery/Yemen-fast-Preview-Not-Production-Web.zip > preview-delivery/web-SHA256SUMS.txt
+      - name: Upload private draft release assets and evidence only
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIEW_KIND: web
+        run: python3 scripts/preview-release-upload.py
+  android:
+    if: vars.ALABER_CANDIDATES_APPROVED == 'true' && vars.PREVIEW_14D8_APPROVED == 'true' && inputs.expected_sha != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.expected_sha }}
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+      - name: Restore ONLY dedicated preview test signing key
+        env:
+          PREVIEW_TEST_KEYSTORE_B64: ${{ secrets.PREVIEW_TEST_KEYSTORE_B64 }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.android" preview-delivery
+          test -n "$PREVIEW_TEST_KEYSTORE_B64"
+          printf '%s' "$PREVIEW_TEST_KEYSTORE_B64" | base64 -d > "$HOME/.android/debug.keystore"
+          chmod 600 "$HOME/.android/debug.keystore"
+          keytool -list -v -keystore "$HOME/.android/debug.keystore" -alias androiddebugkey -storepass android > preview-delivery/preview-test-certificate.txt
+      - name: Install Android build platform and compile test-key APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdkmanager --list --channel=3 > preview-delivery/android-sdk-available.txt 2>&1
+          if grep -q 'platforms;android-37.0 ' preview-delivery/android-sdk-available.txt; then
+            PLATFORM_PACKAGE='platforms;android-37.0'
+          elif grep -q 'platforms;android-37 ' preview-delivery/android-sdk-available.txt; then
+            PLATFORM_PACKAGE='platforms;android-37'
+          else
+            echo 'No actual API 37 SDK platform available; never relabel API 36.' >&2
+            exit 1
+          fi
+          sdkmanager --channel=3 "$PLATFORM_PACKAGE" 'build-tools;37.0.0' > preview-delivery/android-sdk.txt 2>&1
+          if test ! -e "$ANDROID_HOME/platforms/android-37" && test -d "$ANDROID_HOME/platforms/android-37.0"; then
+            grep -Eq '^AndroidVersion.ApiLevel[[:space:]]*=[[:space:]]*37' "$ANDROID_HOME/platforms/android-37.0/source.properties"
+            ln -s android-37.0 "$ANDROID_HOME/platforms/android-37"
+          fi
+          cat "$ANDROID_HOME/platforms/android-37/source.properties" > preview-delivery/android-platform-verified.txt
+          mkdir -p "$HOME/.gradle"
+          printf '\norg.gradle.jvmargs=-Xmx3072m -XX:MaxMetaspaceSize=1024m\norg.gradle.workers.max=1\norg.gradle.parallel=false\n' >> "$HOME/.gradle/gradle.properties"
+          free -h > preview-delivery/android-memory-before.txt
+          printf 'Runner-only Gradle override: heap3072m metaspace1024m; original project files unchanged. Previous actual failure: java.lang.OutOfMemoryError: Metaspace with project cap320m.\n' > preview-delivery/android-memory-fix.txt
+          cd app
+          flutter pub get > ../preview-delivery/android-pub-get.txt 2>&1
+          git diff --exit-code -- pubspec.yaml pubspec.lock
+          /usr/bin/time -v -o ../preview-delivery/android-resource-usage.txt flutter build apk --release --no-pub --target-platform android-arm64 --build-name=3.1.0 --build-number=60 --dart-define=PREVIEW=true --dart-define=API_BASE_URL=http://127.0.0.1:3000/v1 --dart-define=LOCAL_OFFLINE_REVIEW=true > ../preview-delivery/android-build.txt 2>&1
+          cd ..
+          cp app/build/app/outputs/flutter-apk/app-release.apk preview-delivery/Yemen-fast-Preview-Not-Production-arm64.apk
+          APKSIGNER="$ANDROID_HOME/build-tools/37.0.0/apksigner"
+          "$APKSIGNER" verify --verbose --print-certs preview-delivery/Yemen-fast-Preview-Not-Production-arm64.apk > preview-delivery/apk-test-signature.txt
+          grep -q 'CN=Android Debug' preview-delivery/apk-test-signature.txt
+          node scripts/check-production-artifacts.mjs --apk preview-delivery/Yemen-fast-Preview-Not-Production-arm64.apk > preview-delivery/apk-artifact-scan.txt
+          sha256sum preview-delivery/Yemen-fast-Preview-Not-Production-arm64.apk > preview-delivery/android-SHA256SUMS.txt
+      - name: Upload private draft release assets and evidence only
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIEW_KIND: android
+        run: python3 scripts/preview-release-upload.py

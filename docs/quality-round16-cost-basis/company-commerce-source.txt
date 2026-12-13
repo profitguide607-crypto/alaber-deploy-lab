@@ -1,0 +1,112 @@
+{
+  "mode": "static_source_contracts_only",
+  "behavioral_acceptance": false,
+  "opened_database": false,
+  "checks": [
+    {
+      "name": "Actor and company captured before database future",
+      "passed": true
+    },
+    {
+      "name": "Company operations enter a single guarded facade",
+      "passed": true
+    },
+    {
+      "name": "Cloud membership writes require both server permissions",
+      "passed": true
+    },
+    {
+      "name": "Company actor revalidated from the local session record",
+      "passed": true
+    },
+    {
+      "name": "Company creation and owner membership share one transaction",
+      "passed": true
+    },
+    {
+      "name": "Creation has no fixed numerical company cap or demo tenant names",
+      "passed": true
+    },
+    {
+      "name": "Local company writes do not pretend to update cloud companies",
+      "passed": true
+    },
+    {
+      "name": "Cloud route segments encoded and admin escalation not assignable",
+      "passed": true
+    },
+    {
+      "name": "Company listing scoped to actor and provider session changes",
+      "passed": true
+    },
+    {
+      "name": "Commerce scope keeps actor company database and warehouse fences",
+      "passed": true
+    },
+    {
+      "name": "All ten selected public commerce operations enter the scoped boundary",
+      "passed": true
+    },
+    {
+      "name": "Quiet refresh callbacks also enter scoped work",
+      "passed": true
+    },
+    {
+      "name": "Address response owner and update ID validated",
+      "passed": true
+    },
+    {
+      "name": "Address refresh validates before first transaction and retains outbox work",
+      "passed": true
+    },
+    {
+      "name": "Address acknowledgement and projections are atomic in the canonical engine",
+      "passed": true
+    },
+    {
+      "name": "Address wire fields do not contain local cache identity metadata",
+      "passed": true
+    },
+    {
+      "name": "Cancellation and certificate errors never become offline fallbacks",
+      "passed": true
+    },
+    {
+      "name": "Order reads enforce selected company and response ID",
+      "passed": true
+    },
+    {
+      "name": "Order list cache preserves detailed metadata and pending operations",
+      "passed": true
+    },
+    {
+      "name": "Order detail retains pending local state",
+      "passed": true
+    },
+    {
+      "name": "Mutation requires an existing current-company order",
+      "passed": true
+    },
+    {
+      "name": "Shipment ID cannot overwrite the order identity",
+      "passed": true
+    },
+    {
+      "name": "Repeated identical pending status does not add another outbox row",
+      "passed": true
+    },
+    {
+      "name": "Invoice downloads respect the current company boundary",
+      "passed": true
+    },
+    {
+      "name": "Providers rebuild on account company and warehouse changes",
+      "passed": true
+    },
+    {
+      "name": "Checkout has one retained public method and one moved implementation",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

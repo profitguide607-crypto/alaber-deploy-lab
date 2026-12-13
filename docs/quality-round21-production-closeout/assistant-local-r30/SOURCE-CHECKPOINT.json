@@ -1,0 +1,30 @@
+{
+  "version": "3.1.0+46",
+  "phase": "source tested; real UI acceptance pending",
+  "assistant_engine": "deterministic bounded local retrieval, NOT LLM and NOT FTS5",
+  "independent_module": "lib/modules/assistant",
+  "existing_changes": "connect DI/header/FAB/settings hooks only; catalog financial guards separate bug fix",
+  "network_access": false,
+  "financial_write_capability": false,
+  "auto_conversation_sync": false,
+  "conversation_persistence": false,
+  "memory": "session-only monotonic expiry 0/5/15 minutes, explicit clear; max12 answers",
+  "settings": "company scoped owner/companies:manage only; default disabled",
+  "faq": "manual draft or explicit draft suggestion, separate approval/revocation, max100 per company",
+  "product_source": "published catalog, exact company and selected warehouse, no cost or guessed stock",
+  "advisor": "not enabled; procedural report guidance only, no automated financial analysis",
+  "stock_financial_fix": "existing tab reads now require one authorized company and accounting-read; all-company union cannot read raw financial totals",
+  "source_tests": 141,
+  "chat_widget_tests": 3,
+  "business_transactions_generated": false,
+  "runtime_demo_data_added": false,
+  "production_ready": false,
+  "remaining": [
+    "real web offline FAQ/settings/scope acceptance",
+    "FTS5 optional index optimization not implemented",
+    "cloud/SLM connectors, advisor analytics and executable agents not implemented",
+    "anonymous guests intentionally unsupported in initial local adapter",
+    "physical devices/printers/native locks not accepted",
+    "matched Android b46 not built during development"
+  ]
+}

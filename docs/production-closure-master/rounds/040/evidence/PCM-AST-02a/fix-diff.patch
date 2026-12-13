@@ -1,0 +1,70 @@
+diff --git a/app/lib/modules/assistant/infrastructure/local_assistant_service.dart b/app/lib/modules/assistant/infrastructure/local_assistant_service.dart
+index cb50601..c0bedfc 100644
+--- a/app/lib/modules/assistant/infrastructure/local_assistant_service.dart
++++ b/app/lib/modules/assistant/infrastructure/local_assistant_service.dart
+@@ -214,13 +214,14 @@ class LocalAssistantService implements AssistantReadPort {
+           contextCurrent(scope) &&
+           scope.permissions.contains('companies:manage'),
+     );
+-    ref.invalidate(localAssistantServiceProvider);
++    if (ref.mounted) ref.invalidateSelf();
+   }
+ 
+   Future<void> saveDraft(
+     String question,
+     String answer, {
+     List<String> sources = const [],
++    String? draftId,
+   }) async {
+     if (sources.any(
+       (s) =>
+@@ -235,14 +236,29 @@ class LocalAssistantService implements AssistantReadPort {
+         a.length > 3000 ||
+         q.contains('\u0000') ||
+         a.contains('\u0000') ||
+-        sources.length > 5) {
++        sources.length > 5 ||
++        (draftId != null &&
++            !RegExp(r'^[a-zA-Z0-9_-]{1,96}$').hasMatch(draftId))) {
+       throw StateError('assistant_faq_invalid');
+     }
+     await runRepositoryWork(ref, () async {
++      final id = draftId == null
++          ? 'faq-${DateTime.now().microsecondsSinceEpoch}'
++          : 'faq-request-${LocalEntityStore.scopedId(scope.user, draftId)}';
++      final existing = store.getScoped('assistant_faq', scope.company, id);
++      if (existing != null) {
++        if (draftId != null &&
++            existing['created_by'] == scope.user &&
++            existing['question'] == q &&
++            existing['answer'] == a &&
++            jsonEncode(existing['sources']) == jsonEncode(sources)) {
++          return;
++        }
++        throw StateError('assistant_faq_id_conflict');
++      }
+       if (store.listScoped('assistant_faq', scope.company).length >= 100) {
+         throw StateError('assistant_faq_limit');
+       }
+-      final id = 'faq-${DateTime.now().microsecondsSinceEpoch}';
+       store.put(
+         type: 'assistant_faq',
+         id: id,
+@@ -261,7 +277,7 @@ class LocalAssistantService implements AssistantReadPort {
+         },
+       );
+     }, isAllowed: () => canManage);
+-    ref.invalidate(localAssistantServiceProvider);
++    if (ref.mounted) ref.invalidateSelf();
+   }
+ 
+   Future<void> review(String id, {required bool approve}) async {
+@@ -287,7 +303,7 @@ class LocalAssistantService implements AssistantReadPort {
+         },
+       );
+     }, isAllowed: () => canManage);
+-    ref.invalidate(localAssistantServiceProvider);
++    if (ref.mounted) ref.invalidateSelf();
+   }
+ 
+   @override

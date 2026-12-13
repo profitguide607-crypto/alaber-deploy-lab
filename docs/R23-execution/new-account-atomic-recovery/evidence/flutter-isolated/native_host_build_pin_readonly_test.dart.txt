@@ -1,0 +1,8 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_build_pin_readonly_test.dart
+00:00 +0: native signed-build pin is read without launching a process
+00:00 +1: invalid build metadata never enables native host {manifestPin: , platform: android, authorityReady: false}
+00:00 +2: invalid build metadata never enables native host {manifestPin: bad, platform: android, authorityReady: false}
+00:00 +3: invalid build metadata never enables native host {manifestPin: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, platform: ios, authorityReady: false}
+00:00 +4: invalid build metadata never enables native host {manifestPin: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, platform: android, authorityReady: true}
+00:00 +5: older client without bundled runtime stays safely disabled
+00:00 +6: All tests passed!

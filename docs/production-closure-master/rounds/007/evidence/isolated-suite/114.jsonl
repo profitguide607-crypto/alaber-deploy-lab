@@ -1,0 +1,17 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":27757,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":10,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3473}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":null,"column":null,"url":null},"type":"group","time":3475}
+{"test":{"id":3,"name":"separate permission mode requires explicit owner consent and preserves quarantine","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":23,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart"},"type":"testStart","time":3476}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6211}
+{"test":{"id":4,"name":"cancel permission consent sends no grants","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":50,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart"},"type":"testStart","time":6212}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7096}
+{"test":{"id":5,"name":"scope change invalidates permission consent before sending","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":58,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart"},"type":"testStart","time":7097}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7957}
+{"test":{"id":6,"name":"390px ar explicit mapping fields do not overflow","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":81,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart"},"type":"testStart","time":7958}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8795}
+{"test":{"id":7,"name":"390px en explicit mapping fields do not overflow","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":81,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_permission_action_readonly_test.dart"},"type":"testStart","time":8795}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9616}
+{"success":true,"type":"done","time":9643}

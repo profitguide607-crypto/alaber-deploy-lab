@@ -1,0 +1,86 @@
+evacuation failed
+evacuation failed
+evacuation failed
+evacuation failed
+evacuation failed
+evacuation failed
+evacuation failed
+evacuation failed
+evacuation failed
+evacuation failed
+evacuation failed
+evacuation failed
+evacuation failed
+Exhausted heap space, trying to allocate 48 bytes.
+proj/extracted/Alaber-A26.20.206-main/app/lib/features/accounting/chart_of_accounts_dialog.dart:35:10:
+Internal Error: The compiler crashed when compiling this element.
+  Widget build(BuildContext context) => AlertDialog(
+         ^
+The compiler is broken.
+
+When compiling the above element, the compiler crashed. It is not
+possible to tell if this is caused by a problem in your program or
+not. Regardless, the compiler should not crash.
+
+The Dart team would greatly appreciate if you would take a moment to
+report this problem at http://dartbug.com/new.
+
+Please include the following information:
+
+* the name and version of your operating system,
+
+* the Dart SDK build number (3.13.7), and
+
+* the entire message you see here (including the full stack trace
+  below as well as the source location above).
+
+The compiler crashed: Out of Memory
+#0      KernelToLocalsMapImpl.getLocalVariable (package:compiler/src/js_model/locals.dart)
+#1      forEachOrderedParameterAsLocal.<anonymous closure> (package:compiler/src/js_model/locals.dart)
+#2      forEachOrderedParameter.handleParameter (package:compiler/src/js_model/element_map.dart)
+#3      forEachOrderedParameterByFunctionNode (package:compiler/src/js_model/element_map.dart)
+#4      forEachOrderedParameter (package:compiler/src/js_model/element_map.dart)
+#5      forEachOrderedParameterAsLocal (package:compiler/src/js_model/locals.dart)
+#6      KernelTypeSystemStrategy.forEachParameter (package:compiler/src/inferrer/engine.dart)
+#7      InferrerEngine.updateParameterInputs (package:compiler/src/inferrer/engine.dart)
+#8      StaticCallSiteTypeInformation.addToGraph (package:compiler/src/inferrer/type_graph_nodes.dart)
+#9      InferrerEngine.registerCalledMember (package:compiler/src/inferrer/engine.dart)
+#10     KernelTypeGraphBuilder.handleStaticInvoke (package:compiler/src/inferrer/builder.dart)
+#11     KernelTypeGraphBuilder.handleConstructorInvoke (package:compiler/src/inferrer/builder.dart)
+#12     KernelTypeGraphBuilder.visitConstructorInvocation (package:compiler/src/inferrer/builder.dart)
+#13     ConstructorInvocation.accept (package:kernel/src/ast/expressions.dart)
+#14     KernelTypeGraphBuilder.analyzeArguments (package:compiler/src/inferrer/builder.dart)
+#15     KernelTypeGraphBuilder.visitConstructorInvocation (package:compiler/src/inferrer/builder.dart)
+#16     ConstructorInvocation.accept (package:kernel/src/ast/expressions.dart)
+#17     KernelTypeGraphBuilder.analyzeArguments (package:compiler/src/inferrer/builder.dart)
+#18     KernelTypeGraphBuilder.visitConstructorInvocation (package:compiler/src/inferrer/builder.dart)
+#19     ConstructorInvocation.accept (package:kernel/src/ast/expressions.dart)
+#20     KernelTypeGraphBuilder.visit (package:compiler/src/inferrer/builder.dart)
+#21     KernelTypeGraphBuilder.visitReturnStatement (package:compiler/src/inferrer/builder.dart)
+#22     ReturnStatement.accept (package:kernel/src/ast/statements.dart)
+#23     KernelTypeGraphBuilder.visit (package:compiler/src/inferrer/builder.dart)
+#24     KernelTypeGraphBuilder.visitFunctionNode (package:compiler/src/inferrer/builder.dart)
+#25     FunctionNode.accept (package:kernel/src/ast/functions.dart)
+#26     KernelTypeGraphBuilder.visit (package:compiler/src/inferrer/builder.dart)
+#27     KernelTypeGraphBuilder.run (package:compiler/src/inferrer/builder.dart)
+#28     InferrerEngine._computeMemberTypeInformation (package:compiler/src/inferrer/engine.dart)
+#29     InferrerEngine.analyze.<anonymous closure> (package:compiler/src/inferrer/engine.dart)
+#30     DiagnosticReporter.withCurrentElement (package:compiler/src/diagnostics/diagnostic_listener.dart)
+#31     InferrerEngine.analyze (package:compiler/src/inferrer/engine.dart)
+#32     InferrerEngine._analyzeAllElements (package:compiler/src/inferrer/engine.dart)
+#33     DurationMetric.measure (package:compiler/src/common/metrics.dart)
+#34     InferrerEngine._runOverAllElements (package:compiler/src/inferrer/engine.dart)
+#35     DurationMetric.measure (package:compiler/src/common/metrics.dart)
+#36     InferrerEngine.runOverAllElements (package:compiler/src/inferrer/engine.dart)
+#37     TypeGraphInferrer.analyzeMain (package:compiler/src/inferrer/type_graph_inferrer.dart)
+#38     GlobalTypeInferenceTask.runGlobalTypeInference.<anonymous closure> (package:compiler/src/inferrer/types.dart)
+#39     CompilerTask.measure (package:compiler/src/common/tasks.dart)
+#40     GlobalTypeInferenceTask.runGlobalTypeInference (package:compiler/src/inferrer/types.dart)
+#41     Compiler.performGlobalTypeInference (package:compiler/src/compiler.dart)
+#42     Compiler.produceGlobalTypeInferenceResults (package:compiler/src/compiler.dart)
+#43     Compiler.runSequentialPhases (package:compiler/src/compiler.dart)
+#44     _SuspendState._createAsyncStarCallback.<anonymous closure> (dart:async-patch/async_patch.dart)
+#45     _microtaskLoop (dart:async/schedule_microtask.dart)
+#46     _startMicrotaskLoop (dart:async/schedule_microtask.dart)
+#47     _runPendingImmediateCallback (dart:isolate-patch/isolate_patch.dart)
+#48     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart)

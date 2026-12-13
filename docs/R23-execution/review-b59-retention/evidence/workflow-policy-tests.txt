@@ -1,0 +1,226 @@
+TAP version 13
+# Subtest: manual offline owner candidate passes its narrow policy
+ok 1 - manual offline owner candidate passes its narrow policy
+  ---
+  duration_ms: 1.807663
+  type: 'test'
+  ...
+# Subtest: rejects push trigger
+ok 2 - rejects push trigger
+  ---
+  duration_ms: 0.339919
+  type: 'test'
+  ...
+# Subtest: rejects missing approval
+ok 3 - rejects missing approval
+  ---
+  duration_ms: 0.153039
+  type: 'test'
+  ...
+# Subtest: rejects production escalation
+ok 4 - rejects production escalation
+  ---
+  duration_ms: 0.191347
+  type: 'test'
+  ...
+# Subtest: rejects business tests
+ok 5 - rejects business tests
+  ---
+  duration_ms: 0.148026
+  type: 'test'
+  ...
+# Subtest: rejects business server
+ok 6 - rejects business server
+  ---
+  duration_ms: 0.652389
+  type: 'test'
+  ...
+# Subtest: rejects missing offline
+ok 7 - rejects missing offline
+  ---
+  duration_ms: 0.320164
+  type: 'test'
+  ...
+# Subtest: rejects unapproved flutter suite
+ok 8 - rejects unapproved flutter suite
+  ---
+  duration_ms: 0.142209
+  type: 'test'
+  ...
+# Subtest: rejects unknown node suite
+ok 9 - rejects unknown node suite
+  ---
+  duration_ms: 0.31054
+  type: 'test'
+  ...
+# Subtest: v25 manual signed candidate preserves separate production authority
+ok 10 - v25 manual signed candidate preserves separate production authority
+  ---
+  duration_ms: 0.518975
+  type: 'test'
+  ...
+# Subtest: v25 rejects missing approval
+ok 11 - v25 rejects missing approval
+  ---
+  duration_ms: 1.264018
+  type: 'test'
+  ...
+# Subtest: v25 rejects push trigger
+ok 12 - v25 rejects push trigger
+  ---
+  duration_ms: 0.153477
+  type: 'test'
+  ...
+# Subtest: v25 rejects commercial test
+ok 13 - v25 rejects commercial test
+  ---
+  duration_ms: 0.093878
+  type: 'test'
+  ...
+# Subtest: v25 rejects production escalation
+ok 14 - v25 rejects production escalation
+  ---
+  duration_ms: 0.071194
+  type: 'test'
+  ...
+# Subtest: v25 rejects wrong signature
+ok 15 - v25 rejects wrong signature
+  ---
+  duration_ms: 0.08271
+  type: 'test'
+  ...
+# Subtest: V26 is manually approved signed offline review and keeps V25 separate
+ok 16 - V26 is manually approved signed offline review and keeps V25 separate
+  ---
+  duration_ms: 0.238642
+  type: 'test'
+  ...
+# Subtest: V26 rejects missing approval
+ok 17 - V26 rejects missing approval
+  ---
+  duration_ms: 0.201188
+  type: 'test'
+  ...
+# Subtest: V26 rejects automatic push
+ok 18 - V26 rejects automatic push
+  ---
+  duration_ms: 0.131758
+  type: 'test'
+  ...
+# Subtest: V26 rejects production escalation
+ok 19 - V26 rejects production escalation
+  ---
+  duration_ms: 0.117543
+  type: 'test'
+  ...
+# Subtest: V26 rejects V25 replacement
+ok 20 - V26 rejects V25 replacement
+  ---
+  duration_ms: 0.121328
+  type: 'test'
+  ...
+# Subtest: V26 rejects unapproved business tests
+ok 21 - V26 rejects unapproved business tests
+  ---
+  duration_ms: 0.110712
+  type: 'test'
+  ...
+# Subtest: V26 rejects missing channel
+ok 22 - V26 rejects missing channel
+  ---
+  duration_ms: 0.172724
+  type: 'test'
+  ...
+# Subtest: V26 rejects hardcoded build number
+ok 23 - V26 rejects hardcoded build number
+  ---
+  duration_ms: 0.134697
+  type: 'test'
+  ...
+# Subtest: V26 rejects missing Android version proof
+ok 24 - V26 rejects missing Android version proof
+  ---
+  duration_ms: 0.11575
+  type: 'test'
+  ...
+# Subtest: V26 rejects early publication
+ok 25 - V26 rejects early publication
+  ---
+  duration_ms: 0.169406
+  type: 'test'
+  ...
+# Subtest: V26 rejects missing draft staging
+ok 26 - V26 rejects missing draft staging
+  ---
+  duration_ms: 0.126301
+  type: 'test'
+  ...
+# Subtest: review package preserves compiled bytes and identifies v24 not production
+ok 27 - review package preserves compiled bytes and identifies v24 not production
+  ---
+  duration_ms: 4.546483
+  type: 'test'
+  ...
+# Subtest: compiled loader uses same-origin CanvasKit without active service worker
+ok 28 - compiled loader uses same-origin CanvasKit without active service worker
+  ---
+  duration_ms: 2.446485
+  type: 'test'
+  ...
+# Subtest: customer UI has no build overlay or version title; SPA fallback matches
+ok 29 - customer UI has no build overlay or version title; SPA fallback matches
+  ---
+  duration_ms: 2.352555
+  type: 'test'
+  ...
+# Subtest: incomplete source commit rejected before packaging
+ok 30 - incomplete source commit rejected before packaging
+  ---
+  duration_ms: 0.942947
+  type: 'test'
+  ...
+# Subtest: uncompiled loader template rejected without changing output
+ok 31 - uncompiled loader template rejected without changing output
+  ---
+  duration_ms: 1.999645
+  type: 'test'
+  ...
+# Subtest: retirement code preserves private storage
+ok 32 - retirement code preserves private storage
+  ---
+  duration_ms: 1.121381
+  type: 'test'
+  ...
+# Subtest: compiled product version can match 3.1 without changing the site identity or production gates
+ok 33 - compiled product version can match 3.1 without changing the site identity or production gates
+  ---
+  duration_ms: 0.95273
+  type: 'test'
+  ...
+# Subtest: invalid compiled version is rejected without changing output
+ok 34 - invalid compiled version is rejected without changing output
+  ---
+  duration_ms: 0.519839
+  type: 'test'
+  ...
+# Subtest: review preload shares the exact compiled loader URL without changing Dart
+ok 35 - review preload shares the exact compiled loader URL without changing Dart
+  ---
+  duration_ms: 1.249886
+  type: 'test'
+  ...
+# Subtest: v26 review is separate from v25 and never asserts production acceptance
+ok 36 - v26 review is separate from v25 and never asserts production acceptance
+  ---
+  duration_ms: 1.231793
+  type: 'test'
+  ...
+1..36
+# tests 36
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 177.225595

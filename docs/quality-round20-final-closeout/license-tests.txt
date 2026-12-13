@@ -1,0 +1,26 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/account/r20_product_license_readonly_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: valid signed one-company trial verifies without state or activation writes
+00:00 +1: rejects signed wrong workspace
+00:00 +2: rejects signed wrong product
+00:00 +3: rejects signed unknown protocol
+00:00 +4: rejects signed unknown plan
+00:00 +5: rejects signed empty id
+00:00 +6: rejects signed zero company limit
+00:00 +7: rejects signed negative company limit
+00:00 +8: rejects signed floating limit
+00:00 +9: rejects signed string limit
+00:00 +10: rejects signed past expiry
+00:00 +11: rejects signed reversed interval
+00:00 +12: rejects signed future issuance
+00:00 +13: signature tampering rejects
+00:00 +14: wrong issuer key rejects
+00:00 +15: unknown key id rejects
+00:00 +16: oversized file rejects without decoding
+00:00 +17: missing activation permits first company only
+00:00 +18: trial limit blocks additional company without touching existing data
+00:00 +19: renewed multi-company license permits below limit
+00:00 +20: license change between check and transaction blocks mutation
+00:00 +21: expired cached entitlement cannot allow creation
+00:00 +22: (tearDownAll)
+00:00 +22: All tests passed!

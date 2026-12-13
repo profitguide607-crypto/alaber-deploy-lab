@@ -1,0 +1,30 @@
+{
+  "stage": "done",
+  "checks": {
+    "archive_one_persisted_record_before_clear": true,
+    "ui_exchange_hidden": true,
+    "archive_record_unchanged_after_clear": true,
+    "no_page_errors": true,
+    "no_external_requests": true,
+    "no_missing_assets": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [],
+  "font_assets": [
+    "/assets/assets/fonts/NotoEmoji-Variable.ttf"
+  ],
+  "baseline_commit": "2b5be67f6e3daf0e6819cad93eafc7f31db304e7",
+  "main_js_sha256": "de3f24ac31ccb470d18619438b052cc1d044fc01f3ced97af018ce65f7597e4c",
+  "limits": {
+    "local_only": true,
+    "profile": true,
+    "physical_android": false,
+    "live_sync": false,
+    "fixture_injection": false,
+    "business_transactions_created": false,
+    "actors_created_through_ui": []
+  },
+  "archive_verification": "read-only SQLite snapshot of disposable browser; no rows retained in evidence",
+  "ok": true
+}

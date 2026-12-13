@@ -1,0 +1,51 @@
+{
+  "round": "v27-r24",
+  "date": "2026-11-22",
+  "tested_commit": "8efbb208e02a938344e2dced0dc685bad44ad840",
+  "classification": "BLOCKED_BY_SCOPED_CATALOG_DATA",
+  "question": "Why did the purchase item selector stop the six attempts in companies 2-4?",
+  "method": "Restored the encrypted r22 trial archive under the maintenance guard in an isolated in-memory database and counted company-scoped catalog rows; no UI write and no authorization change.",
+  "evidence": {
+    "per_company": [
+      {
+        "company": "الشركة 1",
+        "id": "local-admin-company",
+        "products": 53,
+        "warehouses": 4
+      },
+      {
+        "company": "شركة فحص العزل R28",
+        "id": "local-company-1794240975204000-134a6a01",
+        "products": 40,
+        "warehouses": 3
+      },
+      {
+        "company": "شركة فحص العزل الثالثة",
+        "id": "local-company-1794247306774000-798fa0c7",
+        "products": 0,
+        "warehouses": 3
+      },
+      {
+        "company": "شركة فحص العزل الرابعة",
+        "id": "local-company-1794247337775000-7649ee14",
+        "products": 0,
+        "warehouses": 3
+      }
+    ],
+    "productWarehouseBinding": "sample product row carries warehouse_id null, so a product is not bound to the newly created test warehouse"
+  },
+  "conclusion": "Companies 3 and 4 hold no catalog products at all, and the 40 products of company 2 are not bound to the selected test warehouse. The item selector therefore has no eligible choice and the posting button stays disabled. This is a scoped data gap, not evidence of a weakened authorization rule; it was not treated as acceptance.",
+  "notAccepted": [
+    "purchase posting in companies 2-4",
+    "returns, sales and collections cycles",
+    "stock/journal/trial-balance/report reconciliation",
+    "two-device product UI sync"
+  ],
+  "next_action": "Provision catalog products per company through the catalog screens, bind them to the intended warehouse, then post two invoices per company and reconcile stock movement, journal entry, trial balance and report.",
+  "retained_suppliers_r23": 3,
+  "production_accepted": 13,
+  "software_open": 41,
+  "gate_passed": false,
+  "android_biometric_reopened": false,
+  "final_builds_or_publication": false
+}

@@ -1,0 +1,19 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":26440,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2175}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":6,"line":null,"column":null,"url":null},"type":"group","time":2178}
+{"test":{"id":3,"name":"pull-only changes invalidate views and partial failure is not success","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart"},"type":"testStart","time":2178}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2261}
+{"test":{"id":4,"name":"queued revision wakes existing engine without duplicate timers","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":91,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart"},"type":"testStart","time":2262}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2477}
+{"test":{"id":5,"name":"maintenance and restore review block wake-ups","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":113,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart"},"type":"testStart","time":2477}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2505}
+{"test":{"id":6,"name":"closed database prevents a scheduled run","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":130,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart"},"type":"testStart","time":2506}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2514}
+{"test":{"id":7,"name":"offline gate creates no timer or transport traffic","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":140,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart"},"type":"testStart","time":2514}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2531}
+{"test":{"id":8,"name":"concurrent wake-ups coalesce into the same in-flight run","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":152,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/sync_runtime_wakeup_readonly_test.dart"},"type":"testStart","time":2532}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2550}
+{"success":true,"type":"done","time":2572}

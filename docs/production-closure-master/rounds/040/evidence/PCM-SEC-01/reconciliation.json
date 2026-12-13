@@ -1,0 +1,58 @@
+{
+ "task": "PCM-SEC-01",
+ "axes": [
+  {
+   "name": "http-security-config",
+   "pass": 3,
+   "fail": 0
+  },
+  {
+   "name": "live-http-security-readonly",
+   "pass": 1,
+   "fail": 0
+  },
+  {
+   "name": "egress-policy",
+   "pass": 9,
+   "fail": 0
+  },
+  {
+   "name": "guest-session-metadata-http-readonly",
+   "pass": 1,
+   "fail": 0
+  },
+  {
+   "name": "local-credential-http-readonly",
+   "pass": 1,
+   "fail": 0
+  },
+  {
+   "name": "native-permission-http-readonly",
+   "pass": 18,
+   "fail": 0
+  },
+  {
+   "name": "assistant-explicit-sync-privacy-readonly",
+   "pass": 5,
+   "fail": 0
+  },
+  {
+   "name": "company-scoped-api",
+   "pass": 4,
+   "fail": 0
+  },
+  {
+   "name": "auth-api",
+   "pass": 2,
+   "fail": 0
+  },
+  {
+   "name": "data-witness-host-readonly",
+   "pass": "see PCM-SEC-02",
+   "fail": 0
+  }
+ ],
+ "state": "PARTIAL",
+ "closed_automated": 9,
+ "open_gap": "PII_GAP_OPEN"
+}

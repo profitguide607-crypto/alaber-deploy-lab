@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-15",
+  "base_commit": "2f004a25b7e465e939c8236259afc9b8ee9dac08",
+  "implementation_commit": "0b71df70ba38adbde462f86f64961c81dd2fc68d",
+  "status": "PARTIAL_ORIGINAL_PERMISSION_BINDING_RECONCILIATION_VERIFIED_CHANGED_SOURCE_AND_BUSINESS_OPEN",
+  "production_ready": false,
+  "functional_production_ready": false,
+  "all_project_gaps_closed": false,
+  "readiness_percent": null,
+  "verified": {
+    "flutter_passed": 679,
+    "flutter_files": 46,
+    "new_reconciliation_flutter_tests": 37,
+    "server_selected_passed": 134,
+    "server_files": 20,
+    "new_reconciliation_server_tests": 26,
+    "failed": 0,
+    "skipped": 0,
+    "all_previous_selected_flutter_labels_preserved": true,
+    "prior_108_server_test_names_preserved": true,
+    "changed_dart_files_clean": 10,
+    "full_project_analysis_passed": false,
+    "typescript_analysis_and_compile": true,
+    "source_gate_passed": true,
+    "line_limits_passed": true,
+    "previous_sql_files_byte_identical": 80,
+    "migrations_now": 81,
+    "new_migration": "081_native_permission_reconciliation",
+    "new_dependencies": 0
+  },
+  "implemented": [
+    "Existing owner action now offers explicit reconciliation on a nonempty previously imported target. Reuse existing sealed endpoint and permission detail component; no new screen/HTTP path or replacement identity engine.",
+    "No targets preselected. Fresh local workspace-owner password proof, individually selected original user/company sets, a read-only server preview, then a distinct explicit commit approval.",
+    "Server uses the existing original identity validator and immutable source permission receipt. Verify current canonical identity/credential/contact/status, company, private-role identity and exact original permissions. Changed credentials/source, inactive/pending targets, foreign roles and changed private-role permission contents reject; they are not repaired or unioned.",
+    "Preview is launch-secret HMAC signed, challenge bound and valid for 90 seconds. It is bound to exact selected targets, source hashes, current target state, audit head and DB write/data versions. Commit recomputes inside BEGIN IMMEDIATE; stale preview and ABA target changes reject.",
+    "Atomic restoration of ONLY missing selected original private-role bindings, plus matching membership if absent, immutable reconciliation receipt and audit. No role/permission-row creation or edits, unrelated user/company mutation, credential reset or business activation.",
+    "Historical same-operation replay is read-only and NEVER restores a later revocation. A new restoration after revocation requires a new preview and separate owner approval. Original first-import receipts remain unchanged.",
+    "Dart source/credential/context checks run before and after requests; cancellation, new preview, expired review, selection/scope changes and malformed receipts cannot publish a stale success. Existing bindings preview as zero additions and cannot be force-committed.",
+    "Append-only migration 081 adds immutable reconciliation receipts only. All previous 80 SQL files and dependency lockfiles remain unchanged. No local identity/data/outbox/restore-hold mutation or global native authority activation."
+  ],
+  "remaining_software_and_acceptance": [
+    "Explicit reconciliation of CHANGED source identity/credential/permission sets, foreign/manual role targets and definition updates (including already committed v1 -> v2). This checkpoint restores only unchanged, originally imported bindings; arbitrary grant/edit/regrant is not implemented.",
+    "Accounting system-key mapping and remaining company policy/profile/media/canonical original-history fields. Prior center FIRST adoption and source timestamp preservation remain as previously verified, not a completed historical migration.",
+    "Atomic original-ID business/history/media/outbox reconciliation and actual ready-app customer/cart/order/payment/receipt/commercial-cycle acceptance.",
+    "Secure enrollment/device keys/biometric-passkey ownership challenge/revocation/recovery; full chat share/forward/voice, reference assistant artwork and cross-app product-copy/dead-code/duplicate audit.",
+    "Whole-project Flutter analysis remains unpassed. Ten clean changed Dart files are not whole-project analysis.",
+    "Physical native/signed-package/multi-device LAN/TLS/sync acceptance, verified SQLite+images backup/restore and file verification, licensing/server/domain/deployment/store/owner-environment gates."
+  ],
+  "scope_boundaries": {
+    "restore_only": "Only original unchanged source permission sets, active original targets and intact original private roles are eligible. No arbitrary grants, global owner promotion, foreign-role union/repair or reset of credentials.",
+    "recovery_authority": "Recovery uses the original proven local workspace-owner capability over the sealed private channel with fresh local password proof and unchanged canonical owner identity/status. It is not a normal cloud company-user grant API.",
+    "historical_receipts": "A replay proves a past recorded operation, not present permission. UI explicitly says the operation was recorded, permissions may be revoked later and quarantine remains.",
+    "preview": "BEGIN IMMEDIATE snapshot acquires a reservation but preview performs zero row writes and creates no receipt/audit/permission. Normal native auth and sync routes stay quarantined.",
+    "real_integration": "Actual Dart importer/transport -> sealed production handler -> full AppModule with temporary metadata SQLite in reused test harness. Role revocation uses the REAL CompanyUsersAdminService. No production host runtime control endpoint was added.",
+    "host_vs_harness": "New restore commit is verified in isolated full AppModule HTTP harness, not a signed Android/desktop host acceptance. Earlier actual native-host-entry v1/v2 identity/definition/permission proofs are rerun unchanged.",
+    "widgets": "Seven new existing-owner-action Widget flows with mocked native process and explicit async waiting, plus 29 client cases and one real Dart HTTP case. Not ready-app real-user acceptance.",
+    "outcome_recovery": "After an unknown reply, fresh owner verification can inspect current selected bindings. UI does not certify current privilege from a historical operation receipt or silently regrant it."
+  },
+  "development_issues_resolved": [
+    {
+      "issue": "Missing extension import and nullable StreamIterator promotion in new tests.",
+      "resolution": "Explicit imports/null assertion; final unit and real HTTP tests pass."
+    },
+    {
+      "issue": "Widget pumpAndSettle did not wait for real async repository guards.",
+      "resolution": "Reused existing real-async Widget harness waiting; seven Widget cases pass."
+    },
+    {
+      "issue": "Thirteen curly-brace lints and async BuildContext guard.",
+      "resolution": "Exact analyzer-selected wraps and explicit mounted guard; final ten-file analysis clean."
+    }
+  ],
+  "only_deferred_task": "R23-CHAT-REFERRAL-REWARDS",
+  "referral_implemented": false,
+  "business_transactions_generated": false,
+  "real_user_data_migrated": false,
+  "runtime_authority_activated": false,
+  "web_updated": false,
+  "backend_deployed": false,
+  "application_release_build": false,
+  "stores_published": false,
+  "signing_keys_changed": false,
+  "source_archive_uploaded": false,
+  "last_web_preview": {
+    "url": "https://alaber-v26.surge.sh/",
+    "version": "3.1.0+63",
+    "contains_this_checkpoint": false
+  },
+  "source_push": "Verify final source push separately after documentation commit"
+}

@@ -1,0 +1,15 @@
+{
+  "existing_task": "SMART-ID-P1",
+  "base_commit": "9dc0568d2a171b3e346687f23e807794655c17ca",
+  "new_duplicate_tasks": 0,
+  "scope": "Owned nonempty-target definition metadata with immutable structure and no deletions. Existing labels; new accounts/warehouses/centers; additive multi-currency support; previously empty center links; explicit v1-to-v2 adoption. Other structural/business and foreign/manual-role policies remain open.",
+  "steps": [
+    "Reuse sealed endpoint and existing owner dialog, no parallel route or source schema rewrite.",
+    "Durable bounded upload chunks, no canonical writes before preview and independent commit approval.",
+    "Read-only signed preview with digest-bound 4 KiB pages and compact commit token; keep original crypto/request/response bounds.",
+    "Verify every owned current row, source graph, current canonical identities, collision/structure protections and CAS generation; atomic data/audit/immutable source receipt transaction.",
+    "Preserve 82 SQL files and dependencies; run migration, real Dart HTTP, large chart, negative UI/receipt, all prior selected tests and exhaustive Dart partitions."
+  ],
+  "production_ready": false,
+  "release_built": false
+}

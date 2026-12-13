@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-12",
+  "repository": "https://github.com/yemenfasterb/Yemenfast11.11.2026",
+  "original_local_vault_found": true,
+  "android_signer_original_match": true,
+  "android_certificate_sha256": "fc713edbc2caf9df472bc987f8adca969e29b9e01d69b9a51e25e2182c36db32",
+  "windows_signer_original_match": true,
+  "windows_certificate_sha256": "3ac629b4e781ee73020b8cac417943b695a75d397a6015a210796187b5f290ea",
+  "new_keys_generated": false,
+  "identity_changed": false,
+  "old_keys_or_secrets_deleted": false,
+  "secret_values_exposed_or_committed": false,
+  "secrets": [
+    {
+      "name": "R20_ANDROID_KEYSTORE_B64",
+      "state": "copied_same_original_material_encrypted"
+    },
+    {
+      "name": "R20_ANDROID_KEY_ALIAS",
+      "state": "copied_same_original_material_encrypted"
+    },
+    {
+      "name": "R20_SIGNING_PASSWORD",
+      "state": "copied_same_original_material_encrypted"
+    },
+    {
+      "name": "R20_WINDOWS_PFX_B64",
+      "state": "copied_same_original_material_encrypted"
+    },
+    {
+      "name": "R20_LICENSE_ISSUER_PRIVATE_PEM",
+      "state": "copied_same_original_material_encrypted"
+    },
+    {
+      "name": "R20_UPDATES_ISSUER_PRIVATE_PEM",
+      "state": "copied_same_original_material_encrypted"
+    }
+  ],
+  "production_ready": false
+}

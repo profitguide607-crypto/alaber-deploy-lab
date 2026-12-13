@@ -1,0 +1,185 @@
+{
+  "title": "البحث المحلي والسياقي والشامل — مصدر فقط وإصلاح كاش v23",
+  "date": "2026-11-01",
+  "baseline_commit": "cbf124810accf5ec4bb0d904ef5abcb94665930d",
+  "android_build_executed": false,
+  "web_build_executed": false,
+  "new_search_live": false,
+  "api_deployed": false,
+  "scope": {
+    "local_topics": 19,
+    "server_topics": 19,
+    "debounce_ms": 300,
+    "page_limit_max": 100,
+    "company_isolation": true,
+    "session_scope_isolation": true,
+    "permission_recheck": true,
+    "secret_fields_indexed": false,
+    "search_writes_business_records": false,
+    "remote_search": "explicit action only, blocked offline and for local-only sessions; no automatic remote caching"
+  },
+  "ui_integrations": [
+    "البحث العام من قشرة التطبيق مع فلاتر النوع والتاريخ والتصنيف وترقيم الصفحات",
+    "السلة: العميل النقدي بالاسم أو الهاتف فقط، دون كشف دليل العملاء للزائر",
+    "السند الإداري: اسم الدافع من العملاء",
+    "إضافة البنك والمحفظة: الاسم والرمز ومسمى الجهة",
+    "الكتالوج: اسم المنتج وSKU في المحرر المحلي ونموذج الإدارة",
+    "فاتورة المشتريات: المورد والمستودع والصنف مع حفظ ID الصحيح",
+    "المبيعات اليدوية: اختيار العميل مع استمرار قواعد النقدي/الآجل الحالية"
+  ],
+  "intentional_exclusions": [
+    "لا اقتراحات لكلمات المرور وOTP والمفاتيح أو البيانات السرية",
+    "لا Autocomplete للمبالغ والكميات حتى لا تتغير دلالة الحقول المالية",
+    "لا ترحيل محاسبي أو موافقة أو مزامنة بسبب البحث أو اختيار النتيجة",
+    "لا بحث في جداول مجهولة أو خام خارج سجل الأنواع المصرح بها"
+  ],
+  "verified": {
+    "flutter_files": 111,
+    "flutter_tests": 589,
+    "checks": {
+      "analyze": 0,
+      "line_limits": 0,
+      "diff": 0,
+      "server": 0,
+      "release_policy": 0
+    },
+    "live_site": {
+      "url": "https://alaber-v23.surge.sh/",
+      "release": {
+        "release": "v23-2ed2ba377c9a62fa",
+        "version": "1.0.23+23",
+        "main_js_sha256": "2ed2ba377c9a62fa0a15dab62bd1698a73127916cb692ed62f84a527fed18dd3",
+        "dart_rebuilt": false,
+        "search_module_in_this_build": false,
+        "demo_seed": true,
+        "production_ready": false
+      },
+      "hash_verified": true,
+      "cases": [
+        {
+          "name": "desktop",
+          "http": 200,
+          "first_frame": true,
+          "login_field": true,
+          "page_errors": [],
+          "service_workers": 0,
+          "text_excerpt": "AlABER\nEnglish\nAlABER\nبوابتك إلى تجارة أذكى\nعزل واضح لكل شركة\nيعمل بلا إنترنت\nادخل إلى مساحة عملك بثقة، أو استكشف المتجر كزائر في لحظات.\nتسجيل الدخول\nإظهار كلمة المرور\nالشركة كل الشركات المسموح بها\nتسجيل الدخول\nدخول كعميل (زائر)",
+          "passed": true,
+          "reload_first_frame": true
+        },
+        {
+          "name": "mobile-emulated",
+          "http": 200,
+          "first_frame": true,
+          "login_field": true,
+          "page_errors": [],
+          "service_workers": 0,
+          "text_excerpt": "AlABER\nEnglish\nتسجيل الدخول\nإظهار كلمة المرور\nالشركة كل الشركات المسموح بها\nتسجيل الدخول\nدخول كعميل (زائر)",
+          "passed": true,
+          "reload_first_frame": true
+        }
+      ],
+      "all_passed": true
+    },
+    "stale_cache_recovery": {
+      "no_flutter_build": true,
+      "cases": [
+        {
+          "case": "fresh-desktop",
+          "first_frame": true,
+          "errors": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:9039/canvaskit/canvaskit.wasm",
+              "status": 200
+            },
+            {
+              "url": "http://127.0.0.1:9039/flutter_bootstrap.js?v=v23-2ed2ba377c9a62fa",
+              "status": 200
+            },
+            {
+              "url": "http://127.0.0.1:9039/canvaskit/chromium/canvaskit.wasm",
+              "status": 200
+            },
+            {
+              "url": "http://127.0.0.1:9039/canvaskit/chromium/canvaskit.js",
+              "status": 200
+            },
+            {
+              "url": "http://127.0.0.1:9039/main.dart.js",
+              "status": 200
+            },
+            {
+              "url": "http://127.0.0.1:9039/main.dart.js?v=v23-2ed2ba377c9a62fa",
+              "status": 200
+            }
+          ],
+          "worker_registrations": 0,
+          "flutter_caches_remaining": [],
+          "passed": true
+        },
+        {
+          "case": "legacy-cache-mobile",
+          "first_frame": true,
+          "errors": [],
+          "resources": [
+            {
+              "url": "http://127.0.0.1:9039/canvaskit/canvaskit.wasm",
+              "status": 200
+            },
+            {
+              "url": "http://127.0.0.1:9039/flutter_bootstrap.js?v=v23-2ed2ba377c9a62fa",
+              "status": 200
+            },
+            {
+              "url": "http://127.0.0.1:9039/canvaskit/chromium/canvaskit.wasm",
+              "status": 200
+            },
+            {
+              "url": "http://127.0.0.1:9039/canvaskit/chromium/canvaskit.js",
+              "status": 200
+            },
+            {
+              "url": "http://127.0.0.1:9039/main.dart.js",
+              "status": 200
+            },
+            {
+              "url": "http://127.0.0.1:9039/main.dart.js?v=v23-2ed2ba377c9a62fa",
+              "status": 200
+            }
+          ],
+          "worker_registrations": 0,
+          "flutter_caches_remaining": [],
+          "local_storage_kept": true,
+          "business_cache_kept": true,
+          "indexeddb_kept": true,
+          "passed": true
+        }
+      ],
+      "all_passed": true,
+      "js_sha256": "2ed2ba377c9a62fa0a15dab62bd1698a73127916cb692ed62f84a527fed18dd3"
+    },
+    "startup_policy_tests": 2,
+    "new_http_and_service_tests": 8,
+    "server_tests": 242,
+    "release_policy_tests": 14,
+    "all_flutter_passed": true
+  },
+  "estimate": {
+    "basis": "تقدير مرجعي لإعادة تنفيذ نطاق مماثل، لا وقت تنفيذ هذه الجلسة ولا تكلفة مالية",
+    "development_engineer_days": "4–6",
+    "manual_cross_device_acceptance_days": "1–2",
+    "release_build_and_production_deployment": "خارج هذه الجولة بطلب المستخدم"
+  },
+  "limits": [
+    "الجولة الحالية source-only. البحث غير موجود في JS المنشور القديم ولا API إنتاجية حية.",
+    "اختبارات الجوال في Chromium محاكاة لمقاس الجوال، وليست اختبار هاتف فعلي أو Safari.",
+    "بدء الويب دون اتصال من حالة باردة غير معتمد؛ الاستعلام المحلي لا يحتاج شبكة بعد تحميل التطبيق.",
+    "البحث المحلي يفهرس النسخ التي وصلت بالفعل إلى قاعدة الجهاز؛ لا يختلق سجلات خادم مفقودة.",
+    "محو مواقع v20/v21/v22 تأكد عبر CLI و404. لا ندعي محو سجلات نشر Surge الداخلية أو النسخ الموجودة في أجهزة المستخدمين.",
+    "الفهرس المحلي read-through مع تخزين التطبيع حسب الإصدار، وليس FTS موزعاً أو محرك fuzzy/AI.",
+    "يتحقق شرط التاريخ فقط للسجلات المؤرخة. السجلات بلا تاريخ لا تظهر عند تفعيل فلتر التاريخ."
+  ],
+  "tested_source_commit": "b58ec2170033af0cbee39b47db7c45f884f3ff70",
+  "source_pushed_to_origin_main": true
+}

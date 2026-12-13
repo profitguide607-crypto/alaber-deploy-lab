@@ -1,0 +1,48 @@
+{
+  "flow": [
+    {
+      "step": 1,
+      "component": "إدارة الشحن",
+      "contract": "خدمة كتالوج حقيقية + حساب إيراد شركة + عملة + سعر + revision؛ مفتاح حفظ ثابت وCAS."
+    },
+    {
+      "step": 2,
+      "component": "مراجعة العرض",
+      "contract": "SELECT للأسعار والسلة والفئة، تقييم الخصم/الضريبة دون إنشاء عميل أو قيد؛ بصمة كاملة للسياق."
+    },
+    {
+      "step": 3,
+      "component": "واجهة التأكيد",
+      "contract": "اعتماد صريح للخصم والرسم والضريبة والإجمالي؛ تبديل السياق يُبطل الاعتماد."
+    },
+    {
+      "step": 4,
+      "component": "الأمر القياسي",
+      "contract": "نفس outbox/key، جسم وبصمة ومجاميع ووجهة API ثابتة؛ لا POST مباشر من مستودع الأمر."
+    },
+    {
+      "step": 5,
+      "component": "معاملة الخادم",
+      "contract": "إيصال قديم أولاً، ثم قفل وCAS وإعادة تقييم البصمة؛ بند الخدمة ولقطة الفئة والفاتورة والنتيجة في معاملة واحدة."
+    },
+    {
+      "step": 6,
+      "component": "المحاسبة/الاستلام",
+      "contract": "فصل الإيراد الفعلي للبضائع والتوصيل، نفس حساب snapshot؛ رسوم مرة واحدة، وعمولات بضائع دون الرسم."
+    },
+    {
+      "step": 7,
+      "component": "المردود",
+      "contract": "صافي وضريبة الفاتورة المحفوظان، تخصيص تراكمي وحد الكمية/الرصيد؛ لا إعادة سعر اليوم ولا ادعاء رد نقدي."
+    }
+  ],
+  "runtime_accepted": false,
+  "public_endpoints": [
+    "GET /companies/:companyId/delivery-categories",
+    "GET /companies/:companyId/delivery-categories/options",
+    "PUT /companies/:companyId/delivery-categories/:id",
+    "POST /checkout/quote",
+    "POST /orders (existing canonical endpoint)"
+  ],
+  "privacy": "Shopper quote/receipt hides revenue-account and internal tax/offer mappings; normalized API destination excludes credentials/query/fragment."
+}

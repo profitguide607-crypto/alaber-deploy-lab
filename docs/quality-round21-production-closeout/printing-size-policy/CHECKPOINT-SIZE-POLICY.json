@@ -1,0 +1,53 @@
+{
+  "date_utc": "2026-11-08",
+  "continued_from_committed_source": "68e8a2d24c16ab789611be7f2ff990eb83c6592c",
+  "latest_owner_direction": "compact mobile/desktop documents, A4 reports; improve existing design, do not rewrite/redesign",
+  "overrides": "earlier all-documents-A4 instruction",
+  "individual_document_default": {
+    "paper": "A5 portrait",
+    "width_mm": 148,
+    "height_mm": 210,
+    "source_renderers": [
+      "local order receipt",
+      "server shared sales/purchase document renderer"
+    ]
+  },
+  "reports": {
+    "paper": "A4 portrait",
+    "width_mm": 210,
+    "height_mm": 297,
+    "format": "PDF; existing CSV/XLSX/JSON exports preserved"
+  },
+  "responsive_preview": "viewport-constrained, paper-specific maximum width; same immutable PDF on phone and desktop",
+  "same_format_carried_to_preview_footer_and_os_print": true,
+  "thermal_58_80mm": "not newly implemented or device-approved; separate acceptance required",
+  "approved_design_retained": {
+    "navy_title": "#16466B",
+    "fonts": "existing licensed print fonts",
+    "amount_card_and_dividers": true,
+    "compact_adjustment": "field padding 4pt and 14pt labels/values, 15pt prominent; existing report typography unaffected"
+  },
+  "footer": "single action panel below preview, excluded from PDF, guards/cancel handling preserved",
+  "tests": {
+    "format_and_export": 13,
+    "footer_and_platform": 13,
+    "total": 26,
+    "native_os_boundary": "fake in widget tests, not device acceptance",
+    "flutter_analysis": "No issues found",
+    "server_tsc": "pass",
+    "line_limit": "pass with 25 pre-existing warnings (<500 source lines)",
+    "server_paper_and_blank_pagination": "A5 and A4 dimensions checked, A5 long blank proof six pages"
+  },
+  "scope_limits": [
+    "remaining notice/voucher/input adapters not universally complete",
+    "purchase PDF renderer compact but its guarded client preview adapter still pending",
+    "physical printer/save/share acceptance and corrected app UI not performed",
+    "no 100% reference-match claim"
+  ],
+  "source_archive_created": false,
+  "source_uploaded_here": false,
+  "business_records_created": false,
+  "database_opened": false,
+  "built_or_deployed": false,
+  "production_allowed": false
+}

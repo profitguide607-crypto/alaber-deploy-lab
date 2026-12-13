@@ -1,0 +1,26 @@
+Alaber B2B 3.1 — نقطة استمرارية الجولة النهائية / FINAL HANDOFF
+Date: 2026-11-07
+Source/tooling SHA: 095e32e460e2fe5896adf3b9a108a4966ec8741a
+Native candidate build SHA: 7a75944c76e0cc3758a0e27a0b262a3096436335
+Web build SHA: 1b7c62feeeb5ae039489bac40ee1ff70ecd49c62
+Web: https://alaber-v24.surge.sh/
+Candidate workflow: .github/workflows/r20-owner-candidates.yml
+Read AGENTS.md then docs/quality-round20-final-closeout/.
+
+التسليم يضم سورس التطبيق والأندرويد وWindows والويب ومفاتيح عامة فقط. الخزنة الخاصة ملف مشفر مستقل لا يرفع إلى Git ولا Release. لا تُستخدم كلمات مرور الدردشة لتوقيع التطبيق. مفتاح Android جديد ولا يحدث نسخة ذات مفتاح مختلف. Windows ذاتي التوقيع وليس ثقة CA عامة، ولا يوجد timestamp موثوق. لا تعطل SmartScreen.
+
+إقفال نطاق التنفيذ وتسليم مهام R16/R18/R19 لا يساوي إقفال قبول الإنتاج. 15/38 مقبولة، G3 مفتوحة، production_release_allowed=false. لا تحول اختبارات غير منفذة إلى عوائق غير مانعة. سجلات R16 الأصلية محفوظة ولا تزال S06–S09 ومردود المورد والعملات والعكس والدوام غير مقبولة فعلياً.
+
+R19: حول التطبيق موجود؛ ترخيص موقع Ed25519 مرتبط بالمساحة، حد إضافة الشركات المحلية وتجديد ملف بلا بناء. السماح بإعداد أول شركة بلا تفعيل ليس ساعة تجربة موثوقة. لا يوجد قفل شامل بعد الشهر أو خادم اشتراك أو قبول تفعيل مالك فعلي. لا تحذف الشركات الموجودة. لا ملف تفعيل عالمي ولا معرف مساحة مخترع.
+
+R18: العرض للقراءة فقط والواجهة والهوية مثبتة بالمكونات. دوام الحجز/flush/rollback/lease/استعادة والمصالحة المفوضة وGET الدفع وتوافق الخادم وعزل الشركات وتكافؤ النشر/الصور/الاستيراد/SKU باقية حسب المهام R20-03..R20-15. 225 ر.ي مرجع تاريخي غير مفحوص وليس دليل صرف؛ حافظ على 067/068 وروابط البنك والمحفظة والأدلة.
+
+الممنوع: معاملات أو API مالي أو SQL أعمال من السكربت، قاعدة موازية، تجاوز قفل أو مسح pending أو تبديل مفتاح أو replay أو إعادة G5.2 أو مسح restore_review_required. لا تفعّل موافقات الإنتاج لمجرد أن البناء موقّع.
+
+بعد التحقق من الحزم: اتبع R20-FINAL-TASK-REGISTER.json. ثبّت مرشحاً واحداً ثم تجربة UI مصرح بها ونسخة SQLite حقيقية مع الصور، لا مولد معاملات. اقبل التثبيت والترقية بنفس المفتاح من أجهزة فعلية، وحفظ الهوية على خادم موافق/069، وملف تفعيل وتجديد وانتهاء من واجهة المالك. لا تنشر الخادم أو migrations دون خطة نسخ واعتماد.
+
+تحديث المحتوى وتجديد ملف الاشتراك لا يحتاجان إعادة بناء. تغيير كود Android/Windows يحتاج حزمة مبنية موقعة وتثبيتاً؛ أداة بيان التحديث لا تشكل محدثاً ذاتياً. سورس Windows كامل في app/windows، والأندرويد في app/android؛ حافظ على الملفات المشتركة lib/assets/pubspec.lock.
+
+البناء العام المرجعي على بيئة أوسع: Flutter 3.47.8، Java 21 للـGradle مع target Java 17. CI Android يرفع Metaspace إلى 1024MiB وheap إلى 3072MiB داخل runner فقط بعد فشل metaspace موثق، ولا يغيّر إعداد المشروع المحلي ذي 2GiB. الوصفة اليدوية للمرشح المحلي في ANDROID-WINDOWS-BUILD-HANDOFF.txt. الحالة النهائية والبصمات في CLOSURE-DECISION.json وDELIVERY-MANIFEST.json المرفقين.
+
+English: Delivery closure is not production acceptance. Read the 28-task register, preserve business safety gates and history, and never claim a signed binary is a successful business trial. The source includes all native/shared files. Use the same Android key and a higher versionCode for compatible upgrades. The owner vault is private; public packages contain only public trust anchors. Native executable changes require rebuilding and installation; supported content/license renewal does not. No production backend or owner license UI acceptance was completed by these builds.

@@ -1,0 +1,49 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_screen_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_screen_test.dart: successful sign-in navigates to the registered catalog route
+00:01 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_screen_test.dart: portal offers guest entry and explicit device-bound account registration
+00:01 +2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart
+00:02 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: (setUpAll)
+00:03 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: anonymous sign-in never reads the company directory
+00:04 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: customer never sees managed company selection even if directory provider has other companies
+00:04 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: verified manager sees only authorized IDs and equal names do not collapse distinct companies
+00:04 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: narrow sign-in is readable in ar without horizontal overflow
+00:04 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: narrow sign-in is readable in en without horizontal overflow
+00:05 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: (tearDownAll)
+00:05 +7: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart
+00:05 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: real P-256 verifier accepts DER and rejects changed payload/key/signature
+00:05 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: name and contact enrollment persists identity, audit and independent pin without roles or session
+00:06 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: ""
+00:06 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: "12"
+00:06 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: "abc"
+00:06 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: "+012345678"
+00:06 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: invalid phone rejected before native operation: "1\n2345678"
+00:06 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: no country guessed for contacts; 00 prefix canonicalized
+00:06 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: duplicate contact requires explicit consent and never merges accounts
+00:06 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: no hardware or cancelled biometric creates no account
+00:06 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: secure trust write failure never publishes an account
+00:06 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: enrollment audit failure rolls identity writes back atomically
+00:06 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: changed context during biometric wait rejects enrollment
+00:06 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: changed restore during biometric wait rejects enrollment
+00:06 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: changed maintenance during biometric wait rejects enrollment
+00:06 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: changed expiry during biometric wait rejects enrollment
+00:06 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: fresh nonce on every login and old proof cannot be replayed
+00:06 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: full SQLite record rollback cannot overwrite an independent trust pin
+00:06 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: missing pin is never re-created or rebound on login
+00:06 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: local privilege or company-role injection rejected before signature
+00:06 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: revocation stops the old device key without deleting account data
+00:06 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: recovery rotates key and one-use recovery code without granting roles
+00:06 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: wrong recovery code performs no native operation
+00:06 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: lost trust write acknowledgment resumes committed recovery without old-code replay
+00:06 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: failure before trust advance aborts pending recovery and preserves prior usable key
+00:06 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: forced stop after pin advance and before final SQLite commit is recoverable
+00:06 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: concurrent identity work across service instances fails closed
+00:06 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: recovery code can be renewed using the current biometric key without exposing an old secret
+00:06 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: lost rotation response is recoverable with the active key and another signed rotation
+00:06 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/device_identity_readonly_test.dart: revoked key cannot renew recovery credentials
+00:06 +37: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart
+00:07 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: real notifier enrolls and signs in with device key without remote request or inherited visitor roles
+00:08 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: real notifier refuses enrollment while an existing account owns the session
+00:08 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: actual company switch while native signer awaits prevents registration writes
+00:08 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: name/phone-only form creates persistent account and one-time recovery card width=360.0
+00:09 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/unified_registration_readonly_test.dart: name/phone-only form creates persistent account and one-time recovery card width=1024.0
+00:09 +42: All tests passed!

@@ -1,0 +1,17 @@
+{
+  "test_build_only": true,
+  "final_build": false,
+  "web_build_passed": true,
+  "mode": "release with O0 for local UI acceptance only",
+  "build_logs": [
+    "build.txt",
+    "build-after-picker-fix.txt",
+    "build-linked-payment.txt"
+  ],
+  "web_main_js_sha256": "11f039f0ab6eed4fa2f8f86f62d607b1416860f1a2795986c47b32fcd924a97e",
+  "native_build_executed": false,
+  "surge_deployed": false,
+  "final_ZIP_created": false,
+  "final_backup_created": false,
+  "release_allowed": false
+}

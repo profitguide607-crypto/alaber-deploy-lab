@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "1ddbea312891d8599dcf3b4308632916a7924f3b",
+  "existing_task": "SMART-ID-P1",
+  "new_duplicate_tasks": 0,
+  "referral": "DEFERRED_BY_OWNER_NOT_IMPLEMENTED",
+  "steps": [
+    "Authenticated, read-only scoped server identity contract; exact expected actor and current privileges; no import or grants",
+    "Existing network settings panel: explicit local-owner password verification, explicit remote company/warehouse choice, separate confirmation",
+    "Device-local immutable reviewed mapping only; preserve all existing IDs, history, outbox, quarantine and credentials; no acceptance by name/phone or equal IDs",
+    "Identity-metadata HTTP, Dart/context, real-widget consent, format, line/source gates; no scripted business transactions",
+    "Source-only checkpoint, remaining gaps and continuation registry; no packages, preview deploy, release or stores"
+  ],
+  "subsequent_dependencies": [
+    "Atomic existing business/history/media/outbox reconciliation and real UI consent; native authority still quarantined",
+    "Name/phone-only secure device enrollment, biometric challenge/revocation/recovery; real UI/account/device acceptance",
+    "Chat sharing/forwarding/voice, reference-based assistant assets, comprehensive copy/dead code checks",
+    "LAN/TLS, full-domain sync, UI business cycle and verified SQLite+images recovery, full analysis and production environment gates"
+  ],
+  "production_ready": false,
+  "all_project_gaps_closed": false,
+  "readiness_percent": null
+}

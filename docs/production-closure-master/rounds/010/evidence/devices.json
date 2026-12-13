@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Linux",
+    "id": "linux",
+    "isSupported": true,
+    "targetPlatform": "linux-x64",
+    "emulator": false,
+    "sdk": "Ubuntu 24.04.5 LTS 6.18.15",
+    "capabilities": {
+      "hotReload": true,
+      "hotRestart": true,
+      "screenshot": false,
+      "flutterExit": true,
+      "hardwareRendering": false,
+      "startPaused": true
+    }
+  }
+]

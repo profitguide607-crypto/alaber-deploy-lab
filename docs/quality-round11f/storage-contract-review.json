@@ -1,0 +1,22 @@
+{
+  "status": "review_only_not_a_storage_auth_implementation",
+  "observed_source": "server/src/catalog/catalog-upload.service.ts",
+  "observed_contract": "create() returns upload/public base URL + encoded storageKey, PUT, content-type, expiresAt and maxBytes from configured environment. No cryptographic signing code is present in this method.",
+  "do_not_infer": "This does not prove the storage/proxy is public or unauthenticated; external provider controls were not inspected or exercised.",
+  "required_before_release": [
+    "Verify actual storage/proxy authorization and environment binding without putting API bearer on object-storage URLs.",
+    "Validate allowed hosts, public URL permanence, HTTPS, CORS and MIME/header compatibility on the approved provider.",
+    "Review orphan cleanup and retries: cancelling a request cannot roll back bytes already accepted by the provider.",
+    "Review upload key regeneration vs original operationId/requestHash: no exactly-once claim for storage objects or metadata from static checks.",
+    "A shared image magic prefix check is not full image decoding, dimension verification, malware scanning, EXIF stripping or a decompression-bomb defense.",
+    "Legacy colon-composed entity keys were preserved for compatibility. Explicit company routing no longer splits them; a full collision-proof storage-key migration remains a separate review."
+  ],
+  "actions_not_taken": [
+    "No cloud/provider calls",
+    "No upload or download of images",
+    "No access credentials entered",
+    "No live endpoint created",
+    "No cleanup/deletion of storage or local DB",
+    "No release approval"
+  ]
+}

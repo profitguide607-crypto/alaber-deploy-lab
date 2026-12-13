@@ -1,0 +1,43 @@
+{
+  "purpose": "READ_ONLY_CURRENT_EXECUTION_ENVIRONMENT_NOT_OWNER_HOST_ATTESTATION",
+  "os": "Linux",
+  "machine": "x86_64",
+  "uid": 1000,
+  "secret_service_library_loadable": false,
+  "session_bus_socket_present": false,
+  "system_bus_socket_present": false,
+  "env_presence_only": {
+    "DBUS_SESSION_BUS_ADDRESS": false,
+    "XDG_RUNTIME_DIR": false,
+    "DISPLAY": false,
+    "WAYLAND_DISPLAY": false,
+    "NATIVE_HOST_MANIFEST_SHA256": false,
+    "HOST_LAUNCH_PROOF": false,
+    "HOST_PRIVATE_LAUNCH_SECRET": false,
+    "HOST_WORKSPACE_ID": false,
+    "SSH_CONNECTION": false,
+    "SSH_AUTH_SOCK": false
+  },
+  "tools_present": {
+    "gdbus": true,
+    "secret-tool": false,
+    "gnome-keyring-daemon": false,
+    "dbus-run-session": false,
+    "flock": true,
+    "ssh": true
+  },
+  "ssh_known_config_directory_present": false,
+  "existing_linux_runner_present": false,
+  "native_capsule_in_app_assets_present": false,
+  "container_markers_present": false,
+  "real_owner_host_identity_verified": false,
+  "real_device_identity_verified": false,
+  "new_bus_or_secret_service_started": false,
+  "keys_read_or_created": false,
+  "no_secrets_output": true,
+  "secret_service_name_has_owner": {
+    "attempted": false,
+    "reason": "No verified existing session bus; do not autolaunch a daemon or create a fallback."
+  },
+  "conclusion": "LINUX_FILESYSTEM_TESTS_AVAILABLE_SECURE_STORAGE_AND_OWNER_HOST_NOT_ACCEPTED"
+}

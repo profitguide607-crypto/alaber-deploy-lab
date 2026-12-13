@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "static_only": true,
+  "runtime_business_transactions_executed": 0,
+  "financial_acceptance": false,
+  "checks": [
+    {
+      "name": "Direct cash is a foreign asset payment not a fabricated supplier settlement",
+      "passed": true
+    },
+    {
+      "name": "Actual foreign cash availability is mandatory",
+      "passed": true
+    },
+    {
+      "name": "Source cash is the same document currency",
+      "passed": true
+    },
+    {
+      "name": "Quote is frozen and independently checked",
+      "passed": true
+    },
+    {
+      "name": "Cash value uses exact remaining position carrying",
+      "passed": true
+    },
+    {
+      "name": "Realized difference is derived from spot and carrying, not a balancing gap",
+      "passed": true
+    },
+    {
+      "name": "Prior-year unsupported reclassification is not silently accepted",
+      "passed": true
+    },
+    {
+      "name": "Same-year previously recognized gain released proportionally",
+      "passed": true
+    },
+    {
+      "name": "Exactly one original cash credit is transformed",
+      "passed": true
+    },
+    {
+      "name": "Other purchase components retain independent existing amounts",
+      "passed": true
+    },
+    {
+      "name": "FX uses dedicated realized and unrealized purposes",
+      "passed": true
+    },
+    {
+      "name": "Existing strict balance validation still runs",
+      "passed": true
+    },
+    {
+      "name": "Cash quantity and carrying reduce once",
+      "passed": true
+    },
+    {
+      "name": "Cash event writer does not post any additional journal",
+      "passed": true
+    },
+    {
+      "name": "Cash purchase retains original single invoice journal",
+      "passed": true
+    },
+    {
+      "name": "Cash invoice does not create supplier liability rows",
+      "passed": true
+    },
+    {
+      "name": "Cash basis is persisted and reviewed, not inferred later",
+      "passed": true
+    },
+    {
+      "name": "Fingerprint ignores only transient timestamps for new cash proof",
+      "passed": true
+    },
+    {
+      "name": "Existing cost verification is extended not replaced",
+      "passed": true
+    },
+    {
+      "name": "Replay ties saved invoice amount and currency to cash request",
+      "passed": true
+    },
+    {
+      "name": "Plan and frozen before-state must match during atomic save",
+      "passed": true
+    },
+    {
+      "name": "Cash reader independently verifies linked invoice plan hash",
+      "passed": true
+    },
+    {
+      "name": "Shared journal uses exact invoice memo and immutable purchase contract",
+      "passed": true
+    },
+    {
+      "name": "Unintegrated refund and orphan cash reversal cannot alter history",
+      "passed": true
+    },
+    {
+      "name": "No sample documents or balances shipped in new runtime code",
+      "passed": true
+    }
+  ]
+}

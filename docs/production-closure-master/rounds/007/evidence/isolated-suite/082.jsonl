@@ -1,0 +1,11 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":25875,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/remembered_customer_restore_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/remembered_customer_restore_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":3}
+{"count":1,"time":12,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3614}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":null,"column":null,"url":null},"type":"group","time":3617}
+{"test":{"id":3,"name":"reopening remembered customer session never bypasses a new device proof","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":44,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/remembered_customer_restore_readonly_test.dart"},"type":"testStart","time":3617}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4414}
+{"test":{"id":4,"name":"reopening temporary customer session never bypasses a new device proof","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":44,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/remembered_customer_restore_readonly_test.dart"},"type":"testStart","time":4415}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4737}
+{"success":true,"type":"done","time":4758}

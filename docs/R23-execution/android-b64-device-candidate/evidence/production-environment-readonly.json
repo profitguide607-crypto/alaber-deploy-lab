@@ -1,0 +1,19 @@
+{
+  "repository_private": true,
+  "read_only_inspection": true,
+  "repository_variable_names": [
+    "ALABER_CANDIDATES_APPROVED"
+  ],
+  "repository_production_fields_present": {
+    "ALABER_PRODUCTION_RELEASE_ENABLED": false,
+    "ALABER_PRODUCTION_API_URLS": false,
+    "API_BASE_URL": false
+  },
+  "production_environment_present": false,
+  "production_environments": [],
+  "existing_owner_android_secret_names_present": true,
+  "secret_values_retrieved": false,
+  "external_host_reached": false,
+  "production_activation_changed": false,
+  "note": "Repository/environment metadata only; not proof that the existing deployed host is healthy or that a public API is configured."
+}

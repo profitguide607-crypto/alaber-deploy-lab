@@ -1,0 +1,11 @@
+{
+  "license_retained": true,
+  "only_library_file_changed": true,
+  "missing_upstream_files": [],
+  "upstream_hash_matches": true,
+  "patched_hash_matches": true,
+  "tested_scope": "Web O0 startup, login, reload and neutral SQLite restore only; full upstream regression and optimized/mobile acceptance remain pending",
+  "changed_library_files": [
+    "lib/src/common/listenable.dart"
+  ]
+}

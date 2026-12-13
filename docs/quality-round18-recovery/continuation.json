@@ -1,0 +1,17 @@
+{
+  "baseline": "defa4c049fc497e7ad53fb34258ee04e46286fac",
+  "latest_source": "ad0205dc3213b980da425bdf3dc5fec971288fbe",
+  "last_tested_app": "e36d467",
+  "gate_acceptance": "15/38",
+  "next_priority": "Inspect current isolated session, obtain usable owner login through normal UI if available, explicitly authorize existing refund reviewer; do not edit credentials/roles through scripts. Then require independent payout evidence before refund posting and perform remaining actual business reconciliation.",
+  "no_new_approval_request_needed_for_developer_work": true,
+  "still_possible_developer_work": [
+    "225 YER reserved refund unchanged; full sales/bank/wallet/credit/cancellation/return-cost acceptance remains open",
+    "Damaged/held goods disposition path still needs approved warehouse/account/cost policy; classification is not completion",
+    "Finish owner-authorized reviewer permission setup then independently evidenced refund and full ledger/stock reconciliation; current actor lacks orders:write/accounting:read. No permission save or payout was attempted."
+  ],
+  "actual_refund_request": "aftercare-64bc8bb0aa2189c296356ced4fbd11a7492e7b72",
+  "test_profile": "existing /home/user/round18-integration/browser-isolated",
+  "old_reports_remain_unchanged": true,
+  "licensed_dependency_upgrade_review_required": true
+}

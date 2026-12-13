@@ -1,0 +1,106 @@
+{
+  "date_utc": "2026-11-18",
+  "status": "OWNER_SIGNED_ANDROID_B64_DELIVERABLE_RECOVERY_SOFTWARE_CLOSED_PRODUCTION_OPEN",
+  "source_commit": "f391d0fd9a7749d5b52dca437213b369d43256db",
+  "build": {
+    "source_commit": "f391d0fd9a7749d5b52dca437213b369d43256db",
+    "file": "Yemen-fast-R23-b64-owner-signed-arm64.apk",
+    "bytes": 42256355,
+    "sha256": "04ef050e90337ff56f04a6ca2134ac753590e76dad75959f863bb8d48bed12ba",
+    "independent_apksigner_passed": true,
+    "owner_certificate_sha256": "fc713edbc2caf9df472bc987f8adca969e29b9e01d69b9a51e25e2182c36db32",
+    "owner_key_not_debug_test_key": true,
+    "package": "com.alaber.app",
+    "version": "3.1.0+64",
+    "ABI": "arm64-v8a",
+    "release_mode": true,
+    "PREVIEW": false,
+    "LOCAL_OFFLINE_REVIEW": true,
+    "production_ready": false,
+    "actual_device_installation_tested": false,
+    "draft_release_url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/releases/tag/untagged-2c45b1c39004835553c8",
+    "draft_release_id": 449578505,
+    "public_deployment": false,
+    "production_activation": false
+  },
+  "build_run": {
+    "source_commit": "f391d0fd9a7749d5b52dca437213b369d43256db",
+    "run_id": 44245741140,
+    "url": "https://github.com/yemenfasterb/Yemenfast11.11.2026/actions/runs/44245741140",
+    "production_ready": false,
+    "no_publication": true,
+    "signing": "existing_owner_R20_not_test_key",
+    "version": "3.1.0+64",
+    "job_started_before_gate_restoration": true
+  },
+  "closed_scope": [
+    "استمرار جميع تحسينات الشاشة السابقة: الهاتف/البريد ثم بصمة اختيارية ثم كلمة المرور، والتسجيل من حسابي، دون مفاتيح أو رموز تظهر للعميل.",
+    "إصلاح محلي تلقائي عند إثبات فقد/تعطيل مفتاح Android تحديدا: يلزم ملف حساب نشط وبصمة ثقة مستقلة وسر مخزن على الجهاز وتوقيع جديد بعد تحقق النظام. الإلغاء/قفل المحاولات/التوقيع غير الصحيح لا تعتبر فقد مفتاح ولا تبدأ الإصلاح.",
+    "منع إحياء الحساب الملغى تلقائيا، أو إعادة إنشاء بصمة ثقة مفقودة، أو استخدام سر حساب آخر، أو التحول إلى كلمة مرور لتجاوز البصمة.",
+    "حفظ سرَي الإصدار السابق واللاحق في سجل آمن قبل تقديم الثقة؛ انقطاع بعد تقديم الثقة أو فقد إقرارها لا يضيع سر الحالة المعتمدة. أُثبتت إعادة المحاولة حتى عند فقد مفتاح الاستبدال قبل إقرار الالتزام.",
+    "نجاح 144 اختبار هوية/جلسات/صلاحيات و199 اختبار دردشة/مساعد و127 اختبار خادم للشاهد وخصوصية المساعد و15 اختبار حاجز إصدار؛ تحليل Flutter وTypeScript سليم. الاختبارات معزولة وليست دورة أعمال أو جهازا حقيقيا.",
+    "بناء Android release 3.1.0+64 ARM64 من المصدر المحدد وتوقيع المالك القديم، مع تنزيل وفحص مستقل للتوقيع والحزمة والبصمة وفئة Kotlin وإشعارات التراخيص. لا بانر معاينة ولا نشر، وحراس البيانات والصيانة والإنتاج محفوظة."
+  ],
+  "tests": {
+    "flutter_identity": 144,
+    "flutter_chat_assistant": 199,
+    "flutter_total_tests": 343,
+    "server_readonly": 127,
+    "release_guards": 15,
+    "new_recovery_cases": 11
+  },
+  "migrations_identical": 83,
+  "runtime_source_unchanged_after_build": true,
+  "source_merged_and_pushed": true,
+  "temporary_build_gates_restored": true,
+  "full_project_closed": false,
+  "production_ready": false,
+  "actual_hardware_tested": false,
+  "web_built_this_round": false,
+  "public_deployment": false,
+  "remaining": [
+    {
+      "order": 1,
+      "category": "برمجي/بنية سلطة الحساب",
+      "blocking_for_production": true,
+      "item": "ربط تسجيل حسابات الجهاز والمفاتيح والتحديات والإلغاء والاسترداد بين الأجهزة بالخادم المدمج القائم غير منفذ. مسار التسجيل الشبكي القائم بكلمة مرور لا يساوي تسجيل مفتاح خادمي. لا مزود أو خادم أو API جديد أضيف في الجولة."
+    },
+    {
+      "order": 2,
+      "category": "بيانات/مزامنة/شاهد",
+      "blocking_for_production": true,
+      "item": "ربط عميل سلطة البيانات والنقل الفعلي وCAS وقبول التعافي ضد رجوع الخادم ما زال غير مثبت على مضيف معتمد. نجاح اختبارات الشاهد المعزولة لا يغلق هذا البند ولا يرفع الحجر."
+    },
+    {
+      "order": 3,
+      "category": "إعداد إنتاج فعلي",
+      "blocking_for_production": true,
+      "item": "أظهر فحص GitHub للقراءة فقط غياب بيئة production المحمية ومتغيرات عنوان API الإنتاجي وقائمة العناوين المعتمدة والتفعيل. لا عنوان أو هوية مضيف معتمدين يمكن اختلاقهما. الفحص يخص إعدادات المستودع وليس نفيا لوجود أي خادم خارج ما تم فحصه."
+    },
+    {
+      "order": 4,
+      "category": "قبول جهاز/ترقية",
+      "blocking_for_production": true,
+      "item": "لم يُثبّت APK على هاتف فعلي بعد؛ مطلوب قبول البصمة/قفل الجهاز وKeystore وإلغاء الطلب والعودة من الخلفية والجلسة المؤقتة وعزل الحسابات والترقية فوق النسخة القائمة دون فقد بيانات. تطابق هوية الحزمة والتوقيع لا يثبت وحده نجاح الترقية."
+    },
+    {
+      "order": 5,
+      "category": "قبول تجاري/أدوار",
+      "blocking_for_production": true,
+      "item": "طلب التاجر ما زال طلب مراجعة وليس اعتماد الوثائق أو صلاحيات تاجر/وكيل. دورة الشراء/الدفع/التسليم وعزل الدردشة والمساعد عبر الحسابات في التطبيق النهائي لم تقبل فعليا؛ لم تُنشأ معاملات مالية من طرفية أو API."
+    },
+    {
+      "order": 6,
+      "category": "حدود استرداد قديم ونسخ",
+      "blocking_for_production": true,
+      "item": "الإصلاح التلقائي يخص حسابا نشطا له سر سابق مخزن وآمن ومفتاح Android مفقود/معطل. الحسابات القديمة بلا سر محفوظ، أو فقد بيانات التطبيق/بصمة الثقة أو الجهاز نفسه، لا تسترد تلقائيا. النسخ القديمة أو المنقولة ذات سر غير متاح لا تفك بتجاوز التشفير. لم تزل طلبات ربط المفاتيح المحاسبية الإدارية لأنها ليست رموز دخول."
+    },
+    {
+      "order": 7,
+      "category": "فصل هوية/قبول نهائي",
+      "blocking_for_production": true,
+      "item": "الجلسات لا تميز أشخاصا يتشاركون قفل النظام نفسه. توقيع الهوية غير المالي لا يعتمد دفعا أو استلاما. يلزم قبول المنصة ومراجعات الأمان/التشغيل وتوقيع المالك قبل تفعيل الإنتاج والنشر."
+    }
+  ],
+  "test_limitations": "Biometric cryptographic fixtures and widget tests, isolated chat metadata, server test fixtures only. No financial transactions, real backend acceptance, or physical Android test. Initial Node strip-only test invocation failed because TS loader was missing; corrected command uses the installed tsx loader and passed all 127."
+}

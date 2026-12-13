@@ -1,0 +1,310 @@
+{
+  "baseline_commit": "68f25e4049df083852da3c21988e5946fdd69f29",
+  "successful_UI_documents": 5,
+  "execution_method": "actual application UI via accessibility clicks and built-in CSV export; no API transactions or database modifications",
+  "experimental_funding_only": true,
+  "real_external_bank_funding_verified": false,
+  "documents": [
+    {
+      "reference": "R16-CAP-20261103-01",
+      "kind": "capital_receipt",
+      "debit": "1160",
+      "credit": "3100",
+      "amount_YER": 1000,
+      "evidence": "ui/funding-result.json"
+    },
+    {
+      "reference": "R16-TRANSFER-01",
+      "kind": "same_currency_transfer",
+      "debit": "1110",
+      "credit": "1160",
+      "amount_YER": 100,
+      "evidence": "ui/12-transfer-result.json"
+    },
+    {
+      "reference": "R16-USD-ACQUIRE-01",
+      "kind": "foreign_cash_acquisition",
+      "amount_USD": 15,
+      "cost_YER": 150,
+      "evidence": "ui/usd-acquisition-result.json"
+    },
+    {
+      "reference": "R16-USD-RENT-01",
+      "kind": "partial_foreign_disbursement",
+      "amount_USD": 5,
+      "released_carrying_YER": 50,
+      "expense_YER": 50,
+      "evidence": "ui/partial-posted.json"
+    },
+    {
+      "reference": "R16-USD-FULL-01",
+      "kind": "full_remaining_currency_sale",
+      "amount_USD": 10,
+      "received_YER": 100,
+      "released_carrying_YER": 100,
+      "evidence": "ui/full-posted.json"
+    }
+  ],
+  "reconciliation": "ui/reconciliation.json",
+  "after_rebuild_UI_evidence": "after-rebuild/ui/ledger-reports.json",
+  "after_rebuild_CSV_byte_identical": true,
+  "source_reading_not_financial_acceptance": true,
+  "supplier_statement_matched": false,
+  "inventory_report_matched": false,
+  "nonzero_FX_revaluation_tested": false,
+  "currency_report_complete": false,
+  "full_S06_S07_acceptance": false,
+  "files": [
+    {
+      "path": "after-rebuild/ui/journal-1.png",
+      "sha256": "0c531c15dd6df4b0dca06dc0f2a8a8242a81993b24ddcba1a7fb8beb09a02154",
+      "bytes": 82311
+    },
+    {
+      "path": "after-rebuild/ui/journal-2.png",
+      "sha256": "4d05fb8242b8c2cf2a14d02fcda9fffad9d487f47376073d73ea7a7976c76d33",
+      "bytes": 91436
+    },
+    {
+      "path": "after-rebuild/ui/journal-3.png",
+      "sha256": "8c0b89296620e12021d0b230cf029dd2c6d0fd1b5042cbe957c2bf14fb3ac429",
+      "bytes": 101976
+    },
+    {
+      "path": "after-rebuild/ui/journal-4.png",
+      "sha256": "636089a2fa577c5e3c8a38a119b739a0a0552bb7b2a4e591099acf5d162f35b0",
+      "bytes": 111451
+    },
+    {
+      "path": "after-rebuild/ui/journal-5.png",
+      "sha256": "c75d85441a3308ebca8582575944e23f5a929aa8907c77265772790d875f1438",
+      "bytes": 121434
+    },
+    {
+      "path": "after-rebuild/ui/journals-expanded.png",
+      "sha256": "c75d85441a3308ebca8582575944e23f5a929aa8907c77265772790d875f1438",
+      "bytes": 121434
+    },
+    {
+      "path": "after-rebuild/ui/ledger-reports.json",
+      "sha256": "056cedef7bec18a9882055d54800ebb08606017ead21767494a7e0da5955e7e2",
+      "bytes": 3665
+    },
+    {
+      "path": "after-rebuild/ui/trial-balance.csv",
+      "sha256": "dbea1cbb8288976c8e6041635fd00653a89ea1561d538abe06bcc42d6030dee6",
+      "bytes": 638
+    },
+    {
+      "path": "after-rebuild/ui/trial-balance.png",
+      "sha256": "854c6cfd1d066903b545523413f5ff5792c893f174dd83d439ee50c6d8e53cf5",
+      "bytes": 102887
+    },
+    {
+      "path": "analyze-final.txt",
+      "sha256": "a45cf5e9c297bfec74cb70b8ed400e6f2c6653e2bf08ee798565f2a75f4082da",
+      "bytes": 48
+    },
+    {
+      "path": "build-final.txt",
+      "sha256": "6889882c5f97e2b0cb34bc39cd9c0df5c87cd43c4872cafb9e0b33048465df08",
+      "bytes": 756
+    },
+    {
+      "path": "ui/07-negative.json",
+      "sha256": "c5c385a13a6cf5d484e25de096a51a7dce75ddae9a5ad5eda2d332d553468d39",
+      "bytes": 2308
+    },
+    {
+      "path": "ui/07-no-unproven-funds.png",
+      "sha256": "82c6bb3e320a2459943d5645a6fc847ae1d679661edd9271253540b927a64d68",
+      "bytes": 130054
+    },
+    {
+      "path": "ui/08-capital-menu.png",
+      "sha256": "4a9bc348d589f5ffed633b1e61b625d7ea96f1ed8a8a9b7d5e0a8f61c3190625",
+      "bytes": 120527
+    },
+    {
+      "path": "ui/09-capital-receipt-before.png",
+      "sha256": "d65a7ca8d38829b008e5520e9514caec5ec67f3c5739090fd9d675ebf03ceacb",
+      "bytes": 72515
+    },
+    {
+      "path": "ui/10-capital-receipt-after.png",
+      "sha256": "f7be5d2c586f8f83d079c97d2f3bb4d84af6a983a42537d66970aeceee3608c5",
+      "bytes": 49646
+    },
+    {
+      "path": "ui/11-approved-preview.png",
+      "sha256": "ceac393942cdad3d999ca7fc8a7a217b3c6bf5e12d3d0ad11aea3771508046df",
+      "bytes": 107001
+    },
+    {
+      "path": "ui/12-transfer-approved.png",
+      "sha256": "c3bc992c1fd37bfacce107183179db366456975d01a97b15576a5f53e53999ca",
+      "bytes": 124138
+    },
+    {
+      "path": "ui/12-transfer-result.json",
+      "sha256": "1fff5787d947c3e9c7050787481a8f3eabba63414223138e7e7b7cf02a59f278",
+      "bytes": 2932
+    },
+    {
+      "path": "ui/13-usd-rate-approved.png",
+      "sha256": "e663fe23b8cc2fec1fdc11fc35500b27a2559d5a3c3d19350cd7a1e852d2ebb7",
+      "bytes": 92022
+    },
+    {
+      "path": "ui/14-usd-acquisition-preview.png",
+      "sha256": "e08c42a483b691d330dd1733863842570f00f30ce55db15d8534ac3acfc8a220",
+      "bytes": 139287
+    },
+    {
+      "path": "ui/15-usd-acquisition-approved.png",
+      "sha256": "84ece5fd84472492bd43f815dd1d77c6262eb76da0aa3daec368d7eb9009c825",
+      "bytes": 140376
+    },
+    {
+      "path": "ui/16-insufficient-funds-proof.png",
+      "sha256": "fc4b488b02144e523682c4b59ef227419e802daea59123e9486e51a7c30a07ba",
+      "bytes": 124417
+    },
+    {
+      "path": "ui/16-rejection-result.json",
+      "sha256": "a87e4c48b5bea15a2c4e822fa9a65e32df4e5d301372948f1efceab1c7ca55ab",
+      "bytes": 2571
+    },
+    {
+      "path": "ui/full-posted.json",
+      "sha256": "4e6b935088e57ff5c86e0a8f4e79c99fbc093cad1be11f4e9d7683a90275e68a",
+      "bytes": 3452
+    },
+    {
+      "path": "ui/full-posted.png",
+      "sha256": "0af4e53a7a497c837299830b52d4df7159290a66e0de85b6957d1c4ea2907368",
+      "bytes": 150863
+    },
+    {
+      "path": "ui/full-preview.json",
+      "sha256": "6983e1a773f4c7829e9b45bf6b35b0e06d0d668692e94c3529f1194e1a7e38a1",
+      "bytes": 1652
+    },
+    {
+      "path": "ui/full-preview.png",
+      "sha256": "bf2e4b248047888ede59c315accb4079e6016059cf0c878acf74aaa9c69e949a",
+      "bytes": 142711
+    },
+    {
+      "path": "ui/full-selection.png",
+      "sha256": "037bc4c0b6531f137c597e3a5872c2001e4fdd63cd9d88eda930dfdc605b75cc",
+      "bytes": 157076
+    },
+    {
+      "path": "ui/funding-result.json",
+      "sha256": "68ba57a5519e9fab06435cd44effff5e7617f4bda56ce8f786fd5d4ddb20b531",
+      "bytes": 1885
+    },
+    {
+      "path": "ui/journal-1.png",
+      "sha256": "0c531c15dd6df4b0dca06dc0f2a8a8242a81993b24ddcba1a7fb8beb09a02154",
+      "bytes": 82311
+    },
+    {
+      "path": "ui/journal-2.png",
+      "sha256": "4d05fb8242b8c2cf2a14d02fcda9fffad9d487f47376073d73ea7a7976c76d33",
+      "bytes": 91436
+    },
+    {
+      "path": "ui/journal-3.png",
+      "sha256": "8c0b89296620e12021d0b230cf029dd2c6d0fd1b5042cbe957c2bf14fb3ac429",
+      "bytes": 101976
+    },
+    {
+      "path": "ui/journal-4.png",
+      "sha256": "636089a2fa577c5e3c8a38a119b739a0a0552bb7b2a4e591099acf5d162f35b0",
+      "bytes": 111451
+    },
+    {
+      "path": "ui/journal-5.png",
+      "sha256": "c75d85441a3308ebca8582575944e23f5a929aa8907c77265772790d875f1438",
+      "bytes": 121434
+    },
+    {
+      "path": "ui/journals-expanded.png",
+      "sha256": "c75d85441a3308ebca8582575944e23f5a929aa8907c77265772790d875f1438",
+      "bytes": 121434
+    },
+    {
+      "path": "ui/ledger-reports.json",
+      "sha256": "056cedef7bec18a9882055d54800ebb08606017ead21767494a7e0da5955e7e2",
+      "bytes": 3665
+    },
+    {
+      "path": "ui/partial-posted.json",
+      "sha256": "fcdc0d6005a04b08f198e7d095067217e8bcc6022b233e1c8563bbb50d194773",
+      "bytes": 3227
+    },
+    {
+      "path": "ui/partial-posted.png",
+      "sha256": "83414e14adbd991f306fefeedf6114795486c81f508e5caa6c0266257b9e262d",
+      "bytes": 158101
+    },
+    {
+      "path": "ui/partial-preview.json",
+      "sha256": "02a851be33b853fdb2acbcbf03448f59b97d29860710a7bf0571628a9c777c43",
+      "bytes": 1612
+    },
+    {
+      "path": "ui/partial-preview.png",
+      "sha256": "4f96bdf2cf9309b39f6639e62039635cfa518cae689609621bccd0f31c01d19d",
+      "bytes": 143307
+    },
+    {
+      "path": "ui/partial-selection.png",
+      "sha256": "699bd86a6cecce179e309dc936ae9b611233c9742d94ae663ee8a6c5cfe04a74",
+      "bytes": 143269
+    },
+    {
+      "path": "ui/preview-rejection-current.json",
+      "sha256": "951271e425ca6fc887e5595d4919cdee31651c4da5ea2554353aafdf76584db1",
+      "bytes": 1759
+    },
+    {
+      "path": "ui/preview-success-evidence.json",
+      "sha256": "d3f5f2948319f35771fc0857dfa3f3ed697a303035f1edb62278f6ce9c7cc100",
+      "bytes": 1371
+    },
+    {
+      "path": "ui/reconciliation.json",
+      "sha256": "2650a7a0829897051536e942c2468e68db231d65cdd0838d2db18112f3ed84ee",
+      "bytes": 2305
+    },
+    {
+      "path": "ui/trial-balance-before-sign-fix.csv",
+      "sha256": "d1a84731282e7ed14ed41a843460c41eb7ca86c0564a4ee7cb01d8347bca1825",
+      "bytes": 639
+    },
+    {
+      "path": "ui/trial-balance.csv",
+      "sha256": "dbea1cbb8288976c8e6041635fd00653a89ea1561d538abe06bcc42d6030dee6",
+      "bytes": 638
+    },
+    {
+      "path": "ui/trial-balance.png",
+      "sha256": "95293db7fde3365a3a4a0249bb8bb0cd205a0abf70649370333f09257f26704a",
+      "bytes": 102887
+    },
+    {
+      "path": "ui/usd-acquisition-preview.json",
+      "sha256": "8f07340dc7b3a3c26578881a21a3b1f9c23e99e460cf0f4fcb91194707c2df05",
+      "bytes": 1559
+    },
+    {
+      "path": "ui/usd-acquisition-result.json",
+      "sha256": "7d0802dac2639f789ace24748ba820a56abc728207c1695be3e03ea1bba12ce1",
+      "bytes": 3288
+    }
+  ],
+  "log_normalization": "Trailing terminal progress whitespace removed only in text logs; UI JSON, images and CSV bytes unchanged."
+}

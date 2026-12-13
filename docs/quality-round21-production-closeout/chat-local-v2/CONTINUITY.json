@@ -1,0 +1,46 @@
+{
+  "round": "local-v2",
+  "phase1_source_saved": true,
+  "phase1_all_acceptance_closed": false,
+  "phase2": "SOURCE_VERIFIED_ACCEPTANCE_OPEN",
+  "external_paid_providers": false,
+  "external_sms": false,
+  "server_tests": 42,
+  "physical_devices_tested": false,
+  "runtime_seed_data": false,
+  "production_ready": false,
+  "next": [
+    "Accept real product-card to cart flow from application UI",
+    "Accept visitor-to-customer merge only after verified paid purchase through UI",
+    "Two isolated clients over TLS/WSS and actual Android permissions/media/background tests",
+    "Build Web/Android review candidates from same clean commit after release gate",
+    "Full backup/restore acceptance including media and Arabic PDF layout"
+  ],
+  "base_commit": "375fa3e",
+  "phase1_commit": "ca8eb10",
+  "latest_server_chat_security_tests": 41,
+  "latest_flutter_assistant_chat_tests": 38,
+  "latest_flutter_analysis": "No issues found",
+  "latest_typescript_analysis": "PASS",
+  "built_this_phase": false,
+  "deployed_this_phase": false,
+  "local_modes": {
+    "same_device": "personal assistant and existing messaging in SQLite",
+    "owner_local_server": "Node + local SQLite/files, authenticated HTTP/WSS endpoints; no paid provider"
+  },
+  "scope_limits": [
+    "Local assistant FAQ is rule-based retrieval, not a generative LLM",
+    "Order-memory and multi-step purchase draft are local-server features, not implemented in same-device transport",
+    "No build, deployment or physical two-device acceptance in this phase",
+    "No real SMS or proof of SIM ownership; local administrative OTP only"
+  ],
+  "latest_handoff": {
+    "source_commit": "f790fbed6cbbc62597306443ba6df7fe7177360a",
+    "closeout": "../../pre-r23-closeout/CURRENT-PHASE-CLOSEOUT.json",
+    "r23_preparation": "../../R23-preparation/TASK-REGISTER.json",
+    "historical_b54_final": "../chat-release-r36/FINAL-B54.json",
+    "production_ready": false,
+    "built_this_phase": false,
+    "deployed_this_phase": false
+  }
+}

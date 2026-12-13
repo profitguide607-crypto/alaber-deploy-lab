@@ -1,0 +1,112 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: empty metadata does not claim anything posted
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: JSON-surviving reservation blocks a reconstructed panel
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: reservation freezes caller edits
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: retains original key for state review_required
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: retains original key for state pending
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: retains original key for state sending
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: retains original key for state failed
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: retains original key for state conflict
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: retains original key for state dead_letter
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: retains original key for state unposted_local
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: retains original key for state
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: retains original key for state unknown
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: verified response metadata remains stored but not a bank or stock proof
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: corrupt verified marker protocol remains fenced
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: corrupt verified marker key remains fenced
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: corrupt verified marker receipt_id remains fenced
+00:00 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: ambiguous company null blocks safely
+00:00 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: ambiguous company  blocks safely
+00:00 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: ambiguous company 3 blocks safely
+00:00 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: conflicting company aliases cannot conceal attempt
+00:00 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: other verified company does not expose or block this company
+00:00 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: other warehouse remains isolated
+00:00 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: missing warehouse null cannot authorize a fresh key
+00:00 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: missing warehouse  cannot authorize a fresh key
+00:00 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: missing warehouse 9 cannot authorize a fresh key
+00:00 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: legacy movement unposted_local=true remains unchanged
+00:00 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: legacy movement unposted_local=1 remains unchanged
+00:00 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: legacy movement local_pending=true remains unchanged
+00:00 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: legacy movement local_pending=1 remains unchanged
+00:00 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: posted false legacy draft is not official balance
+00:00 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: inspect all unresolved outbox states pending without claiming or replay
+00:00 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: inspect all unresolved outbox states sending without claiming or replay
+00:00 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: inspect all unresolved outbox states failed without claiming or replay
+00:00 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: inspect all unresolved outbox states conflict without claiming or replay
+00:00 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: inspect all unresolved outbox states dead_letter without claiming or replay
+00:00 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: malformed outbox bad-json cannot enable duplicate
+00:00 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: malformed outbox [] cannot enable duplicate
+00:00 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: malformed outbox null cannot enable duplicate
+00:00 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: malformed outbox {} cannot enable duplicate
+00:00 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: foreign scoped operation remains private
+00:00 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: outbox blocks even with verified local response marker
+00:00 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: exact readback is required
+00:00 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_inventory_barrier_readonly_test.dart: record ids cannot collide at separator boundary
+00:00 +43: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart
+00:00 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: full inert linking accepts consistency but is not bank evidence
+00:00 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read company_id mismatch prevents send
+00:00 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read proof_id mismatch prevents send
+00:00 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read invoice_id mismatch prevents send
+00:00 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read customer_id mismatch prevents send
+00:00 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read submitted_by mismatch prevents send
+00:00 +49: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read amount_minor mismatch prevents send
+00:00 +50: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read currency mismatch prevents send
+00:00 +51: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read method mismatch prevents send
+00:00 +52: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read method_id mismatch prevents send
+00:00 +53: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read destination_bank_id mismatch prevents send
+00:00 +54: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read destination_wallet_id mismatch prevents send
+00:00 +55: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read proof_status mismatch prevents send
+00:00 +56: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read reviewed_by mismatch prevents send
+00:00 +57: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read reviewed_at mismatch prevents send
+00:00 +58: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: before read receipt_id mismatch prevents send
+00:00 +59: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read company_id mismatch cannot claim receipt
+00:00 +60: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read proof_id mismatch cannot claim receipt
+00:00 +61: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read invoice_id mismatch cannot claim receipt
+00:00 +62: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read customer_id mismatch cannot claim receipt
+00:00 +63: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read submitted_by mismatch cannot claim receipt
+00:00 +64: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read amount_minor mismatch cannot claim receipt
+00:00 +65: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read currency mismatch cannot claim receipt
+00:00 +66: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read method mismatch cannot claim receipt
+00:00 +67: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read method_id mismatch cannot claim receipt
+00:00 +68: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read destination_bank_id mismatch cannot claim receipt
+00:00 +69: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read destination_wallet_id mismatch cannot claim receipt
+00:00 +70: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read proof_status mismatch cannot claim receipt
+00:00 +71: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read reviewed_by mismatch cannot claim receipt
+00:00 +72: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read reviewed_at mismatch cannot claim receipt
+00:00 +73: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read review_reason mismatch cannot claim receipt
+00:00 +74: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read receipt_id mismatch cannot claim receipt
+00:00 +75: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read linked_receipt_id mismatch cannot claim receipt
+00:00 +76: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read journal_entry_id mismatch cannot claim receipt
+00:00 +77: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read linked_journal_id mismatch cannot claim receipt
+00:00 +78: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read bank_account_id mismatch cannot claim receipt
+00:00 +79: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read wallet_account_id mismatch cannot claim receipt
+00:00 +80: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read receipt_number mismatch cannot claim receipt
+00:00 +81: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read receipt_company_id mismatch cannot claim receipt
+00:00 +82: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read receipt_invoice_id mismatch cannot claim receipt
+00:00 +83: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read receipt_customer_id mismatch cannot claim receipt
+00:00 +84: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read receipt_amount_minor mismatch cannot claim receipt
+00:00 +85: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read receipt_currency mismatch cannot claim receipt
+00:00 +86: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read receipt_method mismatch cannot claim receipt
+00:00 +87: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read received_by mismatch cannot claim receipt
+00:00 +88: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read posted_by mismatch cannot claim receipt
+00:00 +89: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read journal_company_id mismatch cannot claim receipt
+00:00 +90: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read journal_currency mismatch cannot claim receipt
+00:00 +91: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read journal_status mismatch cannot claim receipt
+00:00 +92: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read source_type mismatch cannot claim receipt
+00:00 +93: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read source_id mismatch cannot claim receipt
+00:00 +94: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read idempotency_key mismatch cannot claim receipt
+00:00 +95: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read total_debit_minor mismatch cannot claim receipt
+00:00 +96: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: after read total_credit_minor mismatch cannot claim receipt
+00:00 +97: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: missing snapshot Null fails closed
+00:00 +98: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: missing snapshot List<dynamic> fails closed
+00:00 +99: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: missing snapshot String fails closed
+00:00 +100: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: missing snapshot _Map<String, dynamic> fails closed
+00:00 +101: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: pending flag pending is never a readback
+00:00 +102: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: pending flag local_pending is never a readback
+00:00 +103: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: pending flag requires_online_commit is never a readback
+00:00 +104: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: pre read freezes method identity
+00:00 +105: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: read send read order without a real transport
+00:00 +106: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: post read failure never repeats the command
+00:00 +107: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: stale pre read forbids even inert send
+00:00 +108: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_independent_readback_readonly_test.dart: stale after send performs no readback publication or retry
+00:00 +109: All tests passed!

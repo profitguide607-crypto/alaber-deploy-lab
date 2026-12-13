@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: production URL validator accepts only canonical HTTPS API paths
+ok 1 - production URL validator accepts only canonical HTTPS API paths
+  ---
+  duration_ms: 7.20981
+  type: 'test'
+  ...
+# Subtest: production release requires explicit environment enablement, exact URL approval and signing inputs
+ok 2 - production release requires explicit environment enablement, exact URL approval and signing inputs
+  ---
+  duration_ms: 1.422168
+  type: 'test'
+  ...
+# Subtest: release validator exports the canonical approved URL for the subsequent build steps
+ok 3 - release validator exports the canonical approved URL for the subsequent build steps
+  ---
+  duration_ms: 53.321843
+  type: 'test'
+  ...
+# Subtest: Android release manifest grants INTERNET in the main variant, not only debug
+ok 4 - Android release manifest grants INTERNET in the main variant, not only debug
+  ---
+  duration_ms: 1.479852
+  type: 'test'
+  ...
+# Subtest: workflow builds one unified Web and Android app with protected production gates
+ok 5 - workflow builds one unified Web and Android app with protected production gates
+  ---
+  duration_ms: 0.519089
+  type: 'test'
+  ...
+# Subtest: Gradle selects owner signing for protected production or explicit offline candidate, debug otherwise
+ok 6 - Gradle selects owner signing for protected production or explicit offline candidate, debug otherwise
+  ---
+  duration_ms: 1.584626
+  type: 'test'
+  ...
+# Subtest: offline review shares the unified package id and cannot be a production release
+ok 7 - offline review shares the unified package id and cannot be a production release
+  ---
+  duration_ms: 0.351864
+  type: 'test'
+  ...
+# Subtest: local offline v7a workflow uses loopback, locks Dio, and packages only armeabi-v7a
+ok 8 - local offline v7a workflow uses loopback, locks Dio, and packages only armeabi-v7a
+  ---
+  duration_ms: 0.266175
+  type: 'test'
+  ...
+# Subtest: legacy release entry delegates to the canonical protected workflow without deleting APK outputs
+ok 9 - legacy release entry delegates to the canonical protected workflow without deleting APK outputs
+  ---
+  duration_ms: 0.504226
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 170.936144

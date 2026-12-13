@@ -1,0 +1,22 @@
+BOXES [{'label': 'اسم البنك', 'value': '', 'type': 'text'}, {'label': 'الرمز', 'value': '', 'type': 'text'}, {'label': 'اسم الحساب', 'value': '', 'type': 'text'}, {'label': 'الاسم بالإنجليزية', 'value': '', 'type': 'text'}, {'label': 'آخر أربعة أرقام', 'value': '1234', 'type': 'text'}, {'label': 'رابط فتح التطبيق', 'value': '', 'type': 'text'}, {'label': 'رابط متجر التطبيقات', 'value': '', 'type': 'text'}, {'label': 'الأيقونة', 'value': '', 'type': 'url'}]
+numeric-keypress-diagnostic
+- alertdialog:
+  - text: إضافة بنك
+  - group:
+    - textbox "اسم البنك"
+    - button "بحث اسم البنك"
+    - textbox "الرمز"
+    - button "بحث الرمز"
+    - textbox "اسم الحساب"
+    - button "بحث اسم الحساب"
+    - textbox "الاسم بالإنجليزية"
+    - button "بحث الاسم بالإنجليزية"
+    - textbox "آخر أربعة أرقام": "1234"
+    - button "ربط حساب دليل الحسابات اختر الحساب التحليلي"
+    - text: عملات الحساب لا توجد عملات مسجلة يدعمها حساب الأستاذ المحدد.
+    - textbox "رابط فتح التطبيق"
+    - textbox "رابط متجر التطبيقات"
+    - textbox "الأيقونة"
+    - button "اختيار الأيقونة"
+  - button "إلغاء"
+  - button "حفظ"

@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "5fcc9284c0e89a14ea6ec2d6eab60903c8b413df",
+  "implementation_commit": "7bd96839a5da889b9b3cb27a75177909c73a7f10",
+  "integration_proof_commit": "87090f1d7b6b2a36f4ee9584d785998694367e5c",
+  "remote_push_verified": true,
+  "changed_source_files": [
+    "app/lib/core/networking/auth_interceptor.dart",
+    "app/lib/core/session/guest_authority_binding.dart",
+    "app/lib/core/session/session_storage.dart",
+    "app/lib/features/cart/guest_authority_bridge.dart",
+    "app/lib/features/orders/account_screen.dart",
+    "app/lib/features/orders/guest_authority_card.dart",
+    "app/test/core/guest_authority_bridge_readonly_test.dart",
+    "app/test/core/guest_authority_live_http_readonly_test.dart",
+    "app/test/core/guest_authority_recovery_readonly_test.dart",
+    "app/test/core/guest_authority_test_support.dart",
+    "app/test/features/auth/guest_authority_card_readonly_test.dart",
+    "server/src/commerce/commerce.service.ts",
+    "server/src/commerce/guest.controller.ts",
+    "server/test/fixtures/guest-authority-transport-host.mjs",
+    "server/test/guest-account-link-http-readonly.test.mjs",
+    "server/test/guest-session-metadata-http-readonly.test.mjs"
+  ],
+  "P1": "PARTIAL_EXPLICIT_GUEST_TRANSPORT_AND_SERVER_PREVIEW_VERIFIED_BUSINESS_ACTIVATION_OPEN",
+  "functional_production_ready": false,
+  "production_ready": false,
+  "all_requested_tasks_completed": false,
+  "implemented": [
+    "Explicit account-card action creates and validates the existing server guest credential; no provider-start network call",
+    "SecureSessionStorage caches the proof by issuing API/local guest/company/warehouse; no extra account/session/permission engine",
+    "Revoked expired or corrupt proof is retained/rejected, not silently rotated",
+    "Guest session validation never sends account bearer or triggers account refresh/expiry",
+    "Server GET guest/sessions returns only active unlinked guest scope; consumed bearer stays revoked",
+    "Only a current server-authenticated account can request scoped existing link preview; no POST guest/link yet",
+    "No local business upload, ID rewrite, account activation or permission grants",
+    "Context and maintenance fences rechecked after awaits; late scoped secure write retained only for recovery"
+  ],
+  "tests": {
+    "flutter_passed": 91,
+    "flutter_failed_final": 0,
+    "flutter_skipped_final": 0,
+    "new_bridge_unit_cases": 28,
+    "new_recovery_cases": 5,
+    "new_widget_cases": 8,
+    "new_live_http_cases": 1,
+    "server_http_passed": 11,
+    "server_failed_final": 0,
+    "server_skipped_final": 0,
+    "flutter_analyze_clean": true,
+    "typescript_analysis_compile_clean": true,
+    "clean_source_and_line_limits_passed": true,
+    "real_cross_runtime_http": "Dart adapter -> isolated NestJS on 127.0.0.1, real HTTPClient, no external network",
+    "live_backend_business_counts": {
+      "orders": 0,
+      "sales_invoices": 0,
+      "journal_entries": 0,
+      "guest_cart_items": 0,
+      "guest_account_links": 0
+    },
+    "widget_transport": "mock HTTP, actual card/dialog taps; NOT full production screen acceptance",
+    "secure_storage_tests": "platform plugin mock; NOT actual hardware keystore or biometric acceptance",
+    "historical_failures": "Missing test extension import, expiry error class expectation, widget fake-clock ordering, and storage-boundary fixture scheduling corrected; failed logs retained as gzip"
+  },
+  "screenshots": {
+    "kind": "ACTUAL_FLUTTER_WIDGET_RENDER_NOT_DEPLOYED_WEB",
+    "width_logical": 390,
+    "theme": "Existing AppTheme.light and existing Noto/Cairo/MaterialIcons fonts",
+    "files": [
+      "ui/guest-bridge-ar-widget.png",
+      "ui/guest-bridge-en-widget.png"
+    ]
+  },
+  "open": [
+    "Reviewed mapping from local-only company/workspace and business ownership to server authority; explicitly blocked, never inferred from matching IDs",
+    "Full local cart/orders history adoption with canonical outbox/retry receipts and actual UI acceptance",
+    "POST guest/link integration and approved receipt/customer activation; preview is not conversion",
+    "Phone/name-only registration, merchant/agent approval, optional actual SMS, biometric device keys/challenges/revocation/recovery, passkeys",
+    "Four assistant personas/assets and draggable position persistence",
+    "Secure LAN and multi-device sync conflict acceptance, SQLite plus images UI recovery",
+    "Web update after required feature acceptance, then request production build approval"
+  ],
+  "feature_flags": {
+    "ALABER_GUEST_ACCOUNT_LINKS_ENABLED_default_unchanged": true,
+    "preview_may_return_503_when_disabled": true
+  },
+  "P2_to_P5": "NOT_IMPLEMENTED",
+  "web_updated": false,
+  "new_builds": false,
+  "stores_published": false,
+  "paid_ai_used": false,
+  "new_tables": [],
+  "new_dependencies": [],
+  "schema_migrations_added": 0
+}

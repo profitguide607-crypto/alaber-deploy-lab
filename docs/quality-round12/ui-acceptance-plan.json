@@ -1,0 +1,97 @@
+{
+  "status": "NOT_EXECUTED",
+  "only_from_ready_application": true,
+  "not_an_authorization_to_build_or_seed": true,
+  "prerequisites": [
+    "Overall plan complete",
+    "Matching client/server and owner-approved destination",
+    "Backups/locking and test-data separation approved",
+    "Existing restore quarantine respected"
+  ],
+  "cases": [
+    {
+      "id": "REC-01",
+      "title": "فقد تأكيد الخادم",
+      "expected_evidence": "إرسال أمر قياسي مرة من الواجهة ثم انقطاع التأكيد؛ إعادة نفس المفتاح من المراجعة؛ عملية أعمال واحدة وإيصال ومخرجات متطابقة.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "REC-02",
+      "title": "تعارض/عملية قديمة",
+      "expected_evidence": "قديم بلا بروتوكول أو بصمة متغيرة أو conflict/dead_letter دائم؛ لا إعادة تلقائية ولا حذف؛ توثيق مراجعة فقط.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "REC-03",
+      "title": "قفل الاستعادة",
+      "expected_evidence": "استعادة SQLite والصور من الواجهة؛ لا اتصالات/refresh/upload/sync قبل اعتماد مستقل؛ لا تبديل قاعدة أو تجاوز قفل.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "REC-04",
+      "title": "تبديل السياق",
+      "expected_evidence": "تبديل المستخدم أو الشركة أو المستودع/قاعدة أثناء await أو نافذة المراجعة؛ لا حفظ أو نتائج اقتراح أو تقرير من السياق السابق.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "ACC-01",
+      "title": "حساب متعدد العملات",
+      "expected_evidence": "إضافة USD/SAR أو عملات مسجلة للحساب نفسه؛ أرصدة منفصلة؛ لا حساب مستنسخ أو جمع عملات؛ لا إزالة عملة ذات نشاط.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "DLV-01",
+      "title": "مصدر السعر",
+      "expected_evidence": "اختيار فئة إدارة الشحن؛ تغيير سعرها قبل التأكيد يطلب المراجعة؛ مرة واحدة في الإجمالي؛ المستند المعتمد القديم لا يتغير.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "DLV-02",
+      "title": "العقد السحابي",
+      "expected_evidence": "قبل إتمام العقد: الرسوم غير الصفرية لا تُرسل؛ بعد العقد: الطلب والفاتورة والضرائب والشحن والاسترداد متطابقة وتُعرض بوضوح.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "PAY-01",
+      "title": "الدفع ليس مرجعاً فقط",
+      "expected_evidence": "نشر وسيلة مرتبطة بحساب/عملة صالحين؛ إثبات مكرر أو غير مخول لا يُقبل؛ القيد عبر مراجعة مخولة فقط؛ رد المبلغ قابل للتتبع.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "CAT-01",
+      "title": "محرر الكتالوج",
+      "expected_evidence": "حفظ علامة وأبعاد وخصائص وصور ونوع/مخزون وسعر بعملة صحيحة؛ تحقق من ظهور نفس السجل في المتجر دون ازدواج.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "SRCH-01",
+      "title": "بحث معزول",
+      "expected_evidence": "اقتراحات وإكمال تلقائي واختيار مع لوحة مفاتيح وRTL؛ إبطالها مع تبديل الجلسة؛ قياس الأداء على حجم فعلي.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "WA-01",
+      "title": "واتساب/Meta",
+      "expected_evidence": "رقم المالك الصحيح؛ منع الشبكة محترم؛ لا أسرار في المتصفح/التصدير؛ webhook موثق وتوقيع صحيح ورسائل اختبار بعد الاعتماد.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "REP-01",
+      "title": "التقارير والتصدير",
+      "expected_evidence": "مراجعة أرقام كل عملة وشركة؛ CSV بصيغ خبيثة نصية؛ PDF عربي متعدد الصفحات بلا قص أو تبديل تسميات؛ قارن بدفتر الأستاذ.",
+      "status": "not_executed",
+      "evidence": []
+    }
+  ]
+}

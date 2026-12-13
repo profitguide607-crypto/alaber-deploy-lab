@@ -1,0 +1,471 @@
+{
+  "round": "R20 final comprehensive closure / الجولة الأخيرة المخططة",
+  "date": "2026-11-07",
+  "candidate_source_sha": "7a75944c76e0cc3758a0e27a0b262a3096436335",
+  "rule": "Final planned round is not unconditional closure. Unpassed business gates remain open. No business scripts/API/parallel DB or replay of old business tests.",
+  "accepted_business_gates": 15,
+  "total_business_gates": 38,
+  "G3_closed": false,
+  "production_release_allowed": false,
+  "sequence": [
+    "freeze candidate and automated read-only baseline",
+    "verify builds/signatures",
+    "one authorized business UI trial",
+    "real SQLite+images export and verification",
+    "accounting/inventory/payment/tenant/restore acceptance",
+    "subscription UI and device upgrade acceptance",
+    "security/licensing/operations review",
+    "owner decision and protected production workflow"
+  ],
+  "tasks": [
+    {
+      "id": "R20-01",
+      "priority": "P0",
+      "title_ar": "تثبيت المرشح وبصمات المصدر والحزم",
+      "owner_role": "Release engineer",
+      "status": "source_verified",
+      "acceptance_criteria_ar": "كل دليل مربوط بـSHA ونسخة الحزمة؛ لا جمع عدادات تشغيلات مختلفة",
+      "classification": "documentation",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-02",
+      "priority": "P0",
+      "title_ar": "Dart وTypeScript والمكونات وسياسات المصدر",
+      "owner_role": "CI maintainer",
+      "status": "completed_cloud_884_components_46_node",
+      "acceptance_criteria_ar": "884 اختبار مكونات و46 اختبار Node في تشغيل كامل وتحليل نظيف؛ لا قاعدة أعمال",
+      "classification": "release_gate",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-03",
+      "priority": "P0",
+      "title_ar": "R16 المرتجعات والمدفوعات الجزئية والكاملة",
+      "owner_role": "Owner + accountant",
+      "status": "not_executed_current_UI",
+      "acceptance_criteria_ar": "S06–S09 من سجل R16 عبر الواجهة الحقيقية؛ استرداد مربوط ومطابقة تقارير",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-04",
+      "priority": "P0",
+      "title_ar": "العملات والتقييم والإقفال السنوي والعكس",
+      "owner_role": "Owner + accountant",
+      "status": "not_executed_current_UI",
+      "acceptance_criteria_ar": "توازن القيود وفصل العملات وأدلة الفروق والتقريب؛ لا إعادة G5.2",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-05",
+      "priority": "P0",
+      "title_ar": "دوام حجز المخزون ومنع التكرار",
+      "owner_role": "Owner + QA",
+      "status": "component_only_runtime_open",
+      "acceptance_criteria_ar": "إعادة فتح/انهيار/flush/rollback/lease/استعادة بالمفتاح نفسه دون replay أو حذف pending",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-06",
+      "priority": "P0",
+      "title_ar": "المصالحة المفوضة وفك الحظر",
+      "owner_role": "Owner + developer",
+      "status": "not_implemented_full_flow",
+      "acceptance_criteria_ar": "إجراء مفوض ودليل مقبول دون حذف حجز أو تبديل مفتاح أو تجاوز أقفال",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-07",
+      "priority": "P0",
+      "title_ar": "قراءة الدفع وتوافق الخادم",
+      "owner_role": "Backend QA",
+      "status": "not_executed",
+      "acceptance_criteria_ar": "GET يطابق الشركة والوجهة والمراجع والكشف والسند والقيد؛ الرد المفقود لا يسبب POST آخر؛ كشف بنك مستقل عند اللزوم",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-08",
+      "priority": "P0",
+      "title_ar": "عزل الشركات والجلسات والكتابة المؤجلة",
+      "owner_role": "Security QA",
+      "status": "component_only",
+      "acceptance_criteria_ar": "اختبار شركتين مصرح بهما وتبديل شركة/جلسة/قاعدة وفقد lease دون تسريب أو كتابة متأخرة",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-09",
+      "priority": "P0",
+      "title_ar": "تكافؤ النشر المحلي والخادم",
+      "owner_role": "Developer + owner",
+      "status": "not_accepted",
+      "acceptance_criteria_ar": "عقد واحد للكتالوج والصور والاستيراد ومنع تصادم SKU؛ لا فتح النشر المبسط المحجوب",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-10",
+      "priority": "P0",
+      "title_ar": "استيراد جماعي واستئناف الرد المفقود",
+      "owner_role": "Catalog QA",
+      "status": "pure_validation_only",
+      "acceptance_criteria_ar": "إعادة الفتح والرد المفقود والصور وتعارض SKU لا تضاعف المنتج ولا تمحو شركة أخرى",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-11",
+      "priority": "P0",
+      "title_ar": "SQLite حقيقي مع الصور واستعادة",
+      "owner_role": "Owner + QA",
+      "status": "not_executed",
+      "acceptance_criteria_ar": "بعد الخطة تجربة واجهة واحدة وتصدير حقيقي ثم تحقق واستعادة عبر الواجهة؛ إبقاء restore_review_required",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-12",
+      "priority": "P0",
+      "title_ar": "قفل متصفح/جهاز وصيانة",
+      "owner_role": "Platform QA",
+      "status": "not_accepted_real_devices",
+      "acceptance_criteria_ar": "origin-level lock وnative lock وحصرية SQLite بلا steal أو قاعدة بديلة؛ أجهزة فعلية",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-13",
+      "priority": "P0",
+      "title_ar": "نشر الخادم والترحيل 069",
+      "owner_role": "Backend owner",
+      "status": "not_deployed",
+      "acceptance_criteria_ar": "نسخ ومراجعة migration وقبول حفظ الهوية وCAS والعزل؛ لا تعديل 067/068",
+      "classification": "cloud_production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-14",
+      "priority": "P0",
+      "title_ar": "تفعيل وتجديد الاشتراك من واجهة المالك",
+      "owner_role": "Licensing owner + QA",
+      "status": "signed_local_source_verified_UI_open",
+      "acceptance_criteria_ar": "ملف صحيح وخاطئ ومنتهٍ ونطاق آخر؛ حفظ/إعادة فتح/استعادة وترقية الشركة الثانية",
+      "classification": "subscription_release_gate",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-15",
+      "priority": "P0",
+      "title_ar": "سياسة الانتهاء وخادم تراخيص وساعة موثوقة",
+      "owner_role": "Product owner + developer",
+      "status": "not_implemented_full_enforcement",
+      "acceptance_criteria_ar": "قرار صريح يحمي الشركات القائمة؛ لا تدعِ أن حد الشركة المحلية قفل شامل بعد الشهر أو خادم اشتراك",
+      "classification": "subscription_claim_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-16",
+      "priority": "P1",
+      "title_ar": "بناء Android وتحقق توقيع المالك",
+      "owner_role": "Release engineer",
+      "status": "built_and_signature_verified",
+      "acceptance_criteria_ar": "APK ABI صحيح وتوقيع مالك وبصمات؛ بناء المرشح لا يعني قبول إنتاج",
+      "classification": "candidate_delivery",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-17",
+      "priority": "P0",
+      "title_ar": "تثبيت Android وترقية بنفس المفتاح",
+      "owner_role": "Device QA",
+      "status": "not_executed",
+      "acceptance_criteria_ar": "تثبيت وإعادة فتح وصور وتخزين وأذونات وقفل وترقية ببيانات وversionCode أعلى؛ لا توقيع مختلف",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-18",
+      "priority": "P1",
+      "title_ar": "بناء Windows وتوقيع مالك ذاتي",
+      "owner_role": "Release engineer",
+      "status": "built_and_signature_verified_self_signed",
+      "acceptance_criteria_ar": "EXE وDLL/data كاملة وتحقق Authenticode وبصمة الشهادة؛ توثيق عدم الثقة العامة",
+      "classification": "candidate_delivery",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-19",
+      "priority": "P0",
+      "title_ar": "تثبيت Windows وترقية ورجوع آمن",
+      "owner_role": "Windows QA",
+      "status": "not_executed",
+      "acceptance_criteria_ar": "جهاز نظيف دون أدوات تطوير؛ تشغيل وSQLite وقفل وصور وترقية مع البيانات؛ لا تعطيل SmartScreen",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-20",
+      "priority": "P1",
+      "title_ar": "شهادة Windows عامة والتوقيت",
+      "owner_role": "Owner",
+      "status": "not_provisioned",
+      "acceptance_criteria_ar": "اختيار CA أو Store عند التوزيع العام وتوقيت موثوق حسب السياسة؛ الحالية ذاتية فقط",
+      "classification": "public_distribution_gate",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-21",
+      "priority": "P0",
+      "title_ar": "TLS ومزود الصور والخدمات الخارجية",
+      "owner_role": "Operations + security",
+      "status": "not_accepted",
+      "acceptance_criteria_ar": "API HTTPS معتمد وعزل وسجلات دون أسرار وتفويض تخزين وتنظيف الرفع غير المحسوم",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-22",
+      "priority": "P1",
+      "title_ar": "قابلية الوصول واللغتان والشبكة الضعيفة",
+      "owner_role": "UX QA",
+      "status": "guest_mobile_desktop_reviewed",
+      "acceptance_criteria_ar": "RTL/LTR وتباين و1.5x ولوحة مفاتيح وقارئ شاشة وشبكة بطيئة على الأجهزة الفعلية",
+      "classification": "release_gate",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-23",
+      "priority": "P1",
+      "title_ar": "دليل عربي وإنجليزي وصور",
+      "owner_role": "Documentation",
+      "status": "completed",
+      "acceptance_criteria_ar": "10 صفحات بصور حقيقية مضمّنة ولا ادعاء تجارب غير منفذة",
+      "classification": "documentation",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-24",
+      "priority": "P0",
+      "title_ar": "تسليم مفاتيح المالك وتجديد الاشتراك",
+      "owner_role": "Owner + release engineer",
+      "status": "encrypted_owner_vault_verified_ready_for_private_delivery",
+      "acceptance_criteria_ar": "أرشيف مشفر وأداة إصدار وترقية ومفاتيح عامة فقط في المنتج؛ لا أسرار في Git أو حزم التطبيق",
+      "classification": "owner_handoff_gate",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-25",
+      "priority": "P0",
+      "title_ar": "تحديث الكود والمحتوى",
+      "owner_role": "Owner + developer",
+      "status": "content_license_supported_no_self_updater",
+      "acceptance_criteria_ar": "تجديد الملف والمحتوى المدعوم بلا بناء؛ تغيير كود native يحتاج بناء وتوقيع وتثبيت جديد؛ لا ادعاء OTA",
+      "classification": "no_rebuild_executable_claim_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-26",
+      "priority": "P1",
+      "title_ar": "تنظيف المساحة وSurge",
+      "owner_role": "Release engineer",
+      "status": "completed",
+      "acceptance_criteria_ar": "نسخة خاصة قبل الحذف؛ حذف المولد فقط وترك v24 في الحساب؛ لا نقل تلقائي لبيانات origin القديم",
+      "classification": "operations",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-27",
+      "priority": "P0",
+      "title_ar": "الأسرار وتراخيص المكونات والتبعيات",
+      "owner_role": "Security + legal reviewer",
+      "status": "inventory_prepared",
+      "acceptance_criteria_ar": "مفاتيح خاصة خارج Git والعام؛ تراخيص وأصول وإشعارات البناء وتدقيق تبعيات على المرشح؛ ليست شهادة قانونية",
+      "classification": "release_gate",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "R20-28",
+      "priority": "P0",
+      "title_ar": "قرار الإنتاج والنشر العام",
+      "owner_role": "Owner + independent QA",
+      "status": "blocked_pending_evidence",
+      "acceptance_criteria_ar": "قبول فعلي لكل مانع ثم اعتماد API وبيئة إنتاج والتوقيع؛ لا تحويل إخفاق إلى نجاح بالتوثيق",
+      "classification": "production_blocker",
+      "evidence_required": [
+        "source_SHA",
+        "binary_SHA256_if_applicable",
+        "actual_steps_and_result",
+        "log_or_screenshot",
+        "reviewer"
+      ]
+    }
+  ],
+  "native_build_run": 42330982866
+}

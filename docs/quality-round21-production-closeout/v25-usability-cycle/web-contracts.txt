@@ -1,0 +1,160 @@
+TAP version 13
+# Subtest: manual offline owner candidate passes its narrow policy
+ok 1 - manual offline owner candidate passes its narrow policy
+  ---
+  duration_ms: 2.944657
+  type: 'test'
+  ...
+# Subtest: rejects push trigger
+ok 2 - rejects push trigger
+  ---
+  duration_ms: 0.378366
+  type: 'test'
+  ...
+# Subtest: rejects missing approval
+ok 3 - rejects missing approval
+  ---
+  duration_ms: 0.171501
+  type: 'test'
+  ...
+# Subtest: rejects production escalation
+ok 4 - rejects production escalation
+  ---
+  duration_ms: 0.205797
+  type: 'test'
+  ...
+# Subtest: rejects business tests
+ok 5 - rejects business tests
+  ---
+  duration_ms: 0.147085
+  type: 'test'
+  ...
+# Subtest: rejects business server
+ok 6 - rejects business server
+  ---
+  duration_ms: 0.201652
+  type: 'test'
+  ...
+# Subtest: rejects missing offline
+ok 7 - rejects missing offline
+  ---
+  duration_ms: 0.213762
+  type: 'test'
+  ...
+# Subtest: rejects unapproved flutter suite
+ok 8 - rejects unapproved flutter suite
+  ---
+  duration_ms: 0.16649
+  type: 'test'
+  ...
+# Subtest: rejects unknown node suite
+ok 9 - rejects unknown node suite
+  ---
+  duration_ms: 0.329997
+  type: 'test'
+  ...
+# Subtest: v25 manual signed candidate preserves separate production authority
+ok 10 - v25 manual signed candidate preserves separate production authority
+  ---
+  duration_ms: 0.533413
+  type: 'test'
+  ...
+# Subtest: v25 rejects missing approval
+ok 11 - v25 rejects missing approval
+  ---
+  duration_ms: 0.30599
+  type: 'test'
+  ...
+# Subtest: v25 rejects push trigger
+ok 12 - v25 rejects push trigger
+  ---
+  duration_ms: 0.181685
+  type: 'test'
+  ...
+# Subtest: v25 rejects commercial test
+ok 13 - v25 rejects commercial test
+  ---
+  duration_ms: 0.148502
+  type: 'test'
+  ...
+# Subtest: v25 rejects production escalation
+ok 14 - v25 rejects production escalation
+  ---
+  duration_ms: 0.088466
+  type: 'test'
+  ...
+# Subtest: v25 rejects wrong signature
+ok 15 - v25 rejects wrong signature
+  ---
+  duration_ms: 0.085942
+  type: 'test'
+  ...
+# Subtest: review package preserves compiled bytes and identifies v24 not production
+ok 16 - review package preserves compiled bytes and identifies v24 not production
+  ---
+  duration_ms: 4.599575
+  type: 'test'
+  ...
+# Subtest: compiled loader uses same-origin CanvasKit without active service worker
+ok 17 - compiled loader uses same-origin CanvasKit without active service worker
+  ---
+  duration_ms: 1.649581
+  type: 'test'
+  ...
+# Subtest: customer UI has no build overlay or version title; SPA fallback matches
+ok 18 - customer UI has no build overlay or version title; SPA fallback matches
+  ---
+  duration_ms: 4.940527
+  type: 'test'
+  ...
+# Subtest: incomplete source commit rejected before packaging
+ok 19 - incomplete source commit rejected before packaging
+  ---
+  duration_ms: 0.982334
+  type: 'test'
+  ...
+# Subtest: uncompiled loader template rejected without changing output
+ok 20 - uncompiled loader template rejected without changing output
+  ---
+  duration_ms: 0.68117
+  type: 'test'
+  ...
+# Subtest: retirement code preserves private storage
+ok 21 - retirement code preserves private storage
+  ---
+  duration_ms: 1.212966
+  type: 'test'
+  ...
+# Subtest: compiled product version can match 3.1 without changing the site identity or production gates
+ok 22 - compiled product version can match 3.1 without changing the site identity or production gates
+  ---
+  duration_ms: 1.118432
+  type: 'test'
+  ...
+# Subtest: invalid compiled version is rejected without changing output
+ok 23 - invalid compiled version is rejected without changing output
+  ---
+  duration_ms: 0.506149
+  type: 'test'
+  ...
+# Subtest: static packaging changes loader only and never the compiled application
+ok 24 - static packaging changes loader only and never the compiled application
+  ---
+  duration_ms: 43.563541
+  type: 'test'
+  ...
+# Subtest: startup retires only Flutter asset caches and preserves private storage
+ok 25 - startup retires only Flutter asset caches and preserves private storage
+  ---
+  duration_ms: 1.788625
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 246.809811

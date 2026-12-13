@@ -1,0 +1,121 @@
+{
+  "static_only": true,
+  "opened_database": false,
+  "executed_business_transactions": false,
+  "ui_accepted": false,
+  "checks": [
+    {
+      "name": "Local policy stays inside existing guarded settings repository",
+      "passed": true
+    },
+    {
+      "name": "Local tax entities registered for existing backup path",
+      "passed": true
+    },
+    {
+      "name": "Local policy version selection is effective-dated and company-scoped",
+      "passed": true
+    },
+    {
+      "name": "Local tax settings compare expected revision and save atomically",
+      "passed": true
+    },
+    {
+      "name": "Draft and explicit approval preserve actor reason and immutable versions",
+      "passed": true
+    },
+    {
+      "name": "Conflicting active rules fail closed",
+      "passed": true
+    },
+    {
+      "name": "Existing same-company active posting liability supporting currency required",
+      "passed": true
+    },
+    {
+      "name": "No local tax substitutes for an authoritative server quote",
+      "passed": true
+    },
+    {
+      "name": "Integer-only math with BigInt and safe persistence range",
+      "passed": true
+    },
+    {
+      "name": "Discount allocated deterministically before tax",
+      "passed": true
+    },
+    {
+      "name": "Inclusive and exclusive prices do not double-add delivery",
+      "passed": true
+    },
+    {
+      "name": "Snapshot binds company warehouse currency totals and invoice lines",
+      "passed": true
+    },
+    {
+      "name": "Fingerprint is paired with structural and arithmetic validation, not authorization",
+      "passed": true
+    },
+    {
+      "name": "Later policy changes do not silently reprice historical documents",
+      "passed": true
+    },
+    {
+      "name": "Checkout requires explicit reviewed hash before any order write",
+      "passed": true
+    },
+    {
+      "name": "Checkout review rechecks session database company and warehouse",
+      "passed": true
+    },
+    {
+      "name": "Invoice and receipt recognition both use saved net and tax accounts",
+      "passed": true
+    },
+    {
+      "name": "Tax account code drift fails closed before issue and recognition",
+      "passed": true
+    },
+    {
+      "name": "Partial return allocations preserve cumulative rounding",
+      "passed": true
+    },
+    {
+      "name": "Taxed returns require original snapshot and liability linkage",
+      "passed": true
+    },
+    {
+      "name": "Discount is authorized audited local-only and restricted to unissued orders",
+      "passed": true
+    },
+    {
+      "name": "Discount rejects stale reviewed snapshot and changed retry payload",
+      "passed": true
+    },
+    {
+      "name": "Existing order desk exposes discount without a duplicate screen",
+      "passed": true
+    },
+    {
+      "name": "Discount UI rechecks actor database company and reports failures",
+      "passed": true
+    },
+    {
+      "name": "Display mode affects presentation, never stored amounts",
+      "passed": true
+    },
+    {
+      "name": "Posting rejects conflicting reuse of an existing journal id",
+      "passed": true
+    },
+    {
+      "name": "Release builds enforce journal line signs and exact totals without asserts",
+      "passed": true
+    },
+    {
+      "name": "No new chart templates, transaction fixtures or statutory rate defaults",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

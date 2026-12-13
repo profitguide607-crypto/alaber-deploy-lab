@@ -1,0 +1,11 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(alaber_mobile_host LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_library(alaber_node SHARED IMPORTED)
+set_target_properties(alaber_node PROPERTIES IMPORTED_LOCATION
+  "${CMAKE_CURRENT_SOURCE_DIR}/libnode/bin/${ANDROID_ABI}/libnode.so")
+add_library(alaber_mobile_host SHARED src/main/cpp/mobile_host.cpp)
+target_include_directories(alaber_mobile_host PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/libnode/include/node")
+target_link_libraries(alaber_mobile_host PRIVATE alaber_node android log)
+target_link_options(alaber_mobile_host PRIVATE "-Wl,-z,max-page-size=16384")

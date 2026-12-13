@@ -1,0 +1,27 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":23451,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":7}
+{"count":1,"time":16,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1875}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":10,"line":null,"column":null,"url":null},"type":"group","time":1878}
+{"test":{"id":3,"name":"accepts only build-pinned process with launch proof and loopback endpoint","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":33,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart"},"type":"testStart","time":1878}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1915}
+{"test":{"id":4,"name":"rejects forged or unsafe native reply {launchProof: forged} and confirms stop","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":68,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart"},"type":"testStart","time":1918}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1930}
+{"test":{"id":5,"name":"rejects forged or unsafe native reply {manifestPin: forged} and confirms stop","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":68,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart"},"type":"testStart","time":1931}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1935}
+{"test":{"id":6,"name":"rejects forged or unsafe native reply {authorityReady: true} and confirms stop","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":68,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart"},"type":"testStart","time":1935}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1939}
+{"test":{"id":7,"name":"rejects forged or unsafe native reply {endpoint: http://192.168.1.5:3000/v1/} and confirms stop","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":68,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart"},"type":"testStart","time":1939}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1942}
+{"test":{"id":8,"name":"rejects forged or unsafe native reply {endpoint: http://127.0.0.1:49191/v1/?secret=x} and confirms stop","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":68,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart"},"type":"testStart","time":1942}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1945}
+{"test":{"id":9,"name":"rejects forged or unsafe native reply {runtimeVerified: false} and confirms stop","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":68,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart"},"type":"testStart","time":1945}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1948}
+{"test":{"id":10,"name":"rejects forged or unsafe native reply {pid: -1} and confirms stop","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":68,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart"},"type":"testStart","time":1948}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1952}
+{"test":{"id":11,"name":"failed native stop retains ownership and prevents a replacement host","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":89,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart"},"type":"testStart","time":1952}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1956}
+{"test":{"id":12,"name":"invalid workspace/pin never reaches native bridge","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":108,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_host_android_readonly_test.dart"},"type":"testStart","time":1956}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":1958}
+{"success":true,"type":"done","time":1974}

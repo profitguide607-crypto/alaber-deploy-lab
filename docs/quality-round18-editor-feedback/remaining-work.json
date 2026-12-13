@@ -1,0 +1,151 @@
+{
+  "G3": {
+    "status": "open_internal_and_external",
+    "implemented_this_batch": [
+      "Non-secret stage visibility and duplicate-submit guards",
+      "90-second web opening deadline, terminal failure per page, late-resource cleanup and explicit safe UI message",
+      "Final existing-profile runtime showed expected timeout with no unhandled JS errors or alternate database; no authentication attempt made",
+      "Pinned licensed sqlite3 3.8.0-compatible IndexedDB adapter reads initial 4096byte blocks in pages of256, preserving original schema/database path/write algorithm, exclusive lock and90second fail-closed deadline",
+      "Existing isolated app opened normally in14.07/15.28/16.2 seconds on sampled attempts; no database replacement or reset",
+      "Independent existing reviewer authenticated through real UI in optimized nonproduction build; initial credential wait63.68seconds, no hash-strength reduction",
+      "New minimal refund-reviewer template and explicit missing-permission message implemented; existing approval/audit roles unchanged; no automatic user migration/grant",
+      "Failed initial VFS read closes its handle without scheduling writes; legacy Blob/partial-block/malformed-read byte tests passed",
+      "Shared top/bottom sign-out action with no automatic role grants.",
+      "Persistent save controller red/neutral-busy/green/white with duplicate-submit and late-edit safeguards.",
+      "Catalog navigation confirmation and stale-image protection; company profile/policy integration.",
+      "Local delivery dialog closes only after successful scoped upsert; no live category or financial data changed."
+    ],
+    "internal": [
+      "225 YER reserved refund unchanged; full sales/bank/wallet/credit/cancellation/return-cost acceptance remains open",
+      "Damaged/held goods disposition path still needs approved warehouse/account/cost policy; classification is not completion",
+      "Finish owner-authorized reviewer permission setup then independently evidenced refund and full ledger/stock reconciliation; current actor lacks orders:write/accounting:read. No permission save or payout was attempted."
+    ],
+    "external": [
+      "Approved inspection/disposition policy, warehouse/account mapping and independent financial reviewer/receipt evidence",
+      "Usable current owner authentication for actual isolated user-management grant; only existing bootstrap credential was available, and owner authentication was not verified. No password reset or role-record write is permitted as a workaround."
+    ],
+    "owner": "developer; accounting/inventory administrator for policies and independent evidence"
+  },
+  "G1": {
+    "status": "open",
+    "internal": [
+      "No actual annual close/open acceptance this batch; FX/year sequence/closed-period runtime acceptance still open"
+    ],
+    "external": [
+      "Ended reconciled fiscal period and verified retained earnings/foreign-currency balances"
+    ],
+    "owner": "developer and authorized accountant"
+  },
+  "G2": {
+    "status": "external_evidence_missing_in_reviewed_scope",
+    "internal": [
+      "Bounded four-file existing evidence review recorded; no new financial correction or historical case acceptance"
+    ],
+    "external": [
+      "Valid original historical settlement/revaluation documents; upstream records were not exhaustively searched, absence is not established"
+    ],
+    "owner": "financial evidence custodian"
+  },
+  "G4": {
+    "status": "open_component_progress",
+    "implemented_this_batch": [
+      "Local single-functional-currency posting-date customer balance aging integrated with existing reports, as-of date, optional customer filter and existing snapshot export",
+      "0-30/31-60/61-90/91+ buckets reconcile to complete control-account history; customer credit shown separately",
+      "Reporting FIFO is explicit, not actual allocation; malformed history, foreign currencies, missing customers and unsafe amounts fail closed"
+    ],
+    "internal": [
+      "Full-app aging data/filter/export acceptance not executed because existing-profile opening remains blocked",
+      "Contractual overdue aging is not implemented without authoritative due dates/allocations; posting-date age is not contractual lateness",
+      "Sales-specific reports and server-balance UI/final period/currency reconciliation remain incomplete",
+      "Existing financial report CSV/JSON/XLSX/PDF encoders remain implemented; all report surfaces and native file dialogs are not accepted"
+    ],
+    "owner": "developer and accounting reviewer",
+    "external": [
+      "Authoritative due dates and actual settlement allocations for contractual overdue reporting",
+      "Comparable approved business data and usable server for final reconciliation"
+    ]
+  },
+  "G5": {
+    "status": "open",
+    "internal": [
+      "Push/pull/conflict/retry/session/cross-year integration, object finalization and orphan cleanup not completed in this batch",
+      "G5.2 remains accepted and was not rerun"
+    ],
+    "external": [
+      "Approved HTTPS API/storage and independently usable integration environment"
+    ],
+    "owner": "developer and infrastructure/storage administrator",
+    "implemented_this_batch": [
+      "Failure handling for preference restores keeps unavailable selections null and does not convert network readiness failure to success",
+      "Resource deadline does not steal workspace lock, rename/delete database, reset data or enable network fallback",
+      "Existing profile VFS performance root cause measured and fixed without lock/quarantine bypass; no push/pull/server integration accepted",
+      "Dependency pinned to3.8.0 because licensed adapter imports exact upstream internals; hash verification script added, requiring reviewed compatibility on upgrade"
+    ]
+  },
+  "G6": {
+    "status": "open_source_scaffolding_only",
+    "implemented_this_batch": [
+      "Official Flutter desktop hosts for Windows/Linux/macOS added without replacing the existing Dart application",
+      "Retained com.alaber.app identifier and existing icon; narrow macOS sandbox entitlements declared; no keys generated"
+    ],
+    "internal": [
+      "Plugin/device runtime, SQLite lock, print, file-save and media behavior not accepted on native hosts",
+      "No desktop production binary, signer, installer, notarization or cloud deployment was produced"
+    ],
+    "external": {
+      "windows": "Windows host/Visual Studio SDK, signing certificate and device runtime required",
+      "macos": "macOS/Xcode host, Apple team/keychain/signing/notarization and runtime required",
+      "linux": "Current host missing GTK3, libsecret and clang; secure-storage, printer, file-picker, SQLite lock/runtime not accepted"
+    },
+    "owner": "platform maintainer and signing/build administrators"
+  },
+  "security": {
+    "status": "owner_action_pending",
+    "external": [
+      "Previously reported credential embedded in local Git remote configuration still requires owner rotation; credential not included in source archive"
+    ],
+    "owner": "repository owner"
+  },
+  "branding": {
+    "status": "open_not_modified",
+    "internal": [
+      "Product-specific sign-in background remains; assets preserved. General multi-company identity review still required."
+    ],
+    "owner": "product/UI maintainer"
+  },
+  "resource": {
+    "status": "constrained",
+    "notes": [
+      "Six explicitly identified inactive app.dill compiler cache files removed; original source, previous deliveries, evidence, test profiles and database files preserved. All preview builds use separate output directories."
+    ],
+    "owner": "environment administrator"
+  },
+  "acceptance": {
+    "accepted": 15,
+    "total": 38,
+    "percentage": 39.5,
+    "new_gates": 0,
+    "release_allowed": false,
+    "all_remaining_tasks_finished": false
+  },
+  "current_continuation": {
+    "source_commit": "4630256cfc4422573382b1da7b7a0acf85614393",
+    "last_verified_refund_reservation_YER": 225,
+    "reservation_reread_this_batch": false,
+    "new_financial_actions": 0,
+    "new_orders": 0,
+    "new_role_grants": 0,
+    "no_live_database_opened": true,
+    "old_gate_evidence_preserved": true
+  },
+  "editor_feedback": {
+    "implemented_source_commit": "4630256cfc4422573382b1da7b7a0acf85614393",
+    "coverage_register": "save-surface-register.json",
+    "component_tests": 22,
+    "full_app_runtime_on_this_source": false,
+    "pending": [
+      "Apply the shared feedback after individually reviewing remaining persistent editors, currency forms, and cloud uncertain-outcome command flows.",
+      "Catalog navigation, actual authorized save, company restoration and local shipping failure/success still need full-app runtime acceptance on this source; no production build was run."
+    ]
+  }
+}

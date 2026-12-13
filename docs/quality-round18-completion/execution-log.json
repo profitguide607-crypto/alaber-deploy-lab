@@ -1,0 +1,268 @@
+[
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-05T11:58:46.665964+00:00",
+    "stage": "inspection",
+    "gate": "G3",
+    "branch": "main",
+    "preceding_commit": "c5147b625503bd6f518f2c84d55fee2df3626020",
+    "state": "implemented_readonly_contract_tests_passed_not_full_app_accepted",
+    "changes": [
+      "Explicit per-product saleable/damaged/inspection_hold inspection with attributable actor, timestamp and revisioned audit",
+      "Inspection changes no journal, stock movement, refund or historical posted return",
+      "Pending returns cannot be posted until all lines explicitly pass inspection; damaged/held goods fail closed pending approved disposition accounts/warehouse policy",
+      "Existing posted return retries retained; legacy posted rows are not retrospectively classified"
+    ],
+    "files": [
+      "app/lib/features/accounting/local_sales_accounting.dart",
+      "app/lib/features/accounting/sales_aftercare_posting.dart",
+      "app/lib/features/orders/sales_aftercare.dart",
+      "app/lib/features/orders/sales_aftercare_panel.dart",
+      "app/lib/features/orders/sales_aftercare_scope.dart",
+      "app/lib/features/accounting/local_return_inspection.dart",
+      "app/lib/features/accounting/sales_return_inspection.dart",
+      "app/lib/features/orders/sales_return_inspection_ui.dart",
+      "app/test/features/orders/r18_return_inspection_readonly_test.dart"
+    ],
+    "new_readonly_tests_passed": 8,
+    "financial_actions_executed": 0,
+    "G5_2_repeated": false,
+    "acceptance": {
+      "accepted": 15,
+      "total": 38,
+      "percentage": 39.5,
+      "new_gates": 0
+    },
+    "refund_reservation_225_YER_changed": false,
+    "evidence": [
+      {
+        "path": "analyze-inspection.txt",
+        "sha256": "72cc0ab7ea84eabdd59540511d6e978b31d90845b693d097de6ebb44369ad286",
+        "stage_sha256": "72cc0ab7ea84eabdd59540511d6e978b31d90845b693d097de6ebb44369ad286",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      },
+      {
+        "path": "analyze-inspection-final.txt",
+        "sha256": "5e8c84d27c5845f832539f1aa2d1b515d0af04a179a97e321589cdc2a6685fc9",
+        "stage_sha256": "5e8c84d27c5845f832539f1aa2d1b515d0af04a179a97e321589cdc2a6685fc9",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      },
+      {
+        "path": "inspection-tests.txt",
+        "sha256": "27312692593a6da5441642c2ba8f793bae035309a61461c6f491721079b33933",
+        "stage_sha256": "27312692593a6da5441642c2ba8f793bae035309a61461c6f491721079b33933",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      },
+      {
+        "path": "inspection-lint-fix.txt",
+        "sha256": "dfa3f74fb4406e21dd358867399b99d6350b04a202b80dae46d337f60ddcf419",
+        "stage_sha256": "dfa3f74fb4406e21dd358867399b99d6350b04a202b80dae46d337f60ddcf419",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      },
+      {
+        "path": "line-limits-inspection.txt",
+        "sha256": "601c8b2ef24135e0fd42c8569f656840267afbfe6ffb4e7b364cb7e78725a240",
+        "stage_sha256": "601c8b2ef24135e0fd42c8569f656840267afbfe6ffb4e7b364cb7e78725a240",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      }
+    ],
+    "deferred": [
+      {
+        "test": "Full-app independent reviewer / business cycle",
+        "reason": "Reviewer authentication timeout root cause unresolved; no independent financial verification",
+        "owner": "developer and authorized reviewer"
+      },
+      {
+        "test": "Damaged/held return stock and cost disposition",
+        "reason": "No approved valuation/write-off/quarantine policy configured; posting deliberately blocked",
+        "owner": "accounting/inventory administrator"
+      }
+    ],
+    "pushed_implementation_commit": "a34fa855025c923878111fc3c205e4755990f6f5"
+  },
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-05T12:02:38.556520+00:00",
+    "stage": "reports",
+    "gate": "G4",
+    "branch": "main",
+    "preceding_commit": "a34fa855025c923878111fc3c205e4755990f6f5",
+    "state": "formats_encoded_and_readonly_tests_passed_native_save_dialog_not_accepted",
+    "changes": [
+      "Fresh export snapshot fenced to initiating session/database/selected company; no stale save-dialog result after context switch",
+      "CSV formula injection controls; structured JSON/PDF/XLSX export from validated report snapshot"
+    ],
+    "files": [
+      "app/lib/features/reports/financial_report_results.dart",
+      "app/lib/features/reports/financial_reports_repository.dart",
+      "app/lib/features/reports/financial_reports_scope.dart",
+      "app/lib/features/reports/financial_reports_screen.dart",
+      "app/lib/features/reports/financial_reports_screen_export.dart",
+      "app/lib/features/reports/local_financial_reports.dart",
+      "app/lib/features/reports/financial_report_export.dart",
+      "app/test/features/reports/r18_report_snapshot_export_readonly_test.dart"
+    ],
+    "new_readonly_tests_passed": 6,
+    "financial_actions_executed": 0,
+    "G5_2_repeated": false,
+    "acceptance": {
+      "accepted": 15,
+      "total": 38,
+      "percentage": 39.5,
+      "new_gates": 0
+    },
+    "refund_reservation_225_YER_changed": false,
+    "evidence": [
+      {
+        "path": "analyze-reports-first.txt",
+        "sha256": "ddefd15369274d5e8d61093f72a3612cf964a3b679b1a8d60257d117df094fd1",
+        "stage_sha256": "ddefd15369274d5e8d61093f72a3612cf964a3b679b1a8d60257d117df094fd1",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      },
+      {
+        "path": "analyze-reports.txt",
+        "sha256": "cf853c105f44e5f4f6241b8a0ec2383ae22e41208cba9bbab2c3c0df0ba11b00",
+        "stage_sha256": "cf853c105f44e5f4f6241b8a0ec2383ae22e41208cba9bbab2c3c0df0ba11b00",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      },
+      {
+        "path": "report-export-tests.txt",
+        "sha256": "a4fe1dad91af4098d5f9a8399fb151fc600eac26a899e9d1aae330a68fdc17d2",
+        "stage_sha256": "a4fe1dad91af4098d5f9a8399fb151fc600eac26a899e9d1aae330a68fdc17d2",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      },
+      {
+        "path": "report-export-csv-corrected.txt",
+        "sha256": "22ba55a96dceba461d938f9ed38c7d49a592a84e4318aef68536e3e0d061d21c",
+        "stage_sha256": "22ba55a96dceba461d938f9ed38c7d49a592a84e4318aef68536e3e0d061d21c",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      },
+      {
+        "path": "line-limits-reports.txt",
+        "sha256": "0e63e7857bcfffd61b4a3f2ed5076524a0c20152eeb0a19f2afdbb9b47d71366",
+        "stage_sha256": "0e63e7857bcfffd61b4a3f2ed5076524a0c20152eeb0a19f2afdbb9b47d71366",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      }
+    ],
+    "deferred": [
+      {
+        "test": "Full-app independent reviewer / business cycle",
+        "reason": "Reviewer authentication timeout root cause unresolved; no independent financial verification",
+        "owner": "developer and authorized reviewer"
+      },
+      {
+        "test": "Damaged/held return stock and cost disposition",
+        "reason": "No approved valuation/write-off/quarantine policy configured; posting deliberately blocked",
+        "owner": "accounting/inventory administrator"
+      }
+    ],
+    "pushed_implementation_commit": "17007a29c0682e0d7d4101f314f7b09456664074"
+  },
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-05T12:16:14.694352+00:00",
+    "stage": "G6 desktop host structures",
+    "preceding_commit": "17007a29c0682e0d7d4101f314f7b09456664074",
+    "state": "source_scaffolding_verified_not_native_build_or_runtime_acceptance",
+    "changes": [
+      "Official Flutter Windows/Linux/macOS host directories added only where absent; existing Dart app/pubspec/tests not replaced",
+      "Existing application identifier com.alaber.app retained; existing brand icon converted to native icon containers",
+      "macOS sandbox network-client, user-selected-files, printing and scoped keychain entitlements declared; no signing identities or entitlements bypass",
+      "Desktop product image selection bypasses unavailable camera/crop implementations; existing decode/size validation remains enforced before save/upload"
+    ],
+    "tests": {
+      "flutter_analyze": "passed",
+      "native_source_line_limits": "passed",
+      "icon_decode_integrity": "passed",
+      "macos_plist_and_identifier_static_checks": "passed"
+    },
+    "new_gate_acceptance": false,
+    "new_readonly_tests_passed": 0,
+    "production_release_attempted": false,
+    "private_keys_created": false,
+    "deferred": {
+      "windows": "Windows host/Visual Studio SDK, signing certificate and device runtime required",
+      "macos": "macOS/Xcode host, Apple team/keychain/signing/notarization and runtime required",
+      "linux": "Current host missing GTK3, libsecret and clang; secure-storage, printer, file-picker, SQLite lock/runtime not accepted"
+    },
+    "financial_actions_executed": 0,
+    "G5_2_repeated": false,
+    "accepted_gates": 15,
+    "total_gates": 38,
+    "evidence": [
+      {
+        "path": "desktop-host-review.json",
+        "sha256": "c7d629a1182f1cd72d8279aad9fced39512f5919284e6326a8310a0abafe7090",
+        "stage_sha256": "0559d1c77e000be506c1cff9c863366a1b4c1af563f60abf8a3889ec0e5ce30b",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      },
+      {
+        "path": "desktop-scaffold-generation.txt",
+        "sha256": "cbe940dfc3a91492a17801bc7d76b532555f25bc43c65791e304ce4180bdc197",
+        "stage_sha256": "cbe940dfc3a91492a17801bc7d76b532555f25bc43c65791e304ce4180bdc197",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      },
+      {
+        "path": "desktop-install-result.txt",
+        "sha256": "bf8498d6a0fd7e473ba4491ee770471c3bc784ab844762b849cdf38341db2931",
+        "stage_sha256": "bf8498d6a0fd7e473ba4491ee770471c3bc784ab844762b849cdf38341db2931",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      },
+      {
+        "path": "analyze-desktop.txt",
+        "sha256": "8e40dec7eb5e369d3e40fd9e286b7aae6465f24307661a342c52e20c9c0a9746",
+        "stage_sha256": "8e40dec7eb5e369d3e40fd9e286b7aae6465f24307661a342c52e20c9c0a9746",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      },
+      {
+        "path": "line-limits-desktop.txt",
+        "sha256": "0e63e7857bcfffd61b4a3f2ed5076524a0c20152eeb0a19f2afdbb9b47d71366",
+        "stage_sha256": "0e63e7857bcfffd61b4a3f2ed5076524a0c20152eeb0a19f2afdbb9b47d71366",
+        "sha256_scope": "current_delivery; original stage hash preserved separately"
+      }
+    ],
+    "pushed_implementation_commit": "3a2f8e947ebff71aec990a7211c9fbdcd5a632f6"
+  },
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-05T12:35:27.423909+00:00",
+    "stage": "Full-app preview build and bounded reviewer recovery diagnosis",
+    "source_commit": "3a2f8e947ebff71aec990a7211c9fbdcd5a632f6",
+    "state": "preview_compiled_reviewer_not_authenticated",
+    "preview_build": "passed, O0 loopback-only preview, no production deployment",
+    "diagnostics": {
+      "instrumented_click": "TimeoutError before action returned; values were verified but not logged",
+      "keyboard_variant": "No enabled sign-in button found before submission; deliberately no duplicate submission; loading form remained",
+      "original_source_indexeddb_unchanged": true,
+      "credentials_logged": false
+    },
+    "financial_actions_executed": 0,
+    "reservation_225_YER_changed": false,
+    "new_tests_this_batch": 14,
+    "tests_basis": "8 inspection cases passed; first export run had 5 passing and 1 BOM assertion failure; corrected assertion verified raw BOM bytes in that one test only; other 5 tests not rerun",
+    "G5_2_repeated": false,
+    "accepted_gates": 15,
+    "total_gates": 38,
+    "production_acceptance": false,
+    "independent_acceptance": false,
+    "deferred": "remaining-work.json"
+  },
+  {
+    "round": "R18",
+    "recorded_at_utc": "2026-11-05T12:35:27.423909+00:00",
+    "stage": "G2 bounded existing-evidence review",
+    "source_commit": "3a2f8e947ebff71aec990a7211c9fbdcd5a632f6",
+    "state": "no_new_valid_case_verified",
+    "scope": [
+      "docs/quality-round18-profiles/external-requirements.json",
+      "docs/quality-round18-followup/remaining-blockers.json",
+      "docs/quality-round18-sales/remaining-work.json",
+      "docs/quality-round18-hardening/remaining-work.json"
+    ],
+    "evidence": "G2-bounded-existing-evidence-search.txt",
+    "upstream_original_coverage_verified": false,
+    "financial_correction_posted": false,
+    "external_owner": "financial evidence custodian",
+    "requirement": "Provide the original valid unaccepted historical case documents; no synthetic substitute permitted."
+  }
+]

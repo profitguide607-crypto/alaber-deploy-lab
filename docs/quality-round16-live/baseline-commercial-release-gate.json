@@ -1,0 +1,40 @@
+{
+  "phase": "R16-commercial-amendment",
+  "date": "2026-11-02",
+  "requested_reference_commit": "ed2812228ffbcccd55bb3ef922ad48575a5a16da",
+  "retained_r16_base": "b926df57e0143efe07c17d4e036ec1acf2abb9da",
+  "status": "source amendment delivered; mandatory functional and production closure NOT achieved",
+  "round_closed": false,
+  "stage_suspended": false,
+  "whole_plan_completed": false,
+  "production_ready": false,
+  "release_allowed": false,
+  "source_delivery_allowed": true,
+  "migrations_executed": "isolated neutral upgrade 66-to-67 only",
+  "historical_business_upgrade_accepted": false,
+  "selected_fiscal_ui_accepted": true,
+  "selected_cloud_company_and_tax_ui_opened": true,
+  "sales_tax_calculation_and_returns_accepted": false,
+  "local_tax_contract_complete": false,
+  "business_cycle_accepted": false,
+  "provider_integration_accepted": false,
+  "fx_ledger_differences_accepted": false,
+  "sync_e2e_accepted": false,
+  "restore_review_cleared": false,
+  "production_deployed": false,
+  "ai_assistant_excluded": true,
+  "prior_r16_accepted_work_not_repeated": true,
+  "do_not": [
+    "لا تعلن إغلاق R16-10/11/12 أو 10/10 أو الجاهزية العالمية",
+    "لا تجعل ضريبة المحلي أو ربط فروق العملة قرار مالك مؤجلاً؛ هذه نواقص برمجية",
+    "لا تعتبر اختبارات المصدر اختبارات أعمال، ولا الترقية المحايدة ترقية بيانات تاريخية",
+    "لا تمسح حظر الاستعادة ولا تختلق أدلة مزود أو حسابات أو أرصدة",
+    "لا تنشر بناء القبول O0 الذي يشير إلى loopback على الإنتاج"
+  ],
+  "next_steps": [
+    "إكمال عقد ضريبة المحلي والفواتير/المرتجعات وربط فروق العملة/تكلفة المخزون",
+    "قبول واجهة دورة أعمال واحدة شاملة بعد اكتمال الكود ثم نسخة SQLite وصور معتمدة",
+    "اعتماد مزود/كشوف مستقلة من المالك عند تفعيل الدفع الخارجي فقط",
+    "إتمام المنصات والمزامنة والترقية التاريخية وبوابات الجودة؛ إصدار إنتاجي منفصل بعد أدلة جميع الشروط"
+  ]
+}

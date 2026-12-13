@@ -1,0 +1,10 @@
+{
+  "authorized_by": "explicit owner request to retain latest 3 trial releases",
+  "keep_latest_published": 3,
+  "delete_only_after_verified_replacement": true,
+  "delete_git_history": false,
+  "delete_source_tags": false,
+  "delete_user_data": false,
+  "delete_actions_artifacts": false,
+  "production_final_cleanup_requires_separate_verified_final_release": true
+}

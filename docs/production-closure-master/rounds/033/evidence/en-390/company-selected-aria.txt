@@ -1,0 +1,22 @@
+- heading "Yemen fast" [level=2]
+- button "البحث الشامل"
+- button "الإشعارات"
+- button "Store options"
+- group:
+  - heading "Company 1 Welcome, discover your next favorite Beauty begins with your choice Thoughtfully selected products, an easier way to shop." [level=2]
+  - button "Company Company 1 · YER"
+  - text: Choosing a store does not change your login identity or grant administrative access.
+  - button "Store Main warehouse"
+  - text: 🔎
+  - textbox "Search by product name or SKU"
+  - button "Clear search"
+  - button "Filters (0)"
+  - group:
+    - checkbox "Categories" [checked]
+  - text: No matching products Published products will appear here when available.
+- tablist:
+  - tab "Home" [selected]
+  - tab "Categories"
+  - tab "My orders"
+  - tab "Cart"
+  - tab "Account"

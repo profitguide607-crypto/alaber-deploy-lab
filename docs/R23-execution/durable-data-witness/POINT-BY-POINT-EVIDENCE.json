@@ -1,0 +1,93 @@
+{
+  "1": {
+    "status": "SAME_HOST_CAS_ADAPTER_IMPLEMENTED_NOT_ACTIVATED_P0_MITIGATED",
+    "source": [
+      "server/src/data-witness/witness-same-host-anchor.ts",
+      "server/src/data-witness/witness-anchor.ts"
+    ],
+    "evidence": "evidence/server-final-tests.txt",
+    "proved": "Explicit existing-host path and pinned identity, full expected checkpoint+generation CAS, restart persistence, one winning concurrent update, reject missing/head/identity mismatches. Existing pluggable interface retained. No HTTP route or server created.",
+    "not_proved": "Binding to actual existing host. Same-host rollback deliberately succeeds in a diagnostic test and is NOT closed."
+  },
+  "2": {
+    "status": "DURABLE_NATIVE_FLUTTER_PROTOCOL_IMPLEMENTED_AND_TESTED_NOT_UI_ACTIVATED",
+    "source": [
+      "app/lib/core/data_witness/witness_client.dart",
+      "app/lib/core/data_witness/witness_store_native.dart",
+      "app/lib/core/data_witness/witness_local_audit.dart",
+      "app/lib/core/data_witness/witness_context_guard.dart"
+    ],
+    "evidence": "evidence/flutter-final-tests.txt",
+    "proved": "Actual Dart/Flutter code persists encrypted JSON data with an ordered audit and pending/final witness receipt in one atomic CAS file-envelope. Reopen uses the SAME existing signed Node WitnessService protocol, not a parallel JS client model. Test IPC is local stdin only, no route/port/API. Fail-audit-capacity test leaves complete original file unchanged before remote mutation. Real session/company/database/endpoint/restore guards captured and checked across awaits.",
+    "not_proved": "Web/Windows persistent adapter, mobile keystore/device UI and physical power-cut directory durability. Native filesystem/Linux executed; no active app provider/UI imported."
+  },
+  "3": {
+    "status": "NATIVE_KERNEL_LOCK_CRASH_RECOVERY_AND_PROTOCOL_RECOVERY_TESTED",
+    "source": [
+      "server/src/data-witness/witness-host-lock.ts",
+      "server/src/data-witness/witness-journal.ts",
+      "app/lib/core/data_witness/witness_store_native.dart",
+      "app/lib/core/data_witness/witness_client.dart"
+    ],
+    "evidence": [
+      "evidence/server-final-tests.txt",
+      "evidence/flutter-final-tests.txt"
+    ],
+    "proved": "Real SIGKILL of server lock-owner and Dart lock-owner processes; OS releases exact inode lock; live owner cannot be stolen. Kernel mode and legacy marker-lock mode refuse mixing. Server anchor exact-candidate recovery still rerun. Client pending survives reopen and lost remote acknowledgement, queries STATUS only, no COMMIT replay. Uncommitted intent can be retired only with new owner decision and fresh signed not-found STATUS proving original server base is already expired; in-flight COMMIT cancellation race blocked.",
+    "not_proved": "Adopting/removing old deployed legacy orphan lock; file is deliberately untouched. Existing legacy lock requires fenced operational maintenance, not automatic takeover. Physical machine loss and portable non-Linux locks not accepted."
+  },
+  "4": {
+    "status": "LOCAL_PERMISSION_GUARDS_AND_READONLY_COLLECTOR_TESTED_LIVE_HOST_GATE_OPEN",
+    "source": [
+      "scripts/witness-host-readonly-audit.mjs",
+      "server/src/data-witness/witness-same-host-anchor.ts",
+      "server/src/data-witness/witness-runtime-keys.ts"
+    ],
+    "evidence": "evidence/server-final-tests.txt",
+    "proved": "Private root modes/ownership, canonical path and no overlap with protected roots, symlink rejection, exact FD lock. Read-only collector emits process UID/GID/groups/capabilities/starttime + root metadata only, no keys/content/env/cmdline. Executed only against isolated local fixtures.",
+    "not_proved": "No authenticated read-only access to deployed host or trusted service PID/UID/ACL. POSIX mode bits alone do not establish actual process separation, root/same-UID resistance, mounts/ACL confinement."
+  },
+  "5": {
+    "status": "KEY_CREATION_LOAD_INVOCATION_PATHS_TESTED_TEST_KEYS_ONLY_LIVE_ENROLLMENT_OPEN",
+    "source": [
+      "server/src/data-witness/witness-runtime-keys.ts",
+      "app/lib/core/data_witness/witness_key_ring.dart",
+      "app/lib/core/data_witness/witness_client.dart"
+    ],
+    "evidence": [
+      "evidence/server-final-tests.txt",
+      "evidence/flutter-final-tests.txt"
+    ],
+    "proved": "Server separate random signing/audit/journal roots, explicit approved enrollment with O_EXCL/no replace and private root/file mode; key role material must match out-of-band enrollment pins. Root overlap and substituted disk slots rejected. Client exact scoped secure-storage slot, read-only/no fallback/no automatic missing-key creation, external role pins and forbidden accounting/chat root fingerprints, distinct roots, signing-public identity equals enrolled device before send. No production values were read.",
+    "not_proved": "Trusted delivery/storage of production enrollment pins, actual client key provisioning/recovery, production keystore and process effective privileges. Test keys and secure-storage probe are not live attestation."
+  },
+  "6": {
+    "status": "SIX_PREVIOUS_ACCEPTANCE_GROUPS_AND_NEW_SCOPED_TESTS_PASSED",
+    "evidence": [
+      "evidence/server-final-tests.txt",
+      "evidence/flutter-final-tests.txt",
+      "evidence/unified-flutter-analyze.txt",
+      "evidence/typescript-noemit.txt"
+    ],
+    "server_total": 115,
+    "server_original_anchor_and_protocol_cases": 91,
+    "server_new_host_cases": 24,
+    "six_label_counts": {
+      "1": 20,
+      "2": 9,
+      "3": 22,
+      "4": 9,
+      "5": 15,
+      "6": 13
+    },
+    "server_non_numbered_anchor_cases": 27,
+    "flutter_total": 45,
+    "flutter_persistent_protocol_and_native_cases": 30,
+    "flutter_real_authority_cases": 12,
+    "flutter_secure_key_path_cases": 3,
+    "failures": 0,
+    "skipped": 0,
+    "diagnostic_full_host_rollback_limitations": 1,
+    "scope": "Selected witness/guard/key regression suites, NOT all project tests and NOT ready-app business or actual-host acceptance."
+  }
+}

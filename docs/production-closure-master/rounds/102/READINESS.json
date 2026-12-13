@@ -1,0 +1,31 @@
+{
+ "round": "R102",
+ "indicators": {
+  "software_readiness": {
+   "open_items_total": 36,
+   "software_blocker_open": 2,
+   "code_actionable_now": 0,
+   "note": "R23-CHAT-REFERRAL-REWARDS is owner-deferred; LEGACY-P0-AUTHORITY residual condition is INTEGRATION_ACCEPTANCE (device), so no item currently awaits code.",
+   "verdict": "software_code_complete_for_now"
+  },
+  "preview_acceptance": {
+   "blocked_by_acceptance": 23,
+   "blocked_by_environment": 4,
+   "verdict": "not_accepted"
+  },
+  "production_readiness": {
+   "blocked_by_owner_approval": 3,
+   "blocked_by_device": 4,
+   "verdict": "not_accepted"
+  },
+  "ci_readiness": {
+   "web": "success(prior)",
+   "server": "success(prior)",
+   "surge": "success(prior)",
+   "web_smoke": "fixed_pending_run",
+   "apk": "ENOSPC fixed_pending_run",
+   "emulator": "boot budget raised_pending_run",
+   "verdict": "pending_run"
+  }
+ }
+}

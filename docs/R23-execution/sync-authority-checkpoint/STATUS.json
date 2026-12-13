@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-11",
+  "source_commit": "0aba87004c3a99c1aefcda9a0ec7a5d1a0cc6b3c",
+  "parent_commit": "60ce26553138d24b07e69dec96f20273236bf9f7",
+  "remote_verified": true,
+  "commit_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/commit/0aba87004c3a99c1aefcda9a0ec7a5d1a0cc6b3c",
+  "flutter_tests_passed": 48,
+  "server_tests_passed": 14,
+  "production_ready": false,
+  "all_project_gaps_closed": false,
+  "built_this_round": false,
+  "deployed_this_round": false,
+  "architecture_replaced": false,
+  "existing_server_archive_modified": false,
+  "latest_deployed_candidate": "3.1.0+59",
+  "latest_deployed_source_commit": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+  "candidate_includes_current_source": false,
+  "new_business_transactions_created": false,
+  "native_host_authority_unlocked": false,
+  "new_mobile_runtime_added": false,
+  "real_multidevice_acceptance": false,
+  "source_subtasks": [
+    {
+      "id": "SYNC-01",
+      "description": "قناة تنبيه long-poll للتغييرات المرخصة، تشغّل محرك المزامنة الحالي فقط",
+      "status": "SOURCE_AND_HTTP_GUARDS_VERIFIED",
+      "scope_limit": "تقرأ أحداث sync_events المتاحة عبر pull؛ لا تنشئ أحداثاً لكل مسارات الأعمال ولا تثبت شمول المجالات"
+    },
+    {
+      "id": "SYNC-02",
+      "description": "عزل مؤشر المزامنة حسب سلطة API والحساب والشركة مع إبقاء السجل القديم",
+      "status": "SOURCE_TESTS_VERIFIED",
+      "scope_limit": "الترحيل هنا لمؤشرات التقدم فقط، وليس لهوية المستخدم أو بيانات الأعمال"
+    },
+    {
+      "id": "SYNC-03",
+      "description": "إلغاء الطلبات عند الصيانة وتغير السياق وعودة الاتصال وتدرج إعادة المحاولة",
+      "status": "SOURCE_TESTS_VERIFIED",
+      "scope_limit": "لا ضمان تشغيل هاتف في الخلفية ولا قبول فعلي لقطع الشبكة على جهازين"
+    },
+    {
+      "id": "AUTH-01",
+      "description": "ربط access/refresh بالسلطة المصدرة، ومنع تجاوز URL وتسريب logout والتحويلات غير الموثوقة",
+      "status": "SOURCE_TESTS_VERIFIED",
+      "scope_limit": "الرموز القديمة بلا عنوان مصدر لا تُرسل ولا يُخمّن مصدرها؛ يلزم دخول صريح جديد للحساب الشبكي فقط، بلا حذف الهوية المحلية"
+    },
+    {
+      "id": "AUTH-02",
+      "description": "إصلاح قراءة SessionController لنفس مزوده داخل تغيير كلمة المرور المحلية",
+      "status": "REGRESSION_VERIFIED",
+      "scope_limit": "إصلاح حالة/هوية محلية فقط، لا منح صلاحيات خادم"
+    },
+    {
+      "id": "RET-01",
+      "description": "التحقق من بقاء آخر ثلاث إصدارات وتركها دون حذف جديد",
+      "status": "REMOTE_VERIFIED",
+      "scope_limit": "لم يُختبر رفع Artifact جديد في هذه الجولة؛ لا ادعاء بأن حصة Actions أعيد احتسابها"
+    }
+  ],
+  "remaining_p0": [
+    {
+      "id": "P0-MOBILE",
+      "status": "NOT_IMPLEMENTED",
+      "description": "مشغل Node متوافق داخل Android/iOS ودورة حياة أصلية؛ نجاح APK العميل ليس تشغيل خادم داخل الهاتف"
+    },
+    {
+      "id": "P0-AUTHORITY",
+      "status": "NOT_ACCEPTED",
+      "description": "ربط هوية Argon2 المحلية وentity_records بسلطة الخادم العلائقية مع الحفاظ على البيانات والصلاحيات؛ لا ترحيل صامت أو قاعدة بديلة فارغة"
+    },
+    {
+      "id": "P0-LAN",
+      "status": "NOT_ACCEPTED",
+      "description": "اكتشاف/اقتران ومسار TLS موثوق على شبكة محلية فعلية بين الأجهزة؛ لم يُفتح المستمع المعزول للعامة"
+    },
+    {
+      "id": "P0-ALL-DOMAINS",
+      "status": "PARTIAL_SOURCE_ONLY",
+      "description": "التنبيه الجديد يغطي feed الحالي فقط؛ العقود والمجالات التي لا تنشر فيه، والعمليات المحلية فقط، لا تصبح متزامنة تلقائياً"
+    },
+    {
+      "id": "P0-BUSINESS",
+      "status": "NOT_ACCEPTED",
+      "description": "دورة شراء وموافقة وشحن واستلام وتحصيل/إرجاع وربط هوية، وتعارضات واستعادة من الواجهة على أجهزة متعددة"
+    },
+    {
+      "id": "P0-PRODUCTION",
+      "status": "NOT_APPROVED",
+      "description": "قبول الهواتف والأذونات والخلفية والنسخ والصور والطباعة وموافقة المالك؛ لا بناء أو اعتماد إنتاجي جديد في هذه الجولة"
+    }
+  ],
+  "automatic_legacy_session_binding": false,
+  "legacy_online_session_requires_explicit_reauthentication": true,
+  "current_app_still_defaults_offline": true,
+  "free_services_only": true
+}

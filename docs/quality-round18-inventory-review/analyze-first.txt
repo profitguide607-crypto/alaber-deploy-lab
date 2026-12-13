@@ -1,0 +1,11 @@
+Analyzing app...
+
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/catalog/inventory_attempt_review.dart:28:7 • curly_braces_in_flow_control_structures
+warning • Unused import: '../../core/networking/api_client.dart'. Try removing the import directive • lib/features/catalog/inventory_operations_panel.dart:12:8 • unused_import
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/features/catalog/inventory_operations_panel.dart:121:18 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/catalog/inventory_operations_panel.dart:140:9 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/features/catalog/inventory_operations_panel.dart:140:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/features/catalog/inventory_operations_panel.dart:143:15 • use_build_context_synchronously
+  error • The method 'needsInventoryReview' isn't defined for the type 'InventoryAdminRepository'. Try correcting the name to the name of an existing method, or defining a method named 'needsInventoryReview' • test/features/catalog/r18_inventory_review_context_readonly_test.dart:50:50 • undefined_method
+
+7 issues found. (ran in 5.8s)

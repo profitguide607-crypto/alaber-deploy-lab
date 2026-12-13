@@ -1,0 +1,74 @@
+{
+  "G1": {
+    "code_reviewed": [
+      "app/lib/features/accounting/local_fiscal_close.dart",
+      "app/lib/features/account/local_fiscal_review_panel.dart"
+    ],
+    "result": "close/open implementation remains fail-closed on source/config fingerprints, actual year-end, predecessor period, retained earnings and reconciliation. No close/open executed.",
+    "next": "Authorized ended-year review and source evidence; no invented closing journal.",
+    "accepted_gate": false,
+    "reviewed_source_sha256": {
+      "app/lib/features/accounting/local_fiscal_close.dart": "fcaac811f389b0d296fb8d273e5888cde7c2bd8ff468272a8756d2d00c172a8a",
+      "app/lib/features/account/local_fiscal_review_panel.dart": "682946571197da3cded27b05bbc56217688a7644b62e03d699d2d0f00619ad1c"
+    }
+  },
+  "G2": {
+    "code_reviewed": [
+      "app/lib/features/purchasing/supplier_fx_reclassification.dart",
+      "app/lib/features/purchasing/supplier_fx_history.dart"
+    ],
+    "result": "No original historical settlement/revaluation case established in this scope; prior accepted cases untouched.",
+    "next": "Obtain original documents through authorized UI; no synthetic repayment or reinterpretation of a prior accepted case.",
+    "accepted_gate": false,
+    "reviewed_source_sha256": {
+      "app/lib/features/purchasing/supplier_fx_reclassification.dart": "43714c2c0065864649700286796626486c4dc6853303ed11a8439817d71a662d",
+      "app/lib/features/purchasing/supplier_fx_history.dart": "c442318d1900ce597946dce6a124acb39a4f7578de1dd93edddd25c908b5fb68"
+    }
+  },
+  "G3": {
+    "runtime_source": "12281b0e949d1de359a23434e48e33c2019071cf",
+    "result": "Existing order and return panel read in actual app. Current reviewer lacks settlement-view permissions. No reservation release, approval, payout or new order attempted.",
+    "next": "Owner-authorized UI access and independent original payout evidence remain required, without automatic role changes or credential resets.",
+    "accepted_gate": false,
+    "reviewed_source_sha256": {}
+  },
+  "G4": {
+    "code_reviewed": [
+      "app/lib/features/reports/financial_reports_repository.dart",
+      "app/lib/features/reports/local_customer_aging.dart"
+    ],
+    "result": "Actual app report route redirected to account under current reviewer. No ledger, aging, sales or server-balance reconciliation accepted.",
+    "next": "Permitted actual report snapshot/filter/export and exact order-inventory-cash-ledger reconciliation.",
+    "accepted_gate": false,
+    "reviewed_source_sha256": {
+      "app/lib/features/reports/financial_reports_repository.dart": "04e5b3ecde29864e9cc9276e3d98f4c4d7cf579518af0d5abd69de5ed7192a0f",
+      "app/lib/features/reports/local_customer_aging.dart": "6816734aead173ebbc88ceafdb529b0b76882c694961421cc53067971348571e"
+    }
+  },
+  "G5": {
+    "code_reviewed": [
+      "app/lib/features/shipping/delivery_categories_repository.dart",
+      "app/lib/features/shipping/delivery_category_cloud_editor.dart"
+    ],
+    "result": "UI waits for existing ack contract and forbids fresh resubmit after uncertain result; tests use presentation fakes only. Six non-static requests were blocked in final readonly preview; no sync acceptance.",
+    "next": "Use approved API/storage environment for push/pull/conflict/retry/session/device checks; do not repeat accepted G5.2.",
+    "accepted_gate": false,
+    "reviewed_source_sha256": {
+      "app/lib/features/shipping/delivery_categories_repository.dart": "89cd889bb76147a3c30720ba350bb3bab565a1da27bb8a63db0857c9cf42e0aa",
+      "app/lib/features/shipping/delivery_category_cloud_editor.dart": "07640d0f7c7b422d84b3b8156c13d007cf87c65b9a581721fd98824b595699b4"
+    }
+  },
+  "G6": {
+    "code_reviewed": [
+      "scripts/validate-production-release.mjs",
+      ".github/workflows/release-build.yml"
+    ],
+    "result": "Two local preview compiles only. No production approval/signing/deployment. Presence and tool review recorded without secrets.",
+    "next": "Protected approval, HTTPS/API/storage, supported native hosts/devices and original signing credentials.",
+    "accepted_gate": false,
+    "reviewed_source_sha256": {
+      "scripts/validate-production-release.mjs": "79d8cbad818b2d1a4d9fa884d73bdb8244e16362846c11cbf2d0acdf4142daa7",
+      ".github/workflows/release-build.yml": "0d8957ea9acf2c888e71c6c498b8c87ebb849423c1c50256cef701d65853dfdf"
+    }
+  }
+}

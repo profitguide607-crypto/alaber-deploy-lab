@@ -1,0 +1,104 @@
+{
+  "status": "NOT_EXECUTED",
+  "ready_application_only": true,
+  "no_business_scripts_or_API_tests": true,
+  "inherits": "../quality-round14/ui-acceptance-plan.json",
+  "cases": [
+    {
+      "id": "DEC-01",
+      "required_evidence": "طلب شحن أو متابعة ناجح ثم فقد الرد؛ قراءة القرار فقط تعيد النتيجة المطابقة ولا تزيد قيداً أو تعديلاً.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "DEC-02",
+      "required_evidence": "تعارض مراجعة داخل المعاملة بعد آثار وسيطة؛ قبول الواجهة يثبت تراجع كل الآثار وحفظ rejected دون أثر، ثم رفض إعادة نفس المفتاح ولو تغيرت الظروف.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "DEC-03",
+      "required_evidence": "انقطاع قبل COMMIT وبعده، فشل حفظ القرار، SQL/خطأ غير معروف/تفويض/تحقق قبل الغلاف؛ لا تتحول الحالات الغامضة إلى دليل عدم التنفيذ.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "DEC-04",
+      "required_evidence": "مفتاح قديم مع إيصال مثبت أو بصمة مختلفة؛ لا دليل سلبي. 404 ومستخدم/مورد/مضيف/بصمة غير مطابقة لا يفكون التعليق.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "DEC-05",
+      "required_evidence": "تغيير جلسة/شركة/قاعدة/صيانة/وجهة API أثناء جلب القرار؛ لا كتابة متأخرة ولا عرض نتيجة جلسة سابقة.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "DEC-06",
+      "required_evidence": "تبويبان: تأكيد/قراءة/إعادة إرسال متزامنة؛ لا حذف للأصل ولا سجلان ماليان ولا حالة محلية تخالف قرار الخادم.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "DEC-07",
+      "required_evidence": "ترقية المخطط ومراجعة حراس legacy_scope ومحاولة مسار قديم متأخر لنفس المفتاح؛ لا أثر بعد رفض نهائي. فشل الحارس يعود معاملة الأعمال كاملة.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "HASH-01",
+      "required_evidence": "نصوص عربية وUnicode وترتيب مفاتيح مختلف وقوائم وأكبر عدد صحيح آمن بين Web/Android والخادم؛ بصمة واحدة قبل قبول البروتوكول.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "PAY-01",
+      "required_evidence": "إشعار مزود مكرر مطابق، ونفس معرف الحدث بمحتوى/نية مختلفة، وفقد الاتصال بين الحدث وتغيير الحالة والإشعار؛ لا قبول جزئي أو تغيير هوية حدث.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "PAY-02",
+      "required_evidence": "توقيع ناقص/مزود غير مطابق/hex غير صالح/فاصل ملتبس/نجاح بلا مبلغ أو عملة أو مرجع؛ رفض دون أثر ولا ادعاء تحصيل.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "PAY-03",
+      "required_evidence": "نية موجودة لوسيلة أو مبلغ مختلف، تاريخ failed/succeeded غير مصالح، حزمة مختلفة أو عودة سابقة؛ لا إنشاء دفعة بديلة.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "PAY-04",
+      "required_evidence": "فقد الرد بعد تسجيل payment_app_launch أو إغلاق التطبيق قبل/بعد الإطلاق؛ يبقى السياج ولا يعاد إطلاق محاولة غير محسومة، وتظهر الأدلة لصاحبها فقط.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "PAY-05",
+      "required_evidence": "عودة URI مزيّفة أو nonce/مستخدم/فاتورة/شركة أخرى أو بعد تبديل القاعدة؛ لا عودة مسجلة أو إشعار جلسة خاطئة. العودة الصحيحة لا تثبت التحصيل.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "AUTH-01",
+      "required_evidence": "سحب صلاحية المستودع قبل إعادة إيصال قديم؛ لا تسرب للإيصال ولا استخدام صلاحية سابقة.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "REL-01",
+      "required_evidence": "قبول كامل من التطبيق للترحيلات 064/065/066 ثم التعافي والأقفال والتزامن وتصدير SQLite مع الصور بعد اكتمال الخطة؛ لا تشغيل أعمال من سكربت.",
+      "status": "not_executed",
+      "evidence": []
+    },
+    {
+      "id": "PROV-01",
+      "required_evidence": "دليل مزود حقيقي مستقل ومراجعان مخولان يربطان العمليات بالنقد والدفتر؛ لا فك تلقائي لسياج الإطلاق أو حظر المتابعة من حالة provider وحدها.",
+      "status": "not_executed",
+      "evidence": []
+    }
+  ]
+}

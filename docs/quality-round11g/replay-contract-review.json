@@ -1,0 +1,24 @@
+{
+  "mode": "source_review_only_not_replay_acceptance",
+  "status": "release_blocked_for_replay_review",
+  "observed_paths": [
+    "app/lib/features/cart/commerce_addresses_orders.dart",
+    "server/src/commerce/commerce.service.ts",
+    "server/src/sync/commerce-sync-applier.ts",
+    "app/lib/core/sync/dio_sync_transport.dart"
+  ],
+  "observations": [
+    "Address creation queues a provisional local ID before POST /addresses. The direct server endpoint creates a fresh random UUID; sync uses payload.id or entityId. A lost direct acknowledgement can therefore create a second address on later replay; this round did not replace the authoritative contract.",
+    "Concurrent direct and background send, partial remote acceptance, version ordering and repeated updates to one address still require a canonical sender/idempotency review. Source fences cannot reverse effects already committed on the server.",
+    "Address acknowledgement and cache projections are now locally atomic; response ownership/ID is validated; pending operations are not discarded by refresh. These are not a proof of remote exactly-once processing.",
+    "The identical pending status guard prevents a second local queue row for the same cached status only; it is not distributed idempotency or serialization across different status transitions.",
+    "New wrappers are limited to selected company-admin and address/order APIs. Other cart methods and LocalUserAdminRepository remain explicitly pending.",
+    "Company base-currency edits are blocked when known dependent ledger/bank/wallet/invoice/order/payment/inventory records are present. This is a source-level conservative guard, not a migration, ledger reconciliation, or complete financial census. Multi-currency ledgers remain a dedicated task."
+  ],
+  "requirements_before_release": [
+    "Choose a single canonical address write protocol using the existing code path, stable entity ID and durable request fingerprint; preserve/quarantine existing ambiguous operations without changing their operationId or requestHash.",
+    "Review server address validation, owner binding, scoped sync IDs/DTO lengths, authorization, version ordering, tombstones and handling of uncertain acknowledgements before re-enabling sync.",
+    "After approved build only: UI acceptance for actor/company/warehouse switches, permission revocation, address create/update/delete, lost acknowledgement and order state changes. No API-terminal business experiment.",
+    "Do not clear restore_review_required or interpret static checks as authorization to reconnect."
+  ]
+}

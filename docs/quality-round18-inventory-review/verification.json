@@ -1,0 +1,162 @@
+{
+  "baseline_commit": "7f5332e16205ee5edafe163e8125d0150d894f32",
+  "previous_execution_commit": "1b127213934ade04f49ea53e0ad9d3a4aeb41be4",
+  "source_commit": "49b6e3ba86486fb5d386c0ae0455d45bf1198b76",
+  "initial_tree_clean": true,
+  "initial_remote_matches": true,
+  "initial_source_to_HEAD_docs_only": true,
+  "initial_documentation_files": 26,
+  "source_push_verified": true,
+  "tree_clean_before_docs": true,
+  "analysis_clean": true,
+  "typescript_no_emit_exit": 0,
+  "new_component_cases": 65,
+  "new_case_distribution": {
+    "read_only_projection": 55,
+    "provider_no_IO_boundaries": 4,
+    "dialog_components": 6
+  },
+  "retained_component_cases": 637,
+  "retained_cases_are_historical_only": true,
+  "requested_combined_cases": 702,
+  "combined_final_source_cases": null,
+  "full_regression_passed": false,
+  "combined_regression_status": "two_tool_timeouts_at_category_dialog_load_not_completed",
+  "interrupted_runs": [
+    {
+      "file": "combined-interrupted-timeout.txt",
+      "tool_timeout_seconds": 120,
+      "last_success_counter": 343,
+      "last_event": "00:10 +343: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_dialog_readonly_test.dart",
+      "complete": false,
+      "counted_as_passed_regression": false
+    },
+    {
+      "file": "combined-final-source.txt",
+      "tool_timeout_seconds": 590,
+      "last_success_counter": 343,
+      "last_event": "00:10 +343: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_dialog_readonly_test.dart",
+      "complete": false,
+      "counted_as_passed_regression": false
+    }
+  ],
+  "source_files_changed_or_added": 8,
+  "previous_files_modified": 2,
+  "new_source_test_files": 6,
+  "source_sha256": {
+    "app/lib/features/catalog/inventory_admin_repository.dart": {
+      "sha256": "e80df5fef5c0266edbf4acc7523cd0cc7ed6d5e6c24e3a5534ada6eae1bcd5c7",
+      "lines": 375
+    },
+    "app/lib/features/catalog/inventory_attempt_review.dart": {
+      "sha256": "050b36b49d61622f71a202bd8b4daf010b32ed725a9b2dc2bd2acb7cd80a40f7",
+      "lines": 45
+    },
+    "app/lib/features/catalog/inventory_operations_panel.dart": {
+      "sha256": "575704f90ff67197e4dba18f2610058800b68448d991921a2a9599404552cdc3",
+      "lines": 354
+    },
+    "app/lib/features/catalog/inventory_review_dialog.dart": {
+      "sha256": "b18c501ce6f6aa73b9782fb894e2e241f841c9880a3fec3fa6126df278027a14",
+      "lines": 135
+    },
+    "app/lib/features/catalog/inventory_review_snapshot.dart": {
+      "sha256": "389dd9eb5b9f79dd0c4387a97f6a357562ba3065c01df69f333c52fe9659e6cf",
+      "lines": 191
+    },
+    "app/test/features/catalog/r18_inventory_review_context_readonly_test.dart": {
+      "sha256": "91c20d8c41b9ea2afe2e0c7564ec9e31acda630787e7e86bee7d18c06a903b23",
+      "lines": 97
+    },
+    "app/test/features/catalog/r18_inventory_review_dialog_readonly_test.dart": {
+      "sha256": "99821fafddf87e1e199986400847270419406e934797bd8a3c269806ad533bbc",
+      "lines": 124
+    },
+    "app/test/features/catalog/r18_inventory_review_projection_readonly_test.dart": {
+      "sha256": "8edf5e94e6e6d4251b363af2c947d97cd2de51f4476842fb5425443a8736d3a9",
+      "lines": 248
+    }
+  },
+  "protected_files_verified": 3531,
+  "tracked_source_files": 3539,
+  "max_changed_source_lines_including_tests": 375,
+  "max_changed_runtime_source_lines": 375,
+  "all_sources_below500": true,
+  "line_warnings": 21,
+  "vfs_hash_check_passed": true,
+  "accepted": 15,
+  "total": 38,
+  "percentage": 39.5,
+  "new_gates": 0,
+  "G3_closed": false,
+  "release_allowed": false,
+  "all_R18_completed": false,
+  "all_FR08_5C_completed": false,
+  "reservation_YER": 225,
+  "reservation_reread": false,
+  "amount_is_payout_proof": false,
+  "actual_SQLite_server_full_UI_accepted": false,
+  "databases_opened": false,
+  "actual_inventory_operations": 0,
+  "actual_financial_transactions": 0,
+  "financial_API_executed": false,
+  "actual_server_GET_requests": 0,
+  "server_started": false,
+  "application_builds": 0,
+  "production_publish": false,
+  "temporary_or_release_signatures": false,
+  "role_or_password_changes": 0,
+  "schema_or_migration_changes": false,
+  "restore_review_cleared": false,
+  "network_or_sync_enabled": false,
+  "G5_2_rerun": false,
+  "legacy_business_tests_executed": false,
+  "user_data_or_evidence_deleted": false,
+  "review_service_no_mutation_calls": true,
+  "dialog_close_only": true,
+  "server_and_payment_sources_unchanged": true,
+  "protected_067_068": {
+    "server/src/migrations/067_commercial_policy.ts": "ffce0c912cfc8a0f0f97da159c80efbd2890f5a8811c72c231dc00b79d3a40d9",
+    "server/src/migrations/068_payment_destination_profiles.ts": "784d3fd9b0096600aa6c65113192762ac24897e9f7c9d28a89dc8b7f14dc5295"
+  },
+  "initial_failures": "First analyzer7diagnostics: braces/import/mounted guards and a test referencing private extension. Corrected without exporting or widening authority. First new tests62passed/3failed because an offscreen lazy-list key was searched before scrolling; corrected scroll-aware tests then65passed. Two extended runs timed out; not claimed successful.",
+  "cache_reclaimed_bytes": 192587192,
+  "free_before_packaging_bytes": 222273536,
+  "limits": [
+    "نجح65اختبارًا جديدًا في تشغيل واحد:55إسقاط قيم،4حدود مزود دونIO،6حوارRTL/لغة/حجب. 637حالة أساس سابقة ليست رجوعًا مكتملًا على المصدر الجديد. لا تعلن702اختبارًا ناجحًا.",
+    "محاولتا الرجوع الموسع توقفتا بمهلة120ثم590ثانية عند تحميل r18_category_dialog_readonly_test.dart وبعداد343في كل تشغيل. لا تجمع العدادين ولا تعتبرهما تشغيلًا ناجحًا. السبب غير محسوم؛ أوقفت الإعادات ولم أعدل الاختبار المحتجز أو أعطل اختبارات لتجاوز المشكلة.",
+    "اختبار الحوار يتعامل مع إسقاطات خاملة، واختبار الحجب يغير قيمة السياق للمكون؛ لا يمثلان قبول لوحة المخزون كاملة مع Provider/SQLite أو دورة استعادة/صيانة حقيقية. اختبارات الخدمة المتغيرة تمنعIOقبل الحارس؛ لا تثبت نجاح قراءة قاعدة.",
+    "العرض لقطة محلية لا اعتماد مصالحة. ربط السجلات بالمفتاح والنطاق ليس تحققًا لبصمة الحمولة أو تنفيذ الخادم. لا صلاحية إطلاق حجز أو إعادة إرسال أو تبديل مفتاح أو حذف pending؛ المصالحة المفوضة ما زالت مفتوحة.",
+    "فحصالمزودات يعيد الحجب عند إعادة بناء الحوار؛ ضمانات التبديل أثناء الصيانة أو إغلاق قاعدة دون إشعار مزود ودوام crash/flush/rollback/lease تحتاج قبولًا فعليًا منفصلًا. السجلات غير المكتملة قد تبقي الحجز تحفظيًا.",
+    "لا قراءة تفاصيل مستخدمين آخرين أو اعتماد شامل للمالك في هذا العرض؛ حتى المالك يعرض مفاتيحه المرتبطة بالممثل الحالي فقط. لا تعتبر التفاصيل المخفية عمليات ناجحة أو غائبة.",
+    "مسار الدفع الخادمي وقراءة GET وتوافق الإصدارات ودوام الحجز من الدفعة السابقة محفوظة دون تغيير، ولا قبول SQL/خادم/تطبيق حقيقي جديد. القراءة من قاعدة الخادم لا تُعد دليل بنك مستقلًا.",
+    "بقي تكافؤ النشر المحلي والاستيراد الجماعي والصور وفقد الرد وتصادمSKU/المخبأ ومرشحو الحفظ مفتوحًا؛ النشر المحلي المبسط محجوب عمدًا. القبول15/38ثابت وG3مفتوحة والإنتاج محجوب وR18غيرمغلقة."
+  ],
+  "next": [
+    {
+      "id": "R18-regression-load-blocker",
+      "status": "open_two_timeouts_stop_retries",
+      "task": "تشخيص توقف تحميل اختبار حوار التصنيف من السجلين دون إعادة المحاولة العمياء أو تعطيل الاختبار أو بناء التطبيق أو تغيير بيانات/أقفال؛ لا قبول رجوع كامل حتى ينتهي تشغيل واحد موثق."
+    },
+    {
+      "id": "FR08.5C-reconciliation-UI",
+      "status": "read_only_component_progress_release_not_implemented",
+      "task": "قبول وصل العرض المقيد باللوحة والجلسة والشركة والقاعدة الفعلية لاحقًا؛ تصميم مصالحة مفوضة مستقلة بلا حذف pending أو تبديل مفتاح. لم ينفذ فتح الحظر."
+    },
+    {
+      "id": "FR08.5C-durable-runtime",
+      "status": "open_no_live_acceptance",
+      "task": "قبول دوام الحجز وإعادة فتح/انهيار/flush/rollback/lease والاستعادة من الواجهة الحقيقية بعد اكتمال الخطة؛ لا قاعدة موازية أو معاملات نصية."
+    },
+    {
+      "id": "FR08.5C-readback-runtime",
+      "status": "open_SQL_server_UI_version_compatibility",
+      "task": "قبول GET وربط الشركة/الوجهة/المراجع/مرجع الكشف/السند/القيد وتوافق المصدر وفقد الرد؛ بلا API مالي عبر الطرفية ولا اعتبار قاعدة الخادم دليل بنك."
+    },
+    {
+      "id": "FR08.5B-followups",
+      "status": "open",
+      "task": "تكافؤ النشر المحلي والاستيراد الجماعي والصور وفقد الرد وتصادمSKU/المخبأ؛ أبق النشر المبسط محجوبًا."
+    }
+  ]
+}

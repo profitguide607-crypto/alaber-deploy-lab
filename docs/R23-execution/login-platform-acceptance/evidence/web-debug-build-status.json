@@ -1,0 +1,12 @@
+{
+  "command_kind": "private debug web -O0, no wasm dry run",
+  "exit": 0,
+  "stop_reason": "private test build memory budget exceeded before host OOM",
+  "peak_process_tree_rss_bytes": 1524019200,
+  "seconds": 12.57,
+  "production_build": false,
+  "public_deployment": false,
+  "android_build": false,
+  "source_commit": "working derivative of 0a422bd",
+  "build_completed": false
+}

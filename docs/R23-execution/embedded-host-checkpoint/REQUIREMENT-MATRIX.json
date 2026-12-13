@@ -1,0 +1,91 @@
+{
+  "baseline_commit": "36e3737b52987b02eb168fb13aa4a2f6d131bfae",
+  "source_commit": "9998584983033e936817aef964536764f6119419",
+  "production_ready": false,
+  "requirements": [
+    {
+      "requirement": "المحافظة على المعمارية والسورس الواحد",
+      "baseline": "موجود ويعمل جزئياً",
+      "current": "محفوظ؛ التغييرات محصورة في الأصول والإعدادات وجدولة المحرك وإشارات تحديث الواجهة",
+      "status": "PRESERVED_SOURCE_ONLY"
+    },
+    {
+      "requirement": "إرفاق نفس حزمة الخادم السابقة",
+      "baseline": "موجودة خارج أصول التطبيق",
+      "current": "أضيفت الحزمة الأصلية دون تعديل أي بايت وتحقق SHA-256 ضد بيان التسليم السابق",
+      "status": "VERIFIED_ASSET_NOT_HOST"
+    },
+    {
+      "requirement": "تشغيل الخادم بمجرد إضافة ZIP",
+      "baseline": "غير موجود",
+      "current": "الحزمة لا تحتوي Node ولا node_modules؛ مصدر الخادم يعتمد على node:sqlite",
+      "status": "OPEN_RUNTIME_DEPENDENCIES"
+    },
+    {
+      "requirement": "جميع الأجهزة نفس التطبيق والاختلاف بالصلاحيات",
+      "baseline": "السورس والأدوار موجودة؛ سلطة الهوية المشتركة غير مقبولة",
+      "current": "لا تطبيق ثانٍ؛ لا تغيير صلاحيات أو منح إدارة عند تغيير دور الجهاز",
+      "status": "SHARED_AUTHORITY_OPEN"
+    },
+    {
+      "requirement": "اختيار قناة الخادم المحلي في كل الأدوار",
+      "baseline": "يحتاج تحسيناً؛ mainServer وبعض الأدوار تتجاهل preferredLink.localServer",
+      "current": "أصلح اختيار العنوان الصريح دون تشغيل شبكة أو رفع الصلاحيات",
+      "status": "VERIFIED_SOURCE_TESTS"
+    },
+    {
+      "requirement": "بدء تلقائي للعمليات المؤهلة في الطابور",
+      "baseline": "موجود بدورية 30 ثانية",
+      "current": "فحص تنبيه تغير محلي كل ثانية أثناء تشغيل التطبيق؛ يستخدم نفس المحرك والطابور، والدورية القديمة باقية",
+      "status": "VERIFIED_SCHEDULER_NOT_REALTIME"
+    },
+    {
+      "requirement": "ظهور التغييرات المسحوبة في الواجهة",
+      "baseline": "يحتاج تحسيناً؛ onSettled يتجاهل pulled وحده وبعض مزودي الكتالوج والطلبات لا يراقبون المراجعة",
+      "current": "ربط pulled بإشارة التحديث وربط مزودي الكتالوج وقائمة/تفاصيل الطلبات بها",
+      "status": "SOURCE_FIXED_END_TO_END_OPEN"
+    },
+    {
+      "requirement": "المزامنة من كل أجهزة local-only الحالية",
+      "baseline": "غير موجودة بعقد هوية مشترك مثبت",
+      "current": "لم تُرفع حواجز local-only أو LOCAL_OFFLINE_REVIEW أو الصيانة أو الاستعادة لادعاء الربط",
+      "status": "OPEN_IDENTITY_DATABASE_BINDING"
+    },
+    {
+      "requirement": "نشر لحظي لكل أنواع البيانات",
+      "baseline": "غير موجود بشكل شامل؛ دردشة Socket ليست تغذية تغيير أعمال عامة",
+      "current": "لم يُدّع إنجاز بث أعمال شامل؛ تغيرات الجهاز الآخر ما زالت تعتمد على السحب الدوري عند وجود عقد مؤهل",
+      "status": "OPEN_ALL_DOMAIN_FEED"
+    },
+    {
+      "requirement": "عدم الفقد والتكرار في كل حالات التعارض",
+      "baseline": "توجد operation IDs وإعادة المحاولة ومراجعة التعارضات؛ لا قبول شامل",
+      "current": "اختبار تجميع الاستدعاءات ومنع مؤقتات مكررة؛ لا شهادة exactly-once لكل المعاملات",
+      "status": "OPEN_MULTIDEVICE_CONFLICT_ACCEPTANCE"
+    },
+    {
+      "requirement": "مزامنة فورية دون اتصال بين الأجهزة",
+      "baseline": "غير قابلة للتنفيذ بهذا المعنى",
+      "current": "عند غياب قناة اتصال لا ينتقل التغيير؛ يعمل الحفظ المحلي وتستأنف المزامنة عند عودة قناة موثوقة",
+      "status": "PHYSICAL_CONSTRAINT_EVENTUAL_SYNC"
+    },
+    {
+      "requirement": "تشغيل دائم على الموبايل دون أي تدخل أو إذن",
+      "baseline": "غير مضمون بقيود النظام",
+      "current": "يلزم مشغل أصلي متوافق ودورة حياة وصلاحيات نظام؛ إصدارات Node mobile المفحوصة 18 لا تدعم node:sqlite الحالي",
+      "status": "OPEN_NATIVE_PLATFORM_RUNTIME"
+    },
+    {
+      "requirement": "الاتصال بأي شبكة محلية واكتشاف السيرفر تلقائياً",
+      "baseline": "عناوين يدوية موجودة؛ اكتشاف واقتران موثوق غير منفذ",
+      "current": "لا فتح منفذ LAN ولا قبول جهاز اعتماداً على شبكة Wi-Fi فقط؛ اكتشاف/اقتران/TLS ما زالت مفتوحة",
+      "status": "OPEN_TRUSTED_DISCOVERY_TLS"
+    },
+    {
+      "requirement": "جاهزية الإنتاج وإغلاق الفجوات السابقة",
+      "baseline": "غير معتمدة؛ ب56 مرشح فقط",
+      "current": "لم تُغلق الهوية/العضوية البعيدة/الزائر/دورة الشراء/عزل توزيع العميل/الأجهزة بمجرد هذه الإضافة",
+      "status": "NOT_APPROVED"
+    }
+  ]
+}

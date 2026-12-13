@@ -1,0 +1,14 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart
+00:00 +0: scope-bound app settings adapter temporary local session saves appearance without persisting login
+00:00 +0 -1: scope-bound app settings adapter temporary local session saves appearance without persisting login [E]
+  Expected: true
+    Actual: <false>
+  
+  package:matcher                                          expect
+  package:flutter_test/src/widget_tester.dart 473:18       expect
+  test/core/assistant_appearance_readonly_test.dart 235:7  main.<fn>.<fn>
+  
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_appearance_readonly_test.dart: scope-bound app settings adapter temporary local session saves appearance without persisting login

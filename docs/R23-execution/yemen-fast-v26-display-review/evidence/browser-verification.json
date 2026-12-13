@@ -1,0 +1,39 @@
+{
+  "base": "http://127.0.0.1:8026",
+  "scope": "READ_ONLY_STARTUP_NO_BUSINESS_TRANSACTIONS",
+  "results": [
+    {
+      "label": "desktop",
+      "http_status": 200,
+      "frame": true,
+      "info": {
+        "title": "Yemen fast",
+        "href": "http://127.0.0.1:8026/#/sign-in",
+        "semantics": "Yemen fast\nEnglish\nYemen fast\nبوابتك إلى تجارة أذكى\nعزل واضح لكل شركة\nيعمل بلا إنترنت\nادخل إلى مساحة عملك بثقة، أو استكشف المتجر كزائر في لحظات.\nتسجيل الدخول\nإظهار كلمة المرور\nتسجيل الدخول\nدخول كعميل (زائر)",
+        "bodyText": "Yemen fast\nEnglish\nYemen fast\nبوابتك إلى تجارة أذكى\nعزل واضح لكل شركة\nيعمل بلا إنترنت\nادخل إلى مساحة عملك بثقة، أو استكشف المتجر كزائر في لحظات.\nتسجيل الدخول\nإظهار كلمة المرور\nتسجيل الدخول\nدخول كعميل (زائر)",
+        "canvasCount": 0,
+        "flutterView": true,
+        "splashGone": true
+      },
+      "errors": [],
+      "badResponses": []
+    },
+    {
+      "label": "mobile",
+      "http_status": 200,
+      "frame": true,
+      "info": {
+        "title": "Yemen fast",
+        "href": "http://127.0.0.1:8026/#/sign-in",
+        "semantics": "Yemen fast\nEnglish\nتسجيل الدخول\nإظهار كلمة المرور\nتسجيل الدخول\nدخول كعميل (زائر)",
+        "bodyText": "Yemen fast\nEnglish\nتسجيل الدخول\nإظهار كلمة المرور\nتسجيل الدخول\nدخول كعميل (زائر)",
+        "canvasCount": 0,
+        "flutterView": true,
+        "splashGone": true
+      },
+      "errors": [],
+      "badResponses": []
+    }
+  ],
+  "passed": true
+}

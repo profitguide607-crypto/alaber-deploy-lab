@@ -1,0 +1,14 @@
+00:00 +0: loading app/test/core/local_assistant_temporary_session_readonly_test.dart
+00:00 +0: temporary owner can open assistant and move dock without remembering login
+00:00 +0 -1: temporary owner can open assistant and move dock without remembering login [E]
+  Expected: true
+    Actual: <false>
+
+  package:matcher                                                      expect
+  package:flutter_test/src/widget_tester.dart 473:18                   expect
+  test/core/local_assistant_temporary_session_readonly_test.dart 23:5  main.<fn>
+
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  app/test/core/local_assistant_temporary_session_readonly_test.dart: temporary owner can open assistant and move dock without remembering login

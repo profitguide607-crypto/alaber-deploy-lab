@@ -1,0 +1,51 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: remote account preserves issuer scopes but can never become local owner
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects is_local_admin privilege claim nested=true
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects is_local_admin privilege claim nested=false
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects local_only privilege claim nested=true
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects local_only privilege claim nested=false
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects is_guest privilege claim nested=true
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects is_guest privilege claim nested=false
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects non-active status inactive
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects non-active status disabled
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects non-active status banned
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects non-active status 1
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects non-active status false
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal 
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal ../owner
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal remote user
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal null
+00:00 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects invalid principal 7
+00:00 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects malformed/duplicate scope "owner"
+00:00 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects malformed/duplicate scope [{}]
+00:00 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects malformed/duplicate scope [{"companyId":"company-1","roles":[7]}]
+00:00 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects malformed/duplicate scope [{"companyId":"company-1","permissions":[""]}]
+00:00 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: network rejects malformed/duplicate scope [{"companyId":"company-1"},{"companyId":"company-1"}]
+00:00 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: local owner restoration remains a separate existing decoder
+00:00 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: actual repository currentUser rejects remote local-owner injection
+00:00 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: registration rejects malformed token  before persistence
+00:00 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: registration rejects malformed token contains space before persistence
+00:00 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: registration rejects malformed token has
+newline before persistence
+00:00 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: registration rejects malformed token null before persistence
+00:00 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/remote_profile_boundary_readonly_test.dart: registration rejects malformed token 17 before persistence
+00:00 +29: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/auth_repository_test.dart
+00:00 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/auth_repository_test.dart: phone registration omits email and preserves server identity aliases
+00:00 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/auth_repository_test.dart: cloud password changes are sent to the auth API
+00:00 +31: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart
+00:01 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: exact scheme, host, port and API-path boundary, never arbitrary absolute URL
+00:01 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: unbound legacy online tokens are retained but never transmitted
+00:01 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: another issuer cannot receive access token or trigger refresh
+00:01 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: absolute URL override cannot bypass base URL authority
+00:01 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: matching authority attaches one bearer and disables redirects
+00:01 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: login never forwards a former bearer or follows redirects
+00:01 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: delayed response from former authority is rejected without erasing tokens
+00:01 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: logout body with former refresh token cannot cross authority
+00:01 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: secure storage writes issuer and token pair as one versioned record
+00:01 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: legacy storage is not guessed, silently rebound or erased
+00:01 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/session_authority_readonly_test.dart: ephemeral session retains issuer but persists no online credentials
+00:01 +42: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart
+00:01 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: parallel unauthorized requests share one refresh rotation and replay with new access token
+00:01 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: authenticated auth endpoints retain the bearer token
+00:02 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/auth_interceptor_test.dart: expired refresh clears tokens and notifies the session exactly once
+00:02 +45: All tests passed!

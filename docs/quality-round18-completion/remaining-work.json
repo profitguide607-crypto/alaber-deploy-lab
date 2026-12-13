@@ -1,0 +1,103 @@
+{
+  "G3": {
+    "status": "open_internal_and_external",
+    "implemented_this_batch": [
+      "Per-product saleable/damaged/inspection_hold condition capture, revisioned inspection audit and explicit no-financial/no-stock inspection save",
+      "Stock return posting requires recorded saleable inspection; unknown/damaged/held goods remain blocked",
+      "Previously posted returns preserved; no retrospective classification or duplicate posting"
+    ],
+    "internal": [
+      "Reviewer authentication still unverified: instrumented click timed out; following keyboard diagnostic found no enabled sign-in button, so no extra submission was made",
+      "Complete independent refund approval, actual disbursement verification and reconciliation; 225 YER reservation unchanged",
+      "Full-app inspection/return/stock/cost/customer reconciliation including cancellation concurrency, bank/wallet/credit and transfer/shipping scenarios remain open",
+      "Approved damaged/held disposition path is not implemented; classification alone is not stock valuation/write-off completion"
+    ],
+    "external": [
+      "Approved inspection/disposition policy, warehouse/account mapping and independent financial reviewer/receipt evidence"
+    ],
+    "owner": "developer; accounting/inventory administrator for policies and independent evidence"
+  },
+  "G1": {
+    "status": "open",
+    "internal": [
+      "No actual annual close/open acceptance this batch; FX/year sequence/closed-period runtime acceptance still open"
+    ],
+    "external": [
+      "Ended reconciled fiscal period and verified retained earnings/foreign-currency balances"
+    ],
+    "owner": "developer and authorized accountant"
+  },
+  "G2": {
+    "status": "external_evidence_missing_in_reviewed_scope",
+    "internal": [
+      "Bounded four-file existing evidence review recorded; no new financial correction or historical case acceptance"
+    ],
+    "external": [
+      "Valid original historical settlement/revaluation documents; upstream records were not exhaustively searched, absence is not established"
+    ],
+    "owner": "financial evidence custodian"
+  },
+  "G4": {
+    "status": "open_component_progress",
+    "implemented_this_batch": [
+      "CSV/JSON/XLSX/PDF encoding of the same displayed report snapshot, with scope, units, source freshness and totals",
+      "Session/database/company/permission fence before encoding and immediately before initiating a save after the dialog",
+      "Offline cached reports visibly labeled; no implicit fresh-server claim"
+    ],
+    "internal": [
+      "Real file-picker download/save and permission/context-switch UI acceptance not executed",
+      "Aging report, sales-specific reports, server-balance UI and final period/currency reconciliation remain incomplete",
+      "Export formats are implemented for the existing financial-report screen, not every report surface"
+    ],
+    "owner": "developer and accounting reviewer"
+  },
+  "G5": {
+    "status": "open",
+    "internal": [
+      "Push/pull/conflict/retry/session/cross-year integration, object finalization and orphan cleanup not completed in this batch",
+      "G5.2 remains accepted and was not rerun"
+    ],
+    "external": [
+      "Approved HTTPS API/storage and independently usable integration environment"
+    ],
+    "owner": "developer and infrastructure/storage administrator"
+  },
+  "G6": {
+    "status": "open_source_scaffolding_only",
+    "implemented_this_batch": [
+      "Official Flutter desktop hosts for Windows/Linux/macOS added without replacing the existing Dart application",
+      "Retained com.alaber.app identifier and existing icon; narrow macOS sandbox entitlements declared; no keys generated"
+    ],
+    "internal": [
+      "Plugin/device runtime, SQLite lock, print, file-save and media behavior not accepted on native hosts",
+      "No desktop production binary, signer, installer, notarization or cloud deployment was produced"
+    ],
+    "external": {
+      "windows": "Windows host/Visual Studio SDK, signing certificate and device runtime required",
+      "macos": "macOS/Xcode host, Apple team/keychain/signing/notarization and runtime required",
+      "linux": "Current host missing GTK3, libsecret and clang; secure-storage, printer, file-picker, SQLite lock/runtime not accepted"
+    },
+    "owner": "platform maintainer and signing/build administrators"
+  },
+  "security": {
+    "status": "owner_action_pending",
+    "external": [
+      "Previously reported credential embedded in local Git remote configuration still requires owner rotation; credential not included in source archive"
+    ],
+    "owner": "repository owner"
+  },
+  "branding": {
+    "status": "open_not_modified",
+    "internal": [
+      "Product-specific sign-in background remains; assets preserved. General multi-company identity review still required."
+    ],
+    "owner": "product/UI maintainer"
+  },
+  "resource": {
+    "status": "constrained",
+    "notes": [
+      "Only two confirmed inactive temporary compiler .dill outputs removed (about 86 MiB); no existing source, prior delivery, evidence, browser profile or database deleted."
+    ],
+    "owner": "environment administrator"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "independent_human_audit_claimed": false,
+  "owner_requirement": "Latest owner authorizes assistant technical checks and only one owner confirmation. No invented second human approval.",
+  "reviews": [
+    {
+      "name": "Technical pass 1 — protocol, ownership and transport",
+      "reviewer": "Assistant source inspection and real Dart/Node security tests",
+      "findings": [
+        "Explicit selected-company account/key pairs only; no role/code/name inference or preselection.",
+        "Existing password-verifier/current-session/company/warehouse/restore/maintenance fences reused.",
+        "Only existing sealed loopback route dispatches the five current phases; legacy approval1 cannot dispatch remotely.",
+        "Exact response scope/hash/delta/proof lineage/page sizes checked; no new privileges or quarantine bypass.",
+        "Cross-mode previews invalidate pending accounting consent."
+      ],
+      "result": "PASS_WITH_DECLARED_NATIVE_ACCEPTANCE_LIMITS"
+    },
+    {
+      "name": "Technical pass 2 — transactional and regression evidence",
+      "reviewer": "Assistant separate evidence/preservation check and automated regression suites",
+      "findings": [
+        "118 server cases pass including 1502 neutral accounts, provenance corruption, audit/receipt/update rollback and replay rejection.",
+        "192 Flutter cases pass, including 30 new real HTTP/service/UI accounting cases, UTF-8 paged review and Arabic/English selection/consent/cancel.",
+        "Bad committed payload is unconfirmed on client but server commit is NOT falsely described as rolled back; no automatic retry.",
+        "Unified flutter analyze --no-pub passes on final source; no analysis configuration changes.",
+        "83 migration files, v2 manifest, display branding, sealed transport code, signing/deployment workflow files are unchanged."
+      ],
+      "result": "PASS_FOR_SOURCE_AND_METADATA_ONLY"
+    }
+  ]
+}

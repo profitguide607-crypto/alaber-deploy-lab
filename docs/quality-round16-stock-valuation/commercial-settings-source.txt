@@ -1,0 +1,168 @@
+{
+  "static_only": true,
+  "opened_database": false,
+  "executed_business_transactions": false,
+  "checks": [
+    {
+      "name": "Fiscal settings exposed under existing company scope",
+      "passed": true
+    },
+    {
+      "name": "Fiscal write requires company management and accounting write",
+      "passed": true
+    },
+    {
+      "name": "Calendar dates validated and exactly 12 calendar months checked",
+      "passed": true
+    },
+    {
+      "name": "Accrual and weighted average only; no fake cash basis selector",
+      "passed": true
+    },
+    {
+      "name": "Fiscal optimistic revision and used anchor locks",
+      "passed": true
+    },
+    {
+      "name": "Policy write and audit are transactional",
+      "passed": true
+    },
+    {
+      "name": "Additive policy contains no new account or trial transaction seeding",
+      "passed": true
+    },
+    {
+      "name": "Prior invoices get explicit legacy tax display and issued display is immutable",
+      "passed": true
+    },
+    {
+      "name": "Approved tax rules cannot be edited or deleted",
+      "passed": true
+    },
+    {
+      "name": "Tax settings DTO survives validation whitelist",
+      "passed": true
+    },
+    {
+      "name": "New tax drafts limited to sales and no fixed statutory rate",
+      "passed": true
+    },
+    {
+      "name": "Separate authorized tax approval and reason",
+      "passed": true
+    },
+    {
+      "name": "Tax source and active output liability required",
+      "passed": true
+    },
+    {
+      "name": "Approval matches tenant and cannot retroactively approve expired draft",
+      "passed": true
+    },
+    {
+      "name": "Conflicting tax stacking fails closed rather than inventing allocation",
+      "passed": true
+    },
+    {
+      "name": "Settings writes transactional with revision precondition",
+      "passed": true
+    },
+    {
+      "name": "Enabled policy requires eligible matching rules",
+      "passed": true
+    },
+    {
+      "name": "Tax dates use strict calendar validation",
+      "passed": true
+    },
+    {
+      "name": "No source rate default assumes a country",
+      "passed": true
+    },
+    {
+      "name": "Invoice stores tax display before immutable issue",
+      "passed": true
+    },
+    {
+      "name": "PDF and thermal respect immutable none setting",
+      "passed": true
+    },
+    {
+      "name": "Line display uses saved invoice line tax not current policy",
+      "passed": true
+    },
+    {
+      "name": "Client work guards company actor database API destination and network context",
+      "passed": true
+    },
+    {
+      "name": "Local policy write is atomic audited and outbox-aware",
+      "passed": true
+    },
+    {
+      "name": "Local tax uses scoped versioned policy rather than server fallback",
+      "passed": true
+    },
+    {
+      "name": "Restore quarantine is not bypassed",
+      "passed": true
+    },
+    {
+      "name": "Existing company profile includes inline fiscal panel",
+      "passed": true
+    },
+    {
+      "name": "Fiscal UI shows 12 month anchor without alternative accounting schemes",
+      "passed": true
+    },
+    {
+      "name": "Tax UI provides draft and explicit approval through guarded repository",
+      "passed": true
+    },
+    {
+      "name": "Tax UI no longer directs owner to manual API administration",
+      "passed": true
+    },
+    {
+      "name": "Tax UI changes are sales-only scoped",
+      "passed": true
+    },
+    {
+      "name": "Trial balance filters entries by requested currency",
+      "passed": true
+    },
+    {
+      "name": "Journal aggregates require currency for mixed entries",
+      "passed": true
+    },
+    {
+      "name": "Exact FX factors cannot be serialized outside safe integer range",
+      "passed": true
+    },
+    {
+      "name": "Period closure enforces configured fiscal-year boundary",
+      "passed": true
+    },
+    {
+      "name": "Accounting permission checks require active actor",
+      "passed": true
+    },
+    {
+      "name": "No new AI assistant modules or duplicate chart template",
+      "passed": true
+    },
+    {
+      "name": "Cloud actor is not trapped by an exclusively local company cache",
+      "passed": true
+    },
+    {
+      "name": "Authorized directory includes unconfigured companies and caches by actor",
+      "passed": true
+    },
+    {
+      "name": "Existing account route reuses store selector without arbitrary permission fallback",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,44 @@
+{
+  "date_utc": "2026-11-08",
+  "continued_from": "bcf1fabdadaa713fdbad4851b2da339a05bdee24",
+  "scope": "incremental refinement of existing design and actions; no rewrite of business logic",
+  "current_controls": {
+    "top_right": "تصدير PDF + small icon",
+    "top_left": "printer icon only, accessible tooltip, no paper label",
+    "bottom": "حفظ + image icon; مشاركة + share icon",
+    "one_shared_busy_guard": true,
+    "physical_positions": "tested RTL and LTR",
+    "printer": "OS selection, printer not pinned, usePrinterSettings=true, forceCustomPrintPaper=false, PDF bytes stay frozen"
+  },
+  "paper": "A5 compact documents / A4 analytical reports unchanged; not proof of 58/80mm support",
+  "polish": "12px preview corner/shadow, 15px button corners, 14pt amount-card radius in both renderers, no identity/font/color redesign",
+  "gap_closed_in_source": [
+    "server purchase PDF now connects to the same guarded preview without a new screen",
+    "purchase file request verifies selected company, actor, network generation, backend permission; no cache/write/queue/fake offline PDF",
+    "unsupported raster/output path hidden",
+    "mobile PDF export uses supported share adapter with button anchor, not unsupported file-save dialog",
+    "purchase detail hides technical exception text"
+  ],
+  "coverage_limits": [
+    "local-only purchase invoice PDF still needs its own adapter",
+    "remaining voucher/notice/input and customer-statement coverage not universally complete",
+    "source purchase wiring and source contracts only; no live request or business transaction made",
+    "native printer/share/gallery/save acceptance and corrected-app UI still pending",
+    "no full-production or exact-reference-match acceptance"
+  ],
+  "checks": {
+    "action_and_platform_tests": 17,
+    "printer_adapter_and_source_contract_tests": 4,
+    "format_and_export_tests": 13,
+    "total_passed": 34,
+    "native_printer_boundary": "mock platform, not a real printer",
+    "analysis": "No issues found",
+    "tsc": "pass",
+    "source_line_limits": "pass; all source <500 lines; 26 warnings including current UI test at 469 lines",
+    "clean_source": "pass; no business data or DB opened"
+  },
+  "built_or_deployed": false,
+  "production_allowed": false,
+  "source_archive_created": false,
+  "source_uploaded_here": false
+}

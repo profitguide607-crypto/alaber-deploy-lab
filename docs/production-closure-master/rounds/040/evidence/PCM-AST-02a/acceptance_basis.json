@@ -1,0 +1,37 @@
+{
+  "task_id": "PCM-AST-02a",
+  "round": "40-D",
+  "baseline_sha": "ffa28e46c52fd9eaa5ac4010810295d8b4008c99",
+  "environment": {
+    "platform": "Linux",
+    "flutter": "3.47.8",
+    "storage": "SQLite test in-memory"
+  },
+  "commands_run": [
+    {
+      "command": "cd app && flutter test --no-pub -r expanded test/core/assistant_repository_company_boundaries_readonly_test.dart test/core/assistant_live_context_readonly_test.dart test/core/local_assistant_temporary_session_readonly_test.dart",
+      "exit_code": 0,
+      "pass": 13,
+      "fail": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "r40d-tests.log",
+      "sha256": "2305b76bcbc7d1a7673f1eb71571cc87925d29a9230a2d781e497fee1fbb767d"
+    },
+    {
+      "path": "fix-diff.patch",
+      "sha256": "d94402ad59c745c3c15de0342f9b7da3f24697a3ae92e54d47c01f7a33c592ec"
+    },
+    {
+      "path": "test-changes.diff",
+      "sha256": "7477505bd4e7fc99e2fbfd2bc4174529d6a8086866c3978c9124a3fcc8c498de"
+    },
+    {
+      "path": "test-resolution.md",
+      "sha256": "8520fd071f8ba8192879da87ae11bf0ed51bde75a59de65b823c39bc5eea7bb7"
+    }
+  ],
+  "owner_signature_line": ""
+}

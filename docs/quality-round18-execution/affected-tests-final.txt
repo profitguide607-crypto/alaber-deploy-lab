@@ -1,0 +1,40 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: read-only product purchase presentation USD price respects configured precision without conversion
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: read-only product purchase presentation JOD and YER respect their own precision
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: read-only product purchase presentation selected variant is the sole source of price and currency
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: read-only product purchase presentation variant missing price never falls back to product price
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: read-only product purchase presentation cached description cannot be purchased
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: read-only product purchase presentation unknown stock and inactive products cannot be purchased
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: read-only product purchase presentation missing or invalid precision never assumes another currency
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: read-only product purchase presentation fractional, negative and unsafe integer prices are rejected
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: read-only product purchase presentation quantity observes available units and transport bound
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: storefront query, no repository mutations inactive local-only products stay hidden
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: storefront query, no repository mutations each search word must match irrespective of word order
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: storefront query, no repository mutations company and warehouse scope remain exact
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: storefront query, no repository mutations missing prices remain last even descending
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: storefront query, no repository mutations in-stock filter excludes unavailable rows
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: storefront query, no repository mutations name ordering is implemented and deterministic
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: responsive and accessible widgets; no cart writes purchase controls fit width 320.0 at enlarged text
+00:00 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: responsive and accessible widgets; no cart writes purchase controls fit width 390.0 at enlarged text
+00:00 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: responsive and accessible widgets; no cart writes purchase controls fit width 768.0 at enlarged text
+00:01 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: responsive and accessible widgets; no cart writes purchase controls fit width 1440.0 at enlarged text
+00:01 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_storefront_presentation_test.dart: responsive and accessible widgets; no cart writes grid uses container width and reserves space for text
+00:01 +20: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_fiscal_evidence_readonly_test.dart
+00:02 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_fiscal_evidence_readonly_test.dart: retained real UI report reconciles without business writes
+00:02 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_fiscal_evidence_readonly_test.dart: carried P&L balances are not accepted as an opening document
+00:02 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_fiscal_evidence_readonly_test.dart: broken balance continuity is rejected, not plugged
+00:02 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_fiscal_evidence_readonly_test.dart: duplicate accounts are rejected
+00:02 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_fiscal_evidence_readonly_test.dart: fractional source balances are rejected
+00:02 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_fiscal_evidence_readonly_test.dart: configured fiscal boundary handles leap-day anchor without clock changes
+00:02 +26: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_screen_test.dart
+00:03 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_screen_test.dart: real detail screen variant selection at width 320.0 without writes
+00:05 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_screen_test.dart: real detail screen variant selection at width 768.0 without writes
+00:05 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_screen_test.dart: real detail screen variant selection at width 1440.0 without writes
+00:05 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_screen_test.dart: real product card respects two-times text at width 320.0
+00:05 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_screen_test.dart: real product card respects two-times text at width 390.0
+00:05 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_screen_test.dart: real product card respects two-times text at width 768.0
+00:05 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_product_screen_test.dart: real product card respects two-times text at width 1440.0
+00:05 +33: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_store_screen_test.dart
+00:06 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_store_screen_test.dart: real store search debounces to one scoped query
+00:07 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_store_screen_test.dart: filter results from old company cannot leak into new scope
+00:08 +35: All tests passed!

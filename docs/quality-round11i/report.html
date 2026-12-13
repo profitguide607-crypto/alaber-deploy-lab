@@ -1,0 +1,102 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>R11-I — حراسة السلة والمستخدمين المحليين</title><style>body{font-family:Arial,sans-serif;max-width:1150px;margin:32px auto;padding:0 20px;line-height:1.9;color:#203747}h1{border:1px solid #abc;border-radius:14px;padding:18px}.notice{background:#fff1d6;padding:16px;border-radius:12px}td,th{border:1px solid #ccd;padding:9px;text-align:right}table{border-collapse:collapse;width:100%}pre{white-space:pre-wrap;direction:ltr;text-align:left}code{direction:ltr;display:inline-block}</style><h1>الجولة R11-I: حراسة السلة وإتمام الطلب ثم إدارة المستخدمين المحليين</h1><p>2026-11-02 — متابعة الالتزام <code>a15020ac369c7c1b894a2143eb43bed60c07f575</code></p><p class="notice"><strong>فحص ساكن فقط، بلا قبول سلوك.</strong> لم تُفتح قاعدة بيانات ولم تُنفذ معاملات أو اختبارات أعمال أو بناء أو نشر أو بيانات تجريبية. لا نسخة SQLite فعلية أُنشئت.</p><h2>السلة وإتمام الطلب</h2><p>غُلّفت قراءة السلة والإضافة والتعديل والحذف والإتمام المحلي والسحابي والتحديث الصامت بسياق المستخدم والشركة والمستودع والقاعدة. تُقرأ صلاحيات الموظف المحلي وسياسة الزائر من المصدر المحفوظ قبل الالتزام. قائمة السلة من نطاق واحد لا جميع مستودعات الحساب، وprovider يتابع تغيّر الجلسة والشركة والمستودع والمزامنة. لا تحويل لأخطاء التفويض إلى سلة فارغة.</p><p>تتحقق هوية وكمية ونطاق كل سطر من رد السلة قبل الإسقاط، ويُقر التعديل والمخبأ في معاملة واحدة. تُنسخ مدخلات مراجعة الطلب قبل الانتظار، ويُفحص رد الإتمام قبل اعتماده. إقرار الطلب واستبدال معرّفه المؤقت وتنظيف السلة عمل ذري، ولا ينظف إلا كمية وإصدار السطر المراجعين دون عملية أحدث معلقة. يمنع حجز مؤقت إتمامين متزامنين في النطاق والقاعدة الحية نفسيهما. لم تتغير مفاتيح العمليات السابقة أو مستندات معتمدة أو قاعدة الاعتراف عند الاستلام.</p><h2>المستخدمون المحليون وكلمات المرور</h2><p>واجهة محروسة واحدة لقائمة المستخدمين وإنشائهم وتعديلهم وتفعيلهم، مرتبطة بمالك محلي فعلي نشط وبالشركة المختارة. غياب الجلسة لا يمنح صلاحيات مالك محفوظ على القرص. لا يعاد تحويل مستخدم سحابي مخبأ إلى محلي. تُراجع نسخة المالك والمستخدم الهدف وتفرد المعرف وقاعدة آخر مدير بعد الانتظار وقبل الالتزام. تعديل سياسة الزائر وتدقيقه في معاملة واحدة.</p><p>يُجهز اعتماد كلمة المرور تحت معرّف عشوائي جديد في المخزن الآمن؛ لا يُكتب فوق اعتماد البريد النشط أثناء طلب إدارة مؤجل. يصبح الاعتماد مستخدماً فقط عند نشر مؤشّره داخل سجل المستخدم في التزام محروس ناجح. الدخول المحلي والتغيير الذاتي يقرآن المؤشر مع توافق صريح للسجلات القديمة وفحص السياق بعد الانتظار. التجهيز الفاشل قد يترك اعتماداً مشفراً غير مرتبط لا يُختار للدخول؛ تنظيفه يحتاج سياسة معتمدة ولا حذف تلقائي لأسرار قائمة.</p><h2>حدود يجب إبقاؤها</h2><p class="notice">هذه حراسة مصدر للمداخل المطلوبة، وليست إثباتاً لمزامنة كاملة أو exactly-once. ترتيب الإرسال المباشر وoutbox للسلة والطلبات، والإقرارات المفقودة والعمل عبر الأجهزة وإعادة التشغيل، ما زالت بوابات مراجعة وقبول. حجز الإتمام مؤقت داخل القاعدة الحية فقط. الخادم قد يقبل أثراً قبل فقد السياق؛ رفض الحفظ المحلي لا يرجع ذلك الأثر.</p><p>لم تُراجع جميع مستودعات المشروع أو كل مسارات المصادقة السحابية والواجهة. ملف اختبار المستخدمين وُوئم للمؤشر الجديد والجلسة الصريحة دون تشغيله. تبقى مصالحة العناوين القديمة وترقية R11-H المتزامنة والأقفال والتخزين والرفع وفشل التسليم والاسترداد والحقول والفلاتر والحسابات والعملات والبحث وواتساب والتقارير في السجل. يبقى restore_review_required بلا مسح أو اعتماد ذاتي.</p><h2>نتائج الفحص</h2><p>نجحت 12 خطوة فحص ساكن تشمل 125 عقد مصدر، منها 31 جديدة. تحليل Flutter بلا ملاحظات وTypeScript بلا أخطاء؛ 15 تحذيراً غير مانع لطول الملفات، وجميع ملفات المصدر أقل من 500 سطر. العقود نصية ولا تشغّل التطبيق أو SQL.</p><h2>حفظ السجل السابق</h2><p>حُفظت نسخة كاملة من 158 مهمة تاريخية من 13 سجل سابق، مع المسار والحالة الأصلية لكل سجل، في inherited-task-register.json. الحالات التاريخية لم تُحذف أو تُحوّل إلى إغلاق شامل.</p><h2>مهام الجولة</h2><table><tr><th>المهمة</th><th>النطاق</th><th>الحالة</th></tr><tr><td>R11I-01</td><td>حراسة cart/addToCart/remove/setQuantity/checkout/localCheckout والتحديث الصامت بنفس مسار runRepositoryWork؛ تثبيت المستخدم والشركة والمستودع والقاعدة وإعادة فحص الصلاحيات عند الحفظ</td><td>implemented_source_static_verified</td></tr><tr><td>R11I-02</td><td>قراءة الموظف المحلي أو سياسة الزائر من المصدر المحفوظ؛ رفض حساب معطل/ملزم بتغيير كلمة المرور أو شركة/مستودع مخالفين؛ قراءة السلة من نطاق واحد لا جميع المستودعات</td><td>implemented_source_static_verified</td></tr><tr><td>R11I-03</td><td>فحص كامل لاستجابة السلة قبل الإسقاط أو التأكيد ومعاملات محلية ذرية لإقرار التعديل والمخبأ؛ أخطاء التفويض لا تتحول إلى سلة فارغة، ومعرف الحذف يرمز ويشترط سطراً في النطاق الحالي</td><td>implemented_source_static_verified</td></tr><tr><td>R11I-04</td><td>نسخة مستقلة لمدخلات مراجعة الطلب قبل الانتظار وفحص شركة/هوية الاستجابة قبل تأكيد الطلب أو الحذف؛ إقرار الطلب واستبدال المؤقت وتنظيف السطور في معاملة واحدة دون تغيير المفاتيح السابقة</td><td>implemented_source_static_verified</td></tr><tr><td>R11I-05</td><td>تنظيف سلة الإتمام مشروط بنفس كمية وإصدار السطر المراجعين وبلا عملية أحدث معلقة؛ حجز إتمام واحد متزامن لكل نطاق في القاعدة الحية، يشمل الإتمام المحلي والسحابي</td><td>implemented_source_static_verified</td></tr><tr><td>R11I-06</td><td>واجهة واحدة محروسة لإدارة المستخدمين المحليين وقائمة الأعضاء وإنشاء/تعديل/تفعيل المستخدم؛ المالك الفعلي النشط من الجلسة والسجل المحفوظ، دون استخدام مالك القرص عند غياب الجلسة</td><td>implemented_source_static_verified</td></tr><tr><td>R11I-07</td><td>إعادة تحقق مالك السياق وسجل المستخدم الهدف وتفرد المعرف وقواعد آخر مدير عند الالتزام بعد اشتقاق كلمة المرور؛ سياسة الزائر وسجل تدقيقها معاملة واحدة؛ منع تحويل نسخة مستخدم سحابي إلى محلي</td><td>implemented_source_static_verified</td></tr><tr><td>R11I-08</td><td>تجهيز اعتماد كلمة المرور بمفتاح عشوائي غير مستخدم ثم نشر مؤشّره داخل سجل المستخدم فقط عند نجاح الالتزام؛ الدخول والتغيير الذاتي يستخدمان المؤشر الملتزم مع مسار توافق للسجلات القديمة ومراجعة السياق بعد الانتظار</td><td>implemented_source_static_verified</td></tr><tr><td>R11I-09</td><td>مواءمة ملف اختبار المستخدمين المحليين مع جلسة مالك صريحة وشركة مختارة ومؤشر الاعتماد الجديد؛ لم تُشغّل اختبارات أعمال أو قواعد اختبار</td><td>source_fixture_aligned_not_executed</td></tr><tr><td>R11I-10</td><td>قبول واجهة لاحق لتبديل المستخدم/الشركة/المستودع وسحب الصلاحيات أثناء الانتظار والصيانة وردود خادم غير صالحة وفشل الالتزام وكلمة المرور القديمة/الجديدة والإتمام المتزامن</td><td>pending_behavioral_acceptance</td></tr><tr><td>R11I-11</td><td>منطق الإرسال المباشر/outbox للسلة والطلب ما زال يحتاج مراجعة ترتيب وتكرار عبر الأجهزة/إعادة التشغيل وفقد التأكيد؛ حجز الإتمام المؤقت ليس exactly-once ولا مصالحة العمليات السابقة</td><td>pending_replay_review</td></tr><tr><td>R11I-12</td><td>تنظيف آمن معتمد للاعتمادات المرحلية غير المرتبطة، ودورة حياة التسجيل/المصادقة السحابية وبقية المستودعات؛ لم تُضف إزالة تلقائية لأسرار قائمة ولم يُدعَ تغليف النظام كاملاً</td><td>pending_security_lifecycle_review</td></tr><tr><td>R11I-13</td><td>كل مهام R11-H للعناوين والمصالحة والترقية المتزامنة وقبول الأجهزة وCORS والأقفال والتخزين والرفع وفشل التسليم والاسترداد حسب السجلات السابقة؛ restore_review_required باقٍ</td><td>pending_inherited</td></tr><tr><td>R11I-14</td><td>دليل الحسابات متعدد العملات والبنوك والمحافظ والعملاء والتوصيل وفلاتر السلة والدفع وحقول الكتالوج والبحث وواتساب والإشعارات والطباعة والإغلاق العالمي كما هي دون إسقاط</td><td>pending_inherited</td></tr><tr><td>R11I-15</td><td>بناء v23 نظيف وتجربة واجهة اصطناعية واحدة ثم نسخة SQLite مع الصور والتحقق منها؛ لا بناء أو نشر أو بيانات تجريبية أو قاعدة مفتوحة في الجولة</td><td>deferred_until_overall_approval</td></tr></table><h2>نقطة الاستمرارية</h2><p>مراجعة ترتيب ومنع تكرار إرسال السلة والطلبات ومصالحة النتائج غير المؤكدة، ثم بقية مستودعات الحفظ ودورة المصادقة وتنظيف الاعتمادات المرحلية المعتمد. لا تكرر الحراسات أو مرسل العناوين أو وحدات النسخ القائمة. قبول الواجهة والبناء النظيف وتجربة البيانات الواحدة وSQLite مع الصور بعد اكتمال واعتماد الخطة.</p><h2>دليل التحقق</h2><pre>{
+  &quot;phase&quot;: &quot;R11-I&quot;,
+  &quot;date&quot;: &quot;2026-11-02&quot;,
+  &quot;base_commit&quot;: &quot;a15020ac369c7c1b894a2143eb43bed60c07f575&quot;,
+  &quot;mode&quot;: &quot;static_source_only&quot;,
+  &quot;checks&quot;: [
+    {
+      &quot;name&quot;: &quot;dart-format&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;dart-format.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;flutter-analyze&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;flutter-analyze.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;typescript&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;typescript.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;clean-source&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;clean-source.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;backup-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;backup-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;company-commerce-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;company-commerce-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;address-outbox-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;address-outbox-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;cart-user-guards-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;cart-user-guards-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;new-contract-syntax&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;new-contract-syntax.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;line-limits&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;line-limits.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;diff-check&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;diff-check.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;scope-invariants&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;scope-invariants.log&quot;
+    }
+  ],
+  &quot;static_checks_passed&quot;: true,
+  &quot;source_contracts_total&quot;: 125,
+  &quot;source_contracts_by_suite&quot;: {
+    &quot;backup&quot;: 40,
+    &quot;company-commerce&quot;: 26,
+    &quot;address-outbox&quot;: 28,
+    &quot;cart-user-guards&quot;: 31
+  },
+  &quot;line_limit_warnings&quot;: 15,
+  &quot;cart_entrypoint_guards_implemented_in_source&quot;: true,
+  &quot;local_user_admin_guards_implemented_in_source&quot;: true,
+  &quot;opened_database&quot;: false,
+  &quot;behavioral_tests_executed&quot;: false,
+  &quot;business_transactions_executed&quot;: false,
+  &quot;ui_acceptance_executed&quot;: false,
+  &quot;builds_executed&quot;: false,
+  &quot;deployed&quot;: false,
+  &quot;sqlite_data_backup_created&quot;: false,
+  &quot;demo_data_created&quot;: false,
+  &quot;all_project_repositories_guarded&quot;: false,
+  &quot;distributed_replay_protocol_accepted&quot;: false,
+  &quot;production_ready&quot;: false
+}</pre></html>

@@ -1,0 +1,34 @@
+{
+  "source_commit": "94231416804352c244a109e89c654e5db23f8786",
+  "authorization": "local Release APK using development signing only; not official",
+  "target": "android-arm64 / arm64-v8a",
+  "build_name": "3.1.0",
+  "build_number": 31,
+  "package_unchanged": "com.alaber.app",
+  "APK_generated": false,
+  "native_compile_blocker": "Dart frontend kernel_snapshot_program; explicit Exhausted heap space / Out of Memory in final isolated compile. app.dill stayed zero bytes.",
+  "attempts": [
+    {
+      "approach": "normal Gradle and Flutter release",
+      "result": "kernel compiler failed"
+    },
+    {
+      "approach": "temporary Gradle heap512MB/metaspace256MB",
+      "result": "kernel compiler failed; original gradle.properties restored"
+    },
+    {
+      "approach": "serial identical Flutter assemble without JVM",
+      "result": "kernel compiler failed"
+    },
+    {
+      "approach": "serial compile with explicit Dart heap1024MB",
+      "result": "explicit Out of Memory; exact original SDK binary restored"
+    }
+  ],
+  "environment_RAM_MB": 1989,
+  "recommended_next_environment": "A larger runner, e.g. 8GiB RAM or more; successful native build still must be verified, not guaranteed by memory size.",
+  "source_features_removed_to_fit_build": false,
+  "owner_key_created_or_embedded": false,
+  "user_login_credentials_used_or_stored": false,
+  "production_release_allowed": false
+}

@@ -1,0 +1,51 @@
+name: Login Web Private Acceptance
+on:
+  workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: Exact reviewed source for private browser acceptance only
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: login-private-web-acceptance
+  cancel-in-progress: false
+jobs:
+  web:
+    if: vars.ALABER_CANDIDATES_APPROVED == 'true' && inputs.expected_sha != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.expected_sha }}
+      - name: Pin exact source
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: test "$(git rev-parse HEAD)" = "$EXPECTED_SHA" && test -z "$(git status --porcelain)"
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+      - run: flutter pub get && flutter analyze --no-pub
+        working-directory: app
+      - run: node scripts/check-clean-product-source.mjs && python3 scripts/check-line-limits.py
+      - name: Compile private offline browser acceptance build
+        run: flutter build web --release --no-pub --no-wasm-dry-run --dart-define=PREVIEW=false --dart-define=LOCAL_OFFLINE_REVIEW=true --dart-define=WEB_ACCESSIBILITY_SEMANTICS=true
+        working-directory: app
+      - name: Store private draft evidence, never publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          RUN_ID: ${{ github.run_id }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/$REPOSITORY --jq .private)" = true
+          tag="login-private-web-$RUN_ID"
+          (cd app/build/web && zip -qr "$RUNNER_TEMP/Login-private-web.zip" .)
+          sha256sum "$RUNNER_TEMP/Login-private-web.zip" > "$RUNNER_TEMP/Login-private-web.sha256"
+          gh release create "$tag" --target "$EXPECTED_SHA" --draft --prerelease --title "Private login acceptance $RUN_ID" --notes "Offline-only browser acceptance bundle. Source $EXPECTED_SHA. Not deployed, not production, no Android build."
+          gh release upload "$tag" "$RUNNER_TEMP/Login-private-web.zip" "$RUNNER_TEMP/Login-private-web.sha256"
+          test "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true

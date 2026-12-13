@@ -1,0 +1,97 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart
+00:00 +0: missing company authority rejects save before IO
+00:00 +0 -1: missing company authority rejects save before IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7   _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24           LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13          StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10          StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 77:44  main.<fn>
+
+00:00 +0 -1: invalid revision -1 rejects before IO
+00:00 +0 -2: invalid revision -1 rejects before IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7   _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24           LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13          StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10          StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 86:46  main.<fn>
+
+00:00 +0 -2: invalid revision 9007199254740991 rejects before IO
+00:00 +0 -3: invalid revision 9007199254740991 rejects before IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7   _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24           LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13          StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10          StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 86:46  main.<fn>
+
+00:00 +0 -3: stale company rejects before guarded IO
+00:00 +0 -4: stale company rejects before guarded IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7    _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24            LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13           StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10           StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 104:59  main.<fn>
+
+00:00 +0 -4: stale session rejects before guarded IO
+00:00 +0 -5: stale session rejects before guarded IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7    _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24            LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13           StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10           StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 104:59  main.<fn>
+
+00:00 +0 -5: stale database rejects before guarded IO
+00:00 +0 -6: stale database rejects before guarded IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7    _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24            LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13           StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10           StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 104:59  main.<fn>
+
+00:00 +0 -6: stale network rejects before guarded IO
+00:00 +0 -7: stale network rejects before guarded IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7    _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24            LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13           StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10           StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 104:59  main.<fn>
+
+00:00 +0 -7: stale client rejects before guarded IO
+00:00 +0 -8: stale client rejects before guarded IO [E]
+  NoSuchMethodError: Class '_NoDatabase' has no instance getter '_closed'.
+  Receiver: Instance of '_NoDatabase'
+  Tried calling: _closed
+  test/features/catalog/r20_storefront_context_readonly_test.dart 12:7    _NoDatabase._closed
+  package:app/core/database/local_database_lifecycle.dart 4:24            LocalDatabaseLifecycle.isClosed
+  package:app/features/catalog/storefront_repository.dart 77:13           StorefrontRepository.save.current
+  package:app/features/catalog/storefront_repository.dart 86:10           StorefrontRepository.save
+  test/features/catalog/r20_storefront_context_readonly_test.dart 104:59  main.<fn>
+
+00:00 +0 -8: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: invalid revision -1 rejects before IO
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: invalid revision 9007199254740991 rejects before IO
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: missing company authority rejects save before IO
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r20_storefront_context_readonly_test.dart: stale client rejects before guarded IO
+  ... and 4 more

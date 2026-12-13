@@ -1,0 +1,593 @@
+{
+  "ar-390": {
+    "evidence": "evidence/ar-390/acceptance.json",
+    "language": "ar",
+    "viewport": {
+      "width": 390,
+      "height": 1050
+    },
+    "checks": {
+      "guest_localized_notifications": true,
+      "guest_no_internal_permission_label": true,
+      "company_existing_visible_to_owner": true,
+      "customer_localized_notifications": true,
+      "customer_no_internal_permission_label": true,
+      "customer_display_name_clean": true,
+      "company_visible_to_customer_and_selected": true,
+      "blank_address_remains_open": true,
+      "address_validation_feedback": true,
+      "no_external_requests": true,
+      "no_missing_assets": true,
+      "no_page_errors": true
+    },
+    "cases": [
+      {
+        "id": "account-guest",
+        "role": "guest",
+        "steps": [
+          "Enter using guest UI",
+          "Open account",
+          "Review notifications and labels while scrolling"
+        ],
+        "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+        "actual": {
+          "localized_notifications": true,
+          "internal_permission_label": false,
+          "mixed_language_observed": false
+        },
+        "status": "pass",
+        "screenshot": "screenshots/ar-guest.png"
+      },
+      {
+        "id": "account-customer",
+        "role": "customer",
+        "steps": [
+          "Enter using customer UI",
+          "Open account",
+          "Review notifications and labels while scrolling"
+        ],
+        "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+        "actual": {
+          "localized_notifications": true,
+          "internal_permission_label": false,
+          "mixed_language_observed": false
+        },
+        "status": "pass",
+        "screenshot": "screenshots/ar-customer.png"
+      },
+      {
+        "id": "address-empty",
+        "role": "customer",
+        "steps": [
+          "Open add address",
+          "Submit empty form"
+        ],
+        "expected": "Validation feedback is visible and dialog stays open",
+        "actual": "Validation feedback captured; editor stayed open",
+        "status": "pass",
+        "screenshot": "screenshots/address-invalid.png"
+      },
+      {
+        "id": "address-cancel",
+        "role": "customer",
+        "steps": [
+          "Cancel invalid blank form"
+        ],
+        "expected": "Editor closes without saving",
+        "actual": "Editor closed; no successful save reported",
+        "status": "pass",
+        "screenshot": "screenshots/address-cancelled.png"
+      },
+      {
+        "id": "address-save",
+        "role": "customer",
+        "steps": [
+          "Open add address",
+          "Enter a valid synthetic address",
+          "Save"
+        ],
+        "expected": "Editor closes and synthetic row is visible",
+        "actual": "Synthetic row and address line visible",
+        "status": "pass",
+        "screenshot": "screenshots/address-saved.png"
+      },
+      {
+        "id": "address-relogin",
+        "role": "customer",
+        "steps": [
+          "Sign out",
+          "Reload browser",
+          "Sign in with same account",
+          "Open delivery addresses"
+        ],
+        "expected": "Synthetic address remains visible after reload and sign in",
+        "actual": "Synthetic row and address line visible",
+        "status": "pass",
+        "screenshot": "screenshots/address-after-relogin.png"
+      }
+    ],
+    "address_save": {
+      "outcome": "closed",
+      "visible_before_relogin": true,
+      "visible_after_relogin": true
+    },
+    "missing": [],
+    "error": null
+  },
+  "ar-900": {
+    "evidence": "evidence/ar-900/acceptance.json",
+    "language": "ar",
+    "viewport": {
+      "width": 900,
+      "height": 1050
+    },
+    "checks": {
+      "guest_localized_notifications": true,
+      "guest_no_internal_permission_label": true,
+      "company_existing_visible_to_owner": true,
+      "customer_localized_notifications": true,
+      "customer_no_internal_permission_label": true,
+      "customer_display_name_clean": true,
+      "company_visible_to_customer_and_selected": true,
+      "blank_address_remains_open": true,
+      "address_validation_feedback": true,
+      "no_external_requests": true,
+      "no_missing_assets": false
+    },
+    "cases": [
+      {
+        "id": "account-guest",
+        "role": "guest",
+        "steps": [
+          "Enter using guest UI",
+          "Open account",
+          "Review notifications and labels while scrolling"
+        ],
+        "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+        "actual": {
+          "localized_notifications": true,
+          "internal_permission_label": false,
+          "mixed_language_observed": false
+        },
+        "status": "pass",
+        "screenshot": "screenshots/ar-guest.png"
+      },
+      {
+        "id": "account-customer",
+        "role": "customer",
+        "steps": [
+          "Enter using customer UI",
+          "Open account",
+          "Review notifications and labels while scrolling"
+        ],
+        "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+        "actual": {
+          "localized_notifications": true,
+          "internal_permission_label": false,
+          "mixed_language_observed": false
+        },
+        "status": "pass",
+        "screenshot": "screenshots/ar-customer.png"
+      },
+      {
+        "id": "address-empty",
+        "role": "customer",
+        "steps": [
+          "Open add address",
+          "Submit empty form"
+        ],
+        "expected": "Validation feedback is visible and dialog stays open",
+        "actual": "Validation feedback captured; editor stayed open",
+        "status": "pass",
+        "screenshot": "screenshots/address-invalid.png"
+      },
+      {
+        "id": "address-cancel",
+        "role": "customer",
+        "steps": [
+          "Cancel invalid blank form"
+        ],
+        "expected": "Editor closes without saving",
+        "actual": "Editor closed; no successful save reported",
+        "status": "pass",
+        "screenshot": "screenshots/address-cancelled.png"
+      },
+      {
+        "id": "address-save",
+        "role": "customer",
+        "steps": [
+          "Open add address",
+          "Enter a valid synthetic address",
+          "Save"
+        ],
+        "expected": "Editor closes and synthetic row is visible",
+        "actual": "Synthetic row and address line visible",
+        "status": "pass",
+        "screenshot": "screenshots/address-saved.png"
+      },
+      {
+        "id": "address-relogin",
+        "role": "customer",
+        "steps": [
+          "Sign out",
+          "Reload browser",
+          "Sign in with same account",
+          "Open delivery addresses"
+        ],
+        "expected": "Synthetic address remains visible after reload and sign in",
+        "actual": "Synthetic row and address line visible",
+        "status": "pass",
+        "screenshot": "screenshots/address-after-relogin.png"
+      }
+    ],
+    "address_save": {
+      "outcome": "closed",
+      "visible_before_relogin": true,
+      "visible_after_relogin": true
+    },
+    "missing": [
+      "/font-fallback/notosansarabic/v28/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfyGyvvnCBFQLaig.woff2",
+      "/font-fallback/notosansindicsiyaqnumbers/v16/6xK5dTJFKcWIu4bpRBjRZRpsIYHabOeZ8UZLubTzpXNHKx2TPOpVd5Iu.woff2",
+      "/font-fallback/notosansarabic/v28/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfyGyvvnCBFQLaig.woff2",
+      "/font-fallback/notosansindicsiyaqnumbers/v16/6xK5dTJFKcWIu4bpRBjRZRpsIYHabOeZ8UZLubTzpXNHKx2TPOpVd5Iu.woff2"
+    ],
+    "error": "Error: no_missing_assets"
+  },
+  "en-390": {
+    "evidence": "evidence/en-390/acceptance.json",
+    "language": "en",
+    "viewport": {
+      "width": 390,
+      "height": 1050
+    },
+    "checks": {
+      "guest_localized_notifications": true,
+      "guest_no_internal_permission_label": true,
+      "company_existing_visible_to_owner": true,
+      "customer_localized_notifications": true,
+      "customer_no_internal_permission_label": true,
+      "customer_display_name_clean": true,
+      "company_visible_to_customer_and_selected": true,
+      "blank_address_remains_open": true,
+      "address_validation_feedback": true,
+      "no_external_requests": true,
+      "no_missing_assets": true,
+      "no_page_errors": true
+    },
+    "cases": [
+      {
+        "id": "account-guest",
+        "role": "guest",
+        "steps": [
+          "Enter using guest UI",
+          "Open account",
+          "Review notifications and labels while scrolling"
+        ],
+        "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+        "actual": {
+          "localized_notifications": true,
+          "internal_permission_label": false,
+          "mixed_language_observed": true
+        },
+        "status": "copy_gap",
+        "screenshot": "screenshots/en-guest.png"
+      },
+      {
+        "id": "account-customer",
+        "role": "customer",
+        "steps": [
+          "Enter using customer UI",
+          "Open account",
+          "Review notifications and labels while scrolling"
+        ],
+        "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+        "actual": {
+          "localized_notifications": true,
+          "internal_permission_label": false,
+          "mixed_language_observed": true
+        },
+        "status": "copy_gap",
+        "screenshot": "screenshots/en-customer.png"
+      },
+      {
+        "id": "address-empty",
+        "role": "customer",
+        "steps": [
+          "Open add address",
+          "Submit empty form"
+        ],
+        "expected": "Validation feedback is visible and dialog stays open",
+        "actual": "Validation feedback captured; editor stayed open",
+        "status": "pass",
+        "screenshot": "screenshots/address-invalid.png"
+      },
+      {
+        "id": "address-cancel",
+        "role": "customer",
+        "steps": [
+          "Cancel invalid blank form"
+        ],
+        "expected": "Editor closes without saving",
+        "actual": "Editor closed; no successful save reported",
+        "status": "pass",
+        "screenshot": "screenshots/address-cancelled.png"
+      },
+      {
+        "id": "address-save",
+        "role": "customer",
+        "steps": [
+          "Open add address",
+          "Enter a valid synthetic address",
+          "Save"
+        ],
+        "expected": "Editor closes and synthetic row is visible",
+        "actual": "Synthetic row and address line visible",
+        "status": "pass",
+        "screenshot": "screenshots/address-saved.png"
+      },
+      {
+        "id": "address-relogin",
+        "role": "customer",
+        "steps": [
+          "Sign out",
+          "Reload browser",
+          "Sign in with same account",
+          "Open delivery addresses"
+        ],
+        "expected": "Synthetic address remains visible after reload and sign in",
+        "actual": "Synthetic row and address line visible",
+        "status": "pass",
+        "screenshot": "screenshots/address-after-relogin.png"
+      }
+    ],
+    "address_save": {
+      "outcome": "closed",
+      "visible_before_relogin": true,
+      "visible_after_relogin": true
+    },
+    "missing": [],
+    "error": null
+  },
+  "en-900": {
+    "evidence": "evidence/en-900/acceptance.json",
+    "language": "en",
+    "viewport": {
+      "width": 900,
+      "height": 1050
+    },
+    "checks": {
+      "guest_localized_notifications": true,
+      "guest_no_internal_permission_label": true,
+      "company_existing_visible_to_owner": true,
+      "customer_localized_notifications": true,
+      "customer_no_internal_permission_label": true,
+      "customer_display_name_clean": true,
+      "company_visible_to_customer_and_selected": true,
+      "blank_address_remains_open": true,
+      "address_validation_feedback": true,
+      "no_external_requests": true,
+      "no_missing_assets": true,
+      "no_page_errors": true
+    },
+    "cases": [
+      {
+        "id": "account-guest",
+        "role": "guest",
+        "steps": [
+          "Enter using guest UI",
+          "Open account",
+          "Review notifications and labels while scrolling"
+        ],
+        "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+        "actual": {
+          "localized_notifications": true,
+          "internal_permission_label": false,
+          "mixed_language_observed": true
+        },
+        "status": "copy_gap",
+        "screenshot": "screenshots/en-guest.png"
+      },
+      {
+        "id": "account-customer",
+        "role": "customer",
+        "steps": [
+          "Enter using customer UI",
+          "Open account",
+          "Review notifications and labels while scrolling"
+        ],
+        "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+        "actual": {
+          "localized_notifications": true,
+          "internal_permission_label": false,
+          "mixed_language_observed": true
+        },
+        "status": "copy_gap",
+        "screenshot": "screenshots/en-customer.png"
+      },
+      {
+        "id": "address-empty",
+        "role": "customer",
+        "steps": [
+          "Open add address",
+          "Submit empty form"
+        ],
+        "expected": "Validation feedback is visible and dialog stays open",
+        "actual": "Validation feedback captured; editor stayed open",
+        "status": "pass",
+        "screenshot": "screenshots/address-invalid.png"
+      },
+      {
+        "id": "address-cancel",
+        "role": "customer",
+        "steps": [
+          "Cancel invalid blank form"
+        ],
+        "expected": "Editor closes without saving",
+        "actual": "Editor closed; no successful save reported",
+        "status": "pass",
+        "screenshot": "screenshots/address-cancelled.png"
+      },
+      {
+        "id": "address-save",
+        "role": "customer",
+        "steps": [
+          "Open add address",
+          "Enter a valid synthetic address",
+          "Save"
+        ],
+        "expected": "Editor closes and synthetic row is visible",
+        "actual": "Synthetic row and address line visible",
+        "status": "pass",
+        "screenshot": "screenshots/address-saved.png"
+      },
+      {
+        "id": "address-relogin",
+        "role": "customer",
+        "steps": [
+          "Sign out",
+          "Reload browser",
+          "Sign in with same account",
+          "Open delivery addresses"
+        ],
+        "expected": "Synthetic address remains visible after reload and sign in",
+        "actual": "Synthetic row and address line visible",
+        "status": "pass",
+        "screenshot": "screenshots/address-after-relogin.png"
+      }
+    ],
+    "address_save": {
+      "outcome": "closed",
+      "visible_before_relogin": true,
+      "visible_after_relogin": true
+    },
+    "missing": [],
+    "error": null
+  },
+  "control-ar-390": {
+    "evidence": "evidence/control-ar-390/acceptance.json",
+    "language": "ar",
+    "viewport": {
+      "width": 390,
+      "height": 1050
+    },
+    "checks": {
+      "guest_localized_notifications": true,
+      "guest_no_internal_permission_label": true,
+      "company_existing_visible_to_owner": true,
+      "customer_localized_notifications": true,
+      "customer_no_internal_permission_label": true,
+      "customer_display_name_clean": true,
+      "blank_address_remains_open": true,
+      "address_validation_feedback": true,
+      "post_submit_retains_input_and_blocks_resubmit": true,
+      "no_external_requests": true,
+      "no_missing_assets": true,
+      "no_page_errors": true
+    },
+    "cases": [
+      {
+        "id": "account-guest",
+        "role": "guest",
+        "steps": [
+          "Enter using guest UI",
+          "Open account",
+          "Review notifications and labels while scrolling"
+        ],
+        "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+        "actual": {
+          "localized_notifications": true,
+          "internal_permission_label": false,
+          "mixed_language_observed": false
+        },
+        "status": "pass",
+        "screenshot": "screenshots/ar-guest.png"
+      },
+      {
+        "id": "account-customer",
+        "role": "customer",
+        "steps": [
+          "Enter using customer UI",
+          "Open account",
+          "Review notifications and labels while scrolling"
+        ],
+        "expected": "localized notifications, no internal permission IDs, all visible system labels match selected locale",
+        "actual": {
+          "localized_notifications": true,
+          "internal_permission_label": false,
+          "mixed_language_observed": false
+        },
+        "status": "pass",
+        "screenshot": "screenshots/ar-customer.png"
+      },
+      {
+        "id": "address-empty",
+        "role": "customer",
+        "steps": [
+          "Open add address",
+          "Submit empty form"
+        ],
+        "expected": "Validation feedback is visible and dialog stays open",
+        "actual": "Validation feedback captured; editor stayed open",
+        "status": "pass",
+        "screenshot": "screenshots/address-invalid.png"
+      },
+      {
+        "id": "address-cancel",
+        "role": "customer",
+        "steps": [
+          "Cancel invalid blank form"
+        ],
+        "expected": "Editor closes without saving",
+        "actual": "Editor closed; no successful save reported",
+        "status": "pass",
+        "screenshot": "screenshots/address-cancelled.png"
+      },
+      {
+        "id": "address-post-submit-failure",
+        "role": "customer",
+        "steps": [
+          "Submit valid synthetic address",
+          "Observe review state"
+        ],
+        "expected": "On unverified completion retain input and disable resubmit",
+        "actual": "Generic warning, retained fields, disabled Save",
+        "status": "pass",
+        "screenshot": "screenshots/address-save-unverified.png"
+      },
+      {
+        "id": "address-save",
+        "role": "customer",
+        "steps": [
+          "Open add address",
+          "Enter a valid synthetic address",
+          "Save"
+        ],
+        "expected": "Editor closes and synthetic row is visible",
+        "actual": "Synthetic address not visible; save not verified",
+        "status": "blocked",
+        "screenshot": "screenshots/address-saved.png"
+      },
+      {
+        "id": "address-relogin",
+        "role": "customer",
+        "steps": [
+          "Sign out",
+          "Reload browser",
+          "Sign in with same account",
+          "Open delivery addresses"
+        ],
+        "expected": "Synthetic address remains visible after reload and sign in",
+        "actual": "Synthetic address not found after reload and sign-in",
+        "status": "blocked",
+        "screenshot": "screenshots/address-after-relogin.png"
+      }
+    ],
+    "address_save": {
+      "outcome": "unverified",
+      "visible_before_relogin": false,
+      "visible_after_relogin": false
+    },
+    "missing": [],
+    "error": null
+  }
+}

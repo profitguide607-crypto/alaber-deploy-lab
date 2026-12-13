@@ -1,0 +1,7 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/orders/r18_bounded_open_readonly_test.dart
+00:00 +0: ready resource is returned once and is not disposed as abandoned
+00:00 +1: timed out caller receives no late resource and disposal occurs once
+00:00 +2: original opening failure propagates without a fake resource
+00:00 +3: late opening error is observed without completing failed caller twice
+00:00 +4: failed late cleanup is reported to the caller fail-closed barrier
+00:00 +5: All tests passed!

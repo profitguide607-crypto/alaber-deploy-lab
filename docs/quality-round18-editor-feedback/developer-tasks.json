@@ -1,0 +1,67 @@
+[
+  {
+    "id": "EF01",
+    "task": "زر الخروج العلوي والسفلي بمسار مشترك",
+    "status": "implemented_component_tested",
+    "commit": "4630256cfc4422573382b1da7b7a0acf85614393",
+    "gate_accepted": false
+  },
+  {
+    "id": "EF02",
+    "task": "مكون حفظ أحمر/محايد/أخضر/أبيض ومقاومة التكرار وتعديل متأخر",
+    "status": "implemented_component_tested",
+    "commit": "4630256cfc4422573382b1da7b7a0acf85614393",
+    "gate_accepted": false
+  },
+  {
+    "id": "EF03",
+    "task": "تنقل آمن داخل محرر الكتالوج دون إغلاق بعد الحفظ",
+    "status": "implemented_static_only_runtime_pending",
+    "commit": "4630256cfc4422573382b1da7b7a0acf85614393",
+    "gate_accepted": false
+  },
+  {
+    "id": "EF04",
+    "task": "تطبيق الحفظ المستمر على ملف الشركة والسياسة المالية",
+    "status": "implemented_static_only_runtime_pending",
+    "commit": "4630256cfc4422573382b1da7b7a0acf85614393",
+    "gate_accepted": false
+  },
+  {
+    "id": "EF05",
+    "task": "إغلاق فئة التوصيل المحلية بعد نجاح الحفظ فقط",
+    "status": "implemented_static_only_runtime_pending",
+    "commit": "4630256cfc4422573382b1da7b7a0acf85614393",
+    "gate_accepted": false
+  },
+  {
+    "id": "EF06",
+    "task": "تعميم مدروس على باقي الأسطح دون كسر المفاتيح والنتائج غير المؤكدة",
+    "status": "open_internal",
+    "gate_accepted": false
+  },
+  {
+    "id": "EF07",
+    "task": "استكمال استرداد الطلب القائم والمصالحة المالية والمخزنية",
+    "status": "blocked_owner_authorization_and_independent_payout_evidence",
+    "gate_accepted": false
+  },
+  {
+    "id": "EF08",
+    "task": "G1 الإقفال/الافتتاح وG2 مستندات السداد التاريخي",
+    "status": "open_existing_financial_evidence_requirements",
+    "gate_accepted": false
+  },
+  {
+    "id": "EF09",
+    "task": "G4 التقارير والمصالحة وG5 تكامل الخادم",
+    "status": "open_internal_and_external_as_in_remaining_work",
+    "gate_accepted": false
+  },
+  {
+    "id": "EF10",
+    "task": "G6 الاختبارات الأصلية والبناء والتوقيع والنشر",
+    "status": "blocked_release_gate_hosts_keys_and_credentials",
+    "gate_accepted": false
+  }
+]

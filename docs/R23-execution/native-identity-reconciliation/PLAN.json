@@ -1,0 +1,14 @@
+{
+  "existing_task": "SMART-ID-P1",
+  "base_commit": "b823e1f0b7f7d80b0458a6f9ea0470f80d8a0a82",
+  "new_duplicate_tasks": 0,
+  "scope": "Explicit selected canonical login/contact/credential/status reconciliation. Original IDs/owner flags preserved. No source roles/definitions/business grants applied. Reuse sealed endpoint, owner proof and existing review dialog.",
+  "acceptance": [
+    "Signed read-only field-delta preview; redact credential material; global-account warning; no selected targets by default.",
+    "Separate CAS commit with immutable receipt and audit; atomically revoke sessions on login/credential/status changes; preserve last effective manager.",
+    "No stale-target approvals, collision/ID reassignment, phone ownership claims, historical replay writes, local source/outbox/restore-hold mutations.",
+    "Server and Dart negative tests, real Dart sealed HTTP, current schema/upgrade proof, retained regressions and exhaustive Dart partition analysis."
+  ],
+  "production_ready": false,
+  "release_built": false
+}

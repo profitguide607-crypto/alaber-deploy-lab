@@ -1,0 +1,32 @@
+{
+  "asset_sha256": "f5ffbaf4f2679fa9180b0758c637c2f8fc8828300f95129badf213a028fb37bb",
+  "files": 145,
+  "uncompressed_bytes": 254220318,
+  "interesting": [
+    {
+      "path": "include/node/node_version.h",
+      "bytes": 4247
+    },
+    {
+      "path": "include/node/cppgc/internal/persistent-node.h",
+      "bytes": 6206
+    },
+    {
+      "path": "include/node/node.h",
+      "bytes": 74919
+    },
+    {
+      "path": "bin/arm64-v8a/libnode.so",
+      "bytes": 87472464
+    },
+    {
+      "path": "bin/x86_64/libnode.so",
+      "bytes": 85885640
+    },
+    {
+      "path": "bin/armeabi-v7a/libnode.so",
+      "bytes": 79439076
+    }
+  ],
+  "free_bytes": 328314880
+}

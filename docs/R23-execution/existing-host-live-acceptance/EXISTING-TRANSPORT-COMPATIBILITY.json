@@ -1,0 +1,24 @@
+{
+  "source": "server/src/http/native-identity-route.ts",
+  "existing_endpoint": "/v1/native/identity/import",
+  "client_transport": "app/lib/core/networking/native_identity_transport_io.dart",
+  "existing_client_owner": "app/lib/core/networking/native_host_process_io.dart",
+  "quarantine": "server/src/http/native-host-security.ts",
+  "witness_service": "server/src/data-witness/witness-service.ts",
+  "evidence": [
+    "evidence/existing-transport-tests.txt",
+    "server/test/data-witness-existing-transport-readonly.test.mjs"
+  ],
+  "findings": [
+    "Native client exclusively uses loopback 127.0.0.1 with private launch nonce/workspace and health proof; arbitrary configured cloud default cannot substitute for authenticated native channel.",
+    "Existing native route dispatches identity/permission/definition/account/policy/settings commands, not witness frames. Witness service is not imported into runtime module or native dispatcher.",
+    "All 3 witness protocols in plaintext are rejected 423; the same protocols inside VALID existing encrypted framing are rejected 400 before ANY database property is accessed. This is a negative compatibility result, NOT active connection.",
+    "Seven tests use only Fastify.inject with app.server.listening=false and a database-access trap (zero touches). No new port, server process, HTTP route, DB, migration or production key is created."
+  ],
+  "actual_connection_established": false,
+  "actual_server_CAS_proved": false,
+  "live_CAS_attempted": false,
+  "why_no_live_attempt": "No authenticated owner runtime endpoint/channel/nonce/workspace/capsule or access available. Sending a live write to a guessed default URL is not authorized host identification. Existing source contract rejects frames.",
+  "API_or_dispatch_extended": false,
+  "no_new_server_started": true
+}

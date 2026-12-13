@@ -1,0 +1,148 @@
+{
+  "run": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42984225475",
+  "status": "completed",
+  "conclusion": "success",
+  "source_commit": "df49ff3a37c6a47732d6a41de490ba0a5c5f6063",
+  "workflow_source_matches": true,
+  "actions_probe_artifacts": [],
+  "draft_release": {
+    "id": 441392653,
+    "draft": false,
+    "prerelease": true,
+    "url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/tag/alaber-review-b59-df49ff3a37c6",
+    "assets": [
+      {
+        "name": "AlABER-Android-3.1.0-b59-arm64.apk",
+        "size": 40987166,
+        "digest": "sha256:9cc6660149d64b909bf1923bd06b7708227bca8753c5d1e9c64f8e22292210de"
+      },
+      {
+        "name": "AlABER-Android-3.1.0-b59-arm64.apk.signing.txt",
+        "size": 1053,
+        "digest": "sha256:10967b982612ceecc889a872ff78b822c17b3a72ff2647f746b6f426f96fcffc"
+      },
+      {
+        "name": "AlABER-Android-3.1.0-b59-armv7.apk",
+        "size": 39825078,
+        "digest": "sha256:f1d272468652f467551940819eeb2cee394a4797db8f6cadec4dcf59a8590dfe"
+      },
+      {
+        "name": "AlABER-Android-3.1.0-b59-armv7.apk.signing.txt",
+        "size": 1053,
+        "digest": "sha256:10967b982612ceecc889a872ff78b822c17b3a72ff2647f746b6f426f96fcffc"
+      },
+      {
+        "name": "AlABER-Linux-3.1.0-b59-review.tar.gz",
+        "size": 80307692,
+        "digest": "sha256:f6749136318325d949c9a287c5d7a2a38a12a33c3528fe9db9d6b81909e15950"
+      },
+      {
+        "name": "AlABER-Source-3.1.0-b59.zip",
+        "size": 94544475,
+        "digest": "sha256:2e982bf68f880eb56e9b4eb7321c098580aea2cbe546ef72d8c4caf2945a5e63"
+      },
+      {
+        "name": "AlABER-Web-V26-3.1.0-b59.zip",
+        "size": 18778020,
+        "digest": "sha256:b0747044bc6bf7e783a9875232e4e224e196b86411b554ead4e267820c2bd5d0"
+      },
+      {
+        "name": "android-DELIVERY-MANIFEST.json",
+        "size": 1398,
+        "digest": "sha256:3ca67ea5456898fcaa604583482d704af2e4dfd76f96f311e7694681e2c13b2f"
+      },
+      {
+        "name": "android-SHA256SUMS.txt",
+        "size": 202,
+        "digest": "sha256:f431262777cfda87f81f8999505ee13d2458bbe19c00b303c4eb7551400a4452"
+      },
+      {
+        "name": "android-SOURCE-REVIEW.json",
+        "size": 133,
+        "digest": "sha256:2801d7757199b8ecef8bd2c517cd59af366d1fc53b128656ebf627b0c52f1df0"
+      },
+      {
+        "name": "android-VERSION-VERIFIED.json",
+        "size": 180,
+        "digest": "sha256:909e88b0b1bbfc4658a6389a52858ef02fe0ce8c944d6a5927a05512d6fbcaed"
+      },
+      {
+        "name": "native-capsule.json",
+        "size": 393,
+        "digest": "sha256:184ea3d4329787fdba08e1eea3af6a82f23218fac33af9b165cf8bd9ef52ea8e"
+      },
+      {
+        "name": "native-DELIVERY-MANIFEST.json",
+        "size": 891,
+        "digest": "sha256:d34be4b3ab96a94037108d2ee1c7bcfd5519952ba2bb9bdfbde5405eeb9b786f"
+      },
+      {
+        "name": "native-SHA256SUMS.txt",
+        "size": 103,
+        "digest": "sha256:cb12c69bc268da381afc640c059bb61c9901889ee04402e37078d6de1f12f79d"
+      },
+      {
+        "name": "native-SOURCE-REVIEW.json",
+        "size": 158,
+        "digest": "sha256:3640e55cbfed00ccd6d1d57334695ee58bafce01b3067eeba1d7555ffbb41b18"
+      },
+      {
+        "name": "native-VERSION-VERIFIED.json",
+        "size": 182,
+        "digest": "sha256:45a1cc35de2cbc98282238847cd9b1c230d0b6b130de5dc7b6cdfb6a22c9d231"
+      },
+      {
+        "name": "sqlite-native-verification.json",
+        "size": 951,
+        "digest": "sha256:caee38b1cd2a1215d776f53571c8b6ef4bd0c3a2e91ea7adc37b1d1c068c706d"
+      },
+      {
+        "name": "web-DELIVERY-MANIFEST.json",
+        "size": 452,
+        "digest": "sha256:35b9a57ff9dcb0a61566d0b1fdb29d73f8ef0a1cfe21034df3e98eb864847d2d"
+      },
+      {
+        "name": "web-VERSION-VERIFIED.json",
+        "size": 175,
+        "digest": "sha256:ad5396c50899ec2d8e14e6e2878a9a24ab785e61a028069497276fe5f4bca8c6"
+      }
+    ]
+  },
+  "jobs": [
+    {
+      "id": 130401583205,
+      "name": "verify",
+      "status": "completed",
+      "conclusion": "success",
+      "failed_steps": []
+    },
+    {
+      "id": 130402289945,
+      "name": "native_linux",
+      "status": "completed",
+      "conclusion": "success",
+      "failed_steps": []
+    },
+    {
+      "id": 130402289955,
+      "name": "android",
+      "status": "completed",
+      "conclusion": "success",
+      "failed_steps": []
+    },
+    {
+      "id": 130402290075,
+      "name": "web",
+      "status": "completed",
+      "conclusion": "success",
+      "failed_steps": []
+    },
+    {
+      "id": 130408035689,
+      "name": "publish_review",
+      "status": "completed",
+      "conclusion": "success",
+      "failed_steps": []
+    }
+  ]
+}

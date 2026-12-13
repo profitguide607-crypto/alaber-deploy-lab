@@ -1,0 +1,38 @@
+{
+  "source_commit": "e50757bde8f578ce90a4bcbc0773cd94ae66faa9",
+  "actual_full_application": true,
+  "isolated_cloned_profile": true,
+  "bank_wallet_add_save_edit_publish_and_checkout": true,
+  "public_company_accounts_and_reference_labels_visible": true,
+  "linked_ledger_codes": [
+    "1110",
+    "1130"
+  ],
+  "bank_disable_hides_payment_method": true,
+  "shipping_archive_reactivate": true,
+  "shipping_currency_usd_filtered_for_yer_order": true,
+  "shipping_edit_name_fee_and_total": {
+    "items": 100,
+    "fee": 25,
+    "total": 125,
+    "counted_once": true
+  },
+  "customer_search_correctly_labeled_empty_state": true,
+  "new_orders": 0,
+  "new_receipts": 0,
+  "new_journals": 0,
+  "financial_collection_verified": false,
+  "full_sales_cycle_accepted": false,
+  "production_build_accepted": false,
+  "new_gates_accepted": 0,
+  "ui_errors_final_session": [],
+  "evidence": [
+    "full-app-final.txt",
+    "shipping-finish.txt",
+    "final-fee-and-customer.txt",
+    "ui/bank-final-checkout.png",
+    "ui/wallet-final-checkout.png",
+    "ui/shipping-verified-total125.png"
+  ],
+  "instrumentation_corrections": "Some initial attempts missed Flutter numeric input or exact menu/tooltip semantics; no ambiguous business save was retried. Prior rejected forms and fee5/total105 diagnostic preserved."
+}

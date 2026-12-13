@@ -1,0 +1,21 @@
+{
+  "mode": "isolated_copy_schema_migration_not_functional_acceptance",
+  "source_database_opened_by_test": false,
+  "copy_from_version": "066",
+  "applied_required_versions": [
+    "067",
+    "068"
+  ],
+  "original_columns_and_data_preserved": true,
+  "prior_migration_checksums_preserved": true,
+  "idempotent": true,
+  "integrity_check": "ok",
+  "foreign_key_check": 0,
+  "ddl_rollback_verified": true,
+  "pre_migration_backup_restore_verified": true,
+  "new_payment_profiles": 0,
+  "new_business_documents": 0,
+  "passed": true
+}
+(node:238169) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

@@ -1,0 +1,24 @@
+{
+  "command": [
+    "/home/user/sdk/flutter/bin/cache/dart-sdk/bin/dartaotruntime",
+    "--old_gen_heap_size=1250",
+    "/home/user/sdk/flutter/bin/cache/dart-sdk/bin/snapshots/dart2js_aot.dart.snapshot",
+    "--platform-binaries=/home/user/sdk/flutter/bin/cache/flutter_web_sdk/kernel",
+    "--invoker=flutter_tool",
+    "-Ddart.vm.product=true",
+    "-DAPI_BASE_URL=http://127.0.0.1:18616/v1",
+    "-DFLUTTER_WEB_USE_SKIA=true",
+    "-DFLUTTER_WEB_USE_SKWASM=false",
+    "--no-source-maps",
+    "--native-null-assertions",
+    "-O1",
+    "--minify",
+    "-o",
+    "/home/user/round17-closure/compiler-probe/main.dart.js",
+    "/home/user/proj/extracted/Alaber-A26.20.206-main/app/.dart_tool/flutter_build/bd304f72800a9370cc87d3b817d3b7ec/app.dill"
+  ],
+  "exit_code": 253,
+  "elapsed_seconds": 30.884075681999093,
+  "child_max_rss_kib": 1370896,
+  "output_exists": false
+}

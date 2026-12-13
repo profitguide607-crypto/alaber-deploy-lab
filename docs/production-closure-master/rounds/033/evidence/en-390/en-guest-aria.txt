@@ -1,0 +1,21 @@
+- heading "Account" [level=2]
+- button "البحث في المنتجات"
+- button "الإشعارات"
+- group:
+  - button "Create account"
+  - group "Link your store visit to this account Review your store visit before confirming the link. This step does not transfer this device’s cart or orders, activate an account or verify a phone number. Connect to the store and select the matching company. This device’s data will not be transferred.":
+    - button "Continue your store visit" [disabled]
+  - button "الرسائل وخدمة العملاء محادثات فردية ومجموعات داخل التطبيق"
+  - text: عميل زائر
+  - button "Notifications View and manage your notifications"
+  - switch "Dark appearance Save preference on this device"
+  - button "Distribution and partners"
+  - button "Delivery addresses"
+  - button "About and share the app"
+  - button "Sign out"
+- tablist:
+  - tab "Home"
+  - tab "Categories"
+  - tab "My orders"
+  - tab "Cart"
+  - tab "Account" [selected]

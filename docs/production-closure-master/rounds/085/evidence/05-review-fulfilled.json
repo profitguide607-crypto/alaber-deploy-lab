@@ -1,0 +1,43 @@
+{
+  "round": 85,
+  "step": 5,
+  "method": "POST",
+  "path": "/v1/companies/company-1/return-requests/4d92e5df-c8be-405f-99be-d4d80cadb645/review",
+  "actor": "company employee (role-admin JWT)",
+  "status": 201,
+  "body": {
+    "id": "4d92e5df-c8be-405f-99be-d4d80cadb645",
+    "company_id": "company-1",
+    "order_id": "r85e-order-b",
+    "user_id": "ff9b1985-478e-4c4f-bce5-5972ba7e6f19",
+    "guest_session_id": null,
+    "principal_key": "user:ff9b1985-478e-4c4f-bce5-5972ba7e6f19",
+    "reason": "المنتج غير مطابق للوصف ويحتاج إرجاعًا موثقًا",
+    "manual_policy_review": 1,
+    "created_at": "2026-11-24T23:02:46.741Z",
+    "state": "fulfilled",
+    "revision": 1,
+    "decision_note": "قُبل الطلب بعد ربطه بمستند المرتجع المعتمد",
+    "sales_return_id": "e6012aa1-e5d4-49da-b360-2e4a0c8c4710"
+  },
+  "audit_log": [
+    {
+      "id": "d0a3c27d-244d-41d6-b097-b2087d6127a4",
+      "actor_user_id": "ff9b1985-478e-4c4f-bce5-5972ba7e6f19",
+      "action": "customer.return.requested",
+      "entity_type": "return_request",
+      "entity_id": "4d92e5df-c8be-405f-99be-d4d80cadb645",
+      "metadata_json": "{\"companyId\":\"company-1\",\"orderId\":\"r85e-order-b\",\"manualPolicyReview\":true,\"guestSessionId\":null}",
+      "created_at": "2026-11-24T23:02:46.741Z"
+    },
+    {
+      "id": "b460c2b2-90be-44b9-8cff-6550968bb147",
+      "actor_user_id": "fd435c00-c14f-4eba-b5ab-47b4922c1853",
+      "action": "customer.return.reviewed",
+      "entity_type": "return_request",
+      "entity_id": "4d92e5df-c8be-405f-99be-d4d80cadb645",
+      "metadata_json": "{\"companyId\":\"company-1\",\"state\":\"fulfilled\",\"revision\":1}",
+      "created_at": "2026-11-24T23:02:46.751Z"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "stage": "done",
+  "checks": {
+    "no_external_requests": true,
+    "no_missing_assets": true,
+    "no_page_errors": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [],
+  "font_assets": [
+    "/assets/assets/fonts/NotoEmoji-Variable.ttf"
+  ],
+  "baseline_commit": "2336fb08a70067250510a39df9692727ec66c5cb",
+  "main_js_sha256": "8e07246931cc8baa401cec2b15cb89016c9b17d75ee8e9db7979416deb0db6f1",
+  "limits": {
+    "local_only": true,
+    "profile": true,
+    "physical_android": false,
+    "live_sync": false,
+    "fixture_injection": false,
+    "business_transactions_created": false,
+    "actors_created_through_ui": []
+  },
+  "api": [],
+  "localFontResponses": [
+    {
+      "path": "/font-fallback/roboto/v32/KFOmCnqEu92Fr1Me4GZLCzYlKw.woff2",
+      "status": 200
+    },
+    {
+      "path": "/font-fallback/notosanssymbols2/v24/I_uyMoGduATTei9eI8daxVHDyfisHr71-vrgfE71.woff2",
+      "status": 200
+    }
+  ],
+  "language": "ar",
+  "roles": {},
+  "platform": "Chromium / compiled web / LOCAL",
+  "viewport": {
+    "width": 390,
+    "height": 1050
+  },
+  "method": "browser automation exercising visual UI, no human/device acceptance",
+  "cases": [],
+  "ok": true
+}

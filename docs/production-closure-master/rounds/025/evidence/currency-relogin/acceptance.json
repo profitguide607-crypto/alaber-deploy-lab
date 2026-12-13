@@ -1,0 +1,32 @@
+{
+  "stage": "done",
+  "checks": {
+    "new_currency_visible": true,
+    "currency_code_immutable": true,
+    "edited_names_visible": true,
+    "definition_persists_after_reload": true,
+    "no_external_requests": true,
+    "no_page_errors": true,
+    "no_missing_assets": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [],
+  "font_assets": [
+    "/assets/assets/fonts/NotoEmoji-Variable.ttf",
+    "/assets/assets/fonts/NotoEmoji-Variable.ttf"
+  ],
+  "baseline_commit": "02e886864f0b1167539bb5fff5ab368535edc0e9",
+  "main_js_sha256": "0691ef3ebb91ec30cf6346024aec6382df462f3142d672e55d8881f6dcb823ac",
+  "limits": {
+    "local_only": true,
+    "profile": true,
+    "physical_android": false,
+    "live_sync": false,
+    "fixture_injection": false,
+    "business_transactions_created": false,
+    "actors_created_through_ui": []
+  },
+  "api": [],
+  "ok": true
+}

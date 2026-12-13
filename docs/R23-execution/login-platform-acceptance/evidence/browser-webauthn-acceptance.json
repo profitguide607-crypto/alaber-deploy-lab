@@ -1,0 +1,20 @@
+{
+  "browser": "Chromium with CDP CTAP2 virtual authenticator",
+  "registration": true,
+  "actual_browser_api_used": true,
+  "physical_hardware": false,
+  "assertion_after_reload": true,
+  "mismatch": true,
+  "expired": true,
+  "deleted": true,
+  "private_keys_exported": false,
+  "external_requests": false,
+  "public_deployment": false,
+  "compiled_flutter_app_tested": false,
+  "requests": [
+    "/",
+    "/alaber_identity.js",
+    "/",
+    "/alaber_identity.js"
+  ]
+}

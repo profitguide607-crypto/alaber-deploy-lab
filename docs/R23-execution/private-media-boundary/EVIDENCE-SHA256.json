@@ -1,0 +1,50 @@
+{
+  "normalization_with_raw_logs_preserved": [
+    {
+      "readable": "evidence/session-before.txt",
+      "original_gzip": "evidence/session-before.txt.gz",
+      "original_sha256": "54265b76c9cf87520252e17a6f0cd9f4bb738acd0cc5f7e72ba5a69d97f0fb2f"
+    },
+    {
+      "readable": "evidence/typescript-analysis.txt",
+      "original_gzip": "evidence/typescript-analysis.txt.gz",
+      "original_sha256": "ce9ea94e5084192277c515260d38972beb0fd9e6f739f3a123be60a4882723d2"
+    },
+    {
+      "readable": "evidence/typescript-build.txt",
+      "original_gzip": "evidence/typescript-build.txt.gz",
+      "original_sha256": "e219eaba09f0c10749693956b37d943b3cfd11bbbb3bc12b8d6a0fbe24568965"
+    },
+    {
+      "readable": "evidence/unified-flutter-analyze.txt",
+      "original_gzip": "evidence/unified-flutter-analyze.txt.gz",
+      "original_sha256": "454709ed5f2b2037a18faeeeca6deb771cf58d909628019a9d8eb012064f6038"
+    }
+  ],
+  "files": {
+    "CLOSURE-SEQUENCE.json": "82539ecb0bf01f0caa511364d4bf4056c9fd01886fc89c941541f22b0321b5d1",
+    "PRESERVATION.json": "e62fd34df3ae6f39c7b8b4930b53830514ae650616f9b9981ee230cfcdd35b29",
+    "REPORT-AR.txt": "a9c7efc2985f76ade205ca678c8690b714ef00b5ad1a8c3920c8a975569443d8",
+    "STATUS.json": "e3944d28887c28508cb30e140c6530e101f50c5cca3d91faa450e443f2ffab0a",
+    "STORAGE-BINDING-BLOCKER.json": "ad441f9a88672189b6fb60ca4b8059eb85f4c7fcd37e6695afb25c8734856654",
+    "TECHNICAL-REVIEWS.json": "6f583b638fe5b28601a228411c0ede37ad0fcee5c53495c8638a5e461ea743ff",
+    "evidence/clean-source.json": "08d924eb7b367a221ec12a8a0e7ad572d42b518295371f32430d87383ec6b09a",
+    "evidence/dart-fixes.txt": "1594771d6f9c707abe4863660dbed05bf1d05fd383446e74537e44a523399d37",
+    "evidence/dart-format-compatibility.txt": "04a4a6e92cff44504d8d3647ede8b590afe27bab14b7707151394bcf289d0c8d",
+    "evidence/final-verification.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "evidence/flutter-final-tests.txt": "f99c7791e5997ba183b03f6650b75c5674a125fd3fcd4e34d6062ff56d573735",
+    "evidence/flutter-media-final-tests.txt": "4cd490179b9393b51e5100a884b9f542e7a63d555cf2b320330ab5fb925f5311",
+    "evidence/line-limits.txt": "eea3ef41a17be407f6729d7d2bae23317aa8364b8f261fbe2eaf2351ffb5d957",
+    "evidence/server-final-tests.txt": "c702b32347db81b06d4093180209c13da5d59f011cfa4eb855c519856d263f16",
+    "evidence/session-before.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "evidence/session-before.txt": "261836ef88bc60a50c42c47e61e1c6c0133da7e107399e2f7a3d3427f3869a74",
+    "evidence/session-before.txt.gz": "d2a435a7c3bb5c238dc8545031490e39f6265dc0ea1fb9c4268aad950b906202",
+    "evidence/typescript-analysis.txt": "96743eeb998e0b0a8118de85fe4fdb8c593591775a058e62fb3f5702c37b921c",
+    "evidence/typescript-analysis.txt.gz": "0ea19c5e16dd95d916750a4553b1eaa7a8b4a7b9c710c5bc66d9765f6fc1b0fc",
+    "evidence/typescript-build.txt": "0b1d40315898e4706696c3057e933b408be89c6aeb262f75afb61df8c2c957d5",
+    "evidence/typescript-build.txt.gz": "9913c87bcb69f046d3149ebe8df77cfd9b1e5edda08413360ec9f41a9408e07c",
+    "evidence/unified-flutter-analyze.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "evidence/unified-flutter-analyze.txt": "15adece6372ffb9f353324209629e6debde79a73069b917f82ce2382c01d91db",
+    "evidence/unified-flutter-analyze.txt.gz": "df5fd2f34b50ba9ad936467afa51bf24053707c9645d528a2bf68bee2d95d87d"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "tested_sha": "dd9a72ea74a18b369ea581a63a35b4c658c444bb",
+  "sale": {
+    "stage": "complete",
+    "checks": {
+      "ownerLogin": true,
+      "changedPassword": true,
+      "chooserAccepted": true,
+      "restored": true,
+      "warehouse": true,
+      "item": true,
+      "customer": true,
+      "pending": true,
+      "exported": true
+    },
+    "errors": [],
+    "failedRequests": [],
+    "bundleSha": "ef0640354233c1bfec28a29c14744cc0d834b27f631ef069384690686584aa79",
+    "warehouseOptions": [
+      "    - menuitem \"NOVA2 — نوفا كلير\"",
+      "    - menuitem \"QA20-C1-1 — مستودع فحص QA20-C1-1\"",
+      "    - menuitem \"QA20-C1-2 — مستودع فحص QA20-C1-2\"",
+      "    - menuitem \"MAIN — المستودع الرئيسي\""
+    ],
+    "itemOptions": [
+      "    - menuitem \"NOV-AC-001 — كريم نوفاكلير لحب الشباب\""
+    ],
+    "customerOptions": [
+      "    - menuitem \"عميل تجربة (cash)\""
+    ],
+    "exportSha": "49f981ded06bab0cc189515a3d1c289e3c603c405eacd64416f03f848d3df718"
+  },
+  "cross_device_restore": {
+    "stage": "restore",
+    "checks": {
+      "ownerLogin": true,
+      "changedPassword": true,
+      "chooserAccepted": true
+    },
+    "errors": [],
+    "failedRequests": [],
+    "bundleSha": "ef0640354233c1bfec28a29c14744cc0d834b27f631ef069384690686584aa79",
+    "error": "locator.click: Timeout 28000ms exceeded.\nCall log:\n  - waiting for getByRole('textbox', { name: 'RESTORE', exact: true })\n"
+  },
+  "cross_device_restore_outcome": "BLOCKED_PENDING_SYNC_DEVICE_BOUNDARY",
+  "isolated_company_restore": false,
+  "live_sync_verified": false,
+  "gate_exit": 1,
+  "software_open": 40,
+  "production_accepted": 15
+}

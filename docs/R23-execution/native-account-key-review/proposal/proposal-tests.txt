@@ -1,0 +1,438 @@
+TAP version 13
+# (node:26671) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: <=082 schema is sufficient; two mechanical checks and first approval are read-only; only second message binds selected null keys atomically
+ok 1 - <=082 schema is sufficient; two mechanical checks and first approval are read-only; only second message binds selected null keys atomically
+  ---
+  duration_ms: 220.698254
+  type: 'test'
+  ...
+# Subtest: old second-approval receipt is rejected and cannot rewrite a later administrative change
+ok 2 - old second-approval receipt is rejected and cannot rewrite a later administrative change
+  ---
+  duration_ms: 220.381757
+  type: 'test'
+  ...
+# Subtest: account-key guard missing-review1 rejects without canonical effects
+ok 3 - account-key guard missing-review1 rejects without canonical effects
+  ---
+  duration_ms: 215.539876
+  type: 'test'
+  ...
+# Subtest: account-key guard missing-review2 rejects without canonical effects
+ok 4 - account-key guard missing-review2 rejects without canonical effects
+  ---
+  duration_ms: 216.110281
+  type: 'test'
+  ...
+# Subtest: account-key guard missing-approval1 rejects without canonical effects
+ok 5 - account-key guard missing-approval1 rejects without canonical effects
+  ---
+  duration_ms: 213.170726
+  type: 'test'
+  ...
+# Subtest: account-key guard not-approved rejects without canonical effects
+ok 6 - account-key guard not-approved rejects without canonical effects
+  ---
+  duration_ms: 210.340386
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-review1-proof rejects without canonical effects
+ok 7 - account-key guard wrong-review1-proof rejects without canonical effects
+  ---
+  duration_ms: 219.758383
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-review2-proof rejects without canonical effects
+ok 8 - account-key guard wrong-review2-proof rejects without canonical effects
+  ---
+  duration_ms: 213.805541
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-approval1-proof rejects without canonical effects
+ok 9 - account-key guard wrong-approval1-proof rejects without canonical effects
+  ---
+  duration_ms: 213.081573
+  type: 'test'
+  ...
+# Subtest: account-key guard changed-challenge rejects without canonical effects
+ok 10 - account-key guard changed-challenge rejects without canonical effects
+  ---
+  duration_ms: 215.71233
+  type: 'test'
+  ...
+# Subtest: account-key guard stale-target rejects without canonical effects
+ok 11 - account-key guard stale-target rejects without canonical effects
+  ---
+  duration_ms: 222.480239
+  type: 'test'
+  ...
+# Subtest: account-key guard stale-owner rejects without canonical effects
+ok 12 - account-key guard stale-owner rejects without canonical effects
+  ---
+  duration_ms: 213.371562
+  type: 'test'
+  ...
+# Subtest: account-key guard expired rejects without canonical effects
+ok 13 - account-key guard expired rejects without canonical effects
+  ---
+  duration_ms: 214.400843
+  type: 'test'
+  ...
+# Subtest: account-key guard unknown-field rejects without canonical effects
+ok 14 - account-key guard unknown-field rejects without canonical effects
+  ---
+  duration_ms: 207.672821
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-workspace rejects without canonical effects
+ok 15 - account-key guard wrong-workspace rejects without canonical effects
+  ---
+  duration_ms: 208.224063
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-owner rejects without canonical effects
+ok 16 - account-key guard wrong-owner rejects without canonical effects
+  ---
+  duration_ms: 211.714511
+  type: 'test'
+  ...
+# Subtest: account-key guard empty-selection rejects without canonical effects
+ok 17 - account-key guard empty-selection rejects without canonical effects
+  ---
+  duration_ms: 210.813616
+  type: 'test'
+  ...
+# Subtest: account-key guard duplicate-account rejects without canonical effects
+ok 18 - account-key guard duplicate-account rejects without canonical effects
+  ---
+  duration_ms: 213.774078
+  type: 'test'
+  ...
+# Subtest: account-key guard duplicate-key rejects without canonical effects
+ok 19 - account-key guard duplicate-key rejects without canonical effects
+  ---
+  duration_ms: 213.890426
+  type: 'test'
+  ...
+# Subtest: account-key guard unknown-key rejects without canonical effects
+ok 20 - account-key guard unknown-key rejects without canonical effects
+  ---
+  duration_ms: 208.704037
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-type rejects without canonical effects
+ok 21 - account-key guard wrong-type rejects without canonical effects
+  ---
+  duration_ms: 216.31809
+  type: 'test'
+  ...
+# Subtest: account-key guard foreign-id rejects without canonical effects
+ok 22 - account-key guard foreign-id rejects without canonical effects
+  ---
+  duration_ms: 223.034386
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-currency rejects without canonical effects
+ok 23 - account-key guard wrong-currency rejects without canonical effects
+  ---
+  duration_ms: 217.110192
+  type: 'test'
+  ...
+# Subtest: account-key guard changed-source-credential rejects without canonical effects
+ok 24 - account-key guard changed-source-credential rejects without canonical effects
+  ---
+  duration_ms: 206.639912
+  type: 'test'
+  ...
+# Subtest: account-key guard wrong-protocol-type rejects without canonical effects
+ok 25 - account-key guard wrong-protocol-type rejects without canonical effects
+  ---
+  duration_ms: 208.562258
+  type: 'test'
+  ...
+# Subtest: source duplicate-account check rejects a fresh two-key plan before any proof is issued
+ok 26 - source duplicate-account check rejects a fresh two-key plan before any proof is issued
+  ---
+  duration_ms: 214.044811
+  type: 'test'
+  ...
+# Subtest: audit failure is reached after both metadata writes and rolls accounts and receipt back together; stale approvals cannot be reused
+ok 27 - audit failure is reached after both metadata writes and rolls accounts and receipt back together; stale approvals cannot be reused
+  ---
+  duration_ms: 228.038558
+  type: 'test'
+  ...
+# Subtest: foreign existing canonical key is never overwritten and a foreign account holding requested key is never displaced
+ok 28 - foreign existing canonical key is never overwritten and a foreign account holding requested key is never displaced
+  ---
+  duration_ms: 217.573975
+  type: 'test'
+  ...
+# Subtest: 1502 neutral chart accounts and their separate currency definitions are preserved without expanding response limits
+ok 29 - 1502 neutral chart accounts and their separate currency definitions are preserved without expanding response limits
+  ---
+  duration_ms: 500.465944
+  type: 'test'
+  ...
+# Subtest: all contract types pass source checks; oversized 8 KiB review rejects without writes instead of widening transport
+ok 30 - all contract types pass source checks; oversized 8 KiB review rejects without writes instead of widening transport
+  ---
+  duration_ms: 226.670189
+  type: 'test'
+  ...
+# Subtest: oversized 1 MiB request cannot bypass current bound
+ok 31 - oversized 1 MiB request cannot bypass current bound
+  ---
+  duration_ms: 214.886838
+  type: 'test'
+  ...
+# Subtest: inactive candidate has no HTTP/application imports; migration 083 is neither needed nor instantiated by this suite
+ok 32 - inactive candidate has no HTTP/application imports; migration 083 is neither needed nor instantiated by this suite
+  ---
+  duration_ms: 0.757125
+  type: 'test'
+  ...
+# Subtest: AK-SELF-01 manual key cannot gain approval provenance via mixed plan with client echo null
+ok 33 - AK-SELF-01 manual key cannot gain approval provenance via mixed plan with client echo null
+  ---
+  duration_ms: 213.066416
+  type: 'test'
+  ...
+# Subtest: AK-SELF-01 manual key cannot gain approval provenance via mixed plan with client echo assets
+ok 34 - AK-SELF-01 manual key cannot gain approval provenance via mixed plan with client echo assets
+  ---
+  duration_ms: 212.785568
+  type: 'test'
+  ...
+# Subtest: original immutable key can be reviewed but is not claimed as a newly approved binding
+ok 35 - original immutable key can be reviewed but is not claimed as a newly approved binding
+  ---
+  duration_ms: 219.317674
+  type: 'test'
+  ...
+# Subtest: legitimate prior receipt proves an existing key without claiming it again in a later mixed operation
+ok 36 - legitimate prior receipt proves an existing key without claiming it again in a later mixed operation
+  ---
+  duration_ms: 215.628265
+  type: 'test'
+  ...
+# Subtest: receipt provenance refuses legacy-marker without extending trust
+ok 37 - receipt provenance refuses legacy-marker without extending trust
+  ---
+  duration_ms: 215.360633
+  type: 'test'
+  ...
+# Subtest: receipt provenance refuses row-count without extending trust
+ok 38 - receipt provenance refuses row-count without extending trust
+  ---
+  duration_ms: 216.922622
+  type: 'test'
+  ...
+# Subtest: receipt provenance refuses audit-mismatch without extending trust
+ok 39 - receipt provenance refuses audit-mismatch without extending trust
+  ---
+  duration_ms: 218.542737
+  type: 'test'
+  ...
+# Subtest: receipt provenance refuses authority-flag without extending trust
+ok 40 - receipt provenance refuses authority-flag without extending trust
+  ---
+  duration_ms: 224.473569
+  type: 'test'
+  ...
+# Subtest: receipt provenance refuses grants-flag without extending trust
+ok 41 - receipt provenance refuses grants-flag without extending trust
+  ---
+  duration_ms: 225.599618
+  type: 'test'
+  ...
+# Subtest: receipt provenance refuses business-flag without extending trust
+ok 42 - receipt provenance refuses business-flag without extending trust
+  ---
+  duration_ms: 211.910793
+  type: 'test'
+  ...
+# Subtest: receipt provenance refuses wrong-scope without extending trust
+ok 43 - receipt provenance refuses wrong-scope without extending trust
+  ---
+  duration_ms: 213.546043
+  type: 'test'
+  ...
+# Subtest: receipt provenance refuses wrong-owner without extending trust
+ok 44 - receipt provenance refuses wrong-owner without extending trust
+  ---
+  duration_ms: 216.147799
+  type: 'test'
+  ...
+# Subtest: receipt provenance refuses different-operation without extending trust
+ok 45 - receipt provenance refuses different-operation without extending trust
+  ---
+  duration_ms: 232.376461
+  type: 'test'
+  ...
+# Subtest: paged review preserves Arabic UTF-8 and original bytes; every page is bounded, read-only and required before both approvals
+ok 46 - paged review preserves Arabic UTF-8 and original bytes; every page is bounded, read-only and required before both approvals
+  ---
+  duration_ms: 266.973117
+  type: 'test'
+  ...
+# Subtest: paged account review rejects skip-first with no database writes
+ok 47 - paged account review rejects skip-first with no database writes
+  ---
+  duration_ms: 226.009329
+  type: 'test'
+  ...
+# Subtest: paged account review rejects negative with no database writes
+ok 48 - paged account review rejects negative with no database writes
+  ---
+  duration_ms: 218.215884
+  type: 'test'
+  ...
+# Subtest: paged account review rejects fractional with no database writes
+ok 49 - paged account review rejects fractional with no database writes
+  ---
+  duration_ms: 217.185978
+  type: 'test'
+  ...
+# Subtest: paged account review rejects past-last with no database writes
+ok 50 - paged account review rejects past-last with no database writes
+  ---
+  duration_ms: 226.467114
+  type: 'test'
+  ...
+# Subtest: paged account review rejects missing-index with no database writes
+ok 51 - paged account review rejects missing-index with no database writes
+  ---
+  duration_ms: 219.623384
+  type: 'test'
+  ...
+# Subtest: paged account review rejects wrong-index-type with no database writes
+ok 52 - paged account review rejects wrong-index-type with no database writes
+  ---
+  duration_ms: 218.793975
+  type: 'test'
+  ...
+# Subtest: paged account review rejects summary-proof with no database writes
+ok 53 - paged account review rejects summary-proof with no database writes
+  ---
+  duration_ms: 226.510188
+  type: 'test'
+  ...
+# Subtest: paged account review rejects summary-hash with no database writes
+ok 54 - paged account review rejects summary-hash with no database writes
+  ---
+  duration_ms: 223.334578
+  type: 'test'
+  ...
+# Subtest: paged account review rejects challenge with no database writes
+ok 55 - paged account review rejects challenge with no database writes
+  ---
+  duration_ms: 245.612223
+  type: 'test'
+  ...
+# Subtest: paged account review rejects stale-write with no database writes
+ok 56 - paged account review rejects stale-write with no database writes
+  ---
+  duration_ms: 230.046054
+  type: 'test'
+  ...
+# Subtest: paged account review rejects partial-approval with no database writes
+ok 57 - paged account review rejects partial-approval with no database writes
+  ---
+  duration_ms: 239.341182
+  type: 'test'
+  ...
+# Subtest: paged account review rejects new-preview with no database writes
+ok 58 - paged account review rejects new-preview with no database writes
+  ---
+  duration_ms: 244.481806
+  type: 'test'
+  ...
+# Subtest: paged account review rejects missing-summary with no database writes
+ok 59 - paged account review rejects missing-summary with no database writes
+  ---
+  duration_ms: 266.588106
+  type: 'test'
+  ...
+# Subtest: paged account review rejects unexpected-field with no database writes
+ok 60 - paged account review rejects unexpected-field with no database writes
+  ---
+  duration_ms: 234.048334
+  type: 'test'
+  ...
+# Subtest: retry of the most recently read page is idempotent without skipping unread pages
+ok 61 - retry of the most recently read page is idempotent without skipping unread pages
+  ---
+  duration_ms: 243.988123
+  type: 'test'
+  ...
+# Subtest: paged source and all signed fields become stale after audit failure rollback; fresh full review succeeds
+ok 62 - paged source and all signed fields become stale after audit failure rollback; fresh full review succeeds
+  ---
+  duration_ms: 305.644882
+  type: 'test'
+  ...
+# Subtest: paged page rejects expired owner review without writes
+ok 63 - paged page rejects expired owner review without writes
+  ---
+  duration_ms: 231.125607
+  type: 'test'
+  ...
+# Subtest: paged approval1 rejects expired owner review without writes
+ok 64 - paged approval1 rejects expired owner review without writes
+  ---
+  duration_ms: 242.648832
+  type: 'test'
+  ...
+# Subtest: paged approval2 rejects expired owner review without writes
+ok 65 - paged approval2 rejects expired owner review without writes
+  ---
+  duration_ms: 258.863312
+  type: 'test'
+  ...
+# Subtest: paged page stays bound to current workspace owner and target generation
+ok 66 - paged page stays bound to current workspace owner and target generation
+  ---
+  duration_ms: 232.523516
+  type: 'test'
+  ...
+# Subtest: paged approval1 stays bound to current workspace owner and target generation
+ok 67 - paged approval1 stays bound to current workspace owner and target generation
+  ---
+  duration_ms: 244.130739
+  type: 'test'
+  ...
+# Subtest: paged approval2 stays bound to current workspace owner and target generation
+ok 68 - paged approval2 stays bound to current workspace owner and target generation
+  ---
+  duration_ms: 249.038817
+  type: 'test'
+  ...
+# Subtest: connection-bound pages cannot be recovered from another authority connection even when source and target hashes match
+ok 69 - connection-bound pages cannot be recovered from another authority connection even when source and target hashes match
+  ---
+  duration_ms: 498.056855
+  type: 'test'
+  ...
+# Subtest: receipt insertion failure rolls all proposed keys back before the audit can be persisted
+ok 70 - receipt insertion failure rolls all proposed keys back before the audit can be persisted
+  ---
+  duration_ms: 243.695424
+  type: 'test'
+  ...
+# Subtest: a failure on the second account update rolls the first key back with no receipt or audit
+ok 71 - a failure on the second account update rolls the first key back with no receipt or audit
+  ---
+  duration_ms: 233.366185
+  type: 'test'
+  ...
+1..71
+# tests 71
+# suites 0
+# pass 71
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 16999.195451

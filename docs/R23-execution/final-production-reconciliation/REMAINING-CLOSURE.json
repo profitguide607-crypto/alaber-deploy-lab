@@ -1,0 +1,40 @@
+{
+  "note": "Do not relabel unimplemented software or unproved data authority as nonblocking environment-only tests. No previously closed source task reopened.",
+  "items": [
+    {
+      "id": "REGISTRATION",
+      "type": "UNIMPLEMENTED_SOFTWARE",
+      "evidence": "app/lib/app/app.dart /register redirects to /sign-in; legacy screen generates local OTP, shows code and claims success without durable account binding",
+      "impact": "Cannot claim unified customer registration or phone ownership complete",
+      "next": "Implement authority-backed registration using existing approved identity/storage contracts; no local OTP promotion"
+    },
+    {
+      "id": "AUTHORITY",
+      "type": "UNIMPLEMENTED_INTEGRATION_AND_INFRASTRUCTURE",
+      "evidence": "Existing transport rejects witness protocol; durable client remains unconnected; full-domain/LAN/identity authority gates recorded in task register",
+      "impact": "Cannot safely lift live authority/data quarantine by deleting guard conditions",
+      "next": "Wire approved real transport, prove scope and CAS on actual host; keep data/session/restore guards"
+    },
+    {
+      "id": "PRODUCTION_CONFIGURATION",
+      "type": "OWNER_INFRASTRUCTURE",
+      "evidence": "No production environment or approved API variables; production workflow signing slot names not configured although R20 owner signing slots exist",
+      "impact": "Protected production mode preconditions unmet; existing owner key can sign maximum candidate only",
+      "next": "Owner supplies approved live endpoint and authorizes mapping existing key through protected production environment; never request secrets in chat"
+    },
+    {
+      "id": "DEVICE_AND_BUSINESS_ACCEPTANCE",
+      "type": "OWNER_ENVIRONMENT",
+      "evidence": "No physical Android/Keystore/power-cut or authorized end-to-end business UI cycle in this environment",
+      "impact": "Scoped widgets and cryptographic checks do not establish real-device or business acceptance",
+      "next": "Owner tests on isolated device/profile with authorized UI data and backup; never delete existing app data"
+    },
+    {
+      "id": "SMART_ID",
+      "type": "UNIMPLEMENTED_SOFTWARE",
+      "evidence": "SMART-ID-P2/P3/P4/P5 and unified registration tasks are explicitly not implemented in the retained 48-item register",
+      "impact": "Not honest to classify these as hardware-only nonblocking tests",
+      "next": "Implement biometric device challenge, revocation, consent and passkey/recovery contracts in their tracked tasks before claiming these features"
+    }
+  ]
+}

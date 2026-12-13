@@ -1,0 +1,27 @@
+{
+  "mode": "source_contract_only_not_operational_acceptance",
+  "protocols": [
+    "cart-outbox-v1",
+    "checkout-outbox-v1"
+  ],
+  "one_writer": "CommerceRepository queues only -> SyncRuntime.runOperation / runNow -> same SyncEngine -> CommerceSyncTransport -> existing PUT/DELETE /cart/items and POST /orders",
+  "stable_identity": "New cart operation keys contain secure entropy, checkout uses original caller idempotency key. Frozen command body SHA-256 remains in outbox. No old IDs/hashes/payloads rewritten.",
+  "cart_snapshot": "Read transaction holds cart rows/revision together. Revision includes authenticated user, cart ID, company, warehouse, ordered variant quantities and last canonical cart operation marker. Mutations validate it inside write transaction after stored-key lookup.",
+  "server_idempotency": "Existing idempotency_records cart-v1:<user> row and response committed with cart mutation in one BEGIN IMMEDIATE; duplicate same key/body returns stored response, another body conflicts.",
+  "checkout": "Existing order:<user> durable key transaction retained. New request hash includes prior fingerprint basis and expectedCartRevision; absent revision retains prior basis only for already-confirmed old-key lookup. New missing/stale revision rejects. No reviewedItems cart reconstruction.",
+  "client_commit": "Same engine local transaction acknowledges and applies cart/order response; maps server order ID into same scoped cache and cleans only unchanged reviewed line versions. Next new intent after checkout requires fresh GET cart revision.",
+  "replay_hold": "Every non-applied cart/checkout operation for the actor, including conflict/dead_letter, prevents creating another command. Status/receipt updates keep their existing paths. Legacy sends held, not guessed, merged or erased.",
+  "targeted_UI_dispatch": "Only selected operation; does not pull generic sync or drain unrelated queued business work. Existing explicit syncEnabled/network/maintenance/restore gates retained. Other actor/company/warehouse canonical rows deferred.",
+  "limits": [
+    "Implemented source is not a proof of distributed exactly-once, runtime SQL/HTTP atomicity, crash recovery, browser/native locking or production safety. No business/UI tests ran.",
+    "Backend/client upgrades must be coordinated. Old cart writers and old generic cart/new-checkout replays now reject/hold. Old confirmed checkout keys keep their old fingerprint basis and are not reinterpreted.",
+    "Cloud offline editing is deliberately conservative: an unresolved cart/checkout blocks later commands rather than auto-rebasing or silently issuing a new key. Rich local draft/dependency UX and owner reconciliation remain open requirements.",
+    "The runtime still respects syncEnabled and network settings. A UI action may remain only locally pending when sending is disabled; its UI must not claim remote success.",
+    "Canonical cart revisions rely on retaining idempotency markers. No retention deletion/compaction or server database copy/restore semantics for this marker history are approved here; restore quarantine remains mandatory.",
+    "Cart revision protects contents/context, not price-list updates. Reviewed price and currency assertions remain in server checkout; changed prices reject and require review. No new invented delivery charge, currency summation or paid flag trust added.",
+    "Other-device freshness uses the existing GET refresh path for canonical rows; no new generic event feed was introduced and full push propagation is not claimed.",
+    "Historical ambiguous operations may already have remote effects; no automatic deduplication, deletion, remote rollback or reconciliation approval. Status/shipment/receipt idempotency and broader auth/provider lifecycle remain separate reviews.",
+    "Source test contracts were moved to canonical implementations, not treated as behavioral tests. Existing legacy business test scenarios need contract-aware alignment or approved UI acceptance; they were not executed.",
+    "All inherited functional/accounting/design/licensing/deployment tasks remain preserved. Overall closure and 10/10 score are not established."
+  ]
+}

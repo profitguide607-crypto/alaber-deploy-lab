@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "checks": [
+    "existing_only_import_skip_saved_zero_no_overwrite",
+    "zip_path_traversal_preflight_rejected_save_disabled",
+    "final_catalog_export_downloaded_after_skip",
+    "main_and_second_warehouse_picker_visible_after_reopen",
+    "new_purchase_form_company_currency_yer_readback",
+    "all_22_existing_journals_remain_balanced_no_transactions_replayed",
+    "unpublished_import_not_shown_published_product_remains_visible"
+  ],
+  "errors": [],
+  "financial_transactions_created": false,
+  "new_products_created": false,
+  "candidate": "3.1.0+42",
+  "export_file": "B42-final-catalog-after-skip.zip"
+}

@@ -1,0 +1,17 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":27410,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":9,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3190}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":null,"column":null,"url":null},"type":"group","time":3192}
+{"test":{"id":3,"name":"owner reviews cost-center count and no access grants in the existing definition action","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":24,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart"},"type":"testStart","time":3193}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5902}
+{"test":{"id":4,"name":"cancel cost-center definitions sends no chunk","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":47,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart"},"type":"testStart","time":5903}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6816}
+{"test":{"id":5,"name":"scope change cancels cost-center definition consent","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":55,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart"},"type":"testStart","time":6816}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7699}
+{"test":{"id":6,"name":"390px ar explicit mapping fields do not overflow","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":76,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart"},"type":"testStart","time":7700}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8535}
+{"test":{"id":7,"name":"390px en explicit mapping fields do not overflow","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":76,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_cost_center_action_readonly_test.dart"},"type":"testStart","time":8536}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9359}
+{"success":true,"type":"done","time":9385}

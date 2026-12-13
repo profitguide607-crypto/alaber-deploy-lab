@@ -1,0 +1,121 @@
+{
+  "mode": "static_source_contracts_only",
+  "opened_database": false,
+  "executed_business_transactions": false,
+  "behavioral_acceptance": false,
+  "checks": [
+    {
+      "name": "Repository address writes only enqueue, never send REST or sync",
+      "passed": true
+    },
+    {
+      "name": "One address transport branch precedes generic sync POST",
+      "passed": true
+    },
+    {
+      "name": "Canonical sender retains existing address endpoints only",
+      "passed": true
+    },
+    {
+      "name": "Protocol actor logical id immutable key and SHA256 bind operation",
+      "passed": true
+    },
+    {
+      "name": "New logical id and operation key fit inherited endpoint limits",
+      "passed": true
+    },
+    {
+      "name": "No rewritten or truncated legacy ID hash or payload",
+      "passed": true
+    },
+    {
+      "name": "Server generic sync refuses the old duplicate address writer",
+      "passed": true
+    },
+    {
+      "name": "Sender owner bound before sending and rechecked after await",
+      "passed": true
+    },
+    {
+      "name": "Server rejects unbound actor or unsupported protocol before database transaction",
+      "passed": true
+    },
+    {
+      "name": "Untrusted body cannot set owner or local cache key on server",
+      "passed": true
+    },
+    {
+      "name": "Server uses existing durable ledger, not another table or database",
+      "passed": true
+    },
+    {
+      "name": "Idempotency lookup happens inside the same transaction before mutation",
+      "passed": true
+    },
+    {
+      "name": "Mutation and durable acknowledgement commit atomically",
+      "passed": true
+    },
+    {
+      "name": "Different body cannot reuse operation key",
+      "passed": true
+    },
+    {
+      "name": "Create never upserts an existing or deleted address identity",
+      "passed": true
+    },
+    {
+      "name": "Changes require reviewed current-content revision",
+      "passed": true
+    },
+    {
+      "name": "AddressDto validation reused before mutation, not replaced by unvalidated sync",
+      "passed": true
+    },
+    {
+      "name": "Existing read endpoint returns revision and authenticated owner",
+      "passed": true
+    },
+    {
+      "name": "Server rejects old write contract rather than allocating a random replacement",
+      "passed": true
+    },
+    {
+      "name": "Atomic conditional address send claim prevents two current workers claiming one pending row",
+      "passed": true
+    },
+    {
+      "name": "Acknowledgement and cache projection share local transaction",
+      "passed": true
+    },
+    {
+      "name": "Response owner id revision deletion result validated before applied",
+      "passed": true
+    },
+    {
+      "name": "Cancellation certificate and uncertain state held for review, no silent fallback",
+      "passed": true
+    },
+    {
+      "name": "Dead letters and conflicts cannot disappear during address refresh",
+      "passed": true
+    },
+    {
+      "name": "Unsettled logical addresses blocked across scoped aliases",
+      "passed": true
+    },
+    {
+      "name": "No queued remote commands for local-only addresses",
+      "passed": true
+    },
+    {
+      "name": "Cloud address becomes visibly pending, then reloads after settlement",
+      "passed": true
+    },
+    {
+      "name": "Actor/company fences and inherited maintenance quarantine remain active",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

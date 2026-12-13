@@ -1,0 +1,622 @@
+{
+  "schema": 1,
+  "generated_utc": "2026-11-22T05:48:41.887999Z",
+  "total": 61,
+  "counts": {
+    "PASSED": 13,
+    "BLOCKED_EXTERNAL": 10,
+    "OPEN_SOFTWARE": 38
+  },
+  "tasks": [
+    {
+      "id": "PCM-00",
+      "title": "تأسيس السجل الشامل ومصالحة 48 مهمة سابقة دون إسقاط أو إغلاق مصطنع",
+      "priority": "P0",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"PLAN-AR.md\", \"TASKS.json\", \"LEGACY-SNAPSHOT.json\", \"rounds/016/RESULTS.json\"]",
+      "blocker": ""
+    },
+    {
+      "id": "PCM-AUTH-01",
+      "title": "تشخيص وإصلاح فشل بصمة المالك على Android المبلّغ من الهاتف",
+      "priority": "P0",
+      "status": "PARTIAL_VERIFIED_ACCEPTANCE_OPEN",
+      "state": "BLOCKED_EXTERNAL",
+      "software_complete": false,
+      "evidence": "[\"rounds/001/DIAGNOSIS.json\", \"rounds/002/RESULTS.json\", \"rounds/003/RESULTS.json\", \"rounds/007/PCM-AUTH-01-REVIEW.json\", \"rounds/008/AUTH-ACCEPTANCE.json\", \"ro",
+      "blocker": "يلزم جهاز Android حقيقي + بصمة المالك (توقيع خارجي)"
+    },
+    {
+      "id": "PCM-AUTH-02",
+      "title": "التسجيل المحلي لعميل على Android وظهوره وإعادة دخوله دون حقول مفاتيح",
+      "priority": "P0",
+      "status": "PARTIAL_VERIFIED_ACCEPTANCE_OPEN",
+      "state": "BLOCKED_EXTERNAL",
+      "software_complete": false,
+      "evidence": "[\"rounds/001/DIAGNOSIS.json\", \"rounds/002/RESULTS.json\", \"rounds/003/RESULTS.json\", \"rounds/008/AUTH-ACCEPTANCE.json\", \"rounds/008/evidence/after-final.log\", \"r",
+      "blocker": "يلزم جهاز Android حقيقي لتسجيل عميل وإعادة دخوله"
+    },
+    {
+      "id": "PCM-AUTH-03",
+      "title": "رسائل مصادقة موحدة دقيقة وآمنة وتفعيل بصمة بلا نجاح وهمي",
+      "priority": "P0",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"rounds/001/evidence/tests-first.txt\", \"rounds/001/evidence/analyze.txt\", \"rounds/026/evidence/auth/acceptance.json\", \"rounds/026/evidence/flutter.log\", \"round",
+      "blocker": ""
+    },
+    {
+      "id": "PCM-DB-083",
+      "title": "إكمال الترحيلة 083 على نسخة احتياطية منفصلة دون ازدواج سجل التعريفات",
+      "priority": "P0",
+      "status": "FIXED_AUTOMATED_VERIFIED",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": true,
+      "evidence": "[\"rounds/009/RESULTS.json\", \"rounds/009/evidence/schema083.tap\", \"rounds/010/ACCEPTANCE-AR.md\"]",
+      "blocker": ""
+    },
+    {
+      "id": "PCM-AST-01",
+      "title": "إصلاح حفظ موضع المساعد في الجلسة المحلية المؤقتة والقيود الحقيقية",
+      "priority": "P0",
+      "status": "PARTIAL_VERIFIED_ACCEPTANCE_OPEN",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": true,
+      "evidence": "[\"rounds/001/evidence/assistant-before.txt\", \"rounds/001/evidence/tests-first.txt\", \"rounds/003/RESULTS.json\", \"rounds/007/RESULTS.json\", \"rounds/007/FULL-SUITE",
+      "blocker": ""
+    },
+    {
+      "id": "PCM-CHAT-01",
+      "title": "قبول حقيقي للدردشة المحلية ثم بين جهازين عبر الخادم القائم",
+      "priority": "P0",
+      "status": "PARTIAL_VERIFIED_ACCEPTANCE_OPEN",
+      "state": "BLOCKED_EXTERNAL",
+      "software_complete": false,
+      "evidence": "[\"rounds/011/RESULTS.json\", \"rounds/011/evidence/baseline-final-harness.log\", \"rounds/011/evidence/after-final.log\", \"rounds/011/evidence/full-suite/RESULTS.jso",
+      "blocker": "يلزم جهازان حقيقيان للدردشة عبر الخادم"
+    },
+    {
+      "id": "PCM-AST-02",
+      "title": "قبول المساعد المحلي والمتصل والشخصيات والخصوصية والصلاحيات",
+      "priority": "P0",
+      "status": "PARTIAL_VERIFIED_ACCEPTANCE_OPEN",
+      "state": "BLOCKED_EXTERNAL",
+      "software_complete": false,
+      "evidence": "[\"rounds/012/RESULTS.json\", \"rounds/012/evidence/before.log\", \"rounds/012/evidence/after.log\", \"rounds/013/RESULTS.json\", \"rounds/013/ARTIFACT-PROVENANCE.json\",",
+      "blocker": "يلزم جهاز حقيقي للشخصيات والخصوصية"
+    },
+    {
+      "id": "PCM-QA-01",
+      "title": "مصفوفة قبول يدوي وبصري وآلي على المصدر نفسه",
+      "priority": "P0",
+      "status": "OPEN_SOFTWARE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "[\"rounds/009/RESULTS.json\", \"rounds/028/evidence/policy.log\", \"rounds/028/evidence/users.log\", \"rounds/028/evidence/address.log\", \"rounds/029/evidence/focused.l",
+      "blocker": ""
+    },
+    {
+      "id": "PCM-SEC-01",
+      "title": "مراجعة أمنية وتراخيص وخصوصية وتشغيل قبل الإنتاج",
+      "priority": "P0",
+      "status": "OPEN_SOFTWARE",
+      "state": "BLOCKED_EXTERNAL",
+      "software_complete": false,
+      "evidence": "[\"CONTINUOUS-VERIFICATION.json\"]",
+      "blocker": "مراجعة أمنية/تراخيص خارجية مستقلة"
+    },
+    {
+      "id": "PCM-REL-01",
+      "title": "بناء Android مرشح معاينة فقط بعد اجتياز بوابة الإغلاق البرمجي",
+      "priority": "P0",
+      "status": "OPEN_SOFTWARE",
+      "state": "BLOCKED_EXTERNAL",
+      "software_complete": false,
+      "evidence": "[\"../../scripts/check-production-closure-master.mjs\", \"rounds/001/evidence/closure-gate-tests.txt\"]",
+      "blocker": "بناء مرشح معاينة يتطلب موافقة المالك على النشر"
+    },
+    {
+      "id": "PCM-REL-02",
+      "title": "قبول المرشح على الجهاز وتوحيد قرار الجاهزية بالمانعات",
+      "priority": "P0",
+      "status": "OPEN_SOFTWARE",
+      "state": "BLOCKED_EXTERNAL",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": "قبول مرشح على جهاز حقيقي"
+    },
+    {
+      "id": "PCM-REL-03",
+      "title": "انتظار موافقة المالك للنسخ النهائية والنشر في المتاجر",
+      "priority": "P0",
+      "status": "OPEN_SOFTWARE",
+      "state": "BLOCKED_EXTERNAL",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": "موافقة المالك للنشر في المتاجر (خارجي)"
+    },
+    {
+      "id": "LEGACY-R23-01",
+      "title": "قبول واجهة المساعد وحسابي وعزل العميل بعد الاستلام على مرشح حديث",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-02",
+      "title": "قبول دورة الموافقة والتعيين والتجهيز والشحن والتحصيل من شاشاتها الأصلية",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-04",
+      "title": "تثبيت معنى مهلة الإرجاع ومصدر السياسة قبل أي تعديل 24 ساعة",
+      "priority": "P0",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"rounds/026/evidence/return-policy-contract.json\", \"rounds/026/evidence/server-policy.log\", \"rounds/026/evidence/flutter.log\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-03",
+      "title": "إكمال عقد طلب إرجاع موحد للخادم وربط المراجعة بمستند المرتجع القائم",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-05",
+      "title": "إكمال عضوية العميل وهوية الحساب الآمنة وإشعار الحسابين ومشغل اعتماد التحصيل",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-06",
+      "title": "إكمال دورة إدارة العملاء العامة والحظر والأرشفة والمزايا وتقارير العميل المحدد",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-07",
+      "title": "قبول منح وسحب الدورين المحدودين وإكمال مسار الزائر عبر الخادم",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-08",
+      "title": "استكمال ربط Server/Client/Standalone/Sync من السورس الواحد دون إعادة تصميم المعمارية",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-09",
+      "title": "تغليف ودمج الخادم المحلي المجاني ومعرفه وربط الأطراف",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-10",
+      "title": "فرض صلاحيات الجهاز والمستخدم من سلطة الخادم مع نفس نسخة التطبيق للمالك والأطراف",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "[\"rounds/009/RESULTS.json\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-11",
+      "title": "اختبار تكامل محلي تقني متعدد الجلسات والتعارض والعودة دون إنترنت",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-12",
+      "title": "اعتماد اتصال الويب HTTPS بخادم المالك المحلي واختيار الاستضافة عملياً",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-13",
+      "title": "اختبار شراء فعلي من العميل ووصوله للخادم وانعكاس التغيير والمزامنة",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-14",
+      "title": "بناء مرشحي V26 وعميل خفيف ونشرهما دون المساس بـ V25",
+      "priority": "P1",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-15",
+      "title": "قياس الأداء والمتزامن وقبول أجهزة ووسائط وإشعارات ونسخ وطباعة",
+      "priority": "P1",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-16",
+      "title": "تقرير جاهزية إنتاجية نهائي قائم على الأدلة والمانعات",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SMART-ID-P0",
+      "title": "فحص نقاط ربط الهوية ومخاطر تداخل الحسابات والزوار والجلسات",
+      "priority": "P1",
+      "status": "CARRIED_VERIFIED_SOURCE_ONLY",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": true,
+      "evidence": "[\"../R23-execution/smart-identity-phone-foundation/STATUS.json\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SMART-ID-P1",
+      "title": "Identity Bridge عبر العقود القائمة: الهاتف دون بريد، عزل أرقام التواصل ومعرفات الدخول",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SMART-ID-P2",
+      "title": "مفاتيح أجهزة محمية بواجهات Android/iOS البيومترية وتوقيع تحديات خادمية",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SMART-ID-P3",
+      "title": "ربط الأجهزة والجلسات والمزامنة وإلغاء الثقة",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SMART-ID-P4",
+      "title": "الموافقات الموقعة على الطلب والتفاصيل والاستلام والإجراءات الحساسة",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SMART-ID-P5",
+      "title": "Passkeys واستعادة الحساب متعدد الأجهزة",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-UENTRY-LOGIN",
+      "title": "توحيد الدخول وطلب التسجيل والاسترداد دون كشف دليل الشركات",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-UENTRY-REGISTRATION",
+      "title": "تسجيل العميل وطلبات تاجر/وكيل بمستندات وموافقة دون منح دور من الواجهة",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-UENTRY-ASSISTANT",
+      "title": "أربع شخصيات محلية وحالاتها وزر عائم مرن محفوظ لكل مستخدم/جهاز",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-UENTRY-WEB-ACCEPTANCE",
+      "title": "قبول الرحلة الفعلية ثم تحديث الويب دون بناء إنتاجي أو نشر متاجر قبل موافقة مستقلة",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-PRODUCT-COPY",
+      "title": "تنظيف النصوص المرئية والشروح البرمجية من الواجهات دون تغيير الصلاحيات أو إخفاء التحذيرات المهمة",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "[\"rounds/026/evidence/auth/acceptance.json\", \"rounds/027/evidence/verified-en/acceptance.json\", \"rounds/028/ACCOUNT-COPY-MATRIX.json\", \"rounds/030/QA-MATRIX.jso",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-SOURCE-HYGIENE",
+      "title": "تنظيف مخلفات البناء ومراجعة الكود الميت والتكرار وحدود الملفات بتغييرات قابلة للتحقق",
+      "priority": "P1",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "[\"rounds/026/evidence/clean-product.log\", \"rounds/027/evidence/inventory.json\", \"rounds/028/evidence/users.log\", \"rounds/028/evidence/line-limits.log\", \"CONTINU",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-R23-CHAT-REFERRAL-REWARDS",
+      "title": "مكافآت إحالة وتسويق عبر الدردشة برصيد خصم من سياسة إدارية مؤرخة قابلة للتعطيل",
+      "priority": "P1",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SCOPE-01",
+      "title": "عزل تغذية السلة بالحساب والشركة",
+      "priority": "P0",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"../R23-execution/sync-scope-checkpoint/STATUS.json\", \"rounds/024/evidence/metadata-final.log\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SCOPE-02",
+      "title": "عزل النسخ القديمة غير المثبتة للشركة ونسخ السلال الشخصية",
+      "priority": "P0",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"../R23-execution/sync-scope-checkpoint/STATUS.json\", \"rounds/024/evidence/metadata-final.log\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SCOPE-03",
+      "title": "عزل قرار حل التعارض بالحساب والجهاز والشركة والعملية",
+      "priority": "P0",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"../R23-execution/sync-scope-checkpoint/STATUS.json\", \"rounds/024/evidence/metadata-final.log\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SCOPE-04",
+      "title": "التحقق من المؤشر وحد صفحة السحب قبل الوصول للقاعدة",
+      "priority": "P0",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"../R23-execution/sync-scope-checkpoint/STATUS.json\", \"rounds/024/evidence/metadata-final.log\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-P0-SYNC-RECOVERY",
+      "title": "تعافي انقطاع العملية بين تطبيق الأعمال وتسجيل الحدث والإقرار",
+      "priority": "P0",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"rounds/037/evidence/atomic.log\", \"rounds/037/TEST-SOURCE-SHA256.json\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-P0-NATIVE-ANDROID",
+      "title": "قبول تشغيل JNI وSQLite والخدمة الأصلية على Android",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "BLOCKED_EXTERNAL",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": "اختبار JNI/SQLite على جهاز Android حقيقي"
+    },
+    {
+      "id": "LEGACY-P0-NATIVE-IOS",
+      "title": "تكامل مشغل iOS وقبول دورة حياته ضمن نطاق iOS السابق",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "BLOCKED_EXTERNAL",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": "يلزم جهاز iOS حقيقي (غير متاح)"
+    },
+    {
+      "id": "LEGACY-P0-AUTHORITY",
+      "title": "ربط هوية Argon2 والبيانات المحلية الحالية بسلطة الخادم",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-P0-LAN",
+      "title": "اقتران LAN وTLS واكتشاف موثوق واستعادة الاتصال",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-P0-FULL-DOMAIN",
+      "title": "التغذية الشاملة والتعارضات عبر المسارات الأصلية",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-P0-BUSINESS-UI",
+      "title": "دورة عميل وموافقة وشحن واستلام وتحصيل وإرجاع من الواجهة",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "[\"rounds/v27-r23/RESULTS.json\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-P0-PRODUCTION",
+      "title": "بناء مطابق وقبول نشر ونسخ واستعادة وأجهزة واعتماد المالك",
+      "priority": "P0",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-CURRENCY-UI",
+      "title": "إضافة تعريف عملة وتعديل الأسماء من شاشة العملات الحالية دون تغيير الرمز أو الدقة التاريخية",
+      "priority": "P1",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"rounds/025/evidence/currency-relogin/acceptance.json\", \"rounds/025/evidence/currency-auth.log\", \"rounds/025/evidence/currency-server.log\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-ASSISTANT-LOCAL-UI",
+      "title": "قبول المساعد المحلي والخصوصية ورفض كشف الأسرار أو الموافقات المالية بنقر حقيقي",
+      "priority": "P1",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"rounds/025/evidence/browser/acceptance.json\", \"rounds/025/evidence/browser/financial_action_not_executed-aria.txt\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SECURITY-HTTP",
+      "title": "محاولات HTTP سلبية على خادم loopback حقيقي معزول وفحص الاعتماديات",
+      "priority": "P1",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"../R23-execution/currency-assistant-signed-candidates/STATUS.json\", \"rounds/025/evidence/http-crypto.log\", \"rounds/025/evidence/npm-audit.json\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SIGNER-CONTINUITY",
+      "title": "نفس مواد توقيع Android وWindows والترخيص والتحديث الأصلية في أسرار مشفرة",
+      "priority": "P1",
+      "status": "CARRIED_VERIFIED_SOURCE_ONLY",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": true,
+      "evidence": "[\"../R23-execution/currency-assistant-signed-candidates/STATUS.json\"]",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-REPOSITORY-CONTINUITY",
+      "title": "حفظ تاريخ main والوسوم وفرع legacy دون استبدال الفرع المختلف أو حذف الأصل",
+      "priority": "P1",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"../R23-execution/currency-assistant-signed-candidates/STATUS.json\", \"rounds/025/evidence/refs-verification.json\", \"rounds/027/evidence/remote-read.exit\", \"rou",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-SIGNED-CANDIDATES",
+      "title": "تغليف APK وAAB وWindows والخادم المجاني وWeb وLinux من مصدر واحد",
+      "priority": "P1",
+      "status": "RECONCILE_REMAINING_SCOPE",
+      "state": "OPEN_SOFTWARE",
+      "software_complete": false,
+      "evidence": "",
+      "blocker": ""
+    },
+    {
+      "id": "LEGACY-AUTH-CREDENTIAL-INTEROP",
+      "title": "جسر محافظ بين بصمة كلمة المرور المحلية والخادم مع حماية سياق الالتقاط وكلفة التحقق",
+      "priority": "P0",
+      "status": "ACCEPTED",
+      "state": "PASSED",
+      "software_complete": true,
+      "evidence": "[\"rounds/025/evidence/dart-interop.log\", \"rounds/025/evidence/http-crypto.log\"]",
+      "blocker": ""
+    }
+  ]
+}

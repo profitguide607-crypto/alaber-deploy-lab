@@ -1,0 +1,26 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":34209,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_authority_live_http_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_authority_live_http_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":3,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2168}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":null,"column":null,"url":null},"type":"group","time":2170}
+{"test":{"id":3,"name":"real Dart owner-bound guest link rejects a token swap then replays one committed operation after expiry","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":27,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/guest_authority_live_http_readonly_test.dart"},"type":"testStart","time":2170}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4173}
+{"suite":{"id":4,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart"},"type":"suite","time":4190}
+{"test":{"id":5,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart","suiteID":4,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":4190}
+{"testID":5,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":5026}
+{"group":{"id":6,"suiteID":4,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":null,"column":null,"url":null},"type":"group","time":5027}
+{"test":{"id":7,"name":"real Dart encrypted transfer to actual native entry imports existing IDs and replays once while auth stays quarantined","suiteID":4,"groupIDs":[6],"metadata":{"skip":false,"skipReason":null},"line":26,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart"},"type":"testStart","time":5027}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7537}
+{"test":{"id":8,"name":"real Dart encrypted transfer to actual native entry imports existing IDs and replays once while auth stays quarantined with cost centers","suiteID":4,"groupIDs":[6],"metadata":{"skip":false,"skipReason":null},"line":26,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart"},"type":"testStart","time":7538}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9752}
+{"test":{"id":9,"name":"an imposter that copies the PUBLIC launchProof receives ciphertext only and cannot forge a receipt","suiteID":4,"groupIDs":[6],"metadata":{"skip":false,"skipReason":null},"line":207,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_live_http_readonly_test.dart"},"type":"testStart","time":9752}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9938}
+{"suite":{"id":10,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_live_readonly_test.dart"},"type":"suite","time":9953}
+{"test":{"id":11,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_live_readonly_test.dart","suiteID":10,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":9954}
+{"testID":11,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":10698}
+{"group":{"id":12,"suiteID":10,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":null,"column":null,"url":null},"type":"group","time":10699}
+{"test":{"id":13,"name":"actual Dart preview and consent restore a legitimately revoked original staff binding through real sealed AppModule HTTP; replay stays historical","suiteID":10,"groupIDs":[12],"metadata":{"skip":false,"skipReason":null},"line":19,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_live_readonly_test.dart"},"type":"testStart","time":10699}
+{"testID":13,"error":"Bad state: native_identity_result_unconfirmed","stackTrace":"package:app/core/networking/native_identity_transport_io.dart 97:5  transferNativeIdentity\n","isFailure":false,"type":"error","time":12842}
+{"testID":13,"result":"error","skipped":false,"hidden":false,"type":"testDone","time":12843}
+{"success":false,"type":"done","time":12857}

@@ -1,0 +1,108 @@
+{
+  "build": {
+    "source_commit": "2336fb08a70067250510a39df9692727ec66c5cb",
+    "mode": "LOCAL / profile",
+    "main_js_sha256": "8e07246931cc8baa401cec2b15cb89016c9b17d75ee8e9db7979416deb0db6f1"
+  },
+  "automated_smoke": {
+    "status": "PASSED",
+    "scenario": "Arabic sign-in launch on Chromium at 390 × 1050; no authentication attempt",
+    "evidence": "evidence/smoke/acceptance.json"
+  },
+  "human_web_review": {
+    "status": "AWAITING_HUMAN_REVIEW",
+    "scenarios": [
+      {
+        "language": "ar",
+        "width_px": 390,
+        "roles": [
+          "مالك",
+          "عميل",
+          "زائر"
+        ],
+        "steps": [
+          "افتح بناء LOCAL في مساحة اختبار منفصلة",
+          "راجع وضوح النص وقابلية القراءة في شاشة الدخول والحساب",
+          "راجع رسائل الحالة وتسجيل الخروج دون بيانات حقيقية"
+        ],
+        "expected": "النص مقروء، لا قصّ أو تداخل، وتوثّق أي تسميات لا تطابق اللغة",
+        "actual": null,
+        "reviewer": null,
+        "review_date": null,
+        "evidence": null,
+        "decision": null
+      },
+      {
+        "language": "ar",
+        "width_px": 900,
+        "roles": [
+          "مالك",
+          "عميل",
+          "زائر"
+        ],
+        "steps": [
+          "افتح بناء LOCAL في مساحة اختبار منفصلة",
+          "راجع وضوح النص وقابلية القراءة في شاشة الدخول والحساب",
+          "راجع رسائل الحالة وتسجيل الخروج دون بيانات حقيقية"
+        ],
+        "expected": "النص مقروء، لا قصّ أو تداخل، وتوثّق أي تسميات لا تطابق اللغة",
+        "actual": null,
+        "reviewer": null,
+        "review_date": null,
+        "evidence": null,
+        "decision": null
+      },
+      {
+        "language": "en",
+        "width_px": 390,
+        "roles": [
+          "مالك",
+          "عميل",
+          "زائر"
+        ],
+        "steps": [
+          "افتح بناء LOCAL في مساحة اختبار منفصلة",
+          "راجع وضوح النص وقابلية القراءة في شاشة الدخول والحساب",
+          "راجع رسائل الحالة وتسجيل الخروج دون بيانات حقيقية"
+        ],
+        "expected": "النص مقروء، لا قصّ أو تداخل، وتوثّق أي تسميات لا تطابق اللغة",
+        "actual": null,
+        "reviewer": null,
+        "review_date": null,
+        "evidence": null,
+        "decision": null
+      },
+      {
+        "language": "en",
+        "width_px": 900,
+        "roles": [
+          "مالك",
+          "عميل",
+          "زائر"
+        ],
+        "steps": [
+          "افتح بناء LOCAL في مساحة اختبار منفصلة",
+          "راجع وضوح النص وقابلية القراءة في شاشة الدخول والحساب",
+          "راجع رسائل الحالة وتسجيل الخروج دون بيانات حقيقية"
+        ],
+        "expected": "النص مقروء، لا قصّ أو تداخل، وتوثّق أي تسميات لا تطابق اللغة",
+        "actual": null,
+        "reviewer": null,
+        "review_date": null,
+        "evidence": null,
+        "decision": null
+      }
+    ]
+  },
+  "physical_device_review": {
+    "status": "AWAITING_PHYSICAL_DEVICE",
+    "scope": "اختبار متصفح على جهاز فعلي منفصل عن قبول تطبيق Android أو البصمة",
+    "device_model": null,
+    "os_version": null,
+    "browser_version": null,
+    "build_sha256": null,
+    "actual": null,
+    "evidence": null,
+    "decision": null
+  }
+}

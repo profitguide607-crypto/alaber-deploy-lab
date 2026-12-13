@@ -1,0 +1,50 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: commission uses fixed minor units plus explicitly selected basis
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: rounding half-up stays exact with large native and JS-safe integers
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: negative or invalid percentage never produces a commission
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: new administrative routes are explicitly covered and fail closed
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: repository local scope guards protect saves and contract binding
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: binding captures revision and currency before shipping; no price rewrite
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: receipt must exist before accrual; automatic hook is atomic
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: carrier configuration does not write accounting transactions
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/r26_shipping_readonly_test.dart: navigation adds one carrier destination and keeps original bank routes
+00:00 +9: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart: Arabic labels explain offers without changing wire identifiers
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart: English locale and safe unknown labels are retained
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart: UI options are immutable
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart: absent and unsupported expiry facts never imply lot tracking
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart: intro distinguishes local workflow from optional marketplace
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/marketplace/marketplace_labels_readonly_test.dart: screen uses localized filters without unsupported capability claim
+00:00 +15: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart
+00:01 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: legacy address remains available in another warehouse without writes
+00:01 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: other account and other company remain excluded
+00:01 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: missing or mismatched payload owner fails closed
+00:01 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: canonical tombstone never resurrects a legacy address
+00:01 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: ambiguous legacy ids are not merged or guessed
+00:01 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: canonical row has priority and immutable projection
+00:01 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: malformed keys or payloads cannot expose rows
+00:01 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: scope separator injection does not read legacy rows
+00:01 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: empty saved address book is explanatory, not a dead dropdown
+00:02 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: existing address can be selected through the actual dropdown
+00:02 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/v26_address_book_readonly_test.dart: address fix retains remote scope and does not alter commercial scopes
+00:02 +26: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart
+00:06 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: (setUpAll)
+00:06 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: every PDF output button is present once and actually hit-tests its handler
+00:07 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: footer actions lie below preview on a narrow phone without overflow
+00:07 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: busy state rejects repeated taps and disables every output
+00:07 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: cancelled save cannot show a success message
+00:07 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: unknown OS handoff is not promoted to completed output
+00:07 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: platform failure releases controls for a deliberate retry
+00:07 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: session change blocks output before crossing the OS boundary
+00:08 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: unsupported actions are absent rather than clickable dead controls
+00:08 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: mobile export uses supported handoff while bottom labels remain concise
+00:08 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: Linux hides unsupported file share while save remains usable
+00:08 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: save and file-share support is explicit across every platform
+00:08 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: reports dispatch A4 without changing compact document defaults
+00:08 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: physical top-right export and top-left print survive RTL and LTR
+00:08 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: image save and PDF export call different outputs exactly once
+00:08 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: mobile PDF export uses share adapter rather than unsupported save dialog
+00:08 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: compact actions fit a small phone and desktop with large text
+00:08 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: output uses the frozen preview bytes, not a mutated caller buffer
+00:08 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/document_preview_actions_test.dart: (tearDownAll)
+00:09 +43: All tests passed!

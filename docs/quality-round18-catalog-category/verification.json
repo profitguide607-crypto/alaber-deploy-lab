@@ -1,0 +1,128 @@
+{
+  "baseline_commit": "6cc90e8fa1d33e14dc5e424baa325ca8244081fb",
+  "previous_execution_commit": "10699e188ba2686c39b8a6b4b06d8fb666256408",
+  "source_commit": "961914dbf8dcc4c0eade9355177c454c0e4947e4",
+  "initial_tree_clean": true,
+  "initial_remote_matches": true,
+  "initial_difference_docs_only": true,
+  "initial_documentation_only_files": 37,
+  "source_push_verified": true,
+  "tree_clean_before_docs": true,
+  "analysis_clean": true,
+  "new_tests_passed": 63,
+  "test_distribution": {
+    "acknowledgement_and_callback_order": 48,
+    "category_dialog": 9,
+    "repository_context_boundary_no_IO": 6
+  },
+  "retained_component_cases_passed": 163,
+  "combined_component_cases_passed": 226,
+  "previous_163_cases_historical_distribution": {
+    "previous_new": 79,
+    "previous_regressions": 84
+  },
+  "source_files_changed_or_added": 10,
+  "previous_files_intentionally_modified": 4,
+  "protected_files_verified": 3390,
+  "tracked_source_snapshot_files": 3400,
+  "max_changed_source_lines": 386,
+  "source_sha256": {
+    "app/lib/features/catalog/catalog_admin_forms.dart": {
+      "sha256": "93e5cb3e30d93d114e40c04c67c6a5d732274b2daeef762e27368656ae63c7ed",
+      "lines": 198
+    },
+    "app/lib/features/catalog/catalog_admin_operations.dart": {
+      "sha256": "45929971e0a0ee53f9269817b8f25487a75ddea475904870b274669e802bae1a",
+      "lines": 351
+    },
+    "app/lib/features/catalog/catalog_admin_repository.dart": {
+      "sha256": "76004fbbdcab3a7aea67047522afe524b458c958ab032e0f27a9a6d5df62d5e6",
+      "lines": 117
+    },
+    "app/lib/features/catalog/catalog_admin_screen.dart": {
+      "sha256": "43a65c1bda3b9120c7d6a815da46a0d70655e6e804a5ce46adb4456d0159ce32",
+      "lines": 386
+    },
+    "app/lib/features/catalog/catalog_category_acknowledgement.dart": {
+      "sha256": "046be91162291352c28b60c1715c4d7d24cec1373ef931ebb4519a14cc8a5fcf",
+      "lines": 117
+    },
+    "app/lib/features/catalog/catalog_category_dialog.dart": {
+      "sha256": "55803482d17a5e8a91a7c8907ee9125babfb1d79bf9d045ebb0a91f07a25bb10",
+      "lines": 76
+    },
+    "app/lib/features/catalog/catalog_category_operations.dart": {
+      "sha256": "1b1caa5a93fcbb4b168f223bb4c52b4b9c39cdc402b842ad214fd3c8285359a9",
+      "lines": 163
+    },
+    "app/test/features/catalog/r18_category_ack_readonly_test.dart": {
+      "sha256": "272871cfd41c8398c43d22d63f80064232b06dbc826a07b4b01af1f3a6d9ebd9",
+      "lines": 225
+    },
+    "app/test/features/catalog/r18_category_context_readonly_test.dart": {
+      "sha256": "919ed020667c8b05a3064bfd7ed1c3fb41b3848f44dbfaf63ac3d60097f59d4b",
+      "lines": 141
+    },
+    "app/test/features/catalog/r18_category_dialog_readonly_test.dart": {
+      "sha256": "e134b443fe542cc8ea3a6a554bc2bd74cbcbafa56690fdb71200c1c819881c72",
+      "lines": 174
+    }
+  },
+  "all_sources_below500": true,
+  "line_warnings": 20,
+  "vfs_hash_check_passed": true,
+  "server_authorization_unchanged": true,
+  "previous_gate_register_sha256": "862786944418d3dc8d1e09c757c493610ac19316f8ef5b014a9ec3883148b797",
+  "previous_gate_entries_unchanged": true,
+  "migrations_067_068": {
+    "server/src/migrations/067_commercial_policy.ts": "ffce0c912cfc8a0f0f97da159c80efbd2890f5a8811c72c231dc00b79d3a40d9",
+    "server/src/migrations/068_payment_destination_profiles.ts": "784d3fd9b0096600aa6c65113192762ac24897e9f7c9d28a89dc8b7f14dc5295"
+  },
+  "bank_wallet_evidence_unchanged": true,
+  "FR08_3_FR08_4_FR14_FR15_sources_unchanged": true,
+  "database_opened": false,
+  "actual_sqlite_rollback_flush_tested": false,
+  "actual_server_ack_tested": false,
+  "full_app_runtime_on_this_source": false,
+  "new_categories": 0,
+  "companies_created": 0,
+  "financial_actions": 0,
+  "orders_created": 0,
+  "tax_drafts_created": 0,
+  "permission_changes": 0,
+  "password_changes": 0,
+  "restores": 0,
+  "network_or_sync_enabled": false,
+  "application_builds": 0,
+  "production_signatures": 0,
+  "production_publish": false,
+  "G5_2_rerun": false,
+  "legacy_business_tests_executed": false,
+  "legacy_pending_deleted_or_replayed": false,
+  "user_data_deleted": false,
+  "cache_deleted_this_batch": false,
+  "accepted": 15,
+  "total": 38,
+  "acceptance_percent": 39.5,
+  "new_gates": 0,
+  "G3_closed": false,
+  "release_allowed": false,
+  "all_R18_completed": false,
+  "all_programming_completed": false,
+  "historical_reservation_YER": 225,
+  "reservation_reread": false,
+  "return_amount_is_payout_evidence": false,
+  "disk_available_before_bounded_tests_MiB_approx": 350,
+  "disk_available_after_combined_MiB_approx": 192,
+  "failures_disclosed": [
+    "Initial analyzer diagnostics: unused import, braces, null-aware element and test TextFormField/TextField API mismatch; corrected.",
+    "Initial new-case run:58 passed,5 failed. Dialog pageBack expected a navigation bar rather than OS back; corrected to handlePopRoute.",
+    "No-DB context fixtures initially reached a private lifecycle field, which Dart interface sentinels cannot emulate. Moved the production closed-state check inside existing runRepositoryWork lifetime fence after its initial await, before any store access; boundary tests prove replaced context aborts before guarded database IO, not actual SQLite behaviour.",
+    "Intermediate diagnostic context run failed at the sentinel private getter and is retained, not counted as success.",
+    "One exact-text edit failed after formatter changed whitespace; no edits applied by that failed atomic call.",
+    "Documentation staged diff check flagged trailing whitespace in current-round tool logs. Copied logs normalized for Git only, raw hashes retained in log-normalization.json; original runtime log files and all earlier evidence preserved."
+  ],
+  "scope": "Category metadata path only. Pure maps, fake callbacks, provider sentinels, RTL 320/360/480px at1.5x; no real categories, financial API, SQLite or parallel database.",
+  "next": "FR08.5B product create/update exact acknowledgements, price/publish separation, stock command idempotency and remaining semantic candidates; server/local durable acceptance still open.",
+  "current_round_log_whitespace_normalization": true
+}

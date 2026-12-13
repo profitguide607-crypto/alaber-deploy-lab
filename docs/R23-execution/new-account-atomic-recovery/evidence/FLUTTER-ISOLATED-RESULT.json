@@ -1,0 +1,51 @@
+{
+  "files": [
+    {
+      "test_file": "native_host_android_readonly_test.dart",
+      "exit_code": 0,
+      "passed": 10,
+      "skipped": 0,
+      "success": true
+    },
+    {
+      "test_file": "native_host_build_pin_readonly_test.dart",
+      "exit_code": 0,
+      "passed": 6,
+      "skipped": 0,
+      "success": true
+    },
+    {
+      "test_file": "native_host_process_readonly_test.dart",
+      "exit_code": 0,
+      "passed": 1,
+      "skipped": 2,
+      "success": true
+    },
+    {
+      "test_file": "network_defaults_test.dart",
+      "exit_code": 0,
+      "passed": 4,
+      "skipped": 0,
+      "success": true
+    },
+    {
+      "test_file": "local_server_package_readonly_test.dart",
+      "exit_code": 0,
+      "passed": 4,
+      "skipped": 0,
+      "success": true
+    },
+    {
+      "test_file": "sync_runtime_wakeup_readonly_test.dart",
+      "timeout": true,
+      "success": false,
+      "passed": 0,
+      "skipped": 0
+    }
+  ],
+  "all_expected_files_passed": false,
+  "passed": 25,
+  "skipped": 2,
+  "combined_invocation_timed_out": true,
+  "method": "One file per bounded Flutter process; no source changes or skipped files"
+}

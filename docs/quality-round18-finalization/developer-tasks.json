@@ -1,0 +1,27 @@
+[
+  {
+    "id": "R18-final-assistant",
+    "state": "source_and_17_new_readonly_component_cases_verified",
+    "details": "Reactive initial/late status readiness; merchant identity validation; retained callbacks blocked after company/session replacement; standalone icon cannot start transport."
+  },
+  {
+    "id": "R18-final-pull-refresh",
+    "state": "source_verified",
+    "details": "Header sync remains hidden. Pull-only notice distinguishes local/offline/blocked/error/conflict/update. No transport gates changed."
+  },
+  {
+    "id": "R18-final-store-identity",
+    "state": "existing_feature_preserved_plus_read_source_guard",
+    "details": "Company identity/cards/advertisements/category links remain in previous implementation; GET rejects changed backend base URL. No runtime administrative save performed."
+  },
+  {
+    "id": "R18-final-Android-official",
+    "state": "configuration_attempt_blocked",
+    "details": "Dry-run of official assembleRelease failed because owner keystore file is missing. No APK built or substitute key used."
+  },
+  {
+    "id": "R18-closure",
+    "state": "not_closed",
+    "details": "15/38 unchanged. G3 and production gates open; previous inventory/payment/deployment acceptance still required."
+  }
+]

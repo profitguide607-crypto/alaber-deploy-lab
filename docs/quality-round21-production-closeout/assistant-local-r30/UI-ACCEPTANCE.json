@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "version": "3.1.0+46",
+  "checks": [
+    "company2_explicit_local_enable_persisted_no_meta_or_cloud_key_required",
+    "local_guide_answer_has_source_and_correct_workspace_backup_scope",
+    "faq_draft_not_retrieved_until_explicit_review_and_approval",
+    "company3_config_default_disabled_and_no_company2_faq_leak",
+    "all_company_catalog_stock_tab_requires_single_company_instead_of_reading_raw_foreign_journals",
+    "scoped_manager_can_read_approved_knowledge_but_cannot_administer_or_suggest_faq"
+  ],
+  "errors": [],
+  "real_ui_only": true,
+  "direct_db_access": false,
+  "financial_transactions_created": false,
+  "source_data_seeded": false,
+  "offline_network_block_test": "PASS_SEPARATE_OFFLINE_PRODUCT_ACCEPTANCE",
+  "production_ready": false
+}

@@ -1,0 +1,21 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/remembered_customer_restore_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/remembered_customer_restore_readonly_test.dart: reopening remembered customer session never bypasses a new device proof
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/remembered_customer_restore_readonly_test.dart: reopening temporary customer session never bypasses a new device proof
+00:01 +2: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart
+00:02 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: (setUpAll)
+00:02 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: phone formatting and email case resolve local key without signing in or remote requests
+00:02 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: shared contact returns choices, never first-account authentication
+00:02 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: unknown contact cannot create an identity or trigger biometric prompt
+00:02 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: temporary session clears previous bearer and selection but keeps customer profile
+00:02 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: remember choice occurs after valid proof and stores account reference only
+00:02 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: dismissed session choice does not sign in or overwrite previous session marker
+00:02 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: revocation during persistence dialog prevents session commit
+00:02 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: cancelled biometric never opens persistence chooser or creates a session
+00:02 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: switching accounts requires sign-out and fresh proof; profiles remain independent
+00:02 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: local stores grant only customer ceiling; remote company membership is never inferred
+00:02 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: even forged owner flags and staff scopes cannot promote a device customer
+00:02 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: owner can reduce device-customer permissions but cannot add staff rights or password fallback
+00:02 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: staged customer login phone -> fingerprint -> temporary session width=360.0
+00:04 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: staged customer login phone -> fingerprint -> temporary session width=1024.0
+00:05 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/customer_login_flow_readonly_test.dart: (tearDownAll)
+00:05 +16: All tests passed!

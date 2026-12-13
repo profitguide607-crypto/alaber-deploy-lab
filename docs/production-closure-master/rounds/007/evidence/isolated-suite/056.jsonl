@@ -1,0 +1,15 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":24476,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r23_return_policy_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r23_return_policy_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3099}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":null,"column":null,"url":null},"type":"group","time":3101}
+{"test":{"id":3,"name":"new receipt freezes the independent intake deadline at 24h","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":6,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r23_return_policy_readonly_test.dart"},"type":"testStart","time":3101}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3122}
+{"test":{"id":4,"name":"legacy receipts require manual policy review without retrospective rejection","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":30,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r23_return_policy_readonly_test.dart"},"type":"testStart","time":3123}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3126}
+{"test":{"id":5,"name":"corrupt policy snapshots fail closed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":35,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r23_return_policy_readonly_test.dart"},"type":"testStart","time":3126}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3129}
+{"test":{"id":6,"name":"customer labels distinguish review, rejection and fulfilled authoritative return","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":45,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/printing/r23_return_policy_readonly_test.dart"},"type":"testStart","time":3129}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3133}
+{"success":true,"type":"done","time":3152}

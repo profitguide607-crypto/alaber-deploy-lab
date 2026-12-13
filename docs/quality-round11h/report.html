@@ -1,0 +1,102 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>R11-H — توحيد إرسال العناوين</title><style>body{font-family:Arial,sans-serif;max-width:1150px;margin:32px auto;padding:0 20px;line-height:1.9;color:#203747}h1{border:1px solid #abc;border-radius:14px;padding:18px}.notice{background:#fff1d6;padding:16px;border-radius:12px}td,th{border:1px solid #ccd;padding:9px;text-align:right}table{border-collapse:collapse;width:100%}pre{white-space:pre-wrap;direction:ltr;text-align:left}code{direction:ltr;display:inline-block}</style><h1>الجولة R11-H: مرسل واحد للعناوين وإقرار ثابت</h1><p>2026-11-02 — متابعة الالتزام <code>e0e454689ab71fd84c09d9ed04fba401019551fd</code></p><p class="notice"><strong>تنفيذ مصدر وفحص ساكن فقط؛ ليس قبولاً تشغيلياً.</strong> لا فتح قاعدة بيانات أو تشغيل معاملات أو اختبارات أعمال أو بناء أو نشر. لم تُنشأ بيانات تجريبية أو نسخة SQLite فعلية.</p><h2>التنفيذ</h2><p>أزيلت طلبات HTTP الخاصة بإضافة/تعديل/حذف العناوين من مستودع الواجهة. المستودع يسجل الحالة محلياً وoutbox ذرياً؛ المرسل الوحيد هو محرك المزامنة عبر ناقل العناوين ومسارات /addresses الموجودة. العناوين المحلية فقط لا تُرسل. لا شاشة أو endpoint أو قاعدة موازية جديدة.</p><p>لكل عنوان وعمليته معرف آمن ثابت، ولكل طلب بصمة SHA-256 تشمل المالك والإجراء والمحتوى وبصمة النسخة المقروءة. يعدل الخادم العنوان ويسجل النتيجة في idempotency_records الحالية ضمن BEGIN IMMEDIATE واحدة بلا await. إعادة المفتاح والبصمة ترجع الاستجابة المسجلة؛ اختلاف المحتوى يرفض. الإنشاء لا يتحول إلى upsert ولا يعيد إحياء معرف محذوف، والتعديل/الحذف مشروطان بمحتوى آخر قراءة.</p><p>ربط المالك بالهوية المصادق عليها والتحقق من DTO باقيان. البيانات القديمة لا تعاد صياغتها: envelope قديم أو استجابة غامضة أو تعارض محتوى يوقف الإرسال الآلي للمراجعة. مُنع generic sync من كتابة العناوين، دون حذف السجلات أو تغيير operationId/requestHash.</p><p>أضيف حجز محلي شرطي للمرسل وذرية تأكيد العملية وإسقاط الرد، وربط المحرك بالمستخدم والشركة. يحافظ تحديث القائمة على حالات عدم التأكيد بما فيها dead_letter/conflict. يظهر العنوان بانتظار المزامنة وتتحدث الواجهة بعد الإقرار، ويُمنع استخدامه في إتمام الطلب أو تعديلُه حتى استقرار عمليته.</p><h2>حدود وموانع</h2><p class="notice">تحديث العميل والخادم يجب أن يكون منسقاً؛ كتابات العملاء القديمة بلا عقد البروتوكول مرفوضة. هذا ليس ترقيعاً متوافقاً شفافاً مع الإصدارات القديمة ولا تصريحاً للنشر. المزامنة بعد الاستعادة ما زالت محظورة، ومصالحة العمليات القديمة واجهة مستقبلية تحتاج اعتماداً.</p><p>بصمة النسخة تقارن المحتوى الحالي وليست إصداراً رتيباً؛ المحتوى الذي يعود إلى قيمته السابقة قد يحمل البصمة نفسها (ABA). لا ادعاء exactly-once موزع أو خلو شامل من الثغرات. قبول فقد التأكيد والتعطل والتزامن والـUnicode وCORS والأجهزة لم ينفذ. تحديث العناوين بين الأجهزة يعتمد GET الحالي؛ لم يُنشأ مسار أحداث موازٍ. تعافي الإرسال المقاطع ودورة حياة providers يحتاجان قبولاً. بقية cart CRUD وcheckout لم تغلف بالكامل؛ حارس اعتماد العنوان وحده ليس إغلاقاً لها.</p><h2>الفحوص</h2><p>نجحت 12 خطوة فحص ساكن تشمل 94 عقد مصدر، منها 28 جديدة للعناوين. تحليل Flutter بلا ملاحظات وTypeScript بلا أخطاء. 15 تحذيراً غير مانع لطول الملفات، وجميع ملفات المصدر أقل من 500 سطر. فحوص العقود نصية لا تثبت سلوك SQL أو الشبكة.</p><h2>سجل المهام</h2><table><tr><th>المهمة</th><th>النطاق</th><th>الحالة</th></tr><tr><td>R11H-01</td><td>مستودع العناوين يحفظ محلياً ويضيف outbox فقط؛ ناقل واحد يستعمل POST/PATCH/DELETE الموجودة ولا يرسل العنوان عبر /sync/push</td><td>implemented_source_static_verified</td></tr><tr><td>R11H-02</td><td>هوية عنوان ومفتاح عملية عشوائيان ثابتان ومحدودان بعقد endpoint وبصمة SHA-256؛ لا تغيير لمعرفات أو بصمات العمليات القديمة</td><td>implemented_source_static_verified</td></tr><tr><td>R11H-03</td><td>تسجيل الاستجابة وسجل منع التكرار وتعديل العنوان في معاملة خادم واحدة باستعمال idempotency_records الحالية؛ لا قاعدة أو ترحيل جديد</td><td>implemented_source_static_verified</td></tr><tr><td>R11H-04</td><td>ربط المالك بحساب المصادقة والتحقق من DTO وبصمة البيانات؛ تعديل/حذف العنوان مشروط ببصمة المحتوى الحالية، وإنشاء جديد لا يتحول إلى upsert</td><td>implemented_source_static_verified</td></tr><tr><td>R11H-05</td><td>عزل إرسال legacy غير المؤكد أو الرد الغامض أو اختلاف المالك/الحالة كمراجعة/تعارض دون حذف سجل أو تخمين تأكيد؛ generic sync القديم لا يكتب عنواناً</td><td>implemented_source_static_verified</td></tr><tr><td>R11H-06</td><td>حجز محلي شرطي للمرسل وتطبيق إقرار outbox وإسقاط الرد ضمن معاملة محلية؛ ربط المحرك بالمستخدم والشركة ورفض النتائج القديمة</td><td>implemented_source_static_verified</td></tr><tr><td>R11H-07</td><td>إظهار بانتظار المزامنة للعنوان وتحديث الواجهة بعد الإقرار/التعارض؛ منع استخدام/تعديل عنوان غير مؤكد والحفاظ على dead_letter/conflict أثناء التحديث؛ العناوين المحلية فقط لا تُرسل</td><td>implemented_source_static_verified</td></tr><tr><td>R11H-08</td><td>قبول واجهة بعد اعتماد الخطة والبناء: ضياع التأكيد والتكرار المتزامن وتعطل الحفظ وتغيير المستخدم وتعارض المحتوى والحذف؛ فحوص المصدر ليست إثبات exactly-once</td><td>pending_behavioral_release_gate</td></tr><tr><td>R11H-09</td><td>مصالحة العمليات القديمة الغامضة وأي تكرار قائم؛ لا اعتماد ذاتي ولا إعادة إرسال تلقائية ولا تغيير operationId/requestHash؛ إنشاء واجهة مصالحة معتمدة في جولة لاحقة</td><td>pending_human_reconciliation</td></tr><tr><td>R11H-10</td><td>الخادم والعميل يجب ترقيتهما معاً قبل الإصدار؛ العملاء القديمة بلا envelope/headers صالحة تُرفض كتاباتها، وsync/push لم يعد مسار كتابة عناوين؛ الإصدارات القديمة تغلق قبل الترقية</td><td>pending_coordinated_upgrade</td></tr><tr><td>R11H-11</td><td>تغليف بقية cart CRUD وcheckout بمعاملات السياق والصلاحيات ثم LocalUserAdminRepository ومراجعة بقية الحفظ المباشر؛ حارس العنوان في checkout ليس تغليفاً كاملاً</td><td>pending_next_source_round</td></tr><tr><td>R11H-12</td><td>مراجعة النقل والتخزين CORS والرفع orphan والأقفال والمصالحة المحجوبة وفق R11-B..G وR10 فشل التسليم والاسترداد؛ إبقاء restore_review_required</td><td>pending_inherited</td></tr><tr><td>R11H-13</td><td>دليل الحسابات والعملات المستقلة والتوصيل والدفع وفلاتر السلة وحقول الكتالوج والبحث وواتساب والطباعة والإشعارات وفق الخطة دون إسقاط</td><td>pending_inherited</td></tr><tr><td>R11H-14</td><td>بناء v23 النظيف وتجربة واجهة اصطناعية واحدة ثم حفظ SQLite مع الصور واستعادتها مستقبلاً؛ لا بناء أو بيانات أو قاعدة فعلية أُنشئت هنا</td><td>deferred_until_overall_approval</td></tr></table><h2>نقطة الاستمرارية</h2><p>ابدأ بتغليف بقية السلة وcheckout، ثم LocalUserAdminRepository. لا تعِد إنشاء وحدات النسخ أو الرفع أو توحيد مرسل العناوين من الصفر. احتفظ بمراجعة legacy، وحظر الاستعادة، ومهام دليل الحسابات والعملات والتوصيل والدفع والبحث والكتالوج وواتساب والتقارير وكل التوجيهات السابقة. البناء النظيف وتجربة الواجهة الواحدة وحفظ SQLite مع الصور تبقى بعد اكتمال واعتماد الخطة.</p><h2>دليل التحقق</h2><pre>{
+  &quot;phase&quot;: &quot;R11-H&quot;,
+  &quot;date&quot;: &quot;2026-11-02&quot;,
+  &quot;base_commit&quot;: &quot;e0e454689ab71fd84c09d9ed04fba401019551fd&quot;,
+  &quot;mode&quot;: &quot;static_source_only&quot;,
+  &quot;checks&quot;: [
+    {
+      &quot;name&quot;: &quot;dart-format&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;dart-format.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;flutter-analyze&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;flutter-analyze.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;typescript&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;typescript.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;clean-source&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;clean-source.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;backup-source-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;backup-source-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;company-commerce-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;company-commerce-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;address-outbox-contracts&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;address-outbox-contracts.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;company-contract-syntax&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;company-contract-syntax.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;address-contract-syntax&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;address-contract-syntax.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;line-limits&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;line-limits.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;diff-check&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;diff-check.log&quot;
+    },
+    {
+      &quot;name&quot;: &quot;scope-invariants&quot;,
+      &quot;exit_code&quot;: 0,
+      &quot;passed&quot;: true,
+      &quot;log&quot;: &quot;scope-invariants.log&quot;
+    }
+  ],
+  &quot;static_checks_passed&quot;: true,
+  &quot;source_contracts_total&quot;: 94,
+  &quot;source_contracts_by_suite&quot;: [
+    40,
+    26,
+    28
+  ],
+  &quot;line_limit_warnings&quot;: 15,
+  &quot;opened_database&quot;: false,
+  &quot;executed_business_transactions&quot;: false,
+  &quot;behavioral_tests_executed&quot;: false,
+  &quot;ui_acceptance_executed&quot;: false,
+  &quot;builds_executed&quot;: false,
+  &quot;deployed&quot;: false,
+  &quot;sqlite_data_backup_created&quot;: false,
+  &quot;demo_data_created&quot;: false,
+  &quot;address_single_sender_implemented_in_source&quot;: true,
+  &quot;legacy_address_automatic_replay_blocked_in_source&quot;: true,
+  &quot;address_protocol_behaviorally_accepted&quot;: false,
+  &quot;restore_review_cleared&quot;: false,
+  &quot;all_cart_paths_guarded&quot;: false,
+  &quot;production_ready&quot;: false
+}</pre></html>

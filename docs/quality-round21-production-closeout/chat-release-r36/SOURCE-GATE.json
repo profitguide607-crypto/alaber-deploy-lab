@@ -1,0 +1,35 @@
+{
+  "round": "R36",
+  "candidate": "3.1.0+54",
+  "source_base": "fef7c5b",
+  "owner_authorized_review_build_and_web_publish": true,
+  "source_gate_pass": true,
+  "flutter_targeted_tests": 40,
+  "server_chat_security_tests": 46,
+  "native_integrity_tests": 14,
+  "web_contract_tests": 11,
+  "backup": "version2 authenticated streaming archive: SQLite + verified media; offline staging verified, never replaces live DB",
+  "tls": "two independent service clients with certificate validation over localhost TLS/WSS; not physical devices or public-host acceptance",
+  "arabic_pdf": "Cairo font plus Unicode bidi directional runs; local visual fixture verified; physical printer remains owner acceptance",
+  "production_ready": false,
+  "backend_deployed": false,
+  "remaining_owner_acceptance": [
+    "real Android microphone/notifications/background/GPS and media permissions",
+    "two physical devices over owner local server and authorized real TLS/domain",
+    "purchase/cart/paid-guest-merge complete UI acceptance with actual business data",
+    "offline disaster recovery on real owner disk and Arabic PDF/printing visual review"
+  ],
+  "build_status": "SOURCE_FROZEN_BUILDS_NEXT",
+  "source_only_feature_limits": [
+    "assistant is deterministic local retrieval, not generative LLM",
+    "same-device transport cannot deliver across devices; owner local Node server required for remote chatting",
+    "local administrative OTP is not proof of SIM ownership",
+    "shipping settings are guidance; approved shipping category determines order price"
+  ],
+  "guest_merge_ui": "explicit consent in messages and order tracking; server must verify paid invoice; no phone-only or chat-claim authorization",
+  "guest_network_guards": "saved server, company, session, network permission, maintenance and restore quarantine checked",
+  "web_build": "CI from same source SHA as Android; local b53 compiler hit memory limit",
+  "superseded_candidate": "b53 not published as final",
+  "inbox_route_regression": "PASS",
+  "android_build_fix": "compileSdk37 required by locked flutter_local_notifications and androidx core; target and min SDK unchanged"
+}

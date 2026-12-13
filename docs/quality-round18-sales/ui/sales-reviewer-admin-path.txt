@@ -1,0 +1,39 @@
+- button "الرئيسية علامة التبويب 1 من 5"
+- button "التصنيفات علامة التبويب 2 من 5"
+- button "طلباتي علامة التبويب 3 من 5"
+- button "السلة علامة التبويب 4 من 5"
+- button "حسابي علامة التبويب 5 من 5"
+- button "محلي / دون اتصال محلي / دون اتصال"
+- button "البحث الشامل"
+- heading "الصلاحيات وإدارة المستخدمين" [level=2]
+- group:
+  - text: "المزامنة التلقائية متوقفة حساب محلي: تُفرض الصلاحيات على هذا الجهاز ولا تنشئ تفويضاً سحابياً."
+  - button "الإدارة"
+  - button "العملاء والزوار"
+  - button "الشركة local-admin-company": يعرض التطبيق نطاق شركة واحدة فقط؛ يفرض الخادم عزل الصلاحيات.
+  - button "المستخدمون ضمن الشركة المستخدم المدير الرئيسي ا المدير الرئيسي صلاحيات كاملة وفق سياسة الإدارة الرئيسية":
+    - button "إضافة مستخدم"
+  - group:
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]
+    - switch [checked] [disabled]

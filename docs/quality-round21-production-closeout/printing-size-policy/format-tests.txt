@@ -1,0 +1,16 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: only document title follows actual application navy
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: report paper is explicitly A4, separate from compact customer documents
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: mixed identifiers remain LTR and Arabic values remain RTL
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: financial formatting changes presentation, never amount or currency
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: nested financial details are retained without JSON/code dumps
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: reference-style blank design proof renders with licensed fonts
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r21_reference_print_readonly_test.dart: print source preserves unofficial receipt and complete pagination
+00:00 +7: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart
+00:02 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: snapshot is detached and retains scope, units and freshness
+00:02 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: currency mismatch and unsafe minor-unit amounts are rejected
+00:02 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: CSV neutralizes user formulas but preserves numeric negatives
+00:02 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: JSON preserves original data rather than spreadsheet escaping
+00:02 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: XLSX uses text cells for user formulas and integer cells for money
+00:02 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/reports/r18_report_snapshot_export_readonly_test.dart: PDF encodes with bundled Arabic fonts and a PDF signature
+00:02 +13: All tests passed!

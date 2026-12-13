@@ -1,0 +1,469 @@
+{
+  "G3": {
+    "status": "open_internal_and_external",
+    "implemented_this_batch": [
+      "Non-secret stage visibility and duplicate-submit guards",
+      "90-second web opening deadline, terminal failure per page, late-resource cleanup and explicit safe UI message",
+      "Final existing-profile runtime showed expected timeout with no unhandled JS errors or alternate database; no authentication attempt made",
+      "Pinned licensed sqlite3 3.8.0-compatible IndexedDB adapter reads initial 4096byte blocks in pages of256, preserving original schema/database path/write algorithm, exclusive lock and90second fail-closed deadline",
+      "Existing isolated app opened normally in14.07/15.28/16.2 seconds on sampled attempts; no database replacement or reset",
+      "Independent existing reviewer authenticated through real UI in optimized nonproduction build; initial credential wait63.68seconds, no hash-strength reduction",
+      "New minimal refund-reviewer template and explicit missing-permission message implemented; existing approval/audit roles unchanged; no automatic user migration/grant",
+      "Failed initial VFS read closes its handle without scheduling writes; legacy Blob/partial-block/malformed-read byte tests passed",
+      "Shared top/bottom sign-out action with no automatic role grants.",
+      "Persistent save controller red/neutral-busy/green/white with duplicate-submit and late-edit safeguards.",
+      "Catalog navigation confirmation and stale-image protection; company profile/policy integration.",
+      "Local delivery dialog closes only after successful scoped upsert; no live category or financial data changed.",
+      "Currency editor per-record feedback, company remount isolation and narrow-screen layout.",
+      "Cloud delivery modal stays open through original acknowledgement and blocks fresh-key retry on uncertainty.",
+      "Both user-management entry points reuse the same editor and await unchanged owner-protected repository; no role grant.",
+      "Rate read projection rejects unverified historical bases and inconsistent scope aliases without rewriting any historical row.",
+      "Final-source actual existing reviewer session read account, original order and return panel without JavaScript errors.",
+      "FR06 address editor single-submit and busy pop/cancel guards on same existing scoped address repository; no actual address created.",
+      "FR07 network drafts and atomic guarded metadata write/readback before publication; no actual network or sync setting changed.",
+      "FR08.1 context-bound category snapshots/local-only guarded writes, ambiguity isolation and reference checks; component evidence only.",
+      "FR08.2 company creation awaits unchanged owner-protected repository; no actual create/role action.",
+      "FR08.3/FR08.4 guarded acknowledgements and FR14/FR15 source/component progress; no financial acceptance or live refund."
+    ],
+    "internal": [
+      "225 YER reserved refund unchanged; full sales/bank/wallet/credit/cancellation/return-cost acceptance remains open",
+      "Damaged/held goods disposition path still needs approved warehouse/account/cost policy; classification is not completion",
+      "Finish owner-authorized reviewer permission setup then independently evidenced refund and full ledger/stock reconciliation; current actor lacks orders:write/accounting:read. No permission save or payout was attempted.",
+      "Final-source return panel explicitly hides settlement under current permissions. Visible225 YER is a returned amount, not a reverified current reservation; reserved225 is prior evidence only."
+    ],
+    "external": [
+      "Approved inspection/disposition policy, warehouse/account mapping and independent financial reviewer/receipt evidence",
+      "Usable current owner authentication for actual isolated user-management grant; only existing bootstrap credential was available, and owner authentication was not verified. No password reset or role-record write is permitted as a workaround."
+    ],
+    "owner": "developer; accounting/inventory administrator for policies and independent evidence"
+  },
+  "G1": {
+    "status": "open",
+    "internal": [
+      "No actual annual close/open acceptance this batch; FX/year sequence/closed-period runtime acceptance still open"
+    ],
+    "external": [
+      "Ended reconciled fiscal period and verified retained earnings/foreign-currency balances"
+    ],
+    "owner": "developer and authorized accountant"
+  },
+  "G2": {
+    "status": "external_evidence_missing_in_reviewed_scope",
+    "internal": [
+      "Bounded four-file existing evidence review recorded; no new financial correction or historical case acceptance"
+    ],
+    "external": [
+      "Valid original historical settlement/revaluation documents; upstream records were not exhaustively searched, absence is not established"
+    ],
+    "owner": "financial evidence custodian"
+  },
+  "G4": {
+    "status": "open_component_progress",
+    "implemented_this_batch": [
+      "Local single-functional-currency posting-date customer balance aging integrated with existing reports, as-of date, optional customer filter and existing snapshot export",
+      "0-30/31-60/61-90/91+ buckets reconcile to complete control-account history; customer credit shown separately",
+      "Reporting FIFO is explicit, not actual allocation; malformed history, foreign currencies, missing customers and unsafe amounts fail closed"
+    ],
+    "internal": [
+      "Contractual overdue aging is not implemented without authoritative due dates/allocations; posting-date age is not contractual lateness",
+      "Sales-specific reports and server-balance UI/final period/currency reconciliation remain incomplete",
+      "Existing financial report CSV/JSON/XLSX/PDF encoders remain implemented; all report surfaces and native file dialogs are not accepted",
+      "Workspace opening recovered; current reviewer is redirected from reports, so no authorized aging/sales/export/balance acceptance yet."
+    ],
+    "owner": "developer and accounting reviewer",
+    "external": [
+      "Authoritative due dates and actual settlement allocations for contractual overdue reporting",
+      "Comparable approved business data and usable server for final reconciliation"
+    ]
+  },
+  "G5": {
+    "status": "open",
+    "internal": [
+      "Push/pull/conflict/retry/session/cross-year integration, object finalization and orphan cleanup not completed in this batch",
+      "G5.2 remains accepted and was not rerun"
+    ],
+    "external": [
+      "Approved HTTPS API/storage and independently usable integration environment"
+    ],
+    "owner": "developer and infrastructure/storage administrator",
+    "implemented_this_batch": [
+      "Failure handling for preference restores keeps unavailable selections null and does not convert network readiness failure to success",
+      "Resource deadline does not steal workspace lock, rename/delete database, reset data or enable network fallback",
+      "Existing profile VFS performance root cause measured and fixed without lock/quarantine bypass; no push/pull/server integration accepted",
+      "Dependency pinned to3.8.0 because licensed adapter imports exact upstream internals; hash verification script added, requiring reviewed compatibility on upgrade",
+      "Network-controller stale-context, duplicate-update and publication-after-commit code with fake-boundary tests only; no new sync or runtime acceptance."
+    ]
+  },
+  "G6": {
+    "status": "open_source_scaffolding_only",
+    "implemented_this_batch": [
+      "Official Flutter desktop hosts for Windows/Linux/macOS added without replacing the existing Dart application",
+      "Retained com.alaber.app identifier and existing icon; narrow macOS sandbox entitlements declared; no keys generated",
+      "Two explicitly local nonproduction O1 preview builds and final loaded-JavaScript SHA256 comparison; no production signing or deployment."
+    ],
+    "internal": [
+      "Plugin/device runtime, SQLite lock, print, file-save and media behavior not accepted on native hosts",
+      "No desktop production binary, signer, installer, notarization or cloud deployment was produced"
+    ],
+    "external": {
+      "windows": "Windows host/Visual Studio SDK, signing certificate and device runtime required",
+      "macos": "macOS/Xcode host, Apple team/keychain/signing/notarization and runtime required",
+      "linux": "Current host missing GTK3, libsecret and clang; secure-storage, printer, file-picker, SQLite lock/runtime not accepted"
+    },
+    "owner": "platform maintainer and signing/build administrators"
+  },
+  "security": {
+    "status": "owner_action_pending",
+    "external": [
+      "Previously reported credential embedded in local Git remote configuration still requires owner rotation; credential not included in source archive"
+    ],
+    "owner": "repository owner"
+  },
+  "branding": {
+    "status": "open_not_modified",
+    "internal": [
+      "Product-specific sign-in background remains; assets preserved. General multi-company identity review still required."
+    ],
+    "owner": "product/UI maintainer"
+  },
+  "resource": {
+    "status": "constrained",
+    "notes": [
+      "Six explicitly identified inactive app.dill compiler cache files removed; original source, previous deliveries, evidence, test profiles and database files preserved. All preview builds use separate output directories.",
+      "Two explicitly listed old inactive app.dill compiler artifacts removed; source, databases, profiles, deliveries and prior evidence retained. See cache-cleanup.txt.",
+      "Combined regression compiler exhausted disk; removed generated app/build/test_cache and two specifically logged inactive app.dill only. No profiles/databases/evidence/source/deliveries removed. Final163-case combined run passed.",
+      "This round measured350MiB before bounded tests,192MiB after226-case suite. No cache/source/evidence/database/user file was deleted; no further test expansion or build.",
+      "This batch measured109MiB initially; removed only inactive untracked generated app/build/test_cache251356328bytes, logged exact paths/sizes. No user data/source/evidence/delivery/profile/DB/.dart_tool removed. Final370-case run left211MiB before packaging.",
+      "Measured126MiB at previous checkpoint. Reclaimed278871664bytes only from inactive untracked generated test_cache and two app.dill files; exact hashes/paths in cache-reclamation.json. No user DB, source, evidence or deliveries removed. Final521-case run left approximately256MiB before packaging; measure again.",
+      "Started172MiB. Reclaimed133900712bytes from inactive untracked generated app/build/test_cache only, paths+hashes in cache-reclamation.json. No user DB/evidence/source/prior deliveries deleted. Final tests left approximately217MiB before packaging; measure again.",
+      "Started132MiB. Reclaimed192587192bytes from two inactive untracked generated test_cache sets, both manifests retained; no user DB/source/evidence/prior deliverables deleted. Approximately213MiB left before packaging after both interrupted runs; measure actual free space again."
+    ],
+    "owner": "environment administrator"
+  },
+  "acceptance": {
+    "accepted": 15,
+    "total": 38,
+    "percentage": 39.5,
+    "new_gates": 0,
+    "release_allowed": false,
+    "all_remaining_tasks_finished": false
+  },
+  "current_continuation": {
+    "source_commit": "49b6e3ba86486fb5d386c0ae0455d45bf1198b76",
+    "baseline_commit": "7f5332e16205ee5edafe163e8125d0150d894f32",
+    "next": "R18-regression-load-blocker; read-only review integration/durable runtime/readback runtime; FR08.5B followups",
+    "then": [
+      "authorized actual storage/server/runtime validation of implemented surfaces",
+      "G1–G6 original evidence and approved environment"
+    ],
+    "financial_actions": 0,
+    "orders_created": 0,
+    "addresses_created": 0,
+    "companies_created": 0,
+    "role_grants": 0,
+    "network_enabled": false,
+    "sync_enabled": false,
+    "live_database_opened": false,
+    "new_full_app_runtime": false,
+    "last_full_app_source": "12281b0e949d1de359a23434e48e33c2019071cf",
+    "last_verified_refund_reservation_YER": 225,
+    "reservation_reread_this_batch": false,
+    "G1_G6_external_requirements_unchanged": true,
+    "categories_created": 0,
+    "password_changes": 0
+  },
+  "editor_feedback": {
+    "implemented_source_commit": "10699e188ba2686c39b8a6b4b06d8fb666256408",
+    "coverage_register": "save-surface-register.json",
+    "component_tests": 22,
+    "full_app_runtime_on_this_source": false,
+    "pending": [
+      "Remaining lexical candidates have not all been semantically reviewed or repaired.",
+      "Cost-center server acknowledgement/context/legacy-pending review still needs authorized actual environment.",
+      "Tax draft SQL rollback/readback/flush and settings/approval remain actual acceptance gaps.",
+      "Import/export real encrypted SQLite+media roundtrip through original UI remains pending.",
+      "Native/full-app font layout and SomarGX exact source/license remain pending."
+    ],
+    "new_component_tests": 79,
+    "full_app_save_acceptance": false,
+    "retained_component_regressions": 84,
+    "combined_tests": 163
+  },
+  "deferred_by_user": [
+    {
+      "order": 1,
+      "area": "import_export_screen",
+      "state": "slot_reached_implemented_presentation_and_context_no_live_restore_acceptance",
+      "requirements": [
+        "استيراد وتصدير مكتوبان أفقيًا بلا تقطيع عمودي",
+        "عدم عرض النجاح قبل تحقق نتيجة الاستيراد",
+        "رسالة نجاح تبقى مرئية ثم موافق للإغلاق أو متابعة مدروسة",
+        "لا تشغيل استيراد/استعادة على قاعدة حية؛ احترام lease والحجر والمراجعة والأقفال"
+      ]
+    },
+    {
+      "order": 2,
+      "area": "arabic_typography",
+      "state": "slot_reached_Cairo_heading_source_integrated_after_component_proof_Somar_unverified",
+      "references": [
+        "Outfit-VariableFont",
+        "somargx/Cairo-Regular"
+      ],
+      "requirements": [
+        "البحث والتحقق من المصدر والترخيص ودعم العربية قبل الدمج",
+        "معاينة العناوين والنصوص والأزرار RTL والجوال والتكبير",
+        "الحفاظ على الهوية والأصول؛ لا تبديل خط شامل قبل المعاينة"
+      ]
+    }
+  ],
+  "r18_catalog_category_checkpoint": {
+    "source_commit": "961914dbf8dcc4c0eade9355177c454c0e4947e4",
+    "implemented_category_only": true,
+    "combined_component_cases": 226,
+    "new_cases": 63,
+    "remaining": [
+      {
+        "scope": "product create/update",
+        "paths": [
+          "app/lib/features/catalog/catalog_admin_operations.dart",
+          "app/lib/features/catalog/catalog_admin_screen.dart",
+          "server/src/catalog/catalog-admin.service.ts"
+        ],
+        "finding": "Remote product create/update can still produce local_pending on uncertain Dio responses; caller save and current context need dedicated acknowledgement and pending semantics review. Server product create can write company_product_prices when priceMinor supplied, so do not label the whole product command a pure metadata draft. Not changed or executed."
+      },
+      {
+        "scope": "price/publish/media",
+        "paths": [
+          "app/lib/features/catalog/catalog_admin_pricing.dart",
+          "app/lib/features/catalog/catalog_admin_operations.dart",
+          "app/lib/features/catalog/catalog_admin_screen_price.dart"
+        ],
+        "finding": "Price/publish route through shared _write with pending handling. Separate server transitions and uncertainty review required; current batch did not modify them. Media/price/stock cannot inherit category success by analogy."
+      },
+      {
+        "scope": "stock/payment",
+        "paths": [
+          "app/lib/features/catalog/inventory_admin_repository.dart",
+          "app/lib/features/catalog/inventory_admin_screen.dart",
+          "app/lib/features/catalog/inventory_movement_dialog.dart",
+          "app/lib/features/payments/payment_proof_review_panel.dart",
+          "app/lib/features/payments/transfer_arrival_dialog.dart"
+        ],
+        "finding": "Bounded navigation/source inspection only: inventory has key-bearing receipt/adjustment and requires_online_commit pending; payment UI labels approval and linked receipt posting. Excluded from metadata helper; not a complete repository-to-UI audit."
+      }
+    ],
+    "actual_storage_server_runtime_pending": true
+  },
+  "r18_product_commands_checkpoint": {
+    "source_commit": "7908f118814b683ad50fb4b6974e917bf8caa690",
+    "new_cases": 144,
+    "retained_cases": 226,
+    "combined_cases": 370,
+    "all_B_complete": false,
+    "local_publish": "explicitly_blocked_pending_equivalent_server_rules",
+    "next_findings": [
+      {
+        "id": "FR08.5C-stock",
+        "paths": [
+          "app/lib/features/catalog/inventory_admin_repository.dart",
+          "app/lib/features/catalog/inventory_operations_panel.dart",
+          "app/lib/features/catalog/inventory_movement_dialog.dart"
+        ],
+        "source_facts": [
+          "مستودع المخزون يرسل Idempotency-Key للاستلام والتسوية. عند خطأ اتصال أو5xx يرجع local_pending مع requires_online_commit ومفتاح العملية، لا دليل ترحيل.",
+          "المسار المحلي يحفظ unposted_local وposted:false ويعرض أنه لم يتغير الرصيد الرسمي؛ ليس إنشاء حركة مخزون مرحلة.",
+          "لوحة العمليات تعيد استخدام المفتاح للحمولة نفسها أثناء بقاء الطلب، لكنها تمسح _pendingPayload/_pendingKey عند أي نتيجة راجعة بما فيها local_pending. يلزم مراجعة حفظ المفتاح بعد عدم اليقين وربط السياق قبل/بعد انتظار النوافذ، دون تجربة حركة فعلية."
+        ],
+        "next": "راجع مفاتيح الأمر والحمولة نفسها والسياق والنتيجة المرحلة بدقة، ثم أضف اختبارات مكونات لا تستدعي مستودعًا ماليًا أو مخزنيًا حقيقيًا. لا تعمم حوار metadata ولا تنشئ معاملات."
+      },
+      {
+        "id": "FR08.5C-payment",
+        "paths": [
+          "app/lib/features/payments/payment_proofs_repository.dart",
+          "app/lib/features/payments/payment_proof_review_panel.dart",
+          "app/lib/features/payments/transfer_arrival_dialog.dart",
+          "server/src/payments/payments.service.ts",
+          "server/src/payments/payment-receipt.service.ts"
+        ],
+        "source_facts": [
+          "الواجهة تطلب تحققًا يدويًا من كشف الشركة ومرجعًا قبل الاعتماد؛ الصورة ليست دليل وصول.",
+          "PaymentProofsRepository.review يرجعFuture<void> ويتجاهل جسم الرد البعيد. الواجهة تعلن تسجيل سند مرتبط بعد نجاح الطلب دون فحص استجابة السند هنا. يلزم عقد إقرار مستقل لا استبدال بإقرار المنتج.",
+          "مصدر الخادم يراجع payments:write ويفصل مقدم الإثبات عن مراجعته، ويفحص تكرار مرجع الكشف. خدمة السند تطابق مفتاح منع التكرار مع الفاتورة والمبلغ والعملة والبنك/المحفظة، وتربط القيد داخل معاملة. هذه قراءة مصدر فقط ولا تثبت صرفًا أو تحصيلًا فعليًا."
+        ],
+        "next": "راجع عقد السند وهوية الإثبات وحالة الاعتماد وسياق الشركة/القاعدة/العميل، واحفظ ضمانات الخادم؛ لا تعطل التحقق المستقل أو تنفذAPI ماليًا."
+      },
+      {
+        "id": "FR08.5B-import-local-followup",
+        "paths": [
+          "app/lib/features/catalog/catalog_import_export.dart",
+          "app/lib/features/catalog/catalog_admin_pricing.dart",
+          "app/lib/features/catalog/catalog_product_commands.dart"
+        ],
+        "next": "قبول الاستيراد متعدد الصفوف وفقد الرد، شروط النشر المحلي المكافئة، ومنع تصادم تعديل SKU المحلي والتحقق من النطاقات القديمة، قبل ادعاء إكمالFR08.5B."
+      }
+    ]
+  },
+  "r18_stock_payment_checkpoint": {
+    "source_commit": "68515ef59a60834fdf208e1d9e5070b0dec7527f",
+    "new_cases": 151,
+    "retained_cases": 370,
+    "combined_cases": 521,
+    "complete": false,
+    "limits": [
+      "151 حالة جديدة و370 رجوعًا اختبارات مكونات معزولة بلا SQLite أو خادم أو مخزون أو تحصيل فعلي. خرائط الاختبار خاملة وليست معاملات أو إيصالات أو أدلة مالية أصلية. اختبارات القراءة المحلية تفحص خرائط وليست قبول قراءة قاعدة أو دوام commit/rollback/flush/lease.",
+      "مفتاح محاولة المخزون وعلامة مراجعة الدفع داخل ذاكرة اللوحة فقط. الاستمرار بعد إغلاق الشاشة أو انهيار التطبيق، والمصالحة الدائمة مع outbox والتعارض وإعادة المحاولة عبر الجلسات ما زالت مفتوحة. لا إعادة إرسال من شاشة جديدة قبل مراجعة السجل الأصلي.",
+      "إقرار المخزون يطابق الحقول التي يعيدها الخادم الحالي؛ لا تعيد كل الأوامر المفتاح أو مرجع المصدر أو هوية القيد، لذلك ليس دليل ترحيل مستقلًا ولا قبول جرد أو مصالحة دفترية.",
+      "قائمة إثباتات الدفع البعيدة لا تعيد هوية البنك/المحفظة المقررة كاملة؛ إقرار العميل يتحقق من وجود وجهة واحدة وطريقة متوافقة بينما مطابقة هوية الوجهة وتكرارها بالمعاملة تبقى على ضمان مصدر الخادم الحالي. لم تثبت قراءة خادمية مستقلة لمرجع الكشف أو هوية المراجع أو ربط السند من مصدر مستقل.",
+      "الحراسة قبل I/O اختُبرت بمزودات لا تفتح قاعدة؛ حالات الإقرار وترتيب callbacks والحوارات لا تمثل اختبارًا للشاشتين الكاملتين. تغيّر السياق بعد الترحيل لا يعني إلغاء المعاملة؛ يلزم مراجعة السجل الأصلي دون تعويض أو تكرار تلقائي.",
+      "تكافؤ النشر المحلي ما زال محجوبًا عمدًا، والاستيراد متعدد الصفوف والصور بعد فقد الرد، وتعارض تعديل SKU المحلي، والوسائط ومرشحو الحفظ الباقون مفتوحة. 68 ملفًا حصر لفظي لا 68 عملية مكتملة.",
+      "FR08.5C وFR08.5B وFR08.5 وR18 غير مغلقة، والقبول15/38 وG3 مفتوحة والإنتاج محجوب. لا قبول G1–G6 جديد ولا إعادة G5.2."
+    ],
+    "next_tasks": [
+      {
+        "id": "FR08.5C-durability",
+        "task": "مراجعة دورة مفتاح المخزون وoutbox عبر إغلاق/إعادة فتح اللوحة والأخطاء والتعارض؛ لا تحذف صفًا أو تستبدل مفتاحًا أو ترسل عملية فعلية. فصل المسودة غير المرحلة عن نتيجة خادم مؤكدة.",
+        "status": "open_no_live_acceptance"
+      },
+      {
+        "id": "FR08.5C-receipt-readback",
+        "task": "تتبع تغطية عقود الوجهة ومرجع الكشف والمراجع وربط الإثبات بالسند والقيد في القراءة البعيدة والمحلية؛ لا تفترض أن بيانات الإقرار دليل بنكي مستقل. قبول SQLite والخادم والشاشتين لاحقًا من الواجهة المصرح بها فقط.",
+        "status": "open_no_financial_execution"
+      },
+      {
+        "id": "FR08.5B-followups",
+        "task": "تكافؤ شروط النشر المحلي، الاستيراد الجماعي وحالات فقد الرد، تصادم تعديل SKU المحلي والقراءة/المخبأ ووسائط الكتالوج؛ النشر المحلي المبسط يبقى محجوبًا.",
+        "status": "open"
+      },
+      {
+        "id": "G1-G6",
+        "task": "قبول التخزين والخادم والواجهة والمبيعات والمرتجعات والمخزون والمصالحة والتقارير والتكامل بعد اكتمال الخطة وتوفر التفويض والبيئة والأدلة الأصلية فقط.",
+        "status": "open_internal_and_external"
+      }
+    ]
+  },
+  "r18_durable_readback_checkpoint": {
+    "source_commit": "1b127213934ade04f49ea53e0ad9d3a4aeb41be4",
+    "new_cases": 116,
+    "retained_cases": 521,
+    "combined_cases": 637,
+    "complete": false,
+    "implemented": [
+      "المخزون: سجل سلامة محلي inventory_command_attempt في entity_records الحالية، دون ترحيل مخطط جديد. يسجل المفتاح الأصلي والحمولة والشركة والمستودع والممثل والعملة ونقطة API قبل أول إرسال، داخل transaction محروسة وقراءة مطابقة بعد الكتابة. ليس حركة مخزون أو قيدًا أو outbox جديدًا.",
+      "إعادة فتح اللوحة تفحص سجل السلامة والمسودات السابقة وجميع عمليات inventory_receipt/inventory_adjustment غير applied؛ يشمل sending وconflict وdead_letter والمحاولات المؤجلة، دون حد عرض يخفي حالة. البيانات الملتبسة تفشل بإغلاق آمن.",
+      "نفس الحاجز يفحص ثانية داخل transaction قبل الإرسال؛ لا يكفي تجاوز زر واجهة. تحتفظ النتيجة غير المؤكدة أو pending أو unposted_local أو الفشل بالحجز؛ لا حذف أو إعادة إرسال أو استبدال مفتاح. الرد المطابق فقط يضيف response_verified مع بقاء السجل والمفتاح، وأي outbox معلق يظل مانعًا.",
+      "لا يُضاف سجل الحاجز إلى المزامنة العامة؛ descriptor محلي بلا sync/create/update/delete عامة. لا تغيير أدوار مستخدم أو صلاحيات أو restore_review_required أو أقفال. حارس loading/error/السياق/الصيانة قائم.",
+      "الدفع: GET محمي بالصلاحية الموجودة payments:write وبـAccessTokenGuard وCache-Control:no-store. قراءة SELECT واحدة مقيدة بالشركة والإثبات تربط سجل الإثبات بالسند والقيد وتقرأ مرجع الكشف والمراجع ووجهة البنك/المحفظة ومجاميع القيد، دون SQL كتابة.",
+      "يقرأ العميل قبل قبول الإثبات ثم بعد إقرار POST. يُثبت methodId وهوية وجهة البنك/المحفظة من القائمة المعروضة، ويطابق المراجع ومرجع الكشف ورقم السند وهويته ومصدر القيد ومجاميعه والعملة. تغيّر الوجهة أو فقد القراءة أو السياق لا يصبح رسالة نجاح ولا يستدعي POST ثانية.",
+      "يبقى الرفض بعقده المنفصل بلا اشتراط سند. محرك review/الترحيل القائم في PaymentsService من بداية review إلى نهاية الملف مطابق حرفيًا لخط الأساس؛ PaymentReceiptService ومحرك الترحيل المحلي والترحيلات067/068 محفوظة ببصماتها."
+    ],
+    "limits": [
+      "637 اختبار مكونات معزولة=116جديدة(45سياسة حاجز+71قراءة ربط)+521رجوعًا؛ الخرائط خاملة وليست معاملات أو أدلة مصرفية. لا SQLite مفتوح ولا استعلام قاعدة منفذ ولا API مالي أو خادم مشغل ولا شاشة كاملة مجربة.",
+      "دوام الحجز أضيف في المصدر فقط؛ اختبارات JSON تعيد بناء قيم الحاجز ولا تثبت flush أو crash recovery أو commit/rollback/lease في SQLite/IndexedDB. قبول إعادة فتح التطبيق والأجهزة والاستعادة ما زال مفتوحًا.",
+      "المصالحة الحالية تمنع المفتاح البديل وتقرأ outbox دون تعديله. لا توجد واجهة اعتماد/فك حجز أو آلية مصالحة مالية دائمة مقبولة. الحجز غير المحسوم قد يحجب المستودع تحفظيًا حتى مراجعة أصلية معتمدة؛ لا تحذف السجل أو صف pending لفك الحظر.",
+      "الحاجز محلي لهذا workspace، وليس تنسيقًا بين أجهزة متعددة أو خوادم مختلفة. لا تستخدم وجوده كضمان منع تكرار عابر للأجهزة. يفشل المصدر القديم أو ذو المفتاح المكرر بإغلاق آمن، ولا يبدل المفتاح.",
+      "القراءة المستقلة طلب GET لاحق من مصدر قاعدة الخادم نفسه؛ ليست استقلالًا مصرفيًا أو دليل صرف أصليًا أو تحقق وصول خارجي. لا تحقق كامل لتوزيع حسابات سطور القيد أو انعكاسات/إلغاء لاحق أو تسوية كامل دورة البيع.",
+      "SQL القراءة الجديد فُحص ساكنًا فقط؛ TypeScript noEmit ناجح لكنه لا يثبت صحة الاستعلام على قاعدة حقيقية أو قيد الشركة في تجربة عدائية. لا اختبارات خادم أعمال قديمة أو قواعد موازية.",
+      "عميل الدفع الجديد يتطلب مسار readback وحقول وجهة القائمة من مصدر الخادم الموافق. الخادم الأقدم/404 أو بيانات قائمة ناقصة يمنع POST قبل البدء. لا رجوع تلقائي للعقد القديم؛ يلزم توافق ونشر معتمد لاحقًا وليس في هذه الجولة.",
+      "علامة مراجعة الدفع في ذاكرة اللوحة ما زالت تحتاج مسار استئناف صريح بعد فقد الرد/إعادة الفتح. يمنع pre-read الإثبات غير pending لكن ليس واجهة مصالحة مستخدم مكتملة. لا تعِد POST لمجرد فشل GET بعد السند.",
+      "تكافؤ النشر المحلي والاستيراد الجماعي/الصور وتصادم تعديلSKU والوسائط ومرشحو الحفظ باقية. النشر المحلي المبسط ما زال محجوبًا عمدًا. FR08.5C/FR08.5B/FR08.5/R18 وG1–G6 لا إغلاق جديد لها."
+    ],
+    "next_tasks": [
+      {
+        "id": "FR08.5C-durable-runtime",
+        "status": "open_no_live_acceptance",
+        "task": "قبول دوام سجل الحاجز وقراءة outbox عند إعادة فتح/انهيار/flush/rollback/lease والاستعادة من الواجهة المصرح بها بعد اكتمال الخطة؛ لا قاعدة موازية أو معاملات نصية."
+      },
+      {
+        "id": "FR08.5C-reconciliation-UI",
+        "status": "open_no_automatic_release",
+        "task": "تصميم/استكمال عرض مراجعة أصلي معزول ومصالحة approved لحجز المخزون، بلا حذف pending أو تبديل المفتاح أو منح صلاحية؛ مصدر فتح الحظر لم ينفذ."
+      },
+      {
+        "id": "FR08.5C-readback-runtime",
+        "status": "open_SQL_server_UI_and_version_compatibility",
+        "task": "قبول GET المصرح به وربط الشركة/الوجهة/المراجع/مرجع الكشف/السند/القيد على الخادم المطابق والواجهة الحقيقية، مع حالات فقد الرد والوجهة المتغيرة. لا تعتبر قاعدة الخادم دليل بنك مستقلًا."
+      },
+      {
+        "id": "FR08.5B-followups",
+        "status": "open",
+        "task": "تكافؤ النشر المحلي والاستيراد الجماعي وحالات فقد الرد والصور وتصادمSKU/المخبأ؛ أبق النشر المبسط محجوبًا."
+      },
+      {
+        "id": "G1-G6",
+        "status": "open_internal_and_external",
+        "task": "قبول تشغيل التخزين والخادم والمبيعات والمرتجع والمخزون والمصالحة والتقارير والتكامل وفق البيئة والتفويض والأدلة الأصلية. لا إعادةG5.2."
+      }
+    ]
+  },
+  "r18_inventory_review_checkpoint": {
+    "source_commit": "49b6e3ba86486fb5d386c0ae0455d45bf1198b76",
+    "new_cases": 65,
+    "historical_baseline_cases": 637,
+    "combined_cases": null,
+    "full_regression_passed": false,
+    "interrupted_runs": [
+      {
+        "file": "combined-interrupted-timeout.txt",
+        "tool_timeout_seconds": 120,
+        "last_success_counter": 343,
+        "last_event": "00:10 +343: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_dialog_readonly_test.dart",
+        "complete": false,
+        "counted_as_passed_regression": false
+      },
+      {
+        "file": "combined-final-source.txt",
+        "tool_timeout_seconds": 590,
+        "last_success_counter": 343,
+        "last_event": "00:10 +343: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_category_dialog_readonly_test.dart",
+        "complete": false,
+        "counted_as_passed_regression": false
+      }
+    ],
+    "complete": false,
+    "implemented": [
+      "عرض مراجعة للقراءة فقط داخل InventoryOperationsPanel القائمة، دون شاشة أو مسار تنقل مكرر. زر المراجعة مستقل عن إرسال المخزون؛ يمنع التوازي مع نموذج الإرسال ولا يفك الحجز.",
+      "خدمة محلية تقرأ محاولات المفاتيح والمسودات وoutbox بالصلاحية الموجودة inventory:write، وتثبت الجلسة والشركة والقاعدة عبر runRepositoryWork؛ لا API أو قرارات تسوية أو كتابة سجلات في هذه الخدمة.",
+      "إسقاط عرض immutable يقتصر على مفاتيح الممثل الحالي ذات شركة ومستودع وبروتوكول واضحين؛ يربط outbox/المسودة بالمفتاح والنطاق فقط. التصادم والملكية المفقودة والحقول المتناقضة والقديم لا تُنسب للمستخدم الحالي.",
+      "الواجهة تعرض نوع السجل وحالة من قائمة مسموحة والمفتاح الأصلي فقط؛ لا payload أو عنوان API أو المبالغ أو بيانات ممثل آخر. تمنع محارف التحكم والاتجاه في المفاتيح المعروضة، ولا تعرض حالة خام قد تتضمن أسرارًا.",
+      "تُحجب تفاصيل الحوار عند تبدل سياق المزودات المراقبة؛ الإغلاق هو الإجراء الوحيد داخل الحوار. غياب التفاصيل لا يثبت غياب العملية، وresponse_verified لا يصبح اعتمادًا تشغيليًا. لم يضف زر حذف/إعادة محاولة/فك حجز/تسجيل قرار.",
+      "رُوجعت واجهة المراجعة العامة الموجودة في الحساب ولم تُوصل بإجراءات هذا العرض لأنها تتضمن توثيق قرار وتعافيًا قد يعيد إرسال أوامر؛ لم تُعدل واجهة الحساب أو صلاحياتها أو خدمة الترحيل أو مسار الدفع."
+    ],
+    "limits": [
+      "نجح65اختبارًا جديدًا في تشغيل واحد:55إسقاط قيم،4حدود مزود دونIO،6حوارRTL/لغة/حجب. 637حالة أساس سابقة ليست رجوعًا مكتملًا على المصدر الجديد. لا تعلن702اختبارًا ناجحًا.",
+      "محاولتا الرجوع الموسع توقفتا بمهلة120ثم590ثانية عند تحميل r18_category_dialog_readonly_test.dart وبعداد343في كل تشغيل. لا تجمع العدادين ولا تعتبرهما تشغيلًا ناجحًا. السبب غير محسوم؛ أوقفت الإعادات ولم أعدل الاختبار المحتجز أو أعطل اختبارات لتجاوز المشكلة.",
+      "اختبار الحوار يتعامل مع إسقاطات خاملة، واختبار الحجب يغير قيمة السياق للمكون؛ لا يمثلان قبول لوحة المخزون كاملة مع Provider/SQLite أو دورة استعادة/صيانة حقيقية. اختبارات الخدمة المتغيرة تمنعIOقبل الحارس؛ لا تثبت نجاح قراءة قاعدة.",
+      "العرض لقطة محلية لا اعتماد مصالحة. ربط السجلات بالمفتاح والنطاق ليس تحققًا لبصمة الحمولة أو تنفيذ الخادم. لا صلاحية إطلاق حجز أو إعادة إرسال أو تبديل مفتاح أو حذف pending؛ المصالحة المفوضة ما زالت مفتوحة.",
+      "فحصالمزودات يعيد الحجب عند إعادة بناء الحوار؛ ضمانات التبديل أثناء الصيانة أو إغلاق قاعدة دون إشعار مزود ودوام crash/flush/rollback/lease تحتاج قبولًا فعليًا منفصلًا. السجلات غير المكتملة قد تبقي الحجز تحفظيًا.",
+      "لا قراءة تفاصيل مستخدمين آخرين أو اعتماد شامل للمالك في هذا العرض؛ حتى المالك يعرض مفاتيحه المرتبطة بالممثل الحالي فقط. لا تعتبر التفاصيل المخفية عمليات ناجحة أو غائبة.",
+      "مسار الدفع الخادمي وقراءة GET وتوافق الإصدارات ودوام الحجز من الدفعة السابقة محفوظة دون تغيير، ولا قبول SQL/خادم/تطبيق حقيقي جديد. القراءة من قاعدة الخادم لا تُعد دليل بنك مستقلًا.",
+      "بقي تكافؤ النشر المحلي والاستيراد الجماعي والصور وفقد الرد وتصادمSKU/المخبأ ومرشحو الحفظ مفتوحًا؛ النشر المحلي المبسط محجوب عمدًا. القبول15/38ثابت وG3مفتوحة والإنتاج محجوب وR18غيرمغلقة."
+    ],
+    "next_tasks": [
+      {
+        "id": "R18-regression-load-blocker",
+        "status": "open_two_timeouts_stop_retries",
+        "task": "تشخيص توقف تحميل اختبار حوار التصنيف من السجلين دون إعادة المحاولة العمياء أو تعطيل الاختبار أو بناء التطبيق أو تغيير بيانات/أقفال؛ لا قبول رجوع كامل حتى ينتهي تشغيل واحد موثق."
+      },
+      {
+        "id": "FR08.5C-reconciliation-UI",
+        "status": "read_only_component_progress_release_not_implemented",
+        "task": "قبول وصل العرض المقيد باللوحة والجلسة والشركة والقاعدة الفعلية لاحقًا؛ تصميم مصالحة مفوضة مستقلة بلا حذف pending أو تبديل مفتاح. لم ينفذ فتح الحظر."
+      },
+      {
+        "id": "FR08.5C-durable-runtime",
+        "status": "open_no_live_acceptance",
+        "task": "قبول دوام الحجز وإعادة فتح/انهيار/flush/rollback/lease والاستعادة من الواجهة الحقيقية بعد اكتمال الخطة؛ لا قاعدة موازية أو معاملات نصية."
+      },
+      {
+        "id": "FR08.5C-readback-runtime",
+        "status": "open_SQL_server_UI_version_compatibility",
+        "task": "قبول GET وربط الشركة/الوجهة/المراجع/مرجع الكشف/السند/القيد وتوافق المصدر وفقد الرد؛ بلا API مالي عبر الطرفية ولا اعتبار قاعدة الخادم دليل بنك."
+      },
+      {
+        "id": "FR08.5B-followups",
+        "status": "open",
+        "task": "تكافؤ النشر المحلي والاستيراد الجماعي والصور وفقد الرد وتصادمSKU/المخبأ؛ أبق النشر المبسط محجوبًا."
+      }
+    ]
+  }
+}

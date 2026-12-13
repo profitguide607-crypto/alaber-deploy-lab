@@ -1,0 +1,106 @@
+name: Owner R23 Android Build Only - No Publication
+on:
+  workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: Exact integrated source authorized by owner
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: owner-r23-android-build
+  cancel-in-progress: false
+jobs:
+  android:
+    if: vars.ALABER_CANDIDATES_APPROVED == 'true' && vars.OWNER_R23_ANDROID_BUILD == 'true' && inputs.expected_sha != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      ALABER_PRODUCTION_RELEASE: 'false'
+      ALABER_OFFLINE_REVIEW: 'true'
+      ALABER_OWNER_CANDIDATE_SIGNING: 'true'
+      ALABER_MOBILE_HOST_MANIFEST_SHA256: ''
+      EXPECTED_SHA: ${{ inputs.expected_sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.expected_sha }}
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+      - name: Pin merged source and verify source gates
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
+          git --no-pager status --porcelain
+          test -z "$(git status --porcelain --untracked-files=no)"
+          mkdir -p owner-delivery
+          node scripts/check-production-closure-master.mjs --mode preview > owner-delivery/closure-master-gate.json
+          node scripts/check-clean-product-source.mjs > owner-delivery/clean-source.json
+          python3 scripts/check-line-limits.py > owner-delivery/line-limits.txt
+          cd app
+          flutter pub get > ../owner-delivery/pub-get.txt 2>&1
+          git diff --stat -- pubspec.lock | tee ../owner-delivery/pubspec-lock-churn.txt
+          git diff --exit-code -- pubspec.yaml
+          flutter analyze --no-pub > ../owner-delivery/flutter-analyze.txt 2>&1
+      - name: Verify actual API 37 SDK and runner memory configuration
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdkmanager --list --channel=3 > owner-delivery/sdk-available.txt 2>&1
+          if grep -q 'platforms;android-37.0 ' owner-delivery/sdk-available.txt; then
+            PLATFORM_PACKAGE='platforms;android-37.0'
+          elif grep -q 'platforms;android-37 ' owner-delivery/sdk-available.txt; then
+            PLATFORM_PACKAGE='platforms;android-37'
+          else
+            echo 'Actual API 37 platform unavailable; refusing SDK relabel.' >&2
+            exit 1
+          fi
+          sdkmanager --channel=3 "$PLATFORM_PACKAGE" 'build-tools;37.0.0' > owner-delivery/sdk-install.txt 2>&1
+          if test ! -e "$ANDROID_HOME/platforms/android-37" && test -d "$ANDROID_HOME/platforms/android-37.0"; then
+            grep -Eq '^AndroidVersion.ApiLevel[[:space:]]*=[[:space:]]*37' "$ANDROID_HOME/platforms/android-37.0/source.properties"
+            ln -s android-37.0 "$ANDROID_HOME/platforms/android-37"
+          fi
+          cat "$ANDROID_HOME/platforms/android-37/source.properties" > owner-delivery/platform-proof.txt
+          mkdir -p "$HOME/.gradle"
+          printf '\norg.gradle.jvmargs=-Xmx3072m -XX:MaxMetaspaceSize=1024m\norg.gradle.workers.max=1\norg.gradle.parallel=false\n' >> "$HOME/.gradle/gradle.properties"
+      - name: Compile maximum owner-signed release candidate without production activation
+        env:
+          OWNER_KEYSTORE: ${{ secrets.R20_ANDROID_KEYSTORE_B64 }}
+          ALABER_ANDROID_KEYSTORE_PASSWORD: ${{ secrets.R20_SIGNING_PASSWORD }}
+          ALABER_ANDROID_KEY_PASSWORD: ${{ secrets.R20_SIGNING_PASSWORD }}
+          ALABER_ANDROID_KEY_ALIAS: ${{ secrets.R20_ANDROID_KEY_ALIAS }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          export ALABER_ANDROID_KEYSTORE_FILE="$RUNNER_TEMP/alaber-owner.p12"
+          trap 'rm -f "$ALABER_ANDROID_KEYSTORE_FILE"' EXIT
+          test -n "$OWNER_KEYSTORE"
+          printf '%s' "$OWNER_KEYSTORE" | base64 --decode > "$ALABER_ANDROID_KEYSTORE_FILE"
+          cd app
+          /usr/bin/time -v -o ../owner-delivery/build-resources.txt flutter build apk --release --no-pub --target-platform android-arm64 --build-name=3.1.0 --build-number=66 --dart-define=PREVIEW=false --dart-define=API_BASE_URL=http://127.0.0.1:3000/v1 --dart-define=LOCAL_OFFLINE_REVIEW=true > ../owner-delivery/android-build.txt 2>&1
+          cd ..
+          cp app/build/app/outputs/flutter-apk/app-release.apk owner-delivery/Yemen-fast-R23-b66-owner-signed-arm64.apk
+          SIGNER="$ANDROID_HOME/build-tools/37.0.0/apksigner"
+          "$SIGNER" verify --verbose --print-certs owner-delivery/*.apk > owner-delivery/owner-signature.txt
+          grep -qi 'fc713edbc2caf9df472bc987f8adca969e29b9e01d69b9a51e25e2182c36db32' owner-delivery/owner-signature.txt
+          node scripts/check-production-artifacts.mjs --apk owner-delivery/Yemen-fast-R23-b66-owner-signed-arm64.apk > owner-delivery/artifact-scan.json
+          "$ANDROID_HOME/build-tools/37.0.0/aapt" dump badging owner-delivery/*.apk > owner-delivery/apk-badging.txt
+          sha256sum owner-delivery/*.apk > owner-delivery/SHA256SUMS.txt
+      - name: Preserve private unpublished draft outputs and evidence
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/owner-build-draft.py

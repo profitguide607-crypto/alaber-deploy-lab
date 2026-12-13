@@ -1,0 +1,125 @@
+{
+  "status": "PARTIAL_VERIFIED_ACCEPTANCE_OPEN",
+  "software_complete": false,
+  "physical_android_verified": false,
+  "adb_lookup_exit": 127,
+  "adb_available": false,
+  "native_source_changed": false,
+  "native_source_sha256": "18758740e5ff09c40f0c6660a3fe7056a99720c787aca1bb28712d97e4f892a3",
+  "native_compile_repeated": false,
+  "new_android_build": false,
+  "related_test_results": [
+    {
+      "file": "test/core/device_auth_failure_message_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 25,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.15
+    },
+    {
+      "file": "test/core/device_identity_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 30,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 7.59
+    },
+    {
+      "file": "test/core/existing_owner_biometric_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 16,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 12.42
+    },
+    {
+      "file": "test/core/guest_authority_recovery_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.66
+    },
+    {
+      "file": "test/core/stored_device_recovery_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 11,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.89
+    },
+    {
+      "file": "test/features/auth/owner_biometric_button_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 4,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.95
+    }
+  ],
+  "stage_map": [
+    {
+      "stage": "enable owner binding",
+      "source": "app/lib/core/session/existing_account_biometrics.dart",
+      "required_evidence": "Existing owner password confirmation, unchanged role and successful native enrollment."
+    },
+    {
+      "stage": "native key creation",
+      "source": "app/android/app/src/main/kotlin/com/alaber/app/DeviceIdentityBridge.kt",
+      "required_evidence": "AndroidKeyStore key metadata; no private-key export."
+    },
+    {
+      "stage": "OS prompt / cancellation / retry",
+      "source": "app/android/app/src/main/kotlin/com/alaber/app/DeviceIdentityBridge.kt",
+      "required_evidence": "Physical prompt, per-attempt callbacks, no session on cancel; a fresh retry."
+    },
+    {
+      "stage": "public proof and independent trust",
+      "source": "app/lib/core/session/device_identity_service.dart",
+      "required_evidence": "Signature verification and trusted binding, no weakened guard."
+    },
+    {
+      "stage": "publish session",
+      "source": "app/lib/core/session/device_identity_session.dart",
+      "required_evidence": "Current context and correct actor after successful signing only."
+    }
+  ],
+  "unresolved": "The failing stage on the reported physical handset is still unknown. Unit tests and available UI checks do not establish that missing software or device acceptance is complete. No claim that all remaining work is hardware-only."
+}

@@ -1,0 +1,12 @@
+import { readFileSync, mkdirSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { tmpdir } from 'node:os';
+import { spawnSync } from 'node:child_process';
+const root=resolve(import.meta.dirname,'..');
+const base=JSON.parse(readFileSync(resolve(root,'docs/quality-round18-product-about-android/verification.json'),'utf8'));
+const files=[...base.test_files,'test/features/account/r20_product_license_readonly_test.dart'];
+const proof=resolve(tmpdir(),'alaber-r20-font-proof');mkdirSync(proof,{recursive:true});
+const flutter=process.platform==='win32'?'flutter.bat':process.env.FLUTTER_BIN??'flutter';
+const args=['test','--no-pub','--concurrency=1','--reporter=expanded',`--dart-define=R18_FONT_DIR=${resolve(root,'docs/quality-round18-metadata/typography')}`,`--dart-define=R18_PROOF_DIR=${proof}`,...files];
+const p=spawnSync(flutter,args,{cwd:resolve(root,'app'),stdio:'inherit',shell:process.platform==='win32'});
+if(p.error){console.error('Flutter test runner could not start');process.exit(1);}process.exit(p.status??1);

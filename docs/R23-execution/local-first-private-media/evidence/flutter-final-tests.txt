@@ -1,0 +1,433 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart
+00:00 +0: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: preparation encrypts locally but writes no bytes/audit/receipt and has no network API
+00:00 +1: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: exact byte transfer, authenticated private read and durable local completion receipt are separately proven
+00:00 +2: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: identical bytes use distinct nonce/ciphertext, not convergent public-content encryption
+00:00 +3: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: false approval is not a completion receipt
+00:00 +4: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: same review cannot be committed twice
+00:00 +5: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: older prepared review fails after a later accepted head, preserving later data
+00:00 +6: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: review cannot be transplanted to another vault instance
+00:00 +7: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private read rejects foreign workspace even when test key bytes are identical
+00:00 +8: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private read rejects foreign principal even when test key bytes are identical
+00:00 +9: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private read rejects foreign company even when test key bytes are identical
+00:00 +10: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: missing key at prepare fails closed without auto-creation or plaintext fallback
+00:00 +11: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: missing key at commit fails closed without auto-creation or plaintext fallback
+00:00 +12: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: missing key at read fails closed without auto-creation or plaintext fallback
+00:00 +13: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: SQLite failure writing private_media_cipher_v1 rolls bytes, receipt and audit back together
+00:00 +14: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: missing private_media_cipher_v1 is not silently treated as a completed object
+00:00 +15: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: tampered private_media_cipher_v1 content fails evidence checks before plaintext is returned
+00:00 +16: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: SQLite failure writing private_media_receipt_v1 rolls bytes, receipt and audit back together
+00:00 +17: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: missing private_media_receipt_v1 is not silently treated as a completed object
+00:00 +18: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: tampered private_media_receipt_v1 content fails evidence checks before plaintext is returned
+00:00 +19: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: SQLite failure writing private_media_audit_v1 rolls bytes, receipt and audit back together
+00:00 +20: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: missing private_media_audit_v1 is not silently treated as a completed object
+00:00 +21: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: tampered private_media_audit_v1 content fails evidence checks before plaintext is returned
+00:00 +22: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: scope change during prepare secure-key await does not return bytes or persist stale evidence
+00:00 +23: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: scope change during commit secure-key await does not return bytes or persist stale evidence
+00:00 +24: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: scope change during read secure-key await does not return bytes or persist stale evidence
+00:00 +25: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: restored workspace cannot activate a write or private read by reusing an older receipt
+00:00 +26: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: size 0 is rejected before key loading and disk writes
+00:00 +27: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: size 4194305 is rejected before key loading and disk writes
+00:00 +28: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private metadata rejects unsafe name without storing plaintext
+00:00 +29: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private metadata rejects unsafe name without storing plaintext
+00:00 +30: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private metadata rejects unsafe name without storing plaintext
+00:00 +31: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private metadata rejects unsafe name without storing plaintext
+00:00 +32: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: private metadata rejects unsafe name without storing plaintext
+00:00 +33: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: file bytes are snapshotted before the first await and never mutate caller-owned buffers
+00:00 +34: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: wrong secure key cannot authenticate completion evidence
+00:00 +35: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: four MiB upper-bound file is stored encrypted and read back byte-for-byte
+00:02 +36: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: cipher bytes and completion evidence survive closing and reopening an isolated real SQLite file
+00:02 +37: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_local_first_readonly_test.dart: DIAGNOSTIC ONLY: complete attacker SQLite rollback has no independent durable key-store anchor yet
+00:02 +38: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart
+00:03 +38: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: AES-GCM roundtrip authenticates exact bytes and context without a server
+00:03 +39: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: tampered nonce cannot produce plaintext
+00:03 +40: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: tampered ciphertext cannot produce plaintext
+00:03 +41: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: tampered tag cannot produce plaintext
+00:03 +42: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: different authenticated context fails closed
+00:03 +43: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: oversized nonce is bounded before decoding
+00:03 +44: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: oversized tag is bounded before decoding
+00:03 +45: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: oversized ciphertext is bounded before decoding
+00:03 +46: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: separate MAC purpose cannot impersonate a completion receipt
+00:03 +47: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: secure adapter rejects missing or malformed provisioned key without writing a new one
+00:03 +48: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: secure adapter rejects missing or malformed provisioned key without writing a new one
+00:03 +49: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: secure adapter rejects missing or malformed provisioned key without writing a new one
+00:03 +50: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: secure adapter rejects missing or malformed provisioned key without writing a new one
+00:03 +51: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: secure adapter rejects missing or malformed provisioned key without writing a new one
+00:03 +52: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart: secure adapter reads only exact scope, returns fresh copies, and never reuses session tokens
+00:03 +53: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart
+00:03 +53: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: exact current scoped session parses without changing source or claiming storage proof
+00:03 +54: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: missing maxBytes is rejected without persistence
+00:03 +55: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: missing expiresAt is rejected without persistence
+00:03 +56: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: missing method is rejected without persistence
+00:03 +57: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: missing storageKey is rejected without persistence
+00:03 +58: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: missing headers is rejected without persistence
+00:03 +59: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: missing uploadUrl is rejected without persistence
+00:03 +60: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: missing publicUrl is rejected without persistence
+00:03 +61: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: advertised storage limit 0 cannot expand the 4MiB client boundary
+00:03 +62: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: advertised storage limit 31 cannot expand the 4MiB client boundary
+00:03 +63: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: advertised storage limit 4194305 cannot expand the 4MiB client boundary
+00:03 +64: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: advertised storage limit 25000000 cannot expand the 4MiB client boundary
+00:03 +65: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: advertised storage limit 32.5 cannot expand the 4MiB client boundary
+00:03 +66: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: advertised storage limit NaN cannot expand the 4MiB client boundary
+00:03 +67: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: advertised storage limit Infinity cannot expand the 4MiB client boundary
+00:03 +68: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: expired or overlong -5 minute grant is rejected
+00:03 +69: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: expired or overlong 11 minute grant is rejected
+00:03 +70: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: expired or overlong 120 minute grant is rejected
+00:03 +71: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: noncanonical or foreign object key is rejected
+00:03 +72: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: noncanonical or foreign object key is rejected
+00:03 +73: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: noncanonical or foreign object key is rejected
+00:03 +74: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: noncanonical or foreign object key is rejected
+00:03 +75: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: noncanonical or foreign object key is rejected
+00:03 +76: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: noncanonical or foreign object key is rejected
+00:03 +77: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: caller prefix cannot bypass exact purpose and owner scope
+00:04 +78: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: caller prefix cannot bypass exact purpose and owner scope
+00:04 +79: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: caller prefix cannot bypass exact purpose and owner scope
+00:04 +80: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: caller prefix cannot bypass exact purpose and owner scope
+00:04 +81: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: invalid storage URL yields only a sanitized validation error
+00:04 +82: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: invalid storage URL yields only a sanitized validation error
+00:04 +83: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: invalid storage URL yields only a sanitized validation error
+00:04 +84: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: invalid storage URL yields only a sanitized validation error
+00:04 +85: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: invalid storage URL yields only a sanitized validation error
+00:04 +86: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: public reference never keeps the signed upload query
+00:04 +87: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: unrequested authorization headers are rejected
+00:04 +88: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: logo destination must be its company, not an arbitrary different identifier
+00:04 +89: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: invalid encoded byte size 0 is rejected
+00:04 +90: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: invalid encoded byte size 1 is rejected
+00:04 +91: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: invalid encoded byte size 15 is rejected
+00:04 +92: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: invalid encoded byte size 4194305 is rejected
+00:04 +93: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: expired typed session is rejected again at storage dispatch
+00:04 +94: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/private_media_session_readonly_test.dart: image signature checks remain bounded and do not pretend to decode pixels
+00:04 +95: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart
+00:04 +95: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: company media refuses guest before requesting storage credentials or queuing bytes
+00:05 +96: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: company media refuses inactive before requesting storage credentials or queuing bytes
+00:05 +97: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: company media refuses password-change before requesting storage credentials or queuing bytes
+00:05 +98: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: company media refuses no-permission before requesting storage credentials or queuing bytes
+00:05 +99: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: company media refuses wrong-company before requesting storage credentials or queuing bytes
+00:05 +100: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: company media refuses restore before requesting storage credentials or queuing bytes
+00:05 +101: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: captured guard rejects later company without adopting a new storage context
+00:05 +102: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: delayed company media session rejects changed company before storage PUT or reference publish
+00:05 +103: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: captured guard rejects later actor without adopting a new storage context
+00:05 +104: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: delayed company media session rejects changed actor before storage PUT or reference publish
+00:05 +105: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: captured guard rejects later permission without adopting a new storage context
+00:05 +106: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: delayed company media session rejects changed permission before storage PUT or reference publish
+00:05 +107: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: captured guard rejects later endpoint without adopting a new storage context
+00:05 +108: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: delayed company media session rejects changed endpoint before storage PUT or reference publish
+00:05 +109: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: captured guard rejects later restore without adopting a new storage context
+00:05 +110: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: delayed company media session rejects changed restore before storage PUT or reference publish
+00:05 +111: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: company upload rejects bad-purpose before first API request
+00:05 +112: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: company upload rejects wrong-logo before first API request
+00:05 +113: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: company upload rejects path-destination before first API request
+00:05 +114: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_context_readonly_test.dart: maintenance cancels and waits for registered uploads before the workspace can proceed
+00:05 +115: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart
+00:06 +115: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: public account is opt-in and hidden settings emit no account data
+00:06 +116: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: profile follows stable destination without changing financial method fields
+00:06 +117: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: legacy response keeps reference mandatory label default
+00:06 +118: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: administrator can edit and save display flags without editing ledger or currency
+00:07 +119: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: company session accepts exact company purpose destination prefix
+00:07 +120: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: company session rejects wrong or traversal scope company-media/other/bank/b1/asset
+00:07 +121: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: company session rejects wrong or traversal scope company-media/c/wallet/b1/asset
+00:07 +122: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: company session rejects wrong or traversal scope company-media/c/bank/other/asset
+00:07 +123: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/payments/r18_destination_profile_test.dart: company session rejects wrong or traversal scope company-media/c/bank/b1/../asset
+00:07 +124: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_image_content_readonly_test.dart
+00:08 +124: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_image_content_readonly_test.dart: valid PNG content is actually decoded without upload or persistence
+00:08 +125: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_image_content_readonly_test.dart: signature-shaped but truncated image fails decoding
+00:08 +126: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/r18_image_content_readonly_test.dart: dimension limit rejects oversized decoded content
+00:08 +127: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart
+00:09 +127: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: header dimensions without encoded descriptor getters image/png
+00:09 +128: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: real platform frame decode image/png
+00:09 +129: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: header dimensions without encoded descriptor getters image/jpeg
+00:09 +130: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: real platform frame decode image/jpeg
+00:09 +131: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: malformed payload is rejected rather than trusted by signature
+00:09 +132: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: encoded byte bound remains four MiB
+00:09 +133: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: oversized header rejected before frame allocation
+00:09 +134: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/catalog/v25_web_image_content_readonly_test.dart: animation is rejected before UI frame allocation
+00:09 +135: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart
+00:09 +135: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: real profile source stages and reviews without canonical writes then commits once with original dates/evidence over full AppModule
+00:13 +136: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: real tax source stages and reviews without canonical writes then commits once with original dates/evidence over full AppModule
+00:15 +137: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: profile pending consent rejects changed source before transport
+00:17 +138: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: profile pending consent rejects changed company before transport
+00:18 +139: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: profile pending consent rejects changed credential before transport
+00:20 +140: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: profile pending consent rejects changed cancel before transport
+00:22 +141: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: tax pending consent rejects changed source before transport
+00:24 +142: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: tax pending consent rejects changed company before transport
+00:26 +143: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: tax pending consent rejects changed credential before transport
+00:28 +144: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: tax pending consent rejects changed cancel before transport
+00:29 +145: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: tax snapshot binds storage audit IDs without rewriting payloads or including unrelated company events
+00:31 +146: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: tax snapshot rejects mismatching payload and storage IDs before transport
+00:33 +147: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: differing private logo is preserved as a deferred reference and never becomes a server/public URL
+00:35 +148: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: audit failure rolls historical tax rows, settings head and all receipts back
+00:36 +149: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: two profile revisions remain accepted in the definition overlay without changing source data
+00:38 +150: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: settings refuses altered authenticated workspace review before owner consent
+00:40 +151: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: settings refuses altered authenticated target review before owner consent
+00:42 +152: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: settings refuses altered authenticated page review before owner consent
+00:44 +153: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: settings refuses altered authenticated preflight review before owner consent
+00:45 +154: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: altered source_hash receipt stays unconfirmed without automatic replay or false rollback
+00:47 +155: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: altered command_hash receipt stays unconfirmed without automatic replay or false rollback
+00:49 +156: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: altered target_hash receipt stays unconfirmed without automatic replay or false rollback
+00:51 +157: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: altered owner_confirmations_required receipt stays unconfirmed without automatic replay or false rollback
+00:53 +158: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: altered settings_reconciled receipt stays unconfirmed without automatic replay or false rollback
+00:55 +159: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_settings_live_readonly_test.dart: altered authority_activated receipt stays unconfirmed without automatic replay or false rollback
+00:57 +160: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart
+00:59 +160: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: (setUpAll)
+01:00 +160: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: ar profile dialog reviews exact metadata at 390px and requires one final owner consent
+01:11 +161: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: en profile dialog reviews exact metadata at 390px and requires one final owner consent
+01:19 +162: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: profile cancel after preflight never applies metadata or consent
+01:26 +163: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: profile source change disables visible consent without replay
+01:32 +164: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: ar tax dialog reviews exact metadata at 390px and requires one final owner consent
+01:40 +165: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: en tax dialog reviews exact metadata at 390px and requires one final owner consent
+01:48 +166: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: tax cancel after preflight never applies metadata or consent
+01:54 +167: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: tax source change disables visible consent without replay
+02:01 +168: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_settings_ui_readonly_test.dart: (tearDownAll)
+02:01 +168: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart
+02:02 +168: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: real full AppModule policy transfer performs two checks, bounded complete review, no-write preflight and one owner confirmation
+02:04 +169: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed cancel with no commit send
+02:06 +170: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed company with no commit send
+02:08 +171: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed warehouse with no commit send
+02:10 +172: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed credential with no commit send
+02:11 +173: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed source-revision with no commit send
+02:13 +174: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: pending policy consent is invalid after changed source-mappings with no commit send
+02:15 +175: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect workspace in authenticated policy review before human approval
+02:16 +176: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect source in authenticated policy review before human approval
+02:18 +177: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect target in authenticated policy review before human approval
+02:20 +178: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect revision in authenticated policy review before human approval
+02:21 +179: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect page in authenticated policy review before human approval
+02:23 +180: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect delta in authenticated policy review before human approval
+02:25 +181: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: client refuses incorrect preflight in authenticated policy review before human approval
+02:26 +182: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: real audit failure rolls canonical fiscal policy, immutable seal and receipt back, preserving local policy
+02:28 +183: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: committed receipt tampering is reported unconfirmed; no false rollback or automatic owner replay
+02:30 +184: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: higher original source revision is preserved across a later explicit reconciliation, not overwritten by server revision
+02:32 +185: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: unknown source policy fields are not silently dropped before transport
+02:34 +186: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: real UTF-8 review reconstructs every bounded page before policy owner consent
+02:36 +187: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_company_policy_live_readonly_test.dart: source changing while awaiting a technical check invalidates the whole review before any consent
+02:38 +188: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_policy_ui_readonly_test.dart
+02:38 +188: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_policy_ui_readonly_test.dart: (setUpAll)
+02:38 +188: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_policy_ui_readonly_test.dart: ar owner policy dialog shows real fiscal/cost deltas and commits only after one explicit consent over sealed AppModule
+02:47 +189: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_policy_ui_readonly_test.dart: en owner policy dialog shows real fiscal/cost deltas and commits only after one explicit consent over sealed AppModule
+02:53 +190: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_policy_ui_readonly_test.dart: canceling policy after technical preflight never writes a fiscal row or a receipt
+02:59 +191: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_policy_ui_readonly_test.dart: source edit disables already displayed policy consent and no stale command can be sent
+03:04 +192: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_policy_ui_readonly_test.dart: partial source mappings are visibly incomplete and are not filled in or automatically approved
+03:09 +193: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_company_policy_ui_readonly_test.dart: (tearDownAll)
+03:09 +193: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_journal_live_readonly_test.dart
+03:10 +193: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_journal_live_readonly_test.dart: full quarantined AppModule boots approved schema and actual key-to-definition overlay reconciles over Dart sealed HTTP
+03:13 +194: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_journal_live_readonly_test.dart: two real definition revisions keep original import and keys intact and latest state is a no-op
+03:15 +195: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_journal_live_readonly_test.dart: full AppModule definition audit failure rolls keys-preserving metadata and receipt back
+03:17 +196: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_journal_ui_readonly_test.dart
+03:18 +196: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_journal_ui_readonly_test.dart: (setUpAll)
+03:18 +196: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_journal_ui_readonly_test.dart: existing ar owner UI previews and explicitly accepts real definition reconciliation on full 082 AppModule
+03:26 +197: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_journal_ui_readonly_test.dart: existing en owner UI previews and explicitly accepts real definition reconciliation on full 082 AppModule
+03:32 +198: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_journal_ui_readonly_test.dart: (tearDownAll)
+03:32 +198: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart
+03:32 +198: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: actual Dart owner flow uses <=082 sealed HTTP, two read-only checks and one final consent; audited receipt and quarantine persist
+03:34 +199: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: explicit selection rejects empty before any key transport
+03:36 +200: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: explicit selection rejects duplicate-account before any key transport
+03:37 +201: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: explicit selection rejects foreign-account before any key transport
+03:39 +202: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: explicit selection rejects wrong-contract before any key transport
+03:40 +203: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: pending real review rejects changed cancel before commit transport
+03:42 +204: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: pending real review rejects changed company before commit transport
+03:43 +205: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: pending real review rejects changed source-definition before commit transport
+03:45 +206: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: pending real review rejects changed credential before commit transport
+03:46 +207: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: client refuses scope in authenticated key-review payload without commit
+03:48 +208: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: client refuses source-hash in authenticated key-review payload without commit
+03:49 +209: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: client refuses target-hash in authenticated key-review payload without commit
+03:50 +210: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: client refuses deltas in authenticated key-review payload without commit
+03:52 +211: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: client refuses count in authenticated key-review payload without commit
+03:53 +212: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: client refuses expiry in authenticated key-review payload without commit
+03:55 +213: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: client refuses preflight-consent in authenticated key-review payload without commit
+03:56 +214: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: actual HTTP audit failure rolls all selected keys, receipt and audit back
+03:58 +215: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: owner suspended on server after preflight cannot bind selected keys
+03:59 +216: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: explicit plan wire contract never derives keys from local roles or mutates the selection
+04:01 +217: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: sealed accounting endpoint rejects browser origins, missing private frame, tampered MAC and legacy approval without metadata writes
+04:02 +218: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: paged real review reconstructs full UTF-8 deltas under unchanged 4096/8192 bounds before one-owner consent
+04:05 +219: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: tampered committed bindings receipt is unconfirmed, never automatically retried or treated as server rollback
+04:07 +220: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: tampered committed approval2_command_hash receipt is unconfirmed, never automatically retried or treated as server rollback
+04:08 +221: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: tampered committed source_hash receipt is unconfirmed, never automatically retried or treated as server rollback
+04:09 +222: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: tampered committed target_hash receipt is unconfirmed, never automatically retried or treated as server rollback
+04:11 +223: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: tampered committed authority_activated receipt is unconfirmed, never automatically retried or treated as server rollback
+04:12 +224: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_account_key_live_readonly_test.dart: tampered committed owner_approvals_required receipt is unconfirmed, never automatically retried or treated as server rollback
+04:14 +225: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_account_key_ui_readonly_test.dart
+04:14 +225: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_account_key_ui_readonly_test.dart: (setUpAll)
+04:15 +225: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_account_key_ui_readonly_test.dart: existing owner dialog ar selects keys explicitly and binds only after one confirmation over real sealed <=082 HTTP
+04:22 +226: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_account_key_ui_readonly_test.dart: existing owner dialog en selects keys explicitly and binds only after one confirmation over real sealed <=082 HTTP
+04:28 +227: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_account_key_ui_readonly_test.dart: canceling the displayed key review never sends owner consent or writes a receipt
+04:32 +228: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_account_key_ui_readonly_test.dart: (tearDownAll)
+04:32 +228: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart
+04:33 +228: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: owner verification and separate consent transfer exact existing identity without local writes or grants
+04:33 +229: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: password cannot transfer identity
+04:33 +230: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: offline cannot transfer identity
+04:33 +231: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: restore cannot transfer identity
+04:33 +232: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: maintenance cannot transfer identity
+04:34 +233: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: not-owner cannot transfer identity
+04:34 +234: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed account invalidates unsent consent
+04:34 +235: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed company invalidates unsent consent
+04:34 +236: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed warehouse invalidates unsent consent
+04:34 +237: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed settings invalidates unsent consent
+04:34 +238: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed source invalidates unsent consent
+04:34 +239: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed credential invalidates unsent consent
+04:34 +240: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed owner_user_id receipt cannot publish successful import
+04:35 +241: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed workspace_id receipt cannot publish successful import
+04:35 +242: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed request_hash receipt cannot publish successful import
+04:35 +243: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed imported_users receipt cannot publish successful import
+04:35 +244: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed authority_activated receipt cannot publish successful import
+04:35 +245: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed grants_permissions receipt cannot publish successful import
+04:35 +246: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: malformed business_data_imported receipt cannot publish successful import
+04:36 +247: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: unknown committed result reuses identical manifest hash and operation after re-verifying owner
+04:36 +248: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: changed credential during a transfer rejects late success without pretending server rollback
+04:36 +249: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_import_readonly_test.dart: failed re-review cancels prior opaque consent
+04:36 +250: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart
+04:37 +250: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: explicit company/inventory mapping projects original IDs, currencies and raw role metadata without local writes
+04:37 +251: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: code cannot be silently invented or guessed
+04:37 +252: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: inventory cannot be silently invented or guessed
+04:38 +253: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: wrong-company cannot be silently invented or guessed
+04:38 +254: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: changed company invalidates pending approval before sending any chunk
+04:38 +255: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: changed ledger_account invalidates pending approval before sending any chunk
+04:38 +256: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: changed warehouse invalidates pending approval before sending any chunk
+04:38 +257: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: lost chunk acknowledgment resumes from server indices with identical hash and no resent chunk
+04:39 +258: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: discarded commit reply is recovered by same transfer and commit without duplicate staging
+04:39 +259: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: malformed chunk manifest_hash prevents canonical commit
+04:39 +260: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: malformed chunk chunk_index prevents canonical commit
+04:39 +261: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: malformed chunk chunk_hash prevents canonical commit
+04:39 +262: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: malformed chunk canonical_committed prevents canonical commit
+04:40 +263: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: warehouse context changes during status await cannot send a chunk
+04:40 +264: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_import_readonly_test.dart: large local chart is split into bounded payloads with no dropped account or invented balance
+04:43 +265: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart
+04:44 +265: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: identity review and independent commit preserve local users, outbox and quarantine
+04:45 +266: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: target cannot become identity consent
+04:45 +267: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: owner cannot become identity consent
+04:45 +268: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: workspace cannot become identity consent
+04:45 +269: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: challenge cannot become identity consent
+04:45 +270: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: identity cannot become identity consent
+04:46 +271: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: proof cannot become identity consent
+04:46 +272: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: target-hash cannot become identity consent
+04:46 +273: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: expired cannot become identity consent
+04:46 +274: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: count cannot become identity consent
+04:46 +275: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: delta-after cannot become identity consent
+04:46 +276: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: delta-duplicate cannot become identity consent
+04:47 +277: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: unknown-delta cannot become identity consent
+04:47 +278: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: secret-field cannot become identity consent
+04:47 +279: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: credential-flag cannot become identity consent
+04:47 +280: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: negative-sessions cannot become identity consent
+04:47 +281: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: grant cannot become identity consent
+04:47 +282: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: activate cannot become identity consent
+04:47 +283: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: phone-proof cannot become identity consent
+04:48 +284: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: malformed identity receipt users cannot publish success
+04:48 +285: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: malformed identity receipt command_hash cannot publish success
+04:48 +286: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: malformed identity receipt operation_id cannot publish success
+04:48 +287: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: malformed identity receipt target_hash cannot publish success
+04:48 +288: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: malformed identity receipt identity_request_hash cannot publish success
+04:48 +289: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: malformed identity receipt changed_user_count cannot publish success
+04:49 +290: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: malformed identity receipt grants_permissions cannot publish success
+04:49 +291: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: malformed identity receipt phone_ownership_verified cannot publish success
+04:49 +292: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: cancel invalidates identity approval without a commit
+04:49 +293: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: source-change invalidates identity approval without a commit
+04:49 +294: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: credential-change invalidates identity approval without a commit
+04:49 +295: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: new-parent invalidates identity approval without a commit
+04:50 +296: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: discard invalidates identity approval without a commit
+04:50 +297: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: empty selection cannot send a preview
+04:50 +298: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_identity_reconcile_readonly_test.dart: unchanged identity cannot be force committed
+04:50 +299: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart
+04:51 +299: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: selection preview has no commit; separate approval restores only the frozen original target without local writes
+04:51 +300: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field protocol cannot become approval
+04:51 +301: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field workspace_id cannot become approval
+04:52 +302: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field owner_user_id cannot become approval
+04:52 +303: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field identity_request_hash cannot become approval
+04:52 +304: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field definition_manifest_hash cannot become approval
+04:52 +305: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field source_permission_hash cannot become approval
+04:52 +306: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field challenge cannot become approval
+04:53 +307: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field target_hash cannot become approval
+04:53 +308: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field proof cannot become approval
+04:53 +309: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field authority_activated cannot become approval
+04:53 +310: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field business_data_imported cannot become approval
+04:53 +311: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field expires_at cannot become approval
+04:53 +312: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field scopes cannot become approval
+04:53 +313: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: forged preview field restored_scope_count cannot become approval
+04:54 +314: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: invalid committed receipt command_hash is not reported as success
+04:54 +315: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: invalid committed receipt operation_id is not reported as success
+04:54 +316: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: invalid committed receipt source_permission_hash is not reported as success
+04:54 +317: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: invalid committed receipt target_hash is not reported as success
+04:54 +318: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: invalid committed receipt restored_scope_count is not reported as success
+04:54 +319: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: invalid committed receipt scopes is not reported as success
+04:55 +320: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: invalid committed receipt permissions_reconciled is not reported as success
+04:55 +321: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: invalid committed receipt grants_permissions is not reported as success
+04:55 +322: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: invalid committed receipt authority_activated is not reported as success
+04:55 +323: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: invalid committed receipt business_data_imported is not reported as success
+04:55 +324: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: no targets means no request; invalid target indices never leave the client
+04:55 +325: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: cancellation or scope change discards prior consent and cannot send commit
+04:56 +326: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: existing binding preview is a no-op and cannot be force-committed
+04:56 +327: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_permission_reconcile_readonly_test.dart: new preview invalidates older approval and uses a fresh challenge
+04:56 +328: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart
+04:57 +328: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart: selected changed-source preview explicitly includes full definition proof and exact add/remove delta, then independent commit
+04:57 +329: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart: before-unknown permission delta cannot become consent
+04:57 +330: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart: after-mismatch permission delta cannot become consent
+04:57 +331: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart: duplicate permission delta cannot become consent
+04:58 +332: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart: unsorted permission delta cannot become consent
+04:58 +333: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart: added permission delta cannot become consent
+04:58 +334: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart: removed permission delta cannot become consent
+04:58 +335: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart: mode permission delta cannot become consent
+04:58 +336: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart: count permission delta cannot become consent
+04:58 +337: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart: source changes after preview cancel policy commit without local fallback
+04:59 +338: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart: matching current and source policy is a no-op
+04:59 +339: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_changed_permission_policy_readonly_test.dart: committed changed-source policy must carry the correct policy receipt flag
+04:59 +340: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart
+05:00 +340: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: staged definition review verifies digest and source before separate commit without local/outbox writes
+05:00 +341: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: status-scope cannot become definition approval
+05:00 +342: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: duplicate-indices cannot become definition approval
+05:00 +343: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: chunk-hash cannot become definition approval
+05:01 +344: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: preview-target cannot become definition approval
+05:01 +345: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: preview-count cannot become definition approval
+05:01 +346: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: preview-expired cannot become definition approval
+05:01 +347: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: preview-grant cannot become definition approval
+05:01 +348: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: review-target cannot become definition approval
+05:01 +349: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: review-hash cannot become definition approval
+05:02 +350: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: review-bytes cannot become definition approval
+05:02 +351: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: after-mismatch cannot become definition approval
+05:02 +352: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: unknown-field cannot become definition approval
+05:02 +353: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: duplicate-field cannot become definition approval
+05:02 +354: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: foreign-id cannot become definition approval
+05:02 +355: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: delete-action cannot become definition approval
+05:03 +356: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: currency-withdrawal cannot become definition approval
+05:03 +357: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt manifest_hash is not accepted
+05:03 +358: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt review_hash is not accepted
+05:03 +359: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt command_hash is not accepted
+05:03 +360: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt operation_id is not accepted
+05:04 +361: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt changed_record_count is not accepted
+05:04 +362: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt definitions_reconciled is not accepted
+05:04 +363: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt grants_permissions is not accepted
+05:04 +364: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: malformed definition commit receipt authority_activated is not accepted
+05:04 +365: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: cancel invalidates definition approval
+05:04 +366: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: source-change invalidates definition approval
+05:05 +367: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: credential-change invalidates definition approval
+05:05 +368: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: new-parent invalidates definition approval
+05:05 +369: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: discard invalidates definition approval
+05:05 +370: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: no-change definition cannot be force committed
+05:05 +371: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/native_definition_reconcile_readonly_test.dart: lost stage ack resumes identical chunk only after a fresh owner review
+05:06 +372: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_import_action_readonly_test.dart
+05:06 +372: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_import_action_readonly_test.dart: real owner verification plus separate consent transfers once without changing original local records
+05:09 +373: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_import_action_readonly_test.dart: cancelling approval sends no verifier or account to the native process
+05:09 +374: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_import_action_readonly_test.dart: scope switch clears input and disables open consent without controller disposal errors
+05:10 +375: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_import_action_readonly_test.dart: 390px ar transfer action has no overflow or technical error label
+05:10 +376: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_import_action_readonly_test.dart: 390px en transfer action has no overflow or technical error label
+05:10 +377: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_reconcile_ui_readonly_test.dart
+05:11 +377: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_reconcile_ui_readonly_test.dart: identity targets default off; fresh owner proof and independent displayed-delta approval required
+05:14 +378: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_reconcile_ui_readonly_test.dart: cancel identity review never sends a commit
+05:15 +379: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_reconcile_ui_readonly_test.dart: changing identity selection discards prior approval
+05:16 +380: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_reconcile_ui_readonly_test.dart: no-change identity cannot be force approved
+05:17 +381: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_reconcile_ui_readonly_test.dart: 390px ar global identity warning and review hide verifiers and internal identifiers without overflow
+05:18 +382: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_identity_reconcile_ui_readonly_test.dart: 390px en global identity warning and review hide verifiers and internal identifiers without overflow
+05:18 +383: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart
+05:19 +383: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart: definition commit requires independent explicit acceptance after verified review
+05:22 +384: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart: cancel staged definition review does not apply canonical changes
+05:24 +385: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart: changed source disables previously accepted definition review
+05:25 +386: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart: no-op definition review cannot be force approved
+05:26 +387: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart: 390px ar paged definition review is localized and has no overflow or storage identifiers
+05:27 +388: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/native_definition_reconcile_ui_readonly_test.dart: 390px en paged definition review is localized and has no overflow or storage identifiers
+05:27 +389: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart
+05:33 +389: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: (setUpAll)
+05:34 +389: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: anonymous sign-in never reads the company directory
+05:35 +390: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: customer never sees managed company selection even if directory provider has other companies
+05:35 +391: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: verified manager sees only authorized IDs and equal names do not collapse distinct companies
+05:35 +392: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: narrow sign-in is readable in ar without horizontal overflow
+05:35 +393: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: narrow sign-in is readable in en without horizontal overflow
+05:35 +394: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart: (tearDownAll)
+05:35 +394: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_screen_test.dart
+05:36 +394: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_screen_test.dart: successful sign-in navigates to the registered catalog route
+05:38 +395: /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_screen_test.dart: portal offers guest entry without a create-account action
+05:38 +396: All tests passed!

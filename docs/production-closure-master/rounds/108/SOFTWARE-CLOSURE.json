@@ -1,0 +1,24 @@
+{
+  "status": "incomplete",
+  "production_accepted": false,
+  "initial_sha": "bd14de69bd0507fce153bfaf8e0c376695fd279b",
+  "verified_targeted_fixes": [
+    "catalog_engine",
+    "round5_routing_safety"
+  ],
+  "open": [
+    "live_integration",
+    "full_flutter_suite",
+    "web_interactive_acceptance",
+    "android_release",
+    "matching_final_artifacts"
+  ],
+  "gates": {
+    "source": 0,
+    "line_limits": 0,
+    "analyze_before_host_diagnostics": 0,
+    "software": 1,
+    "preview": 1,
+    "production": 1
+  }
+}

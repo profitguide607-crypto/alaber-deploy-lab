@@ -1,0 +1,21 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":28181,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":7,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3720}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":null,"column":null,"url":null},"type":"group","time":3723}
+{"test":{"id":3,"name":"(setUpAll)","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":90,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart"},"type":"testStart","time":3723}
+{"testID":3,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3752}
+{"test":{"id":4,"name":"anonymous sign-in never reads the company directory","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":101,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart"},"type":"testStart","time":3753}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4898}
+{"test":{"id":5,"name":"customer never sees managed company selection even if directory provider has other companies","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":129,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart"},"type":"testStart","time":4898}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5088}
+{"test":{"id":6,"name":"verified manager sees only authorized IDs and equal names do not collapse distinct companies","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":154,"root_column":3,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart"},"type":"testStart","time":5089}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5323}
+{"test":{"id":7,"name":"narrow sign-in is readable in ar without horizontal overflow","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":178,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart"},"type":"testStart","time":5323}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5480}
+{"test":{"id":8,"name":"narrow sign-in is readable in en without horizontal overflow","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":178,"root_column":5,"root_url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/features/auth/sign_in_company_privacy_test.dart"},"type":"testStart","time":5480}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5623}
+{"test":{"id":9,"name":"(tearDownAll)","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":5624}
+{"testID":9,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":5629}
+{"success":true,"type":"done","time":5655}

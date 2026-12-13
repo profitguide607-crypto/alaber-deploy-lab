@@ -1,0 +1,27 @@
+{
+  "round": "R33",
+  "candidate": "3.1.0+50",
+  "flutter_tests": 225,
+  "server_messaging_and_header_tests": 14,
+  "native_integrity_tests": 14,
+  "local_mode": "same device only; no automatic sync",
+  "remote_mode": "authenticated company/member scope, HTTPS, opt-in NATIVE_MESSAGING_ENABLED=true; no offline fallback",
+  "handoff": "explicit choice; no assistant transcript or financial evidence forwarded",
+  "group_history": "invite acceptance required; no pre-join history",
+  "scope": "account and company; not phone-based authorization",
+  "UI": "pink custom texture, navy identity, human source captions, no technical identifiers",
+  "model": "local deterministic intent/retrieval, NOT a generative model or training run",
+  "runtime_trial_data": false,
+  "financial_transactions_created": false,
+  "production_ready": false,
+  "backend_deployed": false,
+  "public_messaging_accepted": false,
+  "task_count": 198,
+  "remaining": [
+    "real browser UI and mobile input",
+    "current encrypted workspace restore",
+    "matched b50 Android artifact collection",
+    "public host TLS/auth/2-device delivery acceptance",
+    "push/background/attachments/audio/E2EE deferred"
+  ]
+}

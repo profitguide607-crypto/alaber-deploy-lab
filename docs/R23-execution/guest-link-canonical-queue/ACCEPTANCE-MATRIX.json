@@ -1,0 +1,37 @@
+[
+  {
+    "criterion": "explicit_review_and_consent",
+    "status": "VERIFIED_SCOPED_WIDGET_AND_UNIT",
+    "scope": "server guest only"
+  },
+  {
+    "criterion": "durable_single_operation_and_original_evidence",
+    "status": "VERIFIED",
+    "scope": "existing canonical outbox/evidence unchanged"
+  },
+  {
+    "criterion": "uncertain_commit_and_expired_proof_recovery",
+    "status": "VERIFIED_REAL_HTTP_EMPTY_GUEST",
+    "scope": "one committed link/audit; response discarded intentionally before ack acceptance"
+  },
+  {
+    "criterion": "scope_change_secret_exclusion_and_ack_validation",
+    "status": "VERIFIED_TARGETED_TESTS",
+    "scope": "no bearer in SQLite/outbox; errors sanitized"
+  },
+  {
+    "criterion": "offline_policy",
+    "status": "VERIFIED_NO_SEND_WHEN_SYNC_DISABLED",
+    "scope": "explicit resume uses existing SyncRuntime, not a direct client POST"
+  },
+  {
+    "criterion": "local_company_mapping_and_full_business_conversion",
+    "status": "OPEN",
+    "scope": "no acceptance for full cart/order/receipt UI"
+  },
+  {
+    "criterion": "biometric_recovery_registration_assistant_and_deployment",
+    "status": "OPEN_NOT_IMPLEMENTED_HERE",
+    "scope": "no production-ready claim"
+  }
+]

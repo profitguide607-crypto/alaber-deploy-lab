@@ -1,0 +1,10 @@
+المطلب	الجولة	الالتزام	المسار	الحالة
+الترجمة	R92/R100/R109	176680f، b16853a، aa19d6d	app/lib/core/localization، app/lib/app/app_routes_part.dart	جرد أولي؛ لا توجد تغطية متصفح لكل مسار
+الدخول والبصمة والعزل	R99؛ R109	6557c71، 1f3ac47، 84ed6c0، 46a6d6f	app/lib/features/auth/sign_in_screen.dart، app/lib/core/session	تلميح كلمة المرور/البصمة ظاهر في المصدر؛ يجب إزالة العرض فقط؛ عزل الأدوار يحتاج تحقق متصفح
+فلتر الشركات والواجهة	مراجعات v26/R92	6557c71، 9082d02	app/lib/features/catalog/catalog_hub_screen.dart، app/lib/core/routing/responsive_shell.dart	المصدر يعرض نص كل الشركات في الكتالوج؛ فلتر الشركة النشطة يحتاج معاينة بالدور
+الوصول المباشر والهيدر السفلي	مراجعات واجهة سابقة	580d13a، c805e92	app/lib/core/routing/responsive_shell.dart	السلة والحساب معرفان كوجهتين؛ الظهور بحسب الدور وتنسيق الإنجليزية لم يثبتا
+المساعد	R40D/R99/R109	b2863f9، 46a6d6f، 10b39f6؛ 1daef5a غير مدمج	app/lib/modules/assistant، app/lib/features/connect/connect_assistant.dart	الكتالوج يعطل زر المساعد المحلي العائم في المصدر الحالي؛ لا يدمج الفرع تلقائيًا
+الدردشة الخاصة	جولات chat 011–015 وR109	bd1f442، 7c94e65، 8846df8	app/lib/modules/messaging، app/lib/modules/assistant/chat_engine	المعاينة السابقة للسجل المحلي لا تثبت تبادل رسائل جهازين أو عزل الإشعارات
+الكتالوج	R92/R108	22bc7c3، d7828ca	app/lib/features/catalog/catalog_hub_editor_dialog.dart، app/lib/features/catalog/inventory_movement_dialog.dart	تلميحات لبعض الحقول فقط؛ لا تعديل لقواعد الحفظ
+الويب والمعاينة	R108/R109	0ceffd1، 6fa9974	app/lib/main.dart، scripts/acceptance/local-chat-web.cjs، .github/workflows/closure-ci.yml	بناء وsmoke على 6fa9974؛ لا قبول شامل؛ Flutter وemulator فاشلان
+Android الرسمي	R96/R98/R109؛ محفوظات b60/b66	cb1cdf6، 5fab3f0، cf57b04	app/android/app/build.gradle.kts، .github/workflows/owner-r23-android-build.yml	تطابق شهادات APK وAAB المحفوظة؛ شهادة متجر مستقلة أو دليل Dubgo غير مؤكدين

@@ -1,0 +1,27 @@
+{
+  "stage": "done",
+  "checks": {
+    "owner_signed_in": true,
+    "same_device_guard_visible": true,
+    "no_restore_confirmation": true,
+    "no_success_dialog": true,
+    "network_isolated": true,
+    "no_page_errors": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [],
+  "source_commit": "c69dea6b13849f4cdefa7d326ec71dc4ab6a9c56",
+  "main_js_sha256": "de3f24ac31ccb470d18619438b052cc1d044fc01f3ced97af018ce65f7597e4c",
+  "limits": {
+    "profile_build": true,
+    "optimization": 0,
+    "local_only": true,
+    "physical_android": false,
+    "external_sync": false,
+    "business_transactions_created": false,
+    "fixture_injection": false
+  },
+  "ok": true,
+  "restored": false
+}

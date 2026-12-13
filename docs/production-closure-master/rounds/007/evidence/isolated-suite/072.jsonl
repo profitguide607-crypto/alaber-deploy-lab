@@ -1,0 +1,37 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":25399,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"/home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"count":1,"time":5,"type":"allSuites"}
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2898}
+{"group":{"id":2,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":15,"line":null,"column":null,"url":null},"type":"group","time":2900}
+{"test":{"id":3,"name":"AES-GCM roundtrip authenticates exact bytes and context without a server","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":16,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":2901}
+{"testID":3,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2931}
+{"test":{"id":4,"name":"tampered nonce cannot produce plaintext","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":26,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":2932}
+{"testID":4,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2951}
+{"test":{"id":5,"name":"tampered ciphertext cannot produce plaintext","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":26,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":2951}
+{"testID":5,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2955}
+{"test":{"id":6,"name":"tampered tag cannot produce plaintext","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":26,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":2955}
+{"testID":6,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2960}
+{"test":{"id":7,"name":"different authenticated context fails closed","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":34,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":2961}
+{"testID":7,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2964}
+{"test":{"id":8,"name":"oversized nonce is bounded before decoding","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":42,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":2964}
+{"testID":8,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2968}
+{"test":{"id":9,"name":"oversized tag is bounded before decoding","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":42,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":2968}
+{"testID":9,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2974}
+{"test":{"id":10,"name":"oversized ciphertext is bounded before decoding","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":42,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":2974}
+{"testID":10,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2991}
+{"test":{"id":11,"name":"separate MAC purpose cannot impersonate a completion receipt","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":52,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":2992}
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2996}
+{"test":{"id":12,"name":"secure adapter rejects missing or malformed provisioned key without writing a new one","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":2997}
+{"testID":12,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3001}
+{"test":{"id":13,"name":"secure adapter rejects missing or malformed provisioned key without writing a new one","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":3002}
+{"testID":13,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3004}
+{"test":{"id":14,"name":"secure adapter rejects missing or malformed provisioned key without writing a new one","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":3004}
+{"testID":14,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3007}
+{"test":{"id":15,"name":"secure adapter rejects missing or malformed provisioned key without writing a new one","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":3007}
+{"testID":15,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3009}
+{"test":{"id":16,"name":"secure adapter rejects missing or malformed provisioned key without writing a new one","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":64,"column":5,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":3009}
+{"testID":16,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3012}
+{"test":{"id":17,"name":"secure adapter reads only exact scope, returns fresh copies, and never reuses session tokens","suiteID":0,"groupIDs":[2],"metadata":{"skip":false,"skipReason":null},"line":71,"column":3,"url":"file:///home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/private_media_crypto_readonly_test.dart"},"type":"testStart","time":3013}
+{"testID":17,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3017}
+{"success":true,"type":"done","time":3033}

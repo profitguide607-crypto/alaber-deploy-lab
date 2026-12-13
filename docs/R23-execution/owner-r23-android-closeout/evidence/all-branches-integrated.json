@@ -1,0 +1,12 @@
+{
+  "checked_remote_branches": [
+    "audit/p0-sync-recovery-baseline",
+    "legacy/v19-cycles-934f3183f399",
+    "v19-cycles",
+    "preview-not-production-14d8e57e"
+  ],
+  "all_heads_ancestors_of_main": true,
+  "historical_audit_merge_resolution": "retained new audit directory; kept current task register and continuity instead of reverting to historical metadata",
+  "build_runtime_identical_to_current_main": true,
+  "post_build_changes": "release regression tests, permanent owner instructions and closure/historical evidence only; no app/server runtime changes"
+}

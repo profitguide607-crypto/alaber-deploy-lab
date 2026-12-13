@@ -1,0 +1,107 @@
+{
+  "stage": "complete",
+  "checks": {
+    "ownerLogin": true,
+    "changedPassword": true,
+    "chooserAccepted": true,
+    "preview470": true,
+    "restoreCompleted": true,
+    "companiesAfterReload": true
+  },
+  "errors": [],
+  "failedRequests": [],
+  "bundleSha": "3e0f8ef0e6dc4d96acf7e21cb3e78643bfbb65f5791c900b3597967351ef873f",
+  "companyClicks": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "ops": [
+    {
+      "company": 2,
+      "attempt": 1,
+      "type": "purchase",
+      "posted": true,
+      "at": "posting",
+      "supplier": "مورد اختبار الجولة 23 - 2",
+      "warehouse": "مستودع فحص QA20-C2-1",
+      "product": "QA25-C2 · صنف اختبار QA25-C2",
+      "result": "- alertdialog:\n  - text: \"تم الترحيل تم الترحيل PI-1795324358602000 إجمالي المستند: 250 YER قيد واحد: مدين = دائن = 250 YER رصيد المورد (YER): 250\"\n  - button \"تم\""
+    },
+    {
+      "company": 2,
+      "attempt": 2,
+      "type": "purchase",
+      "posted": true,
+      "at": "posting",
+      "supplier": "مورد اختبار الجولة 23 - 2",
+      "warehouse": "مستودع فحص QA20-C2-1",
+      "product": "QA25-C2 · صنف اختبار QA25-C2",
+      "result": "- alertdialog:\n  - text: \"تم الترحيل تم الترحيل PI-1795324365523000 إجمالي المستند: 250 YER قيد واحد: مدين = دائن = 250 YER رصيد المورد (YER): 500\"\n  - button \"تم\""
+    },
+    {
+      "company": 3,
+      "attempt": 1,
+      "type": "purchase",
+      "posted": true,
+      "at": "posting",
+      "supplier": "مورد اختبار الجولة 23 - 3",
+      "warehouse": "مستودع فحص QA20-C3-1",
+      "product": "QA25-C3 · صنف اختبار QA25-C3",
+      "result": "- alertdialog:\n  - text: \"تم الترحيل تم الترحيل PI-1795324376787000 إجمالي المستند: 25000 SAR قيد واحد: مدين = دائن = 25000 SAR رصيد المورد (SAR): 25000\"\n  - button \"تم\""
+    },
+    {
+      "company": 3,
+      "attempt": 2,
+      "type": "purchase",
+      "posted": true,
+      "at": "posting",
+      "supplier": "مورد اختبار الجولة 23 - 3",
+      "warehouse": "مستودع فحص QA20-C3-1",
+      "product": "QA25-C3 · صنف اختبار QA25-C3",
+      "result": "- alertdialog:\n  - text: \"تم الترحيل تم الترحيل PI-1795324383780000 إجمالي المستند: 25000 SAR قيد واحد: مدين = دائن = 25000 SAR رصيد المورد (SAR): 50000\"\n  - button \"تم\""
+    },
+    {
+      "company": 4,
+      "attempt": 1,
+      "type": "purchase",
+      "posted": true,
+      "at": "posting",
+      "supplier": "مورد اختبار الجولة 23 - 4",
+      "warehouse": "مستودع فحص QA20-C4-1",
+      "product": "QA25-C4 · صنف اختبار QA25-C4",
+      "result": "- alertdialog:\n  - text: \"تم الترحيل تم الترحيل PI-1795324395156000 إجمالي المستند: 25000 EUR قيد واحد: مدين = دائن = 25000 EUR رصيد المورد (EUR): 25000\"\n  - button \"تم\""
+    },
+    {
+      "company": 4,
+      "attempt": 2,
+      "type": "purchase",
+      "posted": true,
+      "at": "posting",
+      "supplier": "مورد اختبار الجولة 23 - 4",
+      "warehouse": "مستودع فحص QA20-C4-1",
+      "product": "QA25-C4 · صنف اختبار QA25-C4",
+      "result": "- alertdialog:\n  - text: \"تم الترحيل تم الترحيل PI-1795324402210000 إجمالي المستند: 25000 EUR قيد واحد: مدين = دائن = 25000 EUR رصيد المورد (EUR): 50000\"\n  - button \"تم\""
+    }
+  ],
+  "catalog": [
+    {
+      "company": 2,
+      "saved": true,
+      "error": "locator.waitFor: Timeout 10000ms exceeded."
+    },
+    {
+      "company": 3,
+      "saved": true,
+      "error": "locator.waitFor: Timeout 10000ms exceeded."
+    },
+    {
+      "company": 4,
+      "saved": true,
+      "error": "locator.waitFor: Timeout 10000ms exceeded."
+    }
+  ],
+  "exported": true,
+  "route": "#/admin/local-data"
+}

@@ -1,0 +1,51 @@
+{
+  "stage": "done",
+  "checks": {
+    "member_starts_without_group": true,
+    "owner_can_send_before_acceptance": true,
+    "uninvited_cannot_see_private_group": true,
+    "uninvited_cannot_see_before_message": true,
+    "explicit_acceptance_required": true,
+    "decline_does_not_open_conversation": true,
+    "pre_join_message_hidden": true,
+    "local_reaction_saved": true,
+    "owner_receives_member_message_once": true,
+    "owner_history_preserved": true,
+    "reaction_visible_to_other_member": true,
+    "member_receives_owner_reply_once": true,
+    "pre_join_history_still_hidden": true,
+    "local_emoji_font_served": true,
+    "composer_glyph_❤️": true,
+    "composer_glyph_👍": true,
+    "composer_glyph_😂": true,
+    "composer_glyph_😊": true,
+    "composer_glyph_🙏": true,
+    "composer_glyph_🎉": true,
+    "no_remote_font_requests": true,
+    "no_external_responses": true,
+    "no_page_errors": true,
+    "no_missing_assets": true
+  },
+  "errors": [],
+  "missing": [],
+  "blocked": [],
+  "font_assets": [
+    "/assets/assets/fonts/NotoEmoji-Variable.ttf"
+  ],
+  "baseline_commit": "0d17a7ab963057a658d8a1fd08d9121b845b2049",
+  "main_js_sha256": "de3f24ac31ccb470d18619438b052cc1d044fc01f3ced97af018ce65f7597e4c",
+  "limits": {
+    "local_only": true,
+    "profile": true,
+    "physical_android": false,
+    "live_sync": false,
+    "fixture_injection": false,
+    "business_transactions_created": false,
+    "actors_created_through_ui": [
+      "عضو قبول 014",
+      "حساب معزول 014"
+    ]
+  },
+  "external_responses": [],
+  "ok": true
+}

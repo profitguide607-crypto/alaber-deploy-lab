@@ -1,0 +1,66 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>R11-B — تقرير تطوير المصدر</title><style>body{font-family:Arial,sans-serif;max-width:1080px;margin:36px auto;padding:0 20px;color:#1c3040;line-height:1.8}h1{border:1px solid #abc;border-radius:14px;padding:18px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cdd;padding:9px;text-align:right}code{direction:ltr;display:inline-block}.notice{padding:16px;background:#fff4d9;border-radius:12px}pre{white-space:pre-wrap;direction:ltr;text-align:left}</style><h1>الجولة R11-B: النسخ والاستعادة الآمنة من الواجهة</h1><p>2026-11-02 — متابعة المصدر من <code>691f6216fa389d908844147b4e0d05c9f34f194f</code></p><p class="notice"><strong>تحقق ساكن فقط.</strong> لم تُفتح قاعدة بيانات من الأدوات، ولم تنفذ تجربة أعمال، ولم تُنشأ نسخة بيانات SQLite فعلية، ولم يحدث بناء أو نشر. النسخة المنشورة لم تتغير. هذا التقرير ليس شهادة جاهزية إنتاجية.</p><h2>ما نُفذ في المصدر</h2><p>استكمال الشاشة الموجودة، دون مسار أو شاشة بديلة: ملف SQLite فعلي عبر VACUUM INTO داخل مساحة لقطة مؤقتة، حذف الجلسات وإعدادات الاتصال المعروفة والـcache من نسخة التصدير، صور محلية مضمنة وبيان SHA-256، وتشفير AES-256-GCM وArgon2id. مساحة اللقطة مؤقتة داخل التطبيق وليست قاعدة أعمال موازية، ولم تُشغّل في هذه الجولة.</p><p>تُفحص بنية SQLite والمخطط والإصدار والصفوف وJSON قبل الاستعادة الذرية. ZIP داخلي بلا ضغط، مع فحص مسبق للعدد والحجم ومنع التكرار والروابط الرمزية وفحص CRC. لا تنزيل خلفي للصور الخارجية ولا نقل للجلسات من النسخة. يتطلب التصفير إعادة اختيار النسخة المحفوظة والتحقق منها وموافقة RESET بعد إعادة التحقق من المالك ومن عدم تغير البيانات.</p><h2>حدود يجب إبقاؤها واضحة</h2><p>حدود نقل النسخة ليست حدود أعداد الشركات والحسابات. SQLite حتى 60 MiB والحزمة حتى 70 MiB وملف التشفير حتى 100 MiB، والصورة حتى 4 MiB. يقبل الاستيراد إصدار المخطط نفسه فقط. الصور غير المضمنة تمنع اعتبار النسخة كاملة؛ تحويل تصدير JSON القديم غير منفذ. مراجعة آثار التجربة للقراءة فقط، أما التصفير فهو حذف شامل بإقرار وليس تنظيفاً انتقائياً.</p><p>تظل المزامنة والشبكة معلقتين بعد الاستعادة أو التصفير من الواجهة. مسار اعتماد إعادة الاتصال غير منفذ، ولا يُسمح بتجاوز العلامة من الخلفية. يلزم فحص WASM/VFS وflush والواجهات على أجهزة حقيقية، والتبويبات المتعددة والطلبات السابقة للصيانة قبل إغلاق المخاطر. فحوص المصدر لا تثبت هذه السلوكيات.</p><h2>الفحص الساكن</h2><pre>{
+  &quot;phase&quot;: &quot;R11-B&quot;,
+  &quot;date&quot;: &quot;2026-11-02&quot;,
+  &quot;base_commit&quot;: &quot;691f6216fa389d908844147b4e0d05c9f34f194f&quot;,
+  &quot;checks&quot;: {
+    &quot;dart-format&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;dart-style-fix&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;dart-format-check&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;flutter-analyze&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;typescript-no-emit&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;clean-product-source&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;backup-source-contracts&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;line-limits&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;diff-check&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;backup-guard-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;production-guard-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    },
+    &quot;restore-script-syntax&quot;: {
+      &quot;exit_code&quot;: 0,
+      &quot;mode&quot;: &quot;static_only&quot;
+    }
+  },
+  &quot;static_checks_passed&quot;: true,
+  &quot;behavioral_tests_executed&quot;: false,
+  &quot;ui_acceptance_executed&quot;: false,
+  &quot;database_opened_from_tools&quot;: false,
+  &quot;business_transactions_executed&quot;: false,
+  &quot;parallel_business_database_created&quot;: false,
+  &quot;sqlite_data_backup_created&quot;: false,
+  &quot;builds_executed&quot;: false,
+  &quot;deployed&quot;: false,
+  &quot;warning_note&quot;: &quot;Existing 450-499 line warnings are non-blocking; no file may reach 500 lines.&quot;,
+  &quot;acceptance_note&quot;: &quot;Source checks do not demonstrate successful native/WASM SQLite backup/restore or durable storage. In-app temporary snapshot VFS is implemented but was not executed by tools.&quot;
+}</pre><h2>سجل المهام</h2><table><tr><th>المعرف</th><th>المهمة</th><th>الحالة</th></tr><tr><td>R11B-01</td><td>تصدير SQLite حقيقي وصور data-URI وبيان SHA-256 داخل حزمة مشفرة من الواجهة القائمة</td><td>implemented_source_static_verified</td></tr><tr><td>R11B-02</td><td>استعادة ذرية بعد فحص المخطط والإصدار وJSON والحدود وسلامة SQLite مع حفظ هوية الجهاز</td><td>implemented_source_static_verified</td></tr><tr><td>R11B-03</td><td>قصر الصيانة على المالك وإعادة التحقق وإيقاف المزامنة ورفض الاستجابات أثناء الصيانة</td><td>implemented_source_static_verified</td></tr><tr><td>R11B-04</td><td>رفض ZIP مضغوط أو مكرر أو روابط رمزية؛ حد مسبق للعدد والحجم والتحقق CRC</td><td>implemented_source_static_verified</td></tr><tr><td>R11B-05</td><td>فحص الملف المحفوظ بإعادة اختياره قبل التصفير؛ منع التصفير بعد تغير البيانات</td><td>implemented_source_static_verified</td></tr><tr><td>R11B-06</td><td>مراجعة آثار مصدر التجربة بلا حذف تلقائي أو استنتاج بالاسم؛ تصفير كامل بإقرار صريح فقط</td><td>implemented_source_static_verified</td></tr><tr><td>R11B-07</td><td>تجربة واجهة واحدة بعد اكتمال الخطة ثم حفظ نسخة SQLite فعلية مع الصور؛ الاستعادة فقط للتجارب التالية</td><td>deferred_ui_acceptance</td></tr><tr><td>R11B-08</td><td>مسار مراجعة واعتماد إعادة المزامنة بعد الاستعادة؛ لا زر تجاوز للمنع ولا تفعيل تلقائي</td><td>pending_design_and_review</td></tr><tr><td>R11B-09</td><td>مراجعة تعدد التبويبات والاستجابات السابقة للصيانة واستمرارية حفظ WASM عند إغلاق المتصفح</td><td>pending_review</td></tr><tr><td>R11B-10</td><td>تحويل آمن لتصدير الصفوف القديم إلى الحزمة الجديدة؛ الملف القديم يُرفض دون استبدال البيانات</td><td>not_implemented</td></tr><tr><td>R11B-11</td><td>تنظيف انتقائي للبيانات المختلطة بعد معالجة الاعتماد المحاسبي؛ لا حذف بالفئة أو باسم الشركة</td><td>not_implemented</td></tr><tr><td>R11B-12</td><td>R10 فشل التوصيل والاسترداد قبل الاعتراف بالإيراد وإظهار معرّف الدخول الثانوي</td><td>pending_existing_plan</td></tr><tr><td>R11B-13</td><td>دليل ديناميكي متعدد الشركات والبنوك والمحافظ والعملاء والعملات دون حدود ثابتة أو جمع العملات</td><td>pending_existing_plan</td></tr><tr><td>R11B-14</td><td>توحيد مصدر فئات التوصيل وفلتر السلة وإضافة الرسم مرة واحدة، ثم توسعة المدفوعات</td><td>pending_existing_plan</td></tr><tr><td>R11B-15</td><td>أبعاد وحقول الكتالوج وتصنيفات الإدارة والإشعارات والمستند الأصلي والطباعة والواتساب والمساعد</td><td>pending_existing_plan</td></tr></table><h2>قبول الواجهة المؤجل</h2><ol><li>تسجيل الدخول بمالك غيّر كلمة المرور؛ التأكد أن المستخدم العادي والضيف لا يستطيعان الصيانة.</li><li>من التطبيق الجاهز فقط: تجربة تجارية واحدة بالبيانات الاصطناعية المحددة بعد اكتمال الخطة، دون سكربت أو API جانبي.</li><li>تصدير الحزمة واختيار كلمة مرور، ثم إعادة اختيار الملف المحفوظ خارج التطبيق والتحقق منه قبل إتاحة RESET.</li><li>إلغاء التنزيل/المشاركة أو منتقي الملف: لا يُتاح التصفير. تغيير سجل بعد النسخ: يلزم نسخ جديد.</li><li>تجربة مدخل كلمة مرور خاطئة وملف مبتور أو مخطط مختلف أو ملفات ZIP زائدة/مكررة/مضغوطة: رفض دون تغيير البيانات.</li><li>وجود صورة خارجية أو asset أو ملف محلي غير مضمّن: تُوسم النسخة غير مكتملة ولا يسمح بالتصفير أو الاستعادة الكاملة.</li><li>إلغاء RESTORE/RESET والتحقق من عدم تغير أي سجل؛ التحقق أن البيانات والجلسات الحقيقية لا تحذف بمراجعة المصدر.</li><li>استعادة إلى مساحة تجربة خالية عبر المسار الرئيسي فقط ثم إعادة التشغيل، مقارنة الصور والمبالغ لكل عملة وعدم إرسال outbox للخادم.</li><li>نفس الجهاز مقابل جهاز آخر: رفض نقل outbox أو تعارضات جهاز آخر؛ لا إعادة تفعيل شبكة تلقائية.</li><li>فحص الويب وAndroid الحقيقي، الضوء/الظلام، 390/768/1440 وتكبير النص؛ لا تعتمد لقطات هذه الجولة لأنها لم تنفذ.</li><li>قبل قبول المنطق: اختبار تبويبين/نافذتين، response قبل الصيانة، فقدان الطاقة/التخزين، وإغلاق المتصفح أثناء flush؛ مع أي خلل يبقى الإصدار محجوباً.</li><li>لا تجرِ قبولاً تجارياً ثانياً من الصفر: استعد النسخة المحفوظة من واجهة التطبيق، دون قاعدة تشغيل موازية.</li></ol></html>

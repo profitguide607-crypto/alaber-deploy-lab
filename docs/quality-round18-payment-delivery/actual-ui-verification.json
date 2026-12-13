@@ -1,0 +1,33 @@
+{
+  "actual_application_UI": true,
+  "UI_build_source_commit": "3fa123c02fc6937a2d231ca880844d02feee36b9",
+  "UI_build_optimization": "O0_TEST_ONLY_NOT_PRODUCTION",
+  "latest_guard_source_commit": "c9c7a9e3617a618abbc26578ec2b540824d95006",
+  "latest_guard_full_UI_payment_acceptance": false,
+  "existing_product_price_minor": 100,
+  "existing_product_currency": "YER",
+  "displayed_available_quantity": 10,
+  "quantity_increment_and_decrement_executed": true,
+  "cart_single_line_quantity": 1,
+  "cart_add_executed_once": true,
+  "cart_persisted_on_reopen": true,
+  "new_orders_created": 0,
+  "new_financial_documents_created": 0,
+  "new_accepted_gates": 0,
+  "UI_page_errors": [],
+  "checkout_disabled": true,
+  "checkout_blocking_configuration": [
+    "No approved delivery category in the order currency",
+    "No published bank/wallet payment method in the order currency"
+  ],
+  "cart_first_assertion_note": "The first cart_added_once=false assertion searched body text for a heading emitted as an accessibility group label. The preserved UI snapshots and subsequent reopening prove one cart line, not a new order.",
+  "harness_failures": [
+    "Two exact-name delivery-selector attempts timed out; text content was mistaken for accessible name. Diagnostic aria snapshot recovered. This is not a proven product defect."
+  ],
+  "automatic_external_font_download_failures": "Observed in startup diagnostic; not declared resolved.",
+  "financial_acceptance_performed_this_batch": false,
+  "historical_documents_modified_by_this_batch": false,
+  "test_cart_retained_not_deleted": true,
+  "shipping_fees_invented": false,
+  "fake_transfer_attestation_used": false
+}

@@ -1,0 +1,49 @@
+{
+  "schema_read_only": true,
+  "query_preparation_only": true,
+  "queries": [
+    {
+      "query": 1,
+      "prepared": true
+    },
+    {
+      "query": 2,
+      "prepared": true
+    },
+    {
+      "query": 3,
+      "prepared": true
+    },
+    {
+      "query": 4,
+      "prepared": true
+    },
+    {
+      "query": 5,
+      "prepared": true
+    },
+    {
+      "query": 6,
+      "prepared": true
+    },
+    {
+      "query": 7,
+      "prepared": true
+    },
+    {
+      "query": 8,
+      "prepared": true
+    }
+  ],
+  "source_sha256": "b0cfb0c549cc4b7b13588b0981a83b80ee17eccdecec4d1aef9a70339bad0293",
+  "isolated_database_main_file_unchanged": true,
+  "business_rows_read": false,
+  "business_rows_created": false,
+  "report_executed": false,
+  "migration_executed": false,
+  "historical_upgrade_accepted": false,
+  "financial_report_accepted": false,
+  "passed": true
+}
+(node:181380) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

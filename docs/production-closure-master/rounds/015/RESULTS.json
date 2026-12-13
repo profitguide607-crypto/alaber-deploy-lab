@@ -1,0 +1,38 @@
+{
+  "round": 15,
+  "baseline": "bd1f442dc1626e31b18b0a84b85a0751e3e89257",
+  "browser_checks": 12,
+  "bundle_sha256": "de3f24ac31ccb470d18619438b052cc1d044fc01f3ced97af018ce65f7597e4c",
+  "targeted_passed": 18,
+  "chrome_vfs_passed": 3,
+  "full_suite_completed_files": 56,
+  "full_suite_total_files": 131,
+  "full_suite_exit": null,
+  "full_suite_counts": null,
+  "exits": {
+    "settled": 0,
+    "targeted": 0,
+    "vfs": 0,
+    "gates-test": 0,
+    "source-match": 0,
+    "audit": 0,
+    "preview": 1
+  },
+  "tasks_closed_this_round": 0,
+  "total": 61,
+  "software_complete": 12,
+  "remaining": 49,
+  "production_accepted": 0,
+  "android_built": false,
+  "pushed": false,
+  "workflow_triggered": false,
+  "published": false,
+  "migration_083": "out of operation",
+  "preview_blockers": 46,
+  "next_actions": [
+    "استكمل حزمة core + auth من نتائج الجولة 015 دون إعادة تسمية الحالة نجاحاً؛ Chrome VFS مثبت منفصلاً.",
+    "PCM-CHAT-01: قبول عزل شركتين عبر ترخيص اختبار صالح، وسحب الإذن عبر واجهة الإدارة، وتحقق منفصل من إعادة المحاولة بعد فقد الإقرار في الويب المجمّع. إثبات سابق: مسودة وإعادة محاولة دون تكرار في اختبار Widgets فقط. اختبر تسليم الإشعارات والمرفقات في وضعهما المدعوم، ولا تعد اختبارات الواجهة المثبتة دون انحدار.",
+    "PCM-AST-02: قبول العزل بين الحسابات والشركات وسحب الإذن من الواجهة، وانتهاء الذاكرة زمنياً والتحقق من بقاء الأرشيف مستقلاً عن مسح العرض. اختبر الوضع المتصل منفصلاً.",
+    "بعد المعاينة وهاتف فعلي PCM-AUTH-01 ثم PCM-AUTH-02؛ SYNC مستقل على المضيف المعتمد. لا تشغيل 083 ولا دفع أو Workflow أو Android أو نشر قبل البوابات والتفويض."
+  ]
+}

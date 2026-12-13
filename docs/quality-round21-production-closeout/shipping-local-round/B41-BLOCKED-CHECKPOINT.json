@@ -1,0 +1,138 @@
+{
+  "candidate_version": "3.1.0+41",
+  "source_compiled_commit": "c3df9713823b78d7834871ec19cdadf0154e03b2",
+  "source_documentation_commit": "see delivery manifest",
+  "round_closed": false,
+  "all_historical_tasks_closed": false,
+  "production_ready": false,
+  "production_allowed": false,
+  "assistant_started": false,
+  "task_count": 142,
+  "flutter_analysis": "No issues found",
+  "flutter_distinct_tests_passed": 134,
+  "test_runs": {
+    "focused_pass": 75,
+    "preserved_pass": 58,
+    "previously_skipped_external_fixture_run_pass": 1
+  },
+  "node_contracts_passed": 26,
+  "web": {
+    "url": "https://alaber-v25.surge.sh/",
+    "source_commit": "c3df9713823b78d7834871ec19cdadf0154e03b2",
+    "main_js_sha256": "4375e85b7c502ef3ed60030a46f5d062fd127fe0623e6b694f1c0ba030f157f9",
+    "remote_compiled_hash_verified": true,
+    "backend_deployed": false,
+    "production_ready": false,
+    "old_v24_modified": false
+  },
+  "android_b41": {
+    "built": false,
+    "delivered": false,
+    "ci": {
+      "id": 42566988773,
+      "head_sha": "c3df9713823b78d7834871ec19cdadf0154e03b2",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/actions/runs/42566988773",
+      "jobs": [
+        {
+          "id": 128999310297,
+          "name": "android",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "id": 128999312398,
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    "attempt1_failure": "Kotlin artifact download HTTP504",
+    "attempt2_failure": "SQLite native ARM shared library SHA256 mismatch",
+    "expected_sqlite_arm_sha256": "d0d6eeaf4fa1e833c9344dafce3f8cb00c952f633175e1ec224bd6d05fceecf3",
+    "downloaded_sqlite_arm_sha256": "bef140a1a96994029153dca8c00b1750b9a5a764fb9db2dc68d7bb40e8a29e8a",
+    "integrity_check_bypassed": false,
+    "last_verified_android_candidate": "3.1.0+40",
+    "old_apk_not_relabelled": true
+  },
+  "local_ui": {
+    "success": true,
+    "checks": [
+      "existing_only_import_skip_saved_zero_no_overwrite",
+      "zip_path_traversal_preflight_rejected_save_disabled",
+      "final_catalog_export_downloaded_after_skip",
+      "main_and_second_warehouse_picker_visible_after_reopen",
+      "new_purchase_form_company_currency_yer_readback",
+      "all_22_existing_journals_remain_balanced_no_transactions_replayed",
+      "unpublished_import_not_shown_published_product_remains_visible"
+    ],
+    "errors": [],
+    "financial_transactions_created": false,
+    "new_products_created": false,
+    "candidate": "3.1.0+41",
+    "export_file": "B40-final-catalog-after-skip.zip"
+  },
+  "permissions_after_restore": {
+    "success": true,
+    "checks": [
+      "previously_saved_reviewer_persisted_in_user_picker_no_duplicate_creation",
+      "limited_local_reviewer_logged_in_without_owner_identity",
+      "eight_privileged_routes_denied_without_leaking_owner_data",
+      "chart_read_allowed_add_account_absent",
+      "accounting_read_remains_available",
+      "least_privilege_account_can_sign_out",
+      "owner_login_restored_via_real_sign_in"
+    ],
+    "blocked_routes": [
+      "/admin/users",
+      "/admin/catalog",
+      "/admin/banks",
+      "/admin/delivery-partners",
+      "/admin/collections",
+      "/admin/marketplace/local-sources",
+      "/admin/manual-sales",
+      "/admin/local-data"
+    ],
+    "role": "مراجع plus screen:account",
+    "admin_permissions_granted": false,
+    "db_or_api_state_injection": false,
+    "real_ui_only": true,
+    "errors": [],
+    "passwords_in_evidence": false
+  },
+  "skip_export_verification": {
+    "success": true,
+    "products": 53,
+    "photos": 53,
+    "all_exported_cells_unchanged": true,
+    "all_image_hashes_unchanged": true,
+    "duplicate_skip_changed_prices_or_names": false,
+    "excel_formulas": 0,
+    "export_sha256": "586a9a90eae7b6886a03ea9e5bb02967b8e343cd45922b267ffa946251458219",
+    "database_opened_by_script": false
+  },
+  "backup": {
+    "backup_name": "V25-B41-Trial-Workspace.alabersqlite",
+    "bytes": 15196427,
+    "sha256": "26f9b553624857117f51f0acf66f2b4b563ae2dcb8218b17e14a5c4e85f4b235",
+    "saved_download_received": true,
+    "reselected_saved_file_via_ui": true
+  },
+  "restore": {
+    "restore_performed": true,
+    "reset_performed": false,
+    "restored_products": 53,
+    "external_sync_quarantine_not_disabled": true
+  },
+  "open_gates": [
+    "Matching Android b41: investigate upstream native library integrity without disabling checksum or substituting an unverified binary",
+    "Physical Android, printers, thermal58/80 and real zoom acceptance: no connected devices",
+    "Second-company and new-company defaults UI acceptance: trial license limit not bypassed",
+    "Exact mid-write fault injection, exhaustive historical report adapters and production hosting/backend security remain tracked"
+  ],
+  "next_action": "Resolve verified native SQLite download in Android CI; keep source/checksums and owner key; then accept signed matching artifacts; assistant stays blocked.",
+  "superseded_by": "B42-FINAL-CHECKPOINT.json",
+  "android_build_blocker_resolved_in_b42": true
+}

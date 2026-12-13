@@ -1,0 +1,41 @@
+{
+  "date_utc": "2026-11-08",
+  "continued_from_source_sha": "a06f5e24a6843934776af57a02a85799e7cb7ac0",
+  "scope": "print-only source refinement; not a new release",
+  "reference_url": "https://www.genspark.ai/api/files/s/tmubBDgK",
+  "reference_sha256": "5b81753d86e5139489c524c3d668b77281dc1678872a400746d7161927200a31",
+  "reference_measurement": "portrait screenshot 812x1414; no exact source font/physical paper dimensions available",
+  "visual_target": "100% design/philosophy match without reference data; acceptance target, not verified completion",
+  "title_color": "#16466B from AberPalette.navy",
+  "fonts": "Cairo-derived Alaber Print Regular 400 / Bold 750, SIL OFL 1.1",
+  "source_renderers": [
+    "local order receipt PDF",
+    "server shared sales/purchase PDF",
+    "local financial-report PDF"
+  ],
+  "new_print_tests": {
+    "reference_style": 6,
+    "financial_export_regression": 6,
+    "passed": 12
+  },
+  "receipt_regression": "NOT COMPLETED: loader/compiler did not finish within bounded run; not a passing business/UI test",
+  "proofs": {
+    "mobile_blank_design_pages": 1,
+    "server_blank_design_pages": 1,
+    "server_50_field_pagination_pages": 6,
+    "no_reference_values_used": true
+  },
+  "application_build_performed": false,
+  "deployed": false,
+  "database_opened_for_proofs": false,
+  "business_records_created": false,
+  "production_allowed": false,
+  "open_coverage": [
+    "all customer notices/vouchers/statements adapters",
+    "thermal 58/80mm/native printers",
+    "real customer PDF/PNG/share UI acceptance",
+    "full reference comparison",
+    "local receipt regression loader",
+    "existing category/import/business acceptance blockers"
+  ]
+}

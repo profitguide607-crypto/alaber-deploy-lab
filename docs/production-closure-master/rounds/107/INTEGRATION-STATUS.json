@@ -1,0 +1,9 @@
+{
+  "hosts": 4,
+  "working": 0,
+  "cause_confirmed": false,
+  "evidence": "server/dist present; npm run build EXIT 0; host runs standalone waiting on stdin; first metadata call times out 30s then \"metadata host stopped\"",
+  "not_faked": true,
+  "owner_action_required": false,
+  "note": "بيئة تكامل داخلية قابلة للتشغيل يجب أن تُغلق هندسياً"
+}

@@ -1,0 +1,11 @@
+{
+  "package": "riverpod",
+  "upstream_version": "3.4.3",
+  "license": "MIT",
+  "origin": "https://pub.dev/packages/riverpod/versions/3.4.3",
+  "patched_file": "lib/src/common/listenable.dart",
+  "purpose": "Explicit no-inline structural check of empty locked notification sentinel before unchanged real data/error dispatch; avoids null dereference in observed web release rebuild. Must retain UI reload acceptance evidence.",
+  "upstream_sha256": "ae77e8eae7e4a98f15af33a79ab939dfea4a7d62b03ed8c5fb0db19d944c2fd5",
+  "patched_sha256": "ca56ef031fbaf5bcb5e86f2da5a914c61ffd6d63bbdb8f5d88292c0bc07efda9",
+  "only_upstream_source_file_changed": "lib/src/common/listenable.dart"
+}

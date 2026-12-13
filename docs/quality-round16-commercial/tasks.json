@@ -1,0 +1,106 @@
+{
+  "phase": "R16-commercial-amendment",
+  "inherits": "../quality-round16/tasks.json",
+  "original_r16_task_statuses_unchanged": true,
+  "tasks": [
+    {
+      "id": "R16-C01",
+      "status": "verified_existing_preserved",
+      "task": "مرجعية ed28122 مع حفظ إضافات R16 المقبولة b926df5 وعدم إعادة النسخ/الاستعادة المقبولين.",
+      "evidence": "baseline-and-gap-map.json"
+    },
+    {
+      "id": "R16-C02",
+      "status": "source_verified_and_local_ui_accepted",
+      "task": "سنة مرجعية لكل شركة من 12 شهراً، استحقاق ومتوسط مرجح، تحقق تقويمي ونسخة متوقعة وقفل بداية مستخدمة؛ حفظ محلي وإعادة فتح بالواجهة.",
+      "evidence": "browser/fiscal-save-acceptance.json"
+    },
+    {
+      "id": "R16-C03",
+      "status": "source_verified_ui_opened_not_financially_accepted",
+      "task": "استكمال ضريبة المبيعات في المسار الحالي: تحقق DTO، إنشاء مسودة وربط حساب التزام، اعتماد منفصل مخول، تواريخ ونسب مرنة دون دولة أو نسبة افتراضية.",
+      "evidence": "browser/cloud-tax-final-acceptance.json"
+    },
+    {
+      "id": "R16-C04",
+      "status": "source_verified_runtime_schema_only",
+      "task": "حفظ اختيار عرض الضريبة في لقطة الفاتورة، وعدم تغييره بعد الإصدار؛ الطباعة العادية والحرارية تحترمان الإخفاء/الملخص/السطر دون تغيير المبلغ.",
+      "evidence": "067_commercial_policy"
+    },
+    {
+      "id": "R16-C05",
+      "status": "source_verified_pending_currency_business_acceptance",
+      "task": "إصلاح ترشيح عملة ميزان محلي ومنع مجاميع JournalBook المختلطة وضياع دقة عوامل الصرف عند الحفظ، بلا إعادة بناء العملات أو إنشاء حساب لكل عملة.",
+      "evidence": "commercial-settings-source.log"
+    },
+    {
+      "id": "R16-C06",
+      "status": "source_verified_and_cloud_navigation_accepted",
+      "task": "إصلاح حصر المستخدم المتصل خلف الشركة المحلية، قائمة الشركات المصرح بها حتى قبل ضبط عملتها، عزل المخبأ بهوية المستخدم، محدد شركة واحد يعاد استخدامه في المتجر والحساب مع اختيار صريح.",
+      "evidence": "browser/cloud-tax-final-acceptance.json"
+    },
+    {
+      "id": "R16-C07",
+      "status": "accepted_neutral_schema_upgrade_not_historical_data",
+      "task": "ترقية نسخة خادم محايدة قائمة من 66 إلى 67، مع سلامة SQLite والمفاتيح وبصمات السابق؛ ليست ترقية بيانات أعمال تاريخية.",
+      "evidence": "isolated-upgrade-acceptance.json"
+    },
+    {
+      "id": "R16-C08",
+      "status": "accepted_static_limited_security_evidence",
+      "task": "بوابات مصدر وتحليل نظيف وnpm audit للتبعيات التشغيلية بلا ثغرات معروفة في لقطة الفحص؛ ليس اختبار اختراق أو اعتماد التراخيص كاملاً.",
+      "evidence": "verification.json"
+    },
+    {
+      "id": "R16-C09",
+      "status": "blocked_software_and_business_acceptance",
+      "task": "ضريبة المبيعات في شركات local-only غير مكتملة؛ رفضها صريح ولا يجوز تحويلها لإعداد مالك مؤجل. يلزم توحيد العقد المحلي مع الفاتورة والخصم والمرتجع ثم قبول الواجهة.",
+      "evidence": "R16-10"
+    },
+    {
+      "id": "R16-C10",
+      "status": "blocked_mandatory_business_acceptance",
+      "task": "لم تقبل دورة بيع/مخزون/تحصيل/توصيل/فشل/مرتجع أو قيودها أو محاولات التكرار والفشل متعدد العملات من التطبيق. لم يولد سكربت أو API أية معاملات بديلة.",
+      "evidence": "R16-10"
+    },
+    {
+      "id": "R16-C11",
+      "status": "blocked_software_and_accounting_validation",
+      "task": "حسابا فروقات العملة موجودان في الدليل المحلي وحساب تسويات المخزون في الخادم، لكن الربط الكامل بالمحقق/غير المحقق وفروق تكلفة المحلي غير معتمد؛ وجود الحساب لا يثبت سلامة قيود الفروق.",
+      "evidence": "commercial-readiness-matrix.json"
+    },
+    {
+      "id": "R16-C12",
+      "status": "blocked_provider_and_independent_evidence",
+      "task": "لا مزود تحويل/استرداد حقيقي أو كشوف تسوية مستقلة أو بيانات تاريخية من المالك؛ ربط الأدلة بالسندات والدفتر وتحرير الحجوزات لم يعتمد.",
+      "evidence": "R16-11"
+    },
+    {
+      "id": "R16-C13",
+      "status": "blocked_environment_and_historical_data",
+      "task": "قبول ترقية قاعدة أعمال تاريخية ومزامنة طرف لطرف وتعارضات وإعادة المحاولة وأقفال Android/iOS/native ما زال مفتوحاً؛ نجاح النسخة المحايدة ليس بديلاً.",
+      "evidence": "R16-12"
+    },
+    {
+      "id": "R16-C14",
+      "status": "blocked_quality_acceptance",
+      "task": "الأداء تحت حمل والإتاحة الشاملة والبناء المحسن والأمان الشامل ومراجعة جميع التراخيص واختبارات الدول/الحجم غير مكتملة. أتمتة المصادقة في O0 بطيئة ولا تثبت صلاحية الأداء.",
+      "evidence": "R16-12"
+    },
+    {
+      "id": "R16-C15",
+      "status": "owner_configuration_not_software_blocker",
+      "task": "يختار المخول بدء السنة وعملة الشركة/أسعار الصرف وحساب الضريبة ونسبتها واختصاصها ومراجعها، وتبقى أسرار المزود على الخادم؛ لا نختار قيماً نظامية عامة بدلاً عنه.",
+      "evidence": "owner-decisions.json"
+    },
+    {
+      "id": "R16-C16",
+      "status": "out_of_scope_preserved",
+      "task": "تطوير المساعد الذكي مستبعد من هذه الجولة؛ لم تجر إعادة تصميمه أو توسيعه.",
+      "evidence": "baseline-and-gap-map.json"
+    }
+  ],
+  "latest_development_checkpoint": "../quality-round16-operation-version/continuity.json",
+  "latest_development_tasks": "../quality-round16-operation-version/tasks.json",
+  "latest_checkpoint_is_final_closure": false
+}

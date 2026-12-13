@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: review package preserves compiled bytes and identifies v24 not production
+ok 1 - review package preserves compiled bytes and identifies v24 not production
+  ---
+  duration_ms: 3.819135
+  type: 'test'
+  ...
+# Subtest: compiled loader uses same-origin CanvasKit without active service worker
+ok 2 - compiled loader uses same-origin CanvasKit without active service worker
+  ---
+  duration_ms: 1.600607
+  type: 'test'
+  ...
+# Subtest: customer UI has no build overlay or version title; SPA fallback matches
+ok 3 - customer UI has no build overlay or version title; SPA fallback matches
+  ---
+  duration_ms: 3.162696
+  type: 'test'
+  ...
+# Subtest: incomplete source commit rejected before packaging
+ok 4 - incomplete source commit rejected before packaging
+  ---
+  duration_ms: 2.190141
+  type: 'test'
+  ...
+# Subtest: uncompiled loader template rejected without changing output
+ok 5 - uncompiled loader template rejected without changing output
+  ---
+  duration_ms: 0.810589
+  type: 'test'
+  ...
+# Subtest: retirement code preserves private storage
+ok 6 - retirement code preserves private storage
+  ---
+  duration_ms: 1.985534
+  type: 'test'
+  ...
+# Subtest: compiled product version can match 3.1 without changing the site identity or production gates
+ok 7 - compiled product version can match 3.1 without changing the site identity or production gates
+  ---
+  duration_ms: 1.05601
+  type: 'test'
+  ...
+# Subtest: invalid compiled version is rejected without changing output
+ok 8 - invalid compiled version is rejected without changing output
+  ---
+  duration_ms: 0.433199
+  type: 'test'
+  ...
+# Subtest: review preload shares the exact compiled loader URL without changing Dart
+ok 9 - review preload shares the exact compiled loader URL without changing Dart
+  ---
+  duration_ms: 1.415047
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 82.865005

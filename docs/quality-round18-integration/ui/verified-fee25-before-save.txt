@@ -1,0 +1,8 @@
+- alertdialog:
+  - text: تعديل فئة التوصيل
+  - group:
+    - textbox "اسم الفئة"
+    - button "العملة ‪YER‬"
+    - textbox "مبلغ التوصيل (YER)": "25"
+  - button "إلغاء"
+  - button "حفظ"

@@ -1,0 +1,1776 @@
+{
+  "completed_files": 126,
+  "total_files": 126,
+  "results": [
+    {
+      "file": "test/core/app_strings_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 1,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.49
+    },
+    {
+      "file": "test/core/assistant_appearance_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 34,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.9
+    },
+    {
+      "file": "test/core/assistant_explicit_send_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 26,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.79
+    },
+    {
+      "file": "test/core/assistant_floating_icon_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 7,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.21
+    },
+    {
+      "file": "test/core/auth_interceptor_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 3,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 2.99
+    },
+    {
+      "file": "test/core/customer_session_transport_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 7,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 2.99
+    },
+    {
+      "file": "test/core/data_witness_context_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 12,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.26
+    },
+    {
+      "file": "test/core/data_witness_durable_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 30,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 50.03
+    },
+    {
+      "file": "test/core/data_witness_keys_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 3,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.48
+    },
+    {
+      "file": "test/core/device_auth_failure_message_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 25,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.15
+    },
+    {
+      "file": "test/core/device_identity_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 30,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 7.59
+    },
+    {
+      "file": "test/core/existing_owner_biometric_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 16,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 12.42
+    },
+    {
+      "file": "test/core/guest_authority_bridge_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 28,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.84
+    },
+    {
+      "file": "test/core/guest_authority_live_http_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 0,
+        "failure": 0,
+        "error": 0,
+        "skipped": 1
+      },
+      "failed_tests": [],
+      "seconds": 5.47
+    },
+    {
+      "file": "test/core/guest_authority_recovery_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.66
+    },
+    {
+      "file": "test/core/guest_link_owner_contract_readonly_test.dart",
+      "exit": 1,
+      "timed_out": false,
+      "done_success": false,
+      "counts": {
+        "success": 9,
+        "failure": 1,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [
+        "token swap after capabilities still sends frozen expected owner and retains the same operation"
+      ],
+      "seconds": 4.86
+    },
+    {
+      "file": "test/core/guest_link_queue_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 19,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.4
+    },
+    {
+      "file": "test/core/guest_link_review_lifecycle_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 9,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.0
+    },
+    {
+      "file": "test/core/international_phone_field_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 4,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 6.8
+    },
+    {
+      "file": "test/core/local_assistant_temporary_session_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 1,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.75
+    },
+    {
+      "file": "test/core/local_auth_interop_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.46
+    },
+    {
+      "file": "test/core/local_auth_service_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 2,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.8
+    },
+    {
+      "file": "test/core/local_database_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 7,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.64
+    },
+    {
+      "file": "test/core/local_entity_store_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 3,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.59
+    },
+    {
+      "file": "test/core/local_first/local_first_engine_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 50,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.6
+    },
+    {
+      "file": "test/core/local_first_contract_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 6,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 2.73
+    },
+    {
+      "file": "test/core/local_offline_review_network_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 1,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.14
+    },
+    {
+      "file": "test/core/local_server_package_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 4,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.64
+    },
+    {
+      "file": "test/core/native_account_key_live_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 27,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 42.74
+    },
+    {
+      "file": "test/core/native_changed_permission_policy_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 12,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.3
+    },
+    {
+      "file": "test/core/native_company_policy_live_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 20,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 36.56
+    },
+    {
+      "file": "test/core/native_company_settings_live_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 25,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 45.82
+    },
+    {
+      "file": "test/core/native_cost_center_definition_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 20,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 7.37
+    },
+    {
+      "file": "test/core/native_definition_import_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 15,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 9.54
+    },
+    {
+      "file": "test/core/native_definition_journal_live_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 3,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 9.44
+    },
+    {
+      "file": "test/core/native_definition_reconcile_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 32,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 8.72
+    },
+    {
+      "file": "test/core/native_host_android_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 10,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.04
+    },
+    {
+      "file": "test/core/native_host_build_pin_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 6,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 2.99
+    },
+    {
+      "file": "test/core/native_host_process_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 1,
+        "failure": 0,
+        "error": 0,
+        "skipped": 2
+      },
+      "failed_tests": [],
+      "seconds": 3.1
+    },
+    {
+      "file": "test/core/native_identity_import_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 22,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 6.48
+    },
+    {
+      "file": "test/core/native_identity_live_http_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 1,
+        "failure": 0,
+        "error": 0,
+        "skipped": 2
+      },
+      "failed_tests": [],
+      "seconds": 3.49
+    },
+    {
+      "file": "test/core/native_identity_reconcile_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 34,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 8.77
+    },
+    {
+      "file": "test/core/native_permission_import_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 21,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 7.02
+    },
+    {
+      "file": "test/core/native_permission_reconcile_live_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 0,
+        "failure": 0,
+        "error": 0,
+        "skipped": 1
+      },
+      "failed_tests": [],
+      "seconds": 2.95
+    },
+    {
+      "file": "test/core/native_permission_reconcile_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 29,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 8.22
+    },
+    {
+      "file": "test/core/native_role_revocation_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 19,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.45
+    },
+    {
+      "file": "test/core/network_defaults_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 4,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.03
+    },
+    {
+      "file": "test/core/offline_mutation_contract_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 6,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.19
+    },
+    {
+      "file": "test/core/offline_session_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 6,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.8
+    },
+    {
+      "file": "test/core/online_registration_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 8,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.49
+    },
+    {
+      "file": "test/core/permission_policy_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 10,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 2.95
+    },
+    {
+      "file": "test/core/phone_identity_session_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 2,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.25
+    },
+    {
+      "file": "test/core/printing/document_coverage_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 8,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 6.6
+    },
+    {
+      "file": "test/core/printing/document_preview_actions_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 17,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 6.66
+    },
+    {
+      "file": "test/core/printing/document_printer_boundary_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 4,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 7.61
+    },
+    {
+      "file": "test/core/printing/pre_r23_current_phase_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 10,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 13.67
+    },
+    {
+      "file": "test/core/printing/r23_return_policy_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 4,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.36
+    },
+    {
+      "file": "test/core/printing/r28_assistant_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 23,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.8
+    },
+    {
+      "file": "test/core/printing/r28_developer_contact_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 2,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.36
+    },
+    {
+      "file": "test/core/printing/r28_new_company_currency_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 10,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.33
+    },
+    {
+      "file": "test/core/printing/r30_assistant_chat_widget_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 3,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 12.96
+    },
+    {
+      "file": "test/core/printing/r30_assistant_module_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 105,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 9.69
+    },
+    {
+      "file": "test/core/printing/r31_assistant_intent_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 32,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 8.62
+    },
+    {
+      "file": "test/core/printing/r32_assistant_chat_widget_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 12.41
+    },
+    {
+      "file": "test/core/printing/r32_assistant_context_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 30,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 7.07
+    },
+    {
+      "file": "test/core/printing/r33_native_messaging_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 17,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 13.55
+    },
+    {
+      "file": "test/core/printing/r34_chat_engine_widget_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 7,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 11.4
+    },
+    {
+      "file": "test/core/printing/r35_smart_local_chat_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 7,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 6.15
+    },
+    {
+      "file": "test/core/printing/r36_inbox_assistant_route_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 1,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.75
+    },
+    {
+      "file": "test/core/printing/v25_usability_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 8,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.75
+    },
+    {
+      "file": "test/core/printing/v26_address_book_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 11,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.31
+    },
+    {
+      "file": "test/core/private_media_context_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 20,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.94
+    },
+    {
+      "file": "test/core/private_media_crypto_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 15,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.11
+    },
+    {
+      "file": "test/core/private_media_local_first_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 38,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.8
+    },
+    {
+      "file": "test/core/r18_account_sign_out_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 8,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 9.48
+    },
+    {
+      "file": "test/core/r18_awaited_metadata_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 8,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.47
+    },
+    {
+      "file": "test/core/r18_batched_vfs_browser_test.dart",
+      "exit": 79,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 0,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 1.02
+    },
+    {
+      "file": "test/core/r18_heading_typography_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 3,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.7
+    },
+    {
+      "file": "test/core/r18_network_commit_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 9,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.49
+    },
+    {
+      "file": "test/core/r18_refund_reviewer_role_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 2,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 2.89
+    },
+    {
+      "file": "test/core/r18_save_feedback_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 14,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.64
+    },
+    {
+      "file": "test/core/r18_typography_preview_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 0,
+        "failure": 0,
+        "error": 0,
+        "skipped": 4
+      },
+      "failed_tests": [],
+      "seconds": 2.84
+    },
+    {
+      "file": "test/core/remembered_customer_restore_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 2,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 6.11
+    },
+    {
+      "file": "test/core/responsive_shell_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 9,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 7.18
+    },
+    {
+      "file": "test/core/session_authority_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 11,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.35
+    },
+    {
+      "file": "test/core/simple_customer_registration_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 17,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 6.32
+    },
+    {
+      "file": "test/core/stored_device_recovery_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 11,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.89
+    },
+    {
+      "file": "test/core/sync_change_watch_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 10,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.25
+    },
+    {
+      "file": "test/core/sync_cursor_scope_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 4,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.48
+    },
+    {
+      "file": "test/core/sync_delivery_safety_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 17,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.4
+    },
+    {
+      "file": "test/core/sync_engine_test.dart",
+      "exit": 1,
+      "timed_out": false,
+      "done_success": false,
+      "counts": {
+        "success": 9,
+        "failure": 1,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [
+        "DioSyncTransport sends the entity record version"
+      ],
+      "seconds": 3.13
+    },
+    {
+      "file": "test/core/sync_operation_version_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 16,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.49
+    },
+    {
+      "file": "test/core/sync_runtime_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 1,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.05
+    },
+    {
+      "file": "test/core/sync_runtime_wakeup_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 6,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.7
+    },
+    {
+      "file": "test/core/visitor_identity_metadata_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 13,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 4.45
+    },
+    {
+      "file": "test/core/webauthn_identity_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 16,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.69
+    },
+    {
+      "file": "test/core/workspace_scope_review_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 27,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 8.43
+    },
+    {
+      "file": "test/features/auth/assistant_connected_scope_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 10.24
+    },
+    {
+      "file": "test/features/auth/assistant_floating_dock_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 32,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 7.09
+    },
+    {
+      "file": "test/features/auth/assistant_presentation_integration_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 6.67
+    },
+    {
+      "file": "test/features/auth/auth_repository_test.dart",
+      "exit": 1,
+      "timed_out": false,
+      "done_success": false,
+      "counts": {
+        "success": 1,
+        "failure": 0,
+        "error": 1,
+        "skipped": 0
+      },
+      "failed_tests": [
+        "phone registration omits email and preserves server identity aliases"
+      ],
+      "seconds": 4.04
+    },
+    {
+      "file": "test/features/auth/customer_login_flow_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 14,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 11.82
+    },
+    {
+      "file": "test/features/auth/guest_authority_card_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 12,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 8.18
+    },
+    {
+      "file": "test/features/auth/login_closure_capture_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 1,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 6.1
+    },
+    {
+      "file": "test/features/auth/native_account_key_ui_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 3,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 23.08
+    },
+    {
+      "file": "test/features/auth/native_changed_permission_policy_ui_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 13.08
+    },
+    {
+      "file": "test/features/auth/native_company_policy_ui_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 33.96
+    },
+    {
+      "file": "test/features/auth/native_company_settings_ui_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 8,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 61.0
+    },
+    {
+      "file": "test/features/auth/native_cost_center_action_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 10.46
+    },
+    {
+      "file": "test/features/auth/native_definition_action_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 8.48
+    },
+    {
+      "file": "test/features/auth/native_definition_journal_ui_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 2,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 18.14
+    },
+    {
+      "file": "test/features/auth/native_definition_reconcile_ui_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 6,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 12.09
+    },
+    {
+      "file": "test/features/auth/native_identity_import_action_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 8.49
+    },
+    {
+      "file": "test/features/auth/native_identity_reconcile_ui_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 6,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 12.41
+    },
+    {
+      "file": "test/features/auth/native_permission_action_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 10.8
+    },
+    {
+      "file": "test/features/auth/native_permission_reconcile_ui_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 7,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 13.83
+    },
+    {
+      "file": "test/features/auth/native_role_revocation_ui_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 8,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 7.88
+    },
+    {
+      "file": "test/features/auth/online_registration_ui_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 2,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 7.57
+    },
+    {
+      "file": "test/features/auth/owner_biometric_button_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 4,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.95
+    },
+    {
+      "file": "test/features/auth/r23_product_copy_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 19,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 5.61
+    },
+    {
+      "file": "test/features/auth/remote_profile_boundary_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 29,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 3.92
+    },
+    {
+      "file": "test/features/auth/sessions_screen_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 2,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 10.8
+    },
+    {
+      "file": "test/features/auth/sign_in_company_privacy_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 5,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 6.81
+    },
+    {
+      "file": "test/features/auth/sign_in_screen_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 3,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 6.41
+    },
+    {
+      "file": "test/features/auth/unified_registration_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 7,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 6.9
+    },
+    {
+      "file": "test/features/auth/workspace_scope_review_panel_readonly_test.dart",
+      "exit": 0,
+      "timed_out": false,
+      "done_success": true,
+      "counts": {
+        "success": 6,
+        "failure": 0,
+        "error": 0,
+        "skipped": 0
+      },
+      "failed_tests": [],
+      "seconds": 9.08
+    }
+  ]
+}

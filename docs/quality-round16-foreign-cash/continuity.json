@@ -1,0 +1,15 @@
+{
+  "baseline_commit": "6ee8c765fac4f4970382dc674caab49cc9f846d0",
+  "inherits": "../quality-round16-supplier-monetary/continuity.json",
+  "build_available_for_UI_acceptance": "O0 only; not optimized production",
+  "next_order": [
+    "استكمال الربط الذري للنقد الأجنبي بسداد المورد والشراء النقدي قبل اعتباره منجزاً.",
+    "استكمال مردود المورد بعد السداد والتقييم مع إثبات الدفترية ورصيد الاسترداد.",
+    "إكمال انتقال الفترات والسنوات وعكس/تصنيف المورد واحترام الأقفال.",
+    "تنفيذ السيناريوهات الـ12 من الواجهة مع مستندات نجاح وتقارير مطابقة؛ ثم فقط إغلاقS06/S07 فالانتقالS08 ثمS09."
+  ],
+  "release_allowed": false,
+  "S06_closed": false,
+  "S07_closed": false,
+  "source_commit": "55ae0fdfb7c97b84146a42424b9ed0dda8950063"
+}

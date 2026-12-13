@@ -1,0 +1,32 @@
+{
+  "removed": [
+    {
+      "path": "/home/user/proj/extracted/Alaber-A26.20.206-main/app/build",
+      "bytes_removed": 113049040,
+      "backup_asset": "pre-cleanup-builds-and-configs.zip",
+      "reason": "Regenerable old build/failed partial compiler cache; remote uploaded archive redownload hash verified first."
+    },
+    {
+      "path": "/home/user/preview-14d8-source/app/build",
+      "bytes_removed": 37880833,
+      "backup_asset": "pre-cleanup-builds-and-configs.zip",
+      "reason": "Regenerable old build/failed partial compiler cache; remote uploaded archive redownload hash verified first."
+    },
+    {
+      "path": "/home/user/preview-14d8-source/app/.dart_tool",
+      "bytes_removed": 97384157,
+      "backup_asset": "pre-cleanup-builds-and-configs.zip",
+      "reason": "Regenerable old build/failed partial compiler cache; remote uploaded archive redownload hash verified first."
+    }
+  ],
+  "backup_verified_before_deletion": true,
+  "original_releases_deleted": false,
+  "retained_existing_build_releases": "Latest two existing b60 binary release sets preserved remotely. Other two existing releases are recovery/evidence archives, not extra active builds; not deleted.",
+  "kept": [
+    "All source worktrees and immutable remote source/evidence tags",
+    "Existing six production-signing secrets untouched; not used for preview",
+    "Latest two remote completed binary releases",
+    "Private draft source/build archive, retained b64 web package and recovery evidence"
+  ],
+  "no_user_database_deleted": true
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "criterion": "الحسابات السابقة تعمل",
+    "status": "TARGETED_AUTH_AND_V76_UPGRADE_TESTED_NOT_GLOBAL_UI_ACCEPTANCE"
+  },
+  {
+    "id": 2,
+    "criterion": "الزائر دون تسجيل إجباري",
+    "status": "EXISTING_GUEST_HTTP_STILL_OPEN_AND_FLUTTER_UNCHANGED"
+  },
+  {
+    "id": 3,
+    "criterion": "ترقية الزائر دون فقد السلة والطلبات",
+    "status": "SERVER_EMPTY_SESSION_LINK_VERIFIED_NONEMPTY_CART_AND_LOCAL_UI_ACCEPTANCE_OPEN"
+  },
+  {
+    "id": 4,
+    "criterion": "تفعيل البصمة",
+    "status": "NOT_IMPLEMENTED"
+  },
+  {
+    "id": 5,
+    "criterion": "فشل البصمة لا يفقد الحساب",
+    "status": "BIOMETRIC_PATH_NOT_IMPLEMENTED"
+  },
+  {
+    "id": 6,
+    "criterion": "رفض مفاتيح الأجهزة الملغاة",
+    "status": "BIOMETRIC_KEYS_NOT_IMPLEMENTED_SERVER_GUEST_BEARER_REVOKED_AFTER_LINK"
+  },
+  {
+    "id": 7,
+    "criterion": "عزل الجلسات والأجهزة",
+    "status": "TARGETED_ACCOUNT_AND_GUEST_SCOPE_CHECKS_PASSED_NO_MULTI_DEVICE_UI_ACCEPTANCE"
+  },
+  {
+    "id": 8,
+    "criterion": "مزامنة وفق السياسة",
+    "status": "LOCAL_SERVER_AUTHORITY_BRIDGE_AND_IDENTITY_SYNC_OPEN"
+  },
+  {
+    "id": 9,
+    "criterion": "لا اعتماد دفع أو إدارة بالبصمة وحدها",
+    "status": "NO_NEW_PERMISSIONS_OR_FINANCIAL_WRITES_EXISTING_HTTP_DENIAL_TESTS_PASSED_BIOMETRIC_PATH_OPEN"
+  },
+  {
+    "id": 10,
+    "criterion": "لا تكرار حسابات وخدمات",
+    "status": "ONE_OWNERSHIP_EDGE_ONLY_NO_NEW_ACCOUNT_SESSION_ROLE_REGISTRY"
+  },
+  {
+    "id": 11,
+    "criterion": "لا تراجع وظيفي",
+    "status": "14_TARGETED_SERVER_TESTS_PASSED_GLOBAL_BUSINESS_UI_NOT_EXECUTED"
+  }
+]

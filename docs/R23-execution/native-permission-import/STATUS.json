@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "9319e92e859a30e51220e3c0842426b9cc05564c",
+  "implementation_commit": "d1ecf6d42a0dbaa48d495d92b8eea93b95113c81",
+  "status": "PARTIAL_EXACT_COMPANY_GRANTS_VERIFIED_BUSINESS_AUTHORITY_OPEN",
+  "production_ready": false,
+  "functional_production_ready": false,
+  "all_project_gaps_closed": false,
+  "readiness_percent": null,
+  "verified": {
+    "flutter_passed": 586,
+    "flutter_files": 38,
+    "new_permission_flutter_tests": 26,
+    "server_selected_passed": 64,
+    "server_files": 15,
+    "new_permission_server_tests": 19,
+    "prior_45_server_test_names_preserved": true,
+    "failed": 0,
+    "skipped": 0,
+    "changed_dart_files_clean": 9,
+    "full_project_analysis_passed": false,
+    "typescript_analysis_and_compile": true,
+    "source_gate_passed": true,
+    "line_limits_passed": true,
+    "line_limit_warnings": 33,
+    "permission_catalog_local_and_server": 41,
+    "prior_migrations_byte_identical": 79,
+    "migrations_now": 80,
+    "new_dependencies": 0
+  },
+  "implemented": [
+    "Append-only migration 080 adds four missing permission definitions and immutable receipt; no automatic upgrade grants.",
+    "Dart and server independently hash exact user/company permission sets from immutable identity and company definition receipts.",
+    "Only a proven source workspace-owner flag preserves original owner semantics; admin/owner role names never broaden regular users; no cross-company union or built-in role reuse.",
+    "Existing owner panel now has separate permission consent with localized account/company/status and expandable human-readable permission detail.",
+    "Atomic private roles/access/permission/audit/receipt commit; audit failure rolls back all grants. Conflicting target/state is rejected, not overwritten.",
+    "Lost-ack replay is write-free and never restores revoked permissions; catalog growth cannot silently broaden an old plan.",
+    "Actual Dart service through sealed transport and native-host-entry to AppModule/SQLite imports grants and replays; auth/sync remain 423 under quarantine. Local sessions, data and outbox unchanged."
+  ],
+  "remaining_software_and_acceptance": [
+    "Manage and revoke imported private roles in the existing authorized UI. Historical import receipts never prove current access or restore revoked access.",
+    "Explicit changed-source/nonempty-target reconciliation; no silent union, overwrite or regrant. Nonboolean historical flags fail closed pending review.",
+    "Accounting system-key mapping, cost centers, company policies/profile/media, and remaining domain definitions.",
+    "Atomic business/history/media/outbox adoption with original IDs and ready-app cart/order/customer/receipt UI acceptance.",
+    "Secure enrollment, device keys, biometric/passkey verification, revocation/recovery, full share/forward/voice chat, reference assistant artwork and source/copy cleanup.",
+    "Full-project Flutter analysis, actual multi-device/native LAN/TLS/sync, real SQLite+images backup/restore and production/package/licensing/environment gates."
+  ],
+  "scope_boundary": "Canonical exact permission snapshots only, NOT complete private-role administration, live business authority, current access certification or production acceptance.",
+  "test_scope": {
+    "business_transactions_generated": false,
+    "real_user_data_migrated": false,
+    "physical_device_acceptance": false,
+    "signed_package_acceptance": false,
+    "widgets": "Five Widget tests with mocked native process, including separate consent/cancel/context change and 390px ar/en dialog review; not ready-app acceptance."
+  },
+  "only_deferred_task": "R23-CHAT-REFERRAL-REWARDS",
+  "referral_implemented": false,
+  "web_updated": false,
+  "backend_deployed": false,
+  "application_release_build": false,
+  "stores_published": false,
+  "signing_keys_changed": false,
+  "source_archive_uploaded": false,
+  "last_web_preview": {
+    "url": "https://alaber-v26.surge.sh/",
+    "version": "3.1.0+63",
+    "contains_this_checkpoint": false
+  },
+  "source_push": "Verify separately after documentation commit"
+}

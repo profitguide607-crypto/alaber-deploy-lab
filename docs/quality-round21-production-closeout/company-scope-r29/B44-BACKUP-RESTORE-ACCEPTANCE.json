@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "export_and_identical_restore_via_application_ui": true,
+  "invoked_from_selected_company": "شركة فحص العزل R28",
+  "backup_scope": "whole workspace all four companies; NOT company-only restore",
+  "company_counts_after_restore": [
+    {
+      "company": "الشركة 1",
+      "products": 53
+    },
+    {
+      "company": "شركة فحص العزل R28",
+      "products": 40
+    },
+    {
+      "company": "شركة فحص العزل الثالثة",
+      "products": 0
+    },
+    {
+      "company": "شركة فحص العزل الرابعة",
+      "products": 0
+    }
+  ],
+  "company1_frozen_commissions_retained": true,
+  "restore_quarantine_still_active": true,
+  "direct_db_access": false,
+  "reset_performed": false,
+  "errors": []
+}

@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-11",
+  "round_scope": "SOURCE_FREEZE_PRIVATE_REPOSITORY_HANDOFF",
+  "round_status": "SOURCE_ROUND_CLOSED_WITH_EXPLICIT_CARRY_FORWARD",
+  "production_ready": false,
+  "all_project_gaps_closed": false,
+  "parent_checkpoint_commit": "7b7bd5e5b7ce506993833484ac7167fff926cf65",
+  "last_runtime_change_commit": "df3790f1e18b5b87d2b4ee4ae6952e53ac35d412",
+  "destination_repository": "https://github.com/yemenfasterb/Yemenfast11.11.2026",
+  "private_repository_verified": true,
+  "baseline_tag": "baseline-yemenfast-2026-11-11",
+  "actions_disabled_at_transfer": true,
+  "no_new_apk_or_deployment": true,
+  "architecture_replaced": false,
+  "business_transactions_generated": false,
+  "user_data_deleted": false,
+  "migration_fingerprints_changed": false,
+  "final_checks": {
+    "flutter_pass": 65,
+    "flutter_skipped": 2,
+    "server_pass": 27,
+    "packaging_pass": 11,
+    "flutter_analysis": "PASS",
+    "typescript_analysis": "PASS",
+    "git_integrity": "PASS",
+    "static_product_check": "PASS"
+  },
+  "production_blockers": [
+    {
+      "id": "P0-SYNC-RECOVERY",
+      "description": "تعافي انقطاع العملية بين تطبيق الأعمال وتسجيل الحدث والإقرار",
+      "status": "OPEN_SOURCE_GAP",
+      "reason": "تستدعي push دالة domains.apply قبل BEGIN IMMEDIATE لتسجيل sync_events والإقرار؛ لا ضمان شامل لكل الخدمات. لا تغير معاملات الأعمال عشوائياً.",
+      "blocks_round_source_handoff": false,
+      "blocks_production": true
+    },
+    {
+      "id": "P0-NATIVE-ANDROID",
+      "description": "قبول تشغيل JNI وSQLite والخدمة الأصلية على Android",
+      "status": "BLOCKED_EXECUTION",
+      "reason": "GitHub يرفض بدء الوظيفة بسبب payments/spending limit؛ البديل المحلي موجود ولم ينفذ هنا. لا SDK/adb في هذه البيئة.",
+      "blocks_round_source_handoff": false,
+      "blocks_production": true
+    },
+    {
+      "id": "P0-NATIVE-IOS",
+      "description": "تكامل مشغل iOS وقبول دورة حياته ضمن نطاق iOS السابق",
+      "status": "OPEN_SOURCE_GAP",
+      "reason": "المصدر الأصلي لـ iOS غير مدمج؛ Android لا يثبت iOS.",
+      "blocks_round_source_handoff": false,
+      "blocks_production": true
+    },
+    {
+      "id": "P0-AUTHORITY",
+      "description": "ربط هوية Argon2 والبيانات المحلية الحالية بسلطة الخادم",
+      "status": "OPEN_SOURCE_GAP",
+      "reason": "الخادم المضمن ما زال في حجر loopback/423؛ لا تفويض بفتح سلطة فارغة.",
+      "blocks_round_source_handoff": false,
+      "blocks_production": true
+    },
+    {
+      "id": "P0-LAN",
+      "description": "اقتران LAN وTLS واكتشاف موثوق واستعادة الاتصال",
+      "status": "OPEN_INTEGRATION",
+      "reason": "يتطلب تكامل LAN/TLS وقبولاً فعلياً؛ لا فتح HTTP غير موثوق لتجاوز الحماية.",
+      "blocks_round_source_handoff": false,
+      "blocks_production": true
+    },
+    {
+      "id": "P0-FULL-DOMAIN",
+      "description": "التغذية الشاملة والتعارضات عبر المسارات الأصلية",
+      "status": "OPEN_INTEGRATION",
+      "reason": "إصلاح metadata لا يفعّل تلقائياً المجالات التي لا تصدر أحداثاً؛ recorded لا يعني حل تعارض الأعمال.",
+      "blocks_round_source_handoff": false,
+      "blocks_production": true
+    },
+    {
+      "id": "P0-BUSINESS-UI",
+      "description": "دورة عميل وموافقة وشحن واستلام وتحصيل وإرجاع من الواجهة",
+      "status": "AWAITING_APPROVED_UI",
+      "reason": "يتطلب مرشحاً جاهزاً وهوية/بيانات مالك مخولة؛ لا توليد مالي برمجياً.",
+      "blocks_round_source_handoff": false,
+      "blocks_production": true
+    },
+    {
+      "id": "P0-PRODUCTION",
+      "description": "بناء مطابق وقبول نشر ونسخ واستعادة وأجهزة واعتماد المالك",
+      "status": "NOT_APPROVED",
+      "reason": "لا APK جديد ولا نشر جديد ولا قبول أجهزة/إنتاج في هذه الجولة.",
+      "blocks_round_source_handoff": false,
+      "blocks_production": true
+    }
+  ],
+  "nonblocking_handoff_observations": [
+    {
+      "id": "NB-01",
+      "description": "ضيق مساحة بيئة المحادثة الحالية",
+      "effect": "يمنع أعمال بناء كبيرة هنا؛ لا يفسد المصدر أو يمنع استئناف العمل من clone جديد."
+    },
+    {
+      "id": "NB-02",
+      "description": "تعطل GitHub Actions السابق بسبب دفعات الحساب أو حد الإنفاق",
+      "effect": "غير مانع لنقل المصدر. قبول المشغل لا يُعد ناجحاً بسببه، ولا يُفترض أن الحساب الجديد حل المشكلة. Actions معطل في الوجهة."
+    },
+    {
+      "id": "NB-03",
+      "description": "اختباران Flutter متخطيان وفحص SQLite تجريبي وتحذيرات طول الملفات دون 500 سطر",
+      "effect": "موثقة دون إخفاء؛ ليست نجاحاً لتلك الاختبارات أو شهادة توافق أجهزة."
+    },
+    {
+      "id": "NB-04",
+      "description": "حزم البناء والمواقع السابقة لا تتضمن آخر تعديلات المصدر",
+      "effect": "يستمر استخدامها كمرشحات سابقة فقط؛ لا يعاد وصفها كإصدار الخط الأساسي."
+    },
+    {
+      "id": "NB-05",
+      "description": "تنزيل Node/SDK وتثبيت الاعتماديات مطلوب في بيئة بناء جديدة",
+      "effect": "المشغلات والمثبتات وبصماتها بالمصدر؛ لا تُنقل caches أو مفاتيح توقيع أو بيانات تطبيق مستخدم."
+    }
+  ],
+  "copy_scope": {
+    "tracked_source_and_docs": true,
+    "available_git_history_branches_tags": true,
+    "original_packaged_server_asset": true,
+    "release_asset_binaries": false,
+    "github_secrets_variables_runners_billing": false,
+    "installed_dependencies_and_sdk_caches": false,
+    "user_databases_and_private_keys": false
+  },
+  "old_releases_retained_in_source_account": 3,
+  "old_source_repository_preserved": true,
+  "credential_policy": "No credentials in repository, archive, continuity prompt or Git remote URLs; exposed credential must be revoked after transfer.",
+  "remote_copy_receipt": "Final SHA, tree comparison and file-count verification are delivered as the separate MIGRATION-VERIFICATION.json after pushing this baseline."
+}

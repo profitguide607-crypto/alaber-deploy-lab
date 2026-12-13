@@ -1,0 +1,177 @@
+00:00 +0: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/company_profile_backup_test.dart
+00:00 +0: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/company_profile_backup_test.dart: encrypted scope excludes other company and preserves business data
+00:00 +1: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/company_profile_backup_test.dart: wrong scope, stale context and different device leave records unchanged
+00:01 +2: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/permissions_cloud_admin_test.dart
+00:10 +2: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/permissions_cloud_admin_test.dart: viewer with company and screen manage but no users manage has no cloud write controls
+00:11 +3: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/permissions_cloud_admin_test.dart: entitled manager sees role/member controls but admin stays read-only
+00:11 +4: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/permissions_cloud_admin_test.dart: write permission is never combined across company scopes
+00:12 +5: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/permissions_cloud_admin_test.dart: membership grant waits for success then fetches users again
+00:12 +6: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/permissions_cloud_admin_test.dart: mutation failure is localized and does not reveal exception: network
+00:12 +7: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/permissions_cloud_admin_test.dart: mutation failure is localized and does not reveal exception: 403
+00:13 +8: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/permissions_cloud_admin_test.dart: mutation failure is localized and does not reveal exception: 409
+00:13 +9: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_user_editor_readonly_test.dart
+00:14 +9: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_user_editor_readonly_test.dart: existing user editor closes only after the repository callback completes
+00:15 +10: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_user_editor_readonly_test.dart: failure keeps form values without exposing raw credential-bearing errors
+00:15 +11: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_user_editor_readonly_test.dart: validation prevents the callback for invalid input
+00:16 +12: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_user_editor_readonly_test.dart: role template permissions can be added and removed before saving
+00:17 +13: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_user_editor_readonly_test.dart: editing display name does not silently add a role or permission
+00:17 +14: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_user_editor_readonly_test.dart: phone-only device-customer editor hides staff templates and password fallback
+00:17 +15: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_company_create_readonly_test.dart
+00:18 +15: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_company_create_readonly_test.dart: no assumed currency and invalid draft cannot reach callback
+00:19 +16: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_company_create_readonly_test.dart: one submit waits for acknowledged result before closing
+00:19 +17: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_company_create_readonly_test.dart: failure retains draft suppresses raw detail and blocks fresh create
+00:19 +18: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_company_create_readonly_test.dart: context changed before save cannot reach repository boundary
+00:20 +19: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_company_create_readonly_test.dart: context changed after result prevents success and repeat submit
+00:20 +20: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_company_create_readonly_test.dart: malformed acknowledgement is not successful local creation
+00:20 +21: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_company_create_readonly_test.dart: dirty close asks before discarding the company draft
+00:20 +22: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_company_create_readonly_test.dart: pending completion after unmount is safe
+00:20 +23: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_company_create_readonly_test.dart: narrow RTL form fits without overflow
+00:21 +24: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart
+00:21 +24: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart: tax draft waits for callback without double submission
+00:23 +25: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart: tax invalid draft does not reach callback
+00:23 +26: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart: tax failure keeps inputs and blocks fresh submit
+00:24 +27: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart: tax stale context prevents callback
+00:24 +28: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart: tax 360px RTL layout has no overflow
+00:24 +29: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart: cost draft waits for callback without double submission
+00:24 +30: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart: cost invalid draft does not reach callback
+00:24 +31: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart: cost failure keeps inputs and blocks fresh submit
+00:25 +32: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart: cost stale context prevents callback
+00:25 +33: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart: cost 360px RTL layout has no overflow
+00:25 +34: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart: standard tax rate is blank until explicitly entered
+00:25 +35: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_metadata_drafts_readonly_test.dart: fractional rate with excessive precision cannot save
+00:25 +36: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_settings_repository_test.dart
+00:26 +36: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_settings_repository_test.dart: parses decimal rates as reduced safe integers without doubles
+00:26 +37: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_settings_repository_test.dart: rejects invalid precision, signs, zero, and unsafe values
+00:26 +38: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_settings_repository_test.dart: five fallback currencies remain stable and registered additions are separate
+00:26 +39: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_settings_repository_test.dart: display uses BigInt arithmetic for very large safe values
+00:26 +40: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_settings_repository_test.dart: local_only never calls the API and never creates an outbox entry
+00:26 +41: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_settings_repository_test.dart: sync disabled stores a rate locally without API or outbox
+00:26 +42: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_settings_repository_test.dart: refreshes from the real currency catalog and quote contracts, then posts a rate
+00:26 +43: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_settings_repository_test.dart: offline refresh returns local state and offline write remains retryable
+00:27 +44: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_backup_presentation_readonly_test.dart
+00:27 +44: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_backup_presentation_readonly_test.dart: backup labels remain horizontal and fit at width 320.0
+00:28 +45: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_backup_presentation_readonly_test.dart: backup labels remain horizontal and fit at width 360.0
+00:28 +46: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_backup_presentation_readonly_test.dart: backup labels remain horizontal and fit at width 480.0
+00:28 +47: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_backup_presentation_readonly_test.dart: backup labels remain horizontal and fit at width 900.0
+00:28 +48: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_backup_presentation_readonly_test.dart: large text scale stacks action buttons without overflow
+00:28 +49: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_backup_presentation_readonly_test.dart: disabled maintenance actions never invoke callbacks
+00:28 +50: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_backup_presentation_readonly_test.dart: enabled presentation actions invoke only supplied callbacks
+00:28 +51: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_backup_presentation_readonly_test.dart: verified-import notice persists through time barrier and back until explicit acknowledgement
+00:28 +52: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart
+00:29 +52: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: (setUpAll)
+00:29 +52: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: valid signed one-company trial verifies without state or activation writes
+00:29 +53: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed wrong workspace
+00:29 +54: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed wrong product
+00:29 +55: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed unknown protocol
+00:29 +56: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed unknown plan
+00:29 +57: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed empty id
+00:29 +58: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed zero company limit
+00:29 +59: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed negative company limit
+00:29 +60: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed floating limit
+00:29 +61: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed string limit
+00:29 +62: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed past expiry
+00:29 +63: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed reversed interval
+00:29 +64: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: rejects signed future issuance
+00:29 +65: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: signature tampering rejects
+00:29 +66: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: wrong issuer key rejects
+00:29 +67: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: unknown key id rejects
+00:29 +68: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: oversized file rejects without decoding
+00:29 +69: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: missing activation permits first company only
+00:29 +70: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: trial limit blocks additional company without touching existing data
+00:29 +71: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: renewed multi-company license permits below limit
+00:29 +72: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: license change between check and transaction blocks mutation
+00:29 +73: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: expired cached entitlement cannot allow creation
+00:29 +74: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r20_product_license_readonly_test.dart: (tearDownAll)
+00:29 +74: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart
+00:30 +74: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: exact draft response is validated without creating records
+00:30 +75: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched id fails acknowledgement
+00:30 +76: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched company_id fails acknowledgement
+00:30 +77: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched code fails acknowledgement
+00:30 +78: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched name_ar fails acknowledgement
+00:30 +79: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched name_en fails acknowledgement
+00:30 +80: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched tax_type fails acknowledgement
+00:30 +81: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched treatment fails acknowledgement
+00:30 +82: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched scope fails acknowledgement
+00:30 +83: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched base fails acknowledgement
+00:30 +84: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched rate_bps fails acknowledgement
+00:30 +85: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched output_account_id fails acknowledgement
+00:30 +86: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched source_reference fails acknowledgement
+00:30 +87: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched effective_from fails acknowledgement
+00:30 +88: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: tax mismatched approval_status fails acknowledgement
+00:30 +89: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: approved response cannot count as draft save
+00:30 +90: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: foreign alias conflicts fail closed
+00:30 +91: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: null or non map acknowledgements cannot succeed
+00:30 +92: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: nonrate treatment remains null instead of imposing a default
+00:30 +93: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_tax_draft_ack_readonly_test.dart: zero-rated draft explicitly acknowledges zero
+00:30 +94: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/company_profile_repository_test.dart
+00:31 +94: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/company_profile_repository_test.dart: local profile keeps both rows consistent (pending: null)
+00:31 +95: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/company_profile_repository_test.dart: local profile keeps both rows consistent (pending: company)
+00:31 +96: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/company_profile_repository_test.dart: local profile keeps both rows consistent (pending: company_profile)
+00:31 +97: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/company_profile_repository_test.dart: does not queue a server-rejected company profile edit
+00:31 +98: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/company_profile_repository_test.dart: keeps cloud company profile online-authoritative after connectivity loss
+00:31 +99: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_editor_readonly_test.dart
+00:32 +99: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_editor_readonly_test.dart: existing values start clean and unchanged save is disabled
+00:33 +100: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_editor_readonly_test.dart: editing one rate marks only that save red; reverting is clean
+00:34 +101: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_editor_readonly_test.dart: switching company cannot retain a previous exchange rate
+00:34 +102: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_editor_readonly_test.dart: invalid input cannot reach repository or report green success
+00:34 +103: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_editor_readonly_test.dart: unsaved rate blocks functional-currency save before any repository call
+00:35 +104: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_editor_readonly_test.dart: rate controls fit a narrow screen without overflow
+00:35 +105: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/permissions_screen_test.dart
+00:36 +105: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/permissions_screen_test.dart: requires explicit company selection and renders real fake API members read-only
+00:37 +106: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/permissions_screen_test.dart: shows cloud read failure and retry control without a fake current user
+00:37 +107: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/backup_guard_strings_test.dart
+00:38 +107: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/backup_guard_strings_test.dart: six backup guard strings exist in AR and EN and differ
+00:38 +108: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/backup_guard_strings_test.dart: each guard code maps to its own translated string
+00:38 +109: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/device_pairing_copy_test.dart
+00:38 +109: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/device_pairing_copy_test.dart: pairing copy and role boundary: guest EN
+00:39 +110: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/device_pairing_copy_test.dart: pairing copy and role boundary: local EN
+00:39 +111: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/device_pairing_copy_test.dart: pairing copy and role boundary: connected EN
+00:39 +112: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/device_pairing_copy_test.dart: pairing copy and role boundary: guest AR
+00:39 +113: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/device_pairing_copy_test.dart: pairing copy and role boundary: local AR
+00:39 +114: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/device_pairing_copy_test.dart: pairing copy and role boundary: connected AR
+00:40 +115: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_rate_scope_readonly_test.dart
+00:40 +115: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: an explicitly scoped rate remains available for its original base
+00:40 +116: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: changing functional currency cannot relabel a historical rate
+00:40 +117: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: legacy row without a base is excluded rather than guessed
+00:40 +118: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: contradictory base aliases fail closed
+00:40 +119: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: contradictory company aliases fail closed
+00:40 +120: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: all supported explicit base and company aliases agree
+00:40 +121: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: missing company or functional currency cannot establish scope
+00:40 +122: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_currency_rate_scope_readonly_test.dart: read validation cannot modify amount, identity, approval or history
+00:40 +123: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_catalog_metadata_test.dart
+00:41 +123: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_catalog_metadata_test.dart: explicit currency metadata supports three or two decimals without monetary defaults
+00:41 +124: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_catalog_metadata_test.dart: invalid metadata and control characters are rejected
+00:41 +125: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_catalog_metadata_test.dart: registered metadata overrides display defaults without rewriting precision
+00:41 +126: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/currency_catalog_metadata_test.dart: disabled or malformed existing definitions never reappear via fallback
+00:41 +127: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_network_editor_readonly_test.dart
+00:42 +127: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_network_editor_readonly_test.dart: draft edits do not apply settings or call persistence before explicit save
+00:44 +128: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_network_editor_readonly_test.dart: pending save is single-submit and cannot claim success
+00:44 +129: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_network_editor_readonly_test.dart: confirmed local save stays on screen green then white without re-saving
+00:45 +130: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_network_editor_readonly_test.dart: failure keeps input and never exposes raw endpoint error or applied state
+00:45 +131: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_network_editor_readonly_test.dart: late response after session change cannot publish success
+00:45 +132: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_network_editor_readonly_test.dart: external settings change is not overwritten by stale draft
+00:46 +133: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_network_editor_readonly_test.dart: load failure cannot present editable fabricated settings
+00:46 +134: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_network_editor_readonly_test.dart: retry reloads settings without enabling network or persistence
+00:46 +135: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_network_editor_readonly_test.dart: narrow settings layout preserves draft fields without overflow
+00:46 +136: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_product_about_readonly_test.dart
+00:47 +136: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_product_about_readonly_test.dart: requested attribution appears only as display identity
+00:47 +137: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_product_about_readonly_test.dart: about does not fabricate active trial or official certificate
+00:47 +138: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_product_about_readonly_test.dart: third-party license notices open through framework attribution page
+00:48 +139: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_product_about_readonly_test.dart: about Arabic=true width=320.0 at 1.5x does not overflow
+00:48 +140: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_product_about_readonly_test.dart: about Arabic=true width=390.0 at 1.5x does not overflow
+00:48 +141: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_product_about_readonly_test.dart: about Arabic=true width=800.0 at 1.5x does not overflow
+00:48 +142: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_product_about_readonly_test.dart: about Arabic=false width=320.0 at 1.5x does not overflow
+00:48 +143: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_product_about_readonly_test.dart: about Arabic=false width=390.0 at 1.5x does not overflow
+00:48 +144: /home/user/Alaber-A26.20.206-2026-11-20/app/test/features/account/r18_product_about_readonly_test.dart: about Arabic=false width=800.0 at 1.5x does not overflow
+00:48 +145: loading /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/permission_policy_test.dart
+00:49 +145: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/permission_policy_test.dart: local customers cannot edit shared network settings even with forged administrative flags
+00:49 +146: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/permission_policy_test.dart: administrative route matrix is evaluated inside the requested company
+00:49 +147: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/permission_policy_test.dart: same-company requirements do not combine permissions across companies
+00:49 +148: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/permission_policy_test.dart: device routes require the local-only administrator contract
+00:49 +149: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/permission_policy_test.dart: local administrator store, cart, and banks remain company-scoped
+00:49 +150: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/permission_policy_test.dart: unregistered administrative routes fail closed
+00:49 +151: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/permission_policy_test.dart: legacy account permission screen is restricted to authorized admins
+00:49 +152: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/permission_policy_test.dart: store, cart and order screens require the matching company permission
+00:49 +153: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/permission_policy_test.dart: screen permissions are not borrowed across company scopes
+00:49 +154: /home/user/Alaber-A26.20.206-2026-11-20/app/test/core/permission_policy_test.dart: deep-link and missing-company resolution never selects an arbitrary scope
+00:49 +155: All tests passed!

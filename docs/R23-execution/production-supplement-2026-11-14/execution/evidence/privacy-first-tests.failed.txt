@@ -1,0 +1,71 @@
+00:00 +0: loading /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart
+00:00 +0: explicit online send is a single request and does not retain conversation on disk
+00:00 +1: HTTP 401 never creates a delayed conversation retry
+00:00 +2: HTTP 403 never creates a delayed conversation retry
+00:00 +3: HTTP 408 never creates a delayed conversation retry
+00:00 +4: HTTP 409 never creates a delayed conversation retry
+00:00 +5: HTTP 429 never creates a delayed conversation retry
+00:00 +6: HTTP 500 never creates a delayed conversation retry
+00:00 +7: HTTP 502 never creates a delayed conversation retry
+00:00 +8: HTTP 503 never creates a delayed conversation retry
+00:00 +9: transport DioExceptionType.connectionError does not save or queue chat text
+00:00 +10: transport DioExceptionType.connectionTimeout does not save or queue chat text
+00:00 +11: transport DioExceptionType.receiveTimeout does not save or queue chat text
+00:00 +12: transport DioExceptionType.cancel does not save or queue chat text
+00:00 +13: offline cannot submit an explicit remote question
+00:00 +14: restore cannot submit an explicit remote question
+00:00 +14 -1: restore cannot submit an explicit remote question [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<AssistantResponse>'>
+     Which: threw DioException:<DioException [unknown]: null
+                  Error: Bad state: unexpected_request_in_identity_only_test>
+            stack package:dio/src/dio_mixin.dart 598:7                         DioMixin.fetch
+                  ===== asynchronous gap ===========================
+                  package:matcher                                              expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8            expectLater
+                  test/core/assistant_explicit_send_readonly_test.dart 140:13  main.<fn>
+
+            which is not an instance of 'StateError'
+
+  package:matcher                                              expectLater
+  package:flutter_test/src/widget_tester.dart 507:8            expectLater
+  test/core/assistant_explicit_send_readonly_test.dart 140:13  main.<fn>
+
+00:00 +14 -1: maintenance cannot submit an explicit remote question
+00:00 +15 -1: local_account cannot submit an explicit remote question
+00:00 +16 -1: wrong_customer cannot submit an explicit remote question
+00:00 +17 -1: wrong_company cannot submit an explicit remote question
+00:00 +18 -1: delayed response after account does not publish an answer or persist text
+00:00 +19 -1: delayed response after company does not publish an answer or persist text
+00:00 +20 -1: delayed response after warehouse does not publish an answer or persist text
+00:00 +21 -1: delayed response after authority does not publish an answer or persist text
+00:00 +21 -2: delayed response after authority does not publish an answer or persist text [E]
+  Expected: throws <Instance of 'StateError'>
+    Actual: <Instance of 'Future<AssistantResponse>'>
+     Which: threw DioException:<DioException [request cancelled]: null
+                  Error: session_authority_reauthentication_required>
+            stack package:dio/src/dio_mixin.dart 598:7                         DioMixin.fetch
+                  ===== asynchronous gap ===========================
+                  package:matcher                                              expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8            expectLater
+                  test/core/assistant_explicit_send_readonly_test.dart 174:24  main.<fn>
+
+            which is not an instance of 'StateError'
+
+  package:matcher                                              expectLater
+  package:flutter_test/src/widget_tester.dart 507:8            expectLater
+  test/core/assistant_explicit_send_readonly_test.dart 174:24  main.<fn>
+
+00:00 +21 -2: delayed response after maintenance does not publish an answer or persist text
+00:00 +22 -2: legacy queued chat is preserved byte-for-byte and never pushed even by a standalone engine
+00:00 +22 -3: legacy queued chat is preserved byte-for-byte and never pushed even by a standalone engine [E]
+  Null check operator used on a null value
+  package:app/core/sync/sync_models.dart 37:31                 new LocalSyncOperation.fromRow
+  test/core/assistant_explicit_send_readonly_test.dart 240:35  main.<fn>
+
+00:00 +22 -3: Some tests failed.
+
+Failing tests:
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: delayed response after authority does not publish an answer or persist text
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: legacy queued chat is preserved byte-for-byte and never pushed even by a standalone engine
+  /home/user/proj/extracted/Alaber-A26.20.206-main/app/test/core/assistant_explicit_send_readonly_test.dart: restore cannot submit an explicit remote question

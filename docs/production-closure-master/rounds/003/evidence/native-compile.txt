@@ -1,0 +1,13 @@
+info: kotlinc-jvm 2.4.0 (JRE 21.0.12.1+1-1-24.04.4-Ubuntu)
+warning: unable to find kotlin-stdlib.jar in the Kotlin home directory. Pass either '-no-stdlib' to prevent adding it to the classpath, or the correct '-kotlin-home'
+warning: unable to find kotlin-script-runtime.jar in the Kotlin home directory. Pass either '-no-stdlib' to prevent adding it to the classpath, or the correct '-kotlin-home'
+warning: unable to find kotlin-reflect.jar in the Kotlin home directory. Pass either '-no-reflect' or '-no-stdlib' to prevent adding it to the classpath, or the correct '-kotlin-home'
+app/android/app/src/main/kotlin/com/alaber/app/DeviceIdentityBridge.kt:78:58: warning: 'val isInsideSecureHardware: Boolean' is deprecated. Deprecated in Java.
+                                "hardwareBacked" to info.isInsideSecureHardware,
+                                                         ^^^^^^^^^^^^^^^^^^^^^^
+bridge-classes/META-INF/main.kotlin_module
+bridge-classes/com/alaber/app/DeviceIdentityBridge$1$2.class
+bridge-classes/com/alaber/app/DeviceIdentityBridge.class
+18758740e5ff09c40f0c6660a3fe7056a99720c787aca1bb28712d97e4f892a3  app/android/app/src/main/kotlin/com/alaber/app/DeviceIdentityBridge.kt
+d9eb9da824d9e247a352f570f01e1169e725b2954bca9e283a71786c59b59f9a  android.jar
+c73a7da193d6e2090dba0f11c1d822b8d5655e7cc4f40b6135d93a047472dd8d  flutter.jar

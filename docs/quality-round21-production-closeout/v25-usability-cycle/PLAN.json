@@ -1,0 +1,150 @@
+{
+  "continued_from": "b6d69a6ffd59c7c8a911aad5583caaab7db9ad4c",
+  "tasks": [
+    {
+      "id": "V25-15",
+      "area": "البيانات",
+      "title": "تصحيح أسعار وتكاليف التجربة من ملفات خارج المصدر ومن الواجهة",
+      "status": "UI_PASS_NOVA_40_PRICES_AND_COSTS_ONLY_OTHER_13_UNCHANGED",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-16",
+      "area": "المستودعات",
+      "title": "نوفا كلير مستودع ثان داخل الشركة الحالية واستيراد40صنفًا مع الصور",
+      "status": "UI_PASS_40_DEFINITIONS_40_IMAGES_LINKED_NOVA2_SAME_COMPANY",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-17",
+      "area": "المخزون",
+      "title": "سبب الجرد اختياري مع بقاء دليل الحركة والمستخدم والكمية والقيد إلزامياً",
+      "status": "UI_PASS_EMPTY_REASON_REAL_STOCK_COUNT_AUDIT_RETAINED",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-18",
+      "area": "التوصيل",
+      "title": "إضافة فئة ونقطة توصيل من إدارة الشحن مع السعر المعتمد",
+      "status": "UI_PASS_CATEGORY_AND_ADDRESS_SAVED_CHECKOUT_PICKER_UNRESOLVED",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-19",
+      "area": "المدفوعات",
+      "title": "تهيئة بنك ومحفظة من الواجهة وصلاحيات الشركة",
+      "status": "UI_PASS_BANK_WALLET_AND_TWO_TRANSFER_METHODS",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-20",
+      "area": "العملات",
+      "title": "إظهار عملة الحساب عند الإضافة وتحرير العملات المتعددة في الحساب نفسه",
+      "status": "UI_PASS_NEW_FORM_AND_SAME_ACCOUNT_CURRENCY_ADDED",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-21",
+      "area": "التنبيهات",
+      "title": "رسالة سلة قصيرة شفافة أعلى الشاشة وفي مسار الإضافة فقط",
+      "status": "WIDGET_AND_REAL_UI_TOP_NOTICE_PASS",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-22",
+      "area": "التجاوب",
+      "title": "قياس إعادة تحجيم الصفحة كمبيوتر ولمس وتشخيص تجمد العرض",
+      "status": "UI_RESIZE_390_900_1440_PASS_CHECKOUT_HIT_TEST_OPEN",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-23",
+      "area": "التكبير",
+      "title": "استعادة تحكم التكبير للمتصفح والماوس واللمس دون اعتراض الإدخال",
+      "status": "SOURCE_BROWSER_ZOOM_UNBLOCKED_PHYSICAL_MOUSE_TOUCH_NOT_ACCEPTED",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-24",
+      "area": "الهوية",
+      "title": "تسميات التنقل الذهبي في الكمبيوتر النهاري فقط",
+      "status": "DESKTOP_DAY_GOLD_VISUAL_PASS_MOBILE_UNCHANGED",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-25",
+      "area": "الهيدر",
+      "title": "أيقونة إشعارات أعلى وتهدئة حجم العنوان والأدوات وإخفاء المساعد عند الضيق",
+      "status": "HEADER_VISUAL_PASS_ASSISTANT_HIDDEN_ON_NARROW_SCREEN",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-26",
+      "area": "الأداء",
+      "title": "قياس التحميل البارد والدافئ علىv25وتحديد المسببات دون حذفv24افتراضيًا",
+      "status": "MEASURED_DUPLICATE_PRELOAD_FIXED_TRANSFER_REDUCED_NO_OLD_SITES_DELETED",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-27",
+      "area": "القبول",
+      "title": "استلام وشراء وبيع وتحويل وتحصيل وإرجاع منUIفقط مع نسخةSQLiteوالصور",
+      "status": "OPEN_CHECKOUT_ADDRESS_PICKER_AND_FULL_COMMERCIAL_CYCLE",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-28",
+      "area": "الاستمرارية",
+      "title": "بناء مرشحين للفحص وتسليم أحدث المصدر بالمستودع وخطة جولة المساعد أوفلاين",
+      "status": "B37_WEB_LIVE_AND_MATCHING_SIGNED_ANDROID_VERIFIED_BACKUP_EXPORTED_ASSISTANT_PLAN_ONLY",
+      "priority": "P0",
+      "acceptance": "إعادة إنتاج المشكلة والنقر الحقيقي قبل وبعد؛ لا بيانات تجربة بالمصدر ولا تجاوز لأقفال/حظر المزامنة."
+    },
+    {
+      "id": "V25-29",
+      "area": "السلة والفحص الحقيقي",
+      "title": "إصلاح بيانات سعر وعملة سلة الكتالوج وشرح اختلاف النطاق دون تبديل الشركة أو المستودع ضمنياً",
+      "priority": "P0",
+      "status": "B37_REAL_UI_CART_ADD_AND_PRICE_IMAGE_READBACK_PASS",
+      "acceptance": "إضافة حقيقية بعد اختيار نطاق المتجر نفسه، سعر 15000 YER وصورة وكمية صحيحة؛ لا تجاوز للعزل"
+    },
+    {
+      "id": "V25-30",
+      "area": "الأداء",
+      "title": "توحيد عنوان preload مع ملف التطبيق ذي الإصدار وإلغاء تنزيله مرتين",
+      "status": "WEB_PACKAGING_DEPLOYED_MEASURED_PASS",
+      "priority": "P1",
+      "acceptance": "طلب واحد لملف JS؛ compiled Dart hash ثابت؛ لا حذف بيانات أو مواقع"
+    },
+    {
+      "id": "V25-31",
+      "area": "القبول",
+      "title": "تشخيص اختيار عنوان التسليم: اعتراض عقدة Flutter للنقر ومنع اعتماد دورة البيع قبل حل الفحص",
+      "status": "OPEN_REPRODUCED_CHECKOUT_POINTER_ACCEPTANCE",
+      "priority": "P0",
+      "acceptance": "قائمة عنوان قابلة للاختيار بالنقر على الهاتف والكمبيوتر ثم فئة توصيل وإكمال الدورة الحقيقية؛ لا حقن حالة أو DB أو API"
+    }
+  ],
+  "production_allowed": false,
+  "reason_policy": "Optional inventory note; immutable actor, before/after, stock journal and replay guards retained",
+  "data_authorization": "Owner authorizes any trial price/cost/customer/transaction edits via finished app UI only, input files outside runtime source",
+  "old_sites": "Diagnose first; no deletion or claim that independent old Surge sites consume the current tab runtime",
+  "assistant": "Offline assistant training/design is a separate next round; no model or assets introduced now",
+  "version": "3.1.0+37",
+  "tests_current_passed": 23,
+  "node_current_passed": 26,
+  "build_status": "B37 web live and matching two owner-signed Android APKs verified"
+}

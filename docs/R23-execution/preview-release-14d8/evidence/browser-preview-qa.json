@@ -1,0 +1,24 @@
+{
+  "browser": "Chromium headless",
+  "mode": "No server/listener/public deployment. Every local asset fulfilled by route interception; other origins blocked.",
+  "preview_notice_accessible": false,
+  "P0_accessible": false,
+  "three_gaps_accessible": false,
+  "errors": [],
+  "blocked_requests": [],
+  "business_actions_performed": false,
+  "credentials_entered": false,
+  "login_or_financial_transactions": false,
+  "sizes": [
+    {
+      "width": 390,
+      "height": 844,
+      "screenshot": "preview-390.png"
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "screenshot": "preview-1024.png"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+coverage/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Regenerable Python tooling cache
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+.nyc_output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local databases and logs
+.local/
+release-artifacts/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# بيانات تجريبية محلية (خارج المستودع)
+seed/
+app/assets/demo/*.json
+
+# Product data must be supplied through the application, never bundled.
+app/assets/products/
+fixtures/catalog-products/
+
+# Flutter generated plugin registration (recreated by flutter pub get).
+app/linux/flutter/generated_plugin_registrant.*
+app/linux/flutter/generated_plugins.cmake
+app/macos/Flutter/GeneratedPluginRegistrant.swift
+app/windows/flutter/generated_plugin_registrant.*
+app/windows/flutter/generated_plugins.cmake
