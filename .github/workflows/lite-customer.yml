@@ -73,3 +73,12 @@ jobs:
         with:
           name: alaber-lite-customer
           path: lite/
+
+      - name: Attach lite APK to public release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: lite-b2036
+          name: 'ALABER lite customer b2036'
+          body: 'نسخة العميل الخفيفة (~24.5MB) — API مدموج تلقائياً؛ التسجيل والمزامنة بلا أي إعداد يدوي.'
+          files: lite/ALABER-lite-3.1.1-b2036-arm64.apk
+          fail_on_unmatched_files: true
