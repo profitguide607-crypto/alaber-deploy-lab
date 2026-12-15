@@ -87,6 +87,11 @@ android {
             }
         }
         release {
+            // Lab-only: customer Lite build installs side-by-side with the official app.
+            // Active only when ALABER_OFFLINE_REVIEW=true and production signing is off.
+            if (offlineReviewBuild && !productionRelease) {
+                applicationIdSuffix = ".lite"
+            }
             isMinifyEnabled = false
             isShrinkResources = false
             // Debug signing is retained only for local/preview release builds; production mode fails closed.
