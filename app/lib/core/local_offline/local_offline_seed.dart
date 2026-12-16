@@ -7,7 +7,7 @@ import '../database/local_entity_store.dart';
 import '../session/local_auth_service.dart';
 
 const defaultAdminIdentifier = 'admin';
-const defaultAdminPassword = '123456789Aa';
+const defaultAdminPassword = '123456789Aa123456789Aa';
 const defaultAdminUserId = 'local-admin';
 const defaultAdminCompanyId = 'local-admin-company';
 
