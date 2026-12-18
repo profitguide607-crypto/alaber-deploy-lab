@@ -1,4 +1,4 @@
-FROM node:20-alpine
+FROM node:24-alpine
 WORKDIR /app/server
 COPY server/package*.json ./
 RUN npm ci --no-audit --no-fund
