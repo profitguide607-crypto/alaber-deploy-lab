@@ -1,0 +1,150 @@
+name: Closure CI (web + tests + apk)
+# R96 · B0 pipeline. Web build verified locally on Flutter 3.50.1.
+on:
+  workflow_dispatch:
+  push:
+    branches: [fix/production-closure-round-074]
+permissions:
+  contents: read
+env:
+  FLUTTER_VERSION: '3.50.1'
+jobs:
+  server:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: server } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: npm run lint
+      - run: npm test
+  flutter-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: server
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: '3.50.1', channel: stable }
+      - run: flutter pub get && flutter analyze
+        working-directory: app
+      - name: Required VM suite and browser suite
+        working-directory: app
+        run: |
+          set -euo pipefail
+          mkdir -p ../flutter-evidence
+          free -m | tee ../flutter-evidence/runner-memory.txt
+          find test -name '*_test.dart' -print | sort > ../flutter-evidence/inventory.txt
+          mapfile -t vm < <(grep -vx 'test/core/r18_batched_vfs_browser_test.dart' ../flutter-evidence/inventory.txt)
+          test -s test/core/r18_batched_vfs_browser_test.dart
+          vm_exit=0
+          browser_exit=0
+          timeout -k 15 1500 flutter test --no-pub --machine --concurrency=2 "${vm[@]}" > ../flutter-evidence/vm.jsonl 2> ../flutter-evidence/vm-stderr.txt || vm_exit=$?
+          timeout -k 15 180 flutter test --no-pub --machine --platform chrome test/core/r18_batched_vfs_browser_test.dart > ../flutter-evidence/browser.jsonl 2> ../flutter-evidence/browser-stderr.txt || browser_exit=$?
+          printf 'vm=%s\nbrowser=%s\n' "$vm_exit" "$browser_exit" | tee ../flutter-evidence/exit.txt
+          test "$vm_exit" -eq 0 && test "$browser_exit" -eq 0
+          node -e 'for(const name of ["vm","browser"]){const events=require("fs").readFileSync(`../flutter-evidence/${name}.jsonl`,"utf8").trim().split("\n").map(JSON.parse).flat();if(!events.some(e=>e.type==="done"&&e.success===true)||events.some(e=>e.type==="testDone"&&(e.skipped||e.result!=="success"))) process.exit(1)}'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: flutter-required-test-evidence, path: flutter-evidence, if-no-files-found: error }
+  web:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: app } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: '3.50.1', channel: stable }
+      - run: flutter pub get
+      - run: flutter build web --release --no-wasm-dry-run --no-web-resources-cdn --no-source-maps
+      - run: test -s build/web/main.dart.js
+      - run: sha256sum build/web/main.dart.js | tee build/web/main.dart.js.sha256
+      - uses: actions/upload-artifact@v4
+        with: { name: closure-web-v28, path: app/build/web, if-no-files-found: error }
+  web-smoke:
+    needs: web
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/download-artifact@v4
+        with: { name: closure-web-v28, path: web }
+      - run: npm i -D playwright@1.49.1 --no-audit --no-fund && npx playwright install --with-deps chromium
+      # Acceptance must fail the workflow: no `|| echo`, no continue-on-error.
+      # The script requires WEB_ROOT and CLOSURE_EVIDENCE_DIR (never WEB_DIR):
+      # path.resolve(undefined) threw ERR_INVALID_ARG_TYPE and failed the job.
+      - run: |
+          set -euo pipefail
+          node scripts/acceptance/local-chat-web.cjs
+        env:
+          WEB_ROOT: ${{ github.workspace }}/web
+          CLOSURE_EVIDENCE_DIR: ${{ github.workspace }}/acceptance-evidence
+          PLAYWRIGHT_MODULE: playwright
+          BUNDLE_SOURCE_COMMIT: ${{ github.sha }}
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # run 45760368728 failed in :jni:stripDebugDebugSymbols with
+      # "LLVM ERROR: IO failure on output stream: No space left on device".
+      # Reclaim the preinstalled toolchains the APK job never uses.
+      - name: Free disk space
+        run: |
+          set -euo pipefail
+          df -h /
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android/sdk/ndk             /usr/local/lib/android/sdk/system-images /opt/ghc /usr/local/share/boost \
+            "$AGENT_TOOLSDIRECTORY" || true
+          sudo apt-get clean
+          df -h /
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      # ubuntu-latest ships the Android SDK; the setup-android action failed here (D-24).
+      - run: echo "ANDROID_SDK_ROOT=${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}" >> $GITHUB_ENV
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: '3.50.1', channel: stable }
+      - run: cd app && flutter pub get && flutter build apk --debug
+      - run: ls -l app/build/app/outputs/flutter-apk/
+      - uses: actions/upload-artifact@v4
+        with: { name: closure-apk-debug, path: app/build/app/outputs/flutter-apk/app-debug.apk, if-no-files-found: error }
+  emulator:
+    needs: apk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: closure-apk-debug, path: apk }
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          # Boot timed out on the default 600s budget; cold-start x86_64 with
+          # swiftshader needs more. Software GPU avoids headless GPU init stalls.
+          emulator-boot-timeout: 1200
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          disable-animations: true
+          script: |
+            adb install -r apk/app-debug.apk
+            adb shell pm list packages | grep -i alaber || true
+  surge:
+    needs: web
+    if: ${{ vars.ALABER_CANDIDATES_APPROVED == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: closure-web-v28, path: web }
+      - run: npm i -g surge --no-audit --no-fund
+      - run: echo "web/ alaber-v28.surge.sh" > web/CNAME
+      - run: |
+          if [ -z "$SURGE_TOKEN" ]; then
+            echo "SURGE_TOKEN secret is missing — skipping publish (no fake success)."
+            exit 0
+          fi
+          surge web alaber-v28.surge.sh --token "$SURGE_TOKEN"
+        env:
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
