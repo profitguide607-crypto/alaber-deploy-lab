@@ -1,0 +1,11 @@
+envVariables:
+  - key: AUTH_JWT_SECRET
+    value: REPLACE_64HEX
+  - key: OTP_PEPPER
+    value: REPLACE_MIN16CHARS
+  - key: TOKEN_SECRET
+    value: REPLACE_SECRET
+  - key: CORS_ORIGINS
+    value: https://profitguide607-crypto.github.io/alaber-deploy-lab
+healthCheck:
+  path: /v1/health
