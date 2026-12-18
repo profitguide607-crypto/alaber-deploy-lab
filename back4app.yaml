@@ -9,3 +9,5 @@ envVariables:
     value: https://profitguide607-crypto.github.io/alaber-deploy-lab
 healthCheck:
   path: /v1/health
+  port: 8080
+  initialDelaySeconds: 45
