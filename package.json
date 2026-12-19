@@ -33,18 +33,18 @@
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2",
     "tar": "^8.1.5",
-    "ws": "^8.23.1"
-  },
-  "devDependencies": {
+    "ws": "^8.23.1",
+    "typescript": "^5.7.0",
     "@types/node": "^22.0.0",
     "@types/pdfkit": "^0.17.6",
     "@types/pg": "^8.23.1",
-    "@types/ws": "8.18.2",
-    "tsx": "^4.19.0",
-    "typescript": "^5.7.0"
+    "@types/ws": "8.18.2"
   },
   "overrides": {
     "fastify": "^5.12.5",
     "fast-uri@^4.0.0": "4.2.3"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
   }
 }
