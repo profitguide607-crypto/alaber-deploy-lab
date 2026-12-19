@@ -6,7 +6,7 @@ envVariables:
   - key: TOKEN_SECRET
     value: 5f3fbd82409357bc94c7108b3f112e3d9c513e8ad877f687
   - key: CORS_ORIGINS
-    value: https://profitguide607-crypto.github.io/alaber-deploy-lab
+    value: https://alaber-pharma-trial.onrender.com,https://novaclear-trial.onrender.com
 healthCheck:
   path: /v1/health
   port: 8080
