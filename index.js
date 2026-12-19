@@ -19,6 +19,18 @@ try {
   }
 } catch (_) {}
 process.env.SQLITE_DATABASE_PATH = process.env.SQLITE_DATABASE_PATH || '/tmp/alaber.sqlite';
+// Build the Postgres URL from the platform-injected part variables
+// (POSTGRES_HOST/USER/PASSWORD/DB/PORT) when no full URL was provided.
+if (!process.env.POSTGRES_DATABASE_URL) {
+  const h = process.env.POSTGRES_HOST, u = process.env.POSTGRES_USER,
+        p = process.env.POSTGRES_PASSWORD, d = process.env.POSTGRES_DB;
+  if (h && u && d) {
+    process.env.POSTGRES_DATABASE_URL =
+      'postgres://' + encodeURIComponent(u) + ':' + encodeURIComponent(p || '') +
+      '@' + h + ':' + (process.env.POSTGRES_PORT || '5432') + '/' + d;
+    process.stdout.write('[alaber-entry] postgres URL built from POSTGRES_* parts\n');
+  }
+}
 process.env.__DIAG_ENV_KEYS = Object.keys(process.env).filter(k => /postgres|database|pg|db|conn/i.test(k)).join(',');
 process.stdout.write('[alaber-entry] postgres=' + (process.env.POSTGRES_DATABASE_URL ? 'YES' : 'no(fallback sqlite)') + '\n');
 require('./dist/main.js');
