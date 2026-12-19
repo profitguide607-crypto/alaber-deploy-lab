@@ -11,7 +11,7 @@ process.env.OTP_PEPPER = process.env.OTP_PEPPER || 'd48cc72c152beee3722df70d0c4e
 process.env.TOKEN_SECRET = process.env.TOKEN_SECRET || '5f3fbd82409357bc94c7108b3f112e3d9c513e8ad877f687';
 process.env.CORS_ORIGINS = process.env.CORS_ORIGINS || 'https://alaber-pharma-trial.onrender.com,https://novaclear-trial.onrender.com';
 process.env.HOST = process.env.HOST || '0.0.0.0';
-process.env.SQLITE_DATABASE_PATH = process.env.SQLITE_DATABASE_PATH || '/tmp/alaber.sqlite';
+process.env.SQLITE_DATABASE_PATH = process.env.SQLITE_DATABASE_PATH || (function(){ try { const d = require('path').join(__dirname, 'data'); require('fs').mkdirSync(d, { recursive: true }); return require('path').join(d, 'alaber.sqlite'); } catch (_) { return '/tmp/alaber.sqlite'; } })();
 
 if (!process.env.POSTGRES_DATABASE_URL && process.env.DATABASE_URL) {
   process.env.POSTGRES_DATABASE_URL = process.env.DATABASE_URL.trim();
