@@ -10,5 +10,6 @@ process.env.CORS_ORIGINS = process.env.CORS_ORIGINS || 'https://alaber-pharma-tr
 process.env.HOST = process.env.HOST || '0.0.0.0';
 process.env.POSTGRES_DATABASE_URL = (process.env.POSTGRES_DATABASE_URL || process.env.DATABASE_URL || '').trim();
 process.env.SQLITE_DATABASE_PATH = process.env.SQLITE_DATABASE_PATH || '/tmp/alaber.sqlite';
+process.env.__DIAG_ENV_KEYS = Object.keys(process.env).filter(k => /postgres|database|pg|db|conn/i.test(k)).join(',');
 process.stdout.write('[alaber-entry] postgres=' + (process.env.POSTGRES_DATABASE_URL ? 'YES' : 'no(fallback sqlite)') + '\n');
 require('./dist/main.js');
