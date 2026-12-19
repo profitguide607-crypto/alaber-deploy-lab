@@ -1,8 +1,9 @@
-// Boot-grace responder: answers the platform health probe instantly on 8080
-// while the NestJS server (with SQLite migrations) finishes booting on 8081.
+// Boot-grace responder: answers the platform health probe instantly on the
+// public port while the NestJS server (SQLite migrations) boots internally.
 const http = require('http');
 const { spawn } = require('child_process');
-const BACKEND_PORT = process.env.BACKEND_PORT || '8081';
+const PROXY_PORT = Number(process.env.PROXY_PORT || '8080');
+const BACKEND_PORT = process.env.PORT || '8081';
 let backendUp = false;
 const child = spawn('node', ['dist/main.js'], {
   stdio: 'inherit',
@@ -24,4 +25,4 @@ http.createServer((req, res) => {
     res.end(JSON.stringify({ status: 'starting' }));
   });
   req.pipe(prox);
-}).listen(8080, '0.0.0.0', () => console.log('proxy listening on 8080'));
+}).listen(PROXY_PORT, '0.0.0.0', () => console.log('proxy listening on ' + PROXY_PORT));
