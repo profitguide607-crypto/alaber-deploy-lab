@@ -1,0 +1,50 @@
+// Unified bootstrap for Uppcoder: prepare env, then boot the compiled
+// NestJS server. Covers both possible platform start commands
+// (`npm start` and `node --watch index.js`) and both Node versions
+// (with or without the node:sqlite flag).
+const fs = require('fs');
+const path = require('path');
+
+process.env.NODE_ENV = process.env.NODE_ENV || 'production';
+process.env.AUTH_JWT_SECRET = process.env.AUTH_JWT_SECRET || 'b62ab033c40dd3ea2de99d22d6fc78409d1f489e4ba6d64d708fda9144026ee7';
+process.env.OTP_PEPPER = process.env.OTP_PEPPER || 'd48cc72c152beee3722df70d0c4e8a3c';
+process.env.TOKEN_SECRET = process.env.TOKEN_SECRET || '5f3fbd82409357bc94c7108b3f112e3d9c513e8ad877f687';
+process.env.CORS_ORIGINS = process.env.CORS_ORIGINS || 'https://alaber-pharma-trial.onrender.com,https://novaclear-trial.onrender.com';
+process.env.HOST = process.env.HOST || '0.0.0.0';
+process.env.SQLITE_DATABASE_PATH = process.env.SQLITE_DATABASE_PATH || '/tmp/alaber.sqlite';
+
+if (!process.env.POSTGRES_DATABASE_URL && process.env.DATABASE_URL) {
+  process.env.POSTGRES_DATABASE_URL = process.env.DATABASE_URL.trim();
+}
+if (!process.env.POSTGRES_DATABASE_URL) {
+  const h = process.env.POSTGRES_HOST, u = process.env.POSTGRES_USER,
+        p = process.env.POSTGRES_PASSWORD, d = process.env.POSTGRES_DB;
+  if (h && u && d) {
+    process.env.POSTGRES_DATABASE_URL =
+      'postgres://' + encodeURIComponent(u) + ':' + encodeURIComponent(p || '') +
+      '@' + h + ':' + (process.env.POSTGRES_PORT || '5432') + '/' + d;
+  }
+}
+if (!process.env.POSTGRES_DATABASE_URL) {
+  try {
+    for (const p of [path.join(__dirname, 'db-url.txt'), '/tmp/db-url.txt']) {
+      if (fs.existsSync(p)) {
+        const v = fs.readFileSync(p, 'utf8').trim();
+        if (v.startsWith('postgres')) { process.env.POSTGRES_DATABASE_URL = v; break; }
+      }
+    }
+  } catch (_) {}
+}
+console.log('[alaber-bootstrap] database=' + (process.env.POSTGRES_DATABASE_URL ? 'postgres' : 'sqlite-fallback'));
+
+function bootWithFlag() {
+  const { spawn } = require('child_process');
+  const child = spawn('node', ['--experimental-sqlite', 'dist/main.js'], { stdio: 'inherit', env: process.env });
+  child.on('exit', (code) => process.exit(code || 1));
+}
+try {
+  require('./dist/main.js');
+} catch (e) {
+  const msg = String((e && e.message) || e);
+  if (msg.indexOf('node:sqlite') !== -1) { bootWithFlag(); } else { throw e; }
+}

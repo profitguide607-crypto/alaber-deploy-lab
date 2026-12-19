@@ -5,7 +5,7 @@
   "description": "AlABER commerce API",
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
-    "start": "POSTGRES_DATABASE_URL=\"${POSTGRES_DATABASE_URL:-${DATABASE_URL:-}}\" CORS_ORIGINS=\"${CORS_ORIGINS:-https://alaber-pharma-trial.onrender.com,https://novaclear-trial.onrender.com}\" AUTH_JWT_SECRET=\"${AUTH_JWT_SECRET:-b62ab033c40dd3ea2de99d22d6fc78409d1f489e4ba6d64d708fda9144026ee7}\" OTP_PEPPER=\"${OTP_PEPPER:-d48cc72c152beee3722df70d0c4e8a3c}\" TOKEN_SECRET=\"${TOKEN_SECRET:-5f3fbd82409357bc94c7108b3f112e3d9c513e8ad877f687}\" NODE_ENV=production HOST=0.0.0.0 SQLITE_DATABASE_PATH=/tmp/alaber.sqlite node --experimental-sqlite dist/main.js",
+    "start": "node bootstrap.js",
     "start:dev": "npm run build && node --env-file-if-exists=../.env --watch dist/main.js",
     "bootstrap:admin": "node --env-file-if-exists=../.env dist/bootstrap-admin.js",
     "db:backup": "node scripts/backup-retain.mjs",
