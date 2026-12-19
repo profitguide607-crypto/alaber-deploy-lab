@@ -9,6 +9,15 @@ process.env.TOKEN_SECRET = process.env.TOKEN_SECRET || '5f3fbd82409357bc94c7108b
 process.env.CORS_ORIGINS = process.env.CORS_ORIGINS || 'https://alaber-pharma-trial.onrender.com,https://novaclear-trial.onrender.com';
 process.env.HOST = process.env.HOST || '0.0.0.0';
 process.env.POSTGRES_DATABASE_URL = (process.env.POSTGRES_DATABASE_URL || process.env.DATABASE_URL || '').trim();
+try {
+  const fs = require('fs');
+  for (const p of [__dirname + '/db-url.txt', '/app/server/db-url.txt', '/tmp/db-url.txt']) {
+    if (!process.env.POSTGRES_DATABASE_URL && fs.existsSync(p)) {
+      const v = fs.readFileSync(p, 'utf8').trim();
+      if (v.startsWith('postgres')) { process.env.POSTGRES_DATABASE_URL = v; process.stdout.write('[alaber-entry] postgres url loaded from ' + p + '\n'); break; }
+    }
+  }
+} catch (_) {}
 process.env.SQLITE_DATABASE_PATH = process.env.SQLITE_DATABASE_PATH || '/tmp/alaber.sqlite';
 process.env.__DIAG_ENV_KEYS = Object.keys(process.env).filter(k => /postgres|database|pg|db|conn/i.test(k)).join(',');
 process.stdout.write('[alaber-entry] postgres=' + (process.env.POSTGRES_DATABASE_URL ? 'YES' : 'no(fallback sqlite)') + '\n');
