@@ -1,7 +1,5 @@
 name: Final Release Builds (tag-triggered, owner-verified)
 on:
-  push:
-    tags: ['v*']
   workflow_dispatch:
     inputs:
       expected_sha:
@@ -18,6 +16,7 @@ concurrency:
 
 jobs:
   release:
+    if: ${{ vars.ALABER_CANDIDATES_APPROVED == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
