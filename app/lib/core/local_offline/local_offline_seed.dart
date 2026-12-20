@@ -194,7 +194,8 @@ Future<void> seedLocalReviewDatabase(
       {'sku': 'SEED-002', 'name_ar': 'منتج بادئ ٢', 'price': 2500},
       {'sku': 'SEED-003', 'name_ar': 'منتج بادئ ٣', 'price': 5000},
     ];
-    if (false) for (final demo in demoProducts) {
+    const seedDemoProducts = bool.fromEnvironment('ALABER_DEMO_PRODUCTS', defaultValue: false);
+    for (final demo in seedDemoProducts ? demoProducts : const <Map<String, dynamic>>[]) {
       final productId =
           '$defaultAdminCompanyId:seed-${demo['sku']}';
       local.put(
