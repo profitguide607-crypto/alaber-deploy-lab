@@ -30,6 +30,7 @@ class ManualSalesScreen extends ConsumerStatefulWidget {
 }
 
 class _ManualSalesScreenState extends ConsumerState<ManualSalesScreen> {
+  void safeSetState(void Function() fn) => setState(fn);
   String? _companyId;
   String? _warehouseId;
   String? _customerId;

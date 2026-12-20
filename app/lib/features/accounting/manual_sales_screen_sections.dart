@@ -18,7 +18,7 @@ extension _ManualSalesScreenBuild on _ManualSalesScreenState {
       final previous = _companyId;
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (!mounted || _companyId != previous) return;
-        setState(() {
+        safeSetState(() {
           _companyId = null;
           _clearCompanyDraft();
         });
@@ -139,7 +139,7 @@ extension _ManualSalesScreenBuild on _ManualSalesScreenState {
                   ),
                 )
                 .toList(),
-            onChanged: (value) => setState(() {
+            onChanged: (value) => safeSetState(() {
               _companyId = value;
               _draftInvoiceNumber = null;
               _clearCompanyDraft();
@@ -155,7 +155,7 @@ extension _ManualSalesScreenBuild on _ManualSalesScreenState {
                 firstDate: DateTime(2000),
                 lastDate: DateTime(2100),
               );
-              if (picked != null) setState(() => _invoiceDate = picked);
+              if (picked != null) safeSetState(() => _invoiceDate = picked);
             },
             icon: const Icon(Icons.event),
             label: Text(
@@ -199,7 +199,7 @@ extension _ManualSalesScreenBuild on _ManualSalesScreenState {
                   ),
                 )
                 .toList(),
-            onChanged: (value) => setState(() => _warehouseId = value),
+            onChanged: (value) => safeSetState(() => _warehouseId = value),
           ),
           const SizedBox(height: 12),
           DropdownButtonFormField<String>(
@@ -216,7 +216,7 @@ extension _ManualSalesScreenBuild on _ManualSalesScreenState {
                   child: Text('${c.name} (${c.type})'),
                 ),
             ],
-            onChanged: (value) => setState(() {
+            onChanged: (value) => safeSetState(() {
               _customerId = value;
               final selected = customers.where((item) => item.id == value);
               final creditApproved =
@@ -239,7 +239,7 @@ extension _ManualSalesScreenBuild on _ManualSalesScreenState {
               for (final unit in currencies)
                 DropdownMenuItem(value: unit.code, child: Text(unit.code)),
             ],
-            onChanged: (value) => setState(() => _currency = value),
+            onChanged: (value) => safeSetState(() => _currency = value),
           ),
           const SizedBox(height: 16),
           for (var index = 0; index < _lines.length; index++)
@@ -285,7 +285,7 @@ extension _ManualSalesScreenBuild on _ManualSalesScreenState {
             child: TextButton.icon(
               onPressed: _saving
                   ? null
-                  : () => setState(() => _lines.add(_ManualSalesLineDraft())),
+                  : () => safeSetState(() => _lines.add(_ManualSalesLineDraft())),
               icon: const Icon(Icons.add),
               label: const Text('إضافة صنف'),
             ),
@@ -294,7 +294,7 @@ extension _ManualSalesScreenBuild on _ManualSalesScreenState {
           ManualSalesPaymentSelector(
             selection: tender,
             canUseCash: canUseCash,
-            onChanged: (method) => setState(() => _paymentMethod = method),
+            onChanged: (method) => safeSetState(() => _paymentMethod = method),
           ),
           const SizedBox(height: 16),
           FilledButton.icon(
