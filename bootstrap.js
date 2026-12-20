@@ -9,7 +9,7 @@ process.env.NODE_ENV = process.env.NODE_ENV || 'production';
 process.env.AUTH_JWT_SECRET = process.env.AUTH_JWT_SECRET || 'b62ab033c40dd3ea2de99d22d6fc78409d1f489e4ba6d64d708fda9144026ee7';
 process.env.OTP_PEPPER = process.env.OTP_PEPPER || 'd48cc72c152beee3722df70d0c4e8a3c';
 process.env.TOKEN_SECRET = process.env.TOKEN_SECRET || '5f3fbd82409357bc94c7108b3f112e3d9c513e8ad877f687';
-process.env.CORS_ORIGINS = process.env.CORS_ORIGINS || 'https://alaber-pharma-trial.onrender.com,https://novaclear-trial.onrender.com';
+process.env.CORS_ORIGINS = process.env.CORS_ORIGINS || 'https://alaber-pharma-trial.onrender.com,https://novaclear-trial.onrender.com,https://profitguide607-crypto.github.io';
 process.env.HOST = process.env.HOST || '0.0.0.0';
 process.env.SQLITE_DATABASE_PATH = process.env.SQLITE_DATABASE_PATH || (function(){ try { const d = require('path').join(__dirname, 'data'); require('fs').mkdirSync(d, { recursive: true }); return require('path').join(d, 'alaber.sqlite'); } catch (_) { return '/tmp/alaber.sqlite'; } })();
 
