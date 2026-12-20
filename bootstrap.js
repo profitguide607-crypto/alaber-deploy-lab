@@ -43,6 +43,19 @@ try {
   console.log('[alaber-bootstrap] running one-time admin bootstrap...');
   require('./dist/bootstrap-admin.js');
 } catch (_) { /* one-time only: ignored after first success */ }
+// Seed functional currency for the pre-seeded companies (no API exists
+// for this; catalog product creation hard-requires it). Idempotent.
+try {
+  const { DatabaseSync } = require('node:sqlite');
+  // reuse the running server's DB path resolution
+  const dbPath = process.env.SQLITE_DATABASE_PATH;
+  if (dbPath && require('fs').existsSync(dbPath)) {
+    const raw = new DatabaseSync(dbPath);
+    const r = raw.prepare("UPDATE companies SET functional_currency='YER' WHERE is_active=1 AND functional_currency IS NULL").run();
+    raw.close();
+    if (r.changes > 0) console.log('[alaber-bootstrap] functional currency YER set on ' + r.changes + ' company(ies)');
+  }
+} catch (e) { console.log('[alaber-bootstrap] currency seed skipped: ' + String(e && e.message).slice(0, 120)); }
 console.log('[alaber-bootstrap] database=' + (process.env.POSTGRES_DATABASE_URL ? 'postgres' : 'sqlite-fallback'));
 
 function bootWithFlag() {
