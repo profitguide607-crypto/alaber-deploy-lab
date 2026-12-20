@@ -194,7 +194,7 @@ Future<void> seedLocalReviewDatabase(
       {'sku': 'SEED-002', 'name_ar': 'منتج بادئ ٢', 'price': 2500},
       {'sku': 'SEED-003', 'name_ar': 'منتج بادئ ٣', 'price': 5000},
     ];
-    for (final demo in demoProducts) {
+    if (false) for (final demo in demoProducts) {
       final productId =
           '$defaultAdminCompanyId:seed-${demo['sku']}';
       local.put(

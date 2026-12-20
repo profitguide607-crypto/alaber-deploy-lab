@@ -34,7 +34,7 @@ class NetworkSettings {
   const NetworkSettings.defaults()
     // New installations are local/offline-only. A persisted mode is loaded
     // below, so existing client sync configuration is not changed.
-    : mode = NetworkMode.offline,
+    : mode = NetworkMode.hybrid,
       syncEnabled = false,
       syncOnWifiOnly = false,
       apiBaseUrl = _defaultApiBaseUrl,

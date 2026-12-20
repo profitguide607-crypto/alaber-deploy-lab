@@ -48,7 +48,7 @@ class SyncStatusCard extends ConsumerWidget {
                     : active
                         ? Icons.cloud_done_outlined
                         : Icons.cloud_off_outlined,
-                size: 18,
+                size: 28,
               ),
               const SizedBox(width: 6),
               Expanded(
@@ -60,8 +60,8 @@ class SyncStatusCard extends ConsumerWidget {
               ),
               if (runtime.isRunning)
                 const SizedBox(
-                  width: 14,
-                  height: 14,
+                  width: 20,
+                  height: 20,
                   child: CircularProgressIndicator(strokeWidth: 2),
                 ),
             ]),
