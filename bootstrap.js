@@ -35,6 +35,14 @@ if (!process.env.POSTGRES_DATABASE_URL) {
     }
   } catch (_) {}
 }
+// One-time first-admin bootstrap: grants the owner full roles on all
+// seeded companies. Idempotent by design (script fails softly if an admin
+// already exists), so running it at every boot is safe.
+process.env.BOOTSTRAP_ADMIN_EMAIL = process.env.BOOTSTRAP_ADMIN_EMAIL || 'owner@alaber.test';
+try {
+  console.log('[alaber-bootstrap] running one-time admin bootstrap...');
+  require('./dist/bootstrap-admin.js');
+} catch (_) { /* one-time only: ignored after first success */ }
 console.log('[alaber-bootstrap] database=' + (process.env.POSTGRES_DATABASE_URL ? 'postgres' : 'sqlite-fallback'));
 
 function bootWithFlag() {
