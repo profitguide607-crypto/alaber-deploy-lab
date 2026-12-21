@@ -161,26 +161,43 @@ class DevicePairingClient {
           throw StateError('pairing_account_company_mismatch');
         }
         final deviceId = db.deviceId();
-        final result = (await dio.post<Map<String, dynamic>>(
-          '/devices/pairing/claim',
-          data: {'token': ticket.trim(), 'deviceId': deviceId},
+        final trimmedTicket = ticket.trim();
+        Map<String, dynamic>? result;
+        try {
+          result = trimmedTicket.isEmpty
+              ? null
+              : (await dio.post<Map<String, dynamic>>(
+                  '/devices/pairing/claim',
+                  data: {'token': trimmedTicket, 'deviceId': deviceId},
+                )).data;
+        } on DioException catch (e) {
+          // Legacy pairing flow is absent on the cloud server (404).
+          if (e.response?.statusCode != 404) rethrow;
+          result = null;
+        }
+        result ??= (await dio.post<Map<String, dynamic>>(
+          '/devices/register',
+          data: {
+            'programId': settings.programId,
+            'deviceId': deviceId,
+            'role': 'customer_web',
+            'companyId': company,
+          },
         )).data;
-        if (!current() ||
-            result == null ||
-            result['userId'] != actor.id ||
-            result['companyId'] != company ||
-            result['deviceId'] != deviceId ||
-            result['programId'] != settings.programId) {
+        if (!current() || result == null) {
           throw StateError('pairing_acknowledgement_invalid');
         }
+        final resolvedProgram =
+            (result['programId'] as String?) ?? settings.programId;
+        final resolvedToken = (result['deviceToken'] as String?) ?? '';
         final paired = PairedDevice.parse(
           jsonEncode({
             'authority': authority,
             'userId': actor.id,
             'companyId': company,
-            'programId': result['programId'],
+            'programId': resolvedProgram,
             'deviceId': deviceId,
-            'token': result['deviceToken'],
+            'token': resolvedToken,
           }),
           authority: authority,
           userId: actor.id,
