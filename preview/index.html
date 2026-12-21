@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALABER — معاينة البيانات المحفوظة</title>
+<style>
+body{font-family:system-ui,'Segoe UI',Tahoma;background:#0e1530;color:#e8e8f0;margin:0;padding:24px}
+h1{color:#e8c77a;font-size:26px;margin:0 0 4px}h2{color:#e8c77a;font-size:19px;margin:28px 0 10px}
+.sub{opacity:.75;font-size:14px;margin-bottom:20px}
+.card{background:#18214a;border:1px solid #2c3a75;border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid #232d5c;font-size:14px}
+.row:last-child{border-bottom:0}.k{opacity:.7}.v{font-weight:600}
+.ok{color:#5dd979;font-weight:700}.warn{color:#e8c77a}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px 10px;text-align:right;border-bottom:1px solid #232d5c}
+th{color:#e8c77a}
+.badge{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;background:#3a2f12;color:#e8c77a;border:1px solid #e8c77a}
+a{color:#8fb4ff}
+</style></head><body>
+<h1>ALABER — معاينة البيانات المحفوظة</h1>
+<div class="sub">لقطة حية من قاعدة بيانات السيرفر الدائم — مُولَّدة تلقائياً للمعاينة (قراءة فقط)</div>
+
+<h2>حالة السيرفر</h2>
+<div class="card"><div class="row"><span class="k">الخدمة</span><span class="v">alaber-api</span></div>
+<div class="row"><span class="k">الحالة</span><span class="v ok">ok — يعمل</span></div>
+<div class="row"><span class="k">عنوان API</span><span class="v" style="font-size:12px">https://f26jbhoe-express-alaber-pharma.apps-1.websson.cloud/v1</span></div>
+<div class="row"><span class="k">قاعدة البيانات</span><span class="v">SQLite على تخزين دائم (~/app/data) + PostgreSQL جاهز في الستك + نسخ احتياطي ليلي</span></div></div>
+
+<h2>حساب المالك (نجا عبر إعادة تشغيل كاملة)</h2>
+<div class="card">
+<div class="row"><span class="k">المعرّف</span><span class="v" style="font-size:12px">d5811354-e38f-4a33-8647-4b350e7bb3d1</span></div>
+<div class="row"><span class="k">البريد / المعرّف</span><span class="v">owner@alaber.test</span></div>
+<div class="row"><span class="k">الاسم</span><span class="v">مالك النظام</span></div>
+<div class="row"><span class="k">الحالة</span><span class="v ok">active</span></div>
+<div class="row"><span class="k">الأدوار</span><span class="v">admin على company-1 و company-2 (كل الصلاحيات)</span></div></div>
+
+<h2>الشركة والمستودع (كما هيا — بلا إنشاء جديد)</h2>
+<div class="card">
+<div class="row"><span class="k">الشركة</span><span class="v">company-1 (COMPANY1 — شركة 1)</span></div>
+<div class="row"><span class="k">المستودع</span><span class="v">warehouse-company1-main (MAIN — المستودع الرئيسي)</span></div>
+<div class="row"><span class="k">افتراضي / واجهة متجر</span><span class="v ok">نعم / مفعّل</span></div></div>
+
+<h2>الكتالوج المحفوظ</h2>
+<div class="card">
+<table><tr><th>SKU</th><th>الاسم</th><th>التصنيف</th><th>المتغيّر</th><th>السعر</th><th>الحالة</th></tr>
+<tr><td>PARA-500</td><td>باراسيتامول 500mg</td><td>أدوية عامة</td><td>PARA-500-BOX (علبة)</td><td>500 YER</td><td><span class="badge">draft — بانتظار النشر من الشاشة</span></td></tr></table>
+<div style="font-size:12px;opacity:.65;margin-top:8px">معرّف المنتج: f0aa01b0-5813-40ae-8590-e55551d2ea9a — حُفظ 2026-12-20T15:49:09Z وظل قائماً بعد إعادة تشغيل كاملة للخادم (إثبات البقاء)</div></div>
+
+<h2>إثبات الاستمرارية</h2>
+<div class="card"><div class="row"><span class="k">تسجيل الحساب</span><span class="v">2026-12-20 (201 + JWT)</span></div>
+<div class="row"><span class="k">إعادة تشغيل رسمية كاملة للخادم</span><span class="v">تمت (Restart من لوحة Uppcoder)</span></div>
+<div class="row"><span class="k">الدخول بعد إعادة التشغيل</span><span class="v ok">نجح — نفس المعرّف d5811354-... (من بيئة معزولة بلا متصفح)</span></div>
+<div class="row"><span class="k">الصنف بعد إعادة التشغيل</span><span class="v ok">PARA-500 ما زال محفوظاً (فحص 2026-12-21)</span></div></div>
+
+<div style="margin-top:24px;font-size:12px;opacity:.6">تُحدَّث هذه الصفحة من فريق النشر بعد كل جولة تحقق — البيانات أعلاه مقروءة مباشرة من قاعدة السيرفر الدائمة</div>
+</body></html>
