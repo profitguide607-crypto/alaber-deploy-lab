@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/database/local_database.dart';
 import '../../core/routing/app_preferences.dart';
 import '../../core/sync/sync_providers.dart';
+import '../../core/widgets/sync_lamp.dart';
 
 /// R177: بطاقة حالة المزامنة الحية في شاشة الإعدادات — الوضع الفعلي،
 /// حالة آخر تشغيل، عدد العمليات المعلّقة، وعدد التعارضات غير المحلولة.
@@ -31,7 +32,6 @@ class SyncStatusCard extends ConsumerWidget {
         final pending = database?.pendingSyncCount();
         final conflicts = database?.unresolvedConflictCount();
         final theme = Theme.of(context);
-        final active = runtime.networkAllowed;
         return Card(
           margin: EdgeInsets.zero,
           child: Padding(
@@ -41,16 +41,7 @@ class SyncStatusCard extends ConsumerWidget {
               children: [
                 Row(
                   children: [
-                    Icon(
-                      runtime.isRunning
-                          ? Icons.sync_outlined
-                          : active &&
-                                runtime.lastResult?.pullAcknowledged == true &&
-                                runtime.lastError == null
-                          ? Icons.cloud_done_outlined
-                          : Icons.cloud_off_outlined,
-                      size: 28,
-                    ),
+                    const SyncLamp(size: 18),
                     const SizedBox(width: 6),
                     Expanded(
                       child: Text(

@@ -8,37 +8,10 @@ import '../session/session_providers.dart';
 import '../routing/app_preferences.dart';
 import '../authorization/permission_policy.dart';
 import '../sync/sync_providers.dart';
+import 'sync_lamp.dart';
 import '../../features/connect/connect_header_button.dart';
 import '../../features/search/search_screen.dart';
-
-enum SyncLampState { unavailable, offline, failed, running, pending, current }
-
-SyncLampState syncLampState({
-  required bool ready,
-  required bool network,
-  required bool failed,
-  required bool running,
-  required int pending,
-}) => !ready
-    ? SyncLampState.unavailable
-    : !network
-    ? SyncLampState.offline
-    : failed
-    ? SyncLampState.failed
-    : running
-    ? SyncLampState.running
-    : pending > 0
-    ? SyncLampState.pending
-    : SyncLampState.current;
-
-Color syncLampColor(SyncLampState state) => switch (state) {
-  SyncLampState.unavailable => Colors.grey,
-  SyncLampState.offline => Colors.brown,
-  SyncLampState.failed => Colors.red,
-  SyncLampState.running => Colors.blue,
-  SyncLampState.pending => Colors.orange,
-  SyncLampState.current => Colors.green,
-};
+export 'sync_lamp.dart' show SyncLampState, syncLampState, syncLampColor;
 
 /// Header-only controls. Never starts sync, changes network mode or grants access.
 class HeaderTools extends ConsumerWidget {
@@ -55,6 +28,11 @@ class HeaderTools extends ConsumerWidget {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
+        if (!user.isGuest && ref.watch(networkSettingsProvider).allowsNetwork)
+          const Padding(
+            padding: EdgeInsets.symmetric(horizontal: 8),
+            child: SyncLamp(),
+          ),
         if (user.isGuest)
           IconButton(
             tooltip: context.strings.isArabic
