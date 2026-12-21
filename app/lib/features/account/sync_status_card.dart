@@ -12,82 +12,89 @@ class SyncStatusCard extends ConsumerWidget {
   const SyncStatusCard({super.key});
 
   String _modeLabel(NetworkMode mode, bool ar) => switch (mode) {
-        NetworkMode.onlineOnly => ar ? 'أونلاين فقط (السيرفر مصدر الحقيقة)' : 'Online only (server truth)',
-        NetworkMode.hybrid => ar ? 'هجين (محلي أولاً مع مزامنة)' : 'Hybrid (offline-first + sync)',
-        NetworkMode.offline => ar ? 'أوفلاين (بلا شبكة)' : 'Offline (no network)',
-      };
+    NetworkMode.onlineOnly =>
+      ar ? 'أونلاين فقط (السيرفر مصدر الحقيقة)' : 'Online only (server truth)',
+    NetworkMode.hybrid =>
+      ar ? 'هجين (محلي أولاً مع مزامنة)' : 'Hybrid (offline-first + sync)',
+    NetworkMode.offline => ar ? 'أوفلاين (بلا شبكة)' : 'Offline (no network)',
+  };
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final ar = Localizations.localeOf(context).languageCode == 'ar';
     final settings = ref.watch(networkSettingsProvider);
     final runtime = ref.watch(syncRuntimeProvider);
-    final pending = ref
-        .watch(localDatabaseProvider)
-        .asData
-        ?.value
-        .pendingSyncCount();
-    final conflicts = ref
-        .watch(localDatabaseProvider)
-        .asData
-        ?.value
-        .unresolvedConflictCount();
-    final theme = Theme.of(context);
-    final active = settings.syncEnabled && settings.allowsNetwork;
-    return Card(
-      margin: EdgeInsets.zero,
-      child: Padding(
-        padding: const EdgeInsets.all(12),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(children: [
-              Icon(
-                runtime.isRunning
-                    ? Icons.sync_outlined
-                    : active
-                        ? Icons.cloud_done_outlined
-                        : Icons.cloud_off_outlined,
-                size: 28,
-              ),
-              const SizedBox(width: 6),
-              Expanded(
-                child: Text(
-                  _modeLabel(settings.mode, ar),
-                  style: theme.textTheme.titleSmall
-                      ?.copyWith(fontWeight: FontWeight.w700),
+    final database = ref.watch(localDatabaseProvider).asData?.value;
+    return ListenableBuilder(
+      listenable: runtime,
+      builder: (context, _) {
+        final pending = database?.pendingSyncCount();
+        final conflicts = database?.unresolvedConflictCount();
+        final theme = Theme.of(context);
+        final active = runtime.networkAllowed;
+        return Card(
+          margin: EdgeInsets.zero,
+          child: Padding(
+            padding: const EdgeInsets.all(12),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    Icon(
+                      runtime.isRunning
+                          ? Icons.sync_outlined
+                          : active &&
+                                runtime.lastResult?.pullAcknowledged == true &&
+                                runtime.lastError == null
+                          ? Icons.cloud_done_outlined
+                          : Icons.cloud_off_outlined,
+                      size: 28,
+                    ),
+                    const SizedBox(width: 6),
+                    Expanded(
+                      child: Text(
+                        _modeLabel(settings.mode, ar),
+                        style: theme.textTheme.titleSmall?.copyWith(
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                    ),
+                    if (runtime.isRunning)
+                      const SizedBox(
+                        width: 20,
+                        height: 20,
+                        child: CircularProgressIndicator(strokeWidth: 2),
+                      ),
+                  ],
                 ),
-              ),
-              if (runtime.isRunning)
-                const SizedBox(
-                  width: 20,
-                  height: 20,
-                  child: CircularProgressIndicator(strokeWidth: 2),
+                const SizedBox(height: 6),
+                Text(
+                  runtime.lastRunAt == null
+                      ? (ar
+                            ? 'لم تُشغَّل المزامنة بعد.'
+                            : 'Sync has not run yet.')
+                      : (ar
+                            ? 'آخر محاولة: ${runtime.lastRunAt!.toLocal()}'
+                                  '${runtime.lastError == null ? '' : ' — بانتظار إعادة المحاولة'}'
+                            : 'Last attempt: ${runtime.lastRunAt!.toLocal()}'
+                                  '${runtime.lastError == null ? '' : ' — retry pending'}'),
+                  style: theme.textTheme.bodySmall,
                 ),
-            ]),
-            const SizedBox(height: 6),
-            Text(
-              runtime.lastRunAt == null
-                  ? (ar ? 'لم تُشغَّل المزامنة بعد.' : 'Sync has not run yet.')
-                  : (ar
-                      ? 'آخر مزامنة: ${runtime.lastRunAt!.toLocal()}'
-                          '${runtime.lastError == null ? '' : ' — بانتظار إعادة المحاولة'}'
-                      : 'Last sync: ${runtime.lastRunAt!.toLocal()}'
-                          '${runtime.lastError == null ? '' : ' — retry pending'}'),
-              style: theme.textTheme.bodySmall,
+                const SizedBox(height: 4),
+                Text(
+                  ar
+                      ? 'عمليات معلّقة: ${pending ?? '—'} · تعارضات غير محلولة: ${conflicts ?? '—'}'
+                      : 'Pending ops: ${pending ?? '—'} · Unresolved conflicts: ${conflicts ?? '—'}',
+                  style: theme.textTheme.bodySmall?.copyWith(
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ],
             ),
-            const SizedBox(height: 4),
-            Text(
-              ar
-                  ? 'عمليات معلّقة: ${pending ?? '—'} · تعارضات غير محلولة: ${conflicts ?? '—'}'
-                  : 'Pending ops: ${pending ?? '—'} · Unresolved conflicts: ${conflicts ?? '—'}',
-              style: theme.textTheme.bodySmall?.copyWith(
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-          ],
-        ),
-      ),
+          ),
+        );
+      },
     );
   }
 }

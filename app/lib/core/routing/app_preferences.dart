@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -32,13 +33,12 @@ class NetworkSettings {
     required this.managedByMainServer,
   });
   const NetworkSettings.defaults()
-    // New installations are local/offline-only. A persisted mode is loaded
-    // below, so existing client sync configuration is not changed.
-    : mode = NetworkMode.hybrid,
+    // Web starts online; persisted settings still take precedence.
+    : mode = kIsWeb ? NetworkMode.onlineOnly : NetworkMode.hybrid,
       syncEnabled = false,
       syncOnWifiOnly = false,
       apiBaseUrl = _defaultApiBaseUrl,
-      deviceRole = DeviceRole.mainServer,
+      deviceRole = kIsWeb ? DeviceRole.customerWeb : DeviceRole.mainServer,
       preferredLink = SyncLink.automatic,
       localCoordinatorUrl = 'http://127.0.0.1:3000/v1',
       cloudApiBaseUrl = _defaultApiBaseUrl,
@@ -47,6 +47,9 @@ class NetworkSettings {
       managedByMainServer = false;
   final NetworkMode mode;
   final bool syncEnabled;
+  bool get automaticSyncEnabled =>
+      allowsNetwork &&
+      (syncEnabled || (kIsWeb && mode == NetworkMode.onlineOnly));
   final bool syncOnWifiOnly;
   final String apiBaseUrl;
   final DeviceRole deviceRole;

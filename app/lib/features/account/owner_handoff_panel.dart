@@ -104,8 +104,8 @@ class OwnerHandoffPanel extends ConsumerWidget {
             const SizedBox(height: 8),
             Text(
               t(
-                'الشبكة: ${settings.allowsNetwork ? 'مسموحة' : 'محظورة'} · المزامنة التلقائية: ${settings.syncEnabled ? 'مفعلة' : 'متوقفة'}',
-                'Network: ${settings.allowsNetwork ? 'allowed' : 'blocked'} · Automatic sync: ${settings.syncEnabled ? 'enabled' : 'off'}',
+                'الشبكة: ${settings.allowsNetwork ? 'مسموحة' : 'محظورة'} · المزامنة التلقائية: ${settings.automaticSyncEnabled ? 'مفعلة' : 'متوقفة'}',
+                'Network: ${settings.allowsNetwork ? 'allowed' : 'blocked'} · Automatic sync: ${settings.automaticSyncEnabled ? 'enabled' : 'off'}',
               ),
             ),
             if (db.requiresRestoreReview)

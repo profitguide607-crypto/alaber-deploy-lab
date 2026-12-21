@@ -112,8 +112,7 @@ final syncRuntimeProvider = Provider<SyncRuntime>((ref) {
     engine,
     signedIn: signedIn,
     networkAllowed:
-        settings.allowsNetwork &&
-        settings.syncEnabled &&
+        settings.automaticSyncEnabled &&
         !localOfflineReview &&
         user?.isActive == true &&
         user?.isGuest != true &&

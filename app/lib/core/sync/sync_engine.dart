@@ -21,11 +21,13 @@ class SyncRunResult {
     required this.pulled,
     required this.conflicts,
     required this.failed,
+    this.pullAcknowledged = false,
   });
   final int pushed;
   final int pulled;
   final int conflicts;
   final int failed;
+  final bool pullAcknowledged;
 }
 
 /// Local-first coordinator for the authenticated server transport.
@@ -76,6 +78,7 @@ class SyncEngine {
     var pulled = 0;
     var conflicts = 0;
     var failed = 0;
+    var pullAcknowledged = false;
     try {
       final deviceId = database.deviceId();
       for (final operation
@@ -253,6 +256,7 @@ class SyncEngine {
             failed: failed,
           );
         }
+        // Only acknowledge a pull after local transaction and cursor commit.
         var pagePulled = 0, pageConflicts = 0;
         if (pulledResult.entities.length > 500) {
           throw const FormatException('sync_page_too_large');
@@ -293,6 +297,7 @@ class SyncEngine {
           }
         });
         pulled += pagePulled;
+        pullAcknowledged = true;
         conflicts += pageConflicts;
       } catch (_) {
         // Pull failure is expected while offline; keep the cursor for retry.
@@ -303,6 +308,7 @@ class SyncEngine {
         pulled: pulled,
         conflicts: conflicts,
         failed: failed,
+        pullAcknowledged: pullAcknowledged,
       );
     } finally {
       if (identical(_databaseRuns[database], runToken)) {
