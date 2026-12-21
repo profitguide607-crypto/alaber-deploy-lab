@@ -1,55 +1,18 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ALABER — معاينة البيانات المحفوظة</title>
-<style>
-body{font-family:system-ui,'Segoe UI',Tahoma;background:#0e1530;color:#e8e8f0;margin:0;padding:24px}
-h1{color:#e8c77a;font-size:26px;margin:0 0 4px}h2{color:#e8c77a;font-size:19px;margin:28px 0 10px}
-.sub{opacity:.75;font-size:14px;margin-bottom:20px}
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>ALABER — معاينة بيانات العابر فارما</title>
+<style>body{font-family:system-ui,Tahoma;background:#0e1530;color:#e8e8f0;margin:0;padding:24px}
+h1{color:#e8c77a}h2{color:#e8c77a;font-size:19px;margin:26px 0 10px}
 .card{background:#18214a;border:1px solid #2c3a75;border-radius:12px;padding:14px 16px;margin-bottom:12px}
-.row{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid #232d5c;font-size:14px}
-.row:last-child{border-bottom:0}.k{opacity:.7}.v{font-weight:600}
-.ok{color:#5dd979;font-weight:700}.warn{color:#e8c77a}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{padding:8px 10px;text-align:right;border-bottom:1px solid #232d5c}
-th{color:#e8c77a}
-.badge{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;background:#3a2f12;color:#e8c77a;border:1px solid #e8c77a}
-a{color:#8fb4ff}
-</style></head><body>
-<h1>ALABER — معاينة البيانات المحفوظة</h1>
-<div class="sub">لقطة حية من قاعدة بيانات السيرفر الدائم — مُولَّدة تلقائياً للمعاينة (قراءة فقط)</div>
-
-<h2>حالة السيرفر</h2>
-<div class="card"><div class="row"><span class="k">الخدمة</span><span class="v">alaber-api</span></div>
-<div class="row"><span class="k">الحالة</span><span class="v ok">ok — يعمل</span></div>
-<div class="row"><span class="k">عنوان API</span><span class="v" style="font-size:12px">https://f26jbhoe-express-alaber-pharma.apps-1.websson.cloud/v1</span></div>
-<div class="row"><span class="k">قاعدة البيانات</span><span class="v">SQLite على تخزين دائم (~/app/data) + PostgreSQL جاهز في الستك + نسخ احتياطي ليلي</span></div></div>
-
-<h2>حساب المالك (نجا عبر إعادة تشغيل كاملة)</h2>
-<div class="card">
-<div class="row"><span class="k">المعرّف</span><span class="v" style="font-size:12px">d5811354-e38f-4a33-8647-4b350e7bb3d1</span></div>
-<div class="row"><span class="k">البريد / المعرّف</span><span class="v">owner@alaber.test</span></div>
-<div class="row"><span class="k">الاسم</span><span class="v">مالك النظام</span></div>
-<div class="row"><span class="k">الحالة</span><span class="v ok">active</span></div>
-<div class="row"><span class="k">الأدوار</span><span class="v">admin على company-1 و company-2 (كل الصلاحيات)</span></div></div>
-
-<h2>الشركة والمستودع (كما هيا — بلا إنشاء جديد)</h2>
-<div class="card">
-<div class="row"><span class="k">الشركة</span><span class="v">company-1 (COMPANY1 — شركة 1)</span></div>
-<div class="row"><span class="k">المستودع</span><span class="v">warehouse-company1-main (MAIN — المستودع الرئيسي)</span></div>
-<div class="row"><span class="k">افتراضي / واجهة متجر</span><span class="v ok">نعم / مفعّل</span></div></div>
-
-<h2>الكتالوج المحفوظ</h2>
-<div class="card">
-<table><tr><th>SKU</th><th>الاسم</th><th>التصنيف</th><th>المتغيّر</th><th>السعر</th><th>الحالة</th></tr>
-<tr><td>PARA-500</td><td>باراسيتامول 500mg</td><td>أدوية عامة</td><td>PARA-500-BOX (علبة)</td><td>500 YER</td><td><span class="badge">draft — بانتظار النشر من الشاشة</span></td></tr></table>
-<div style="font-size:12px;opacity:.65;margin-top:8px">معرّف المنتج: f0aa01b0-5813-40ae-8590-e55551d2ea9a — حُفظ 2026-12-20T15:49:09Z وظل قائماً بعد إعادة تشغيل كاملة للخادم (إثبات البقاء)</div></div>
-
-<h2>إثبات الاستمرارية</h2>
-<div class="card"><div class="row"><span class="k">تسجيل الحساب</span><span class="v">2026-12-20 (201 + JWT)</span></div>
-<div class="row"><span class="k">إعادة تشغيل رسمية كاملة للخادم</span><span class="v">تمت (Restart من لوحة Uppcoder)</span></div>
-<div class="row"><span class="k">الدخول بعد إعادة التشغيل</span><span class="v ok">نجح — نفس المعرّف d5811354-... (من بيئة معزولة بلا متصفح)</span></div>
-<div class="row"><span class="k">الصنف بعد إعادة التشغيل</span><span class="v ok">PARA-500 ما زال محفوظاً (فحص 2026-12-21)</span></div></div>
-
-<div style="margin-top:24px;font-size:12px;opacity:.6">تُحدَّث هذه الصفحة من فريق النشر بعد كل جولة تحقق — البيانات أعلاه مقروءة مباشرة من قاعدة السيرفر الدائمة</div>
+.row{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #232d5c;font-size:14px}
+.k{opacity:.7}.v{font-weight:600}.ok{color:#5dd979}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:7px 10px;text-align:right;border-bottom:1px solid #232d5c}th{color:#e8c77a}
+.imgs{display:flex;flex-wrap:wrap;gap:10px}.imgs img{width:110px;height:110px;object-fit:cover;border-radius:8px;border:1px solid #2c3a75}</style></head><body>
+<h1>العابر فارما للاستيراد — معاينة البيانات الحقيقية</h1>
+<div style="opacity:.7;font-size:13px;margin-bottom:18px">بيانات مستعادة من النسخة الاحتياطية الرسمية (2026-12-15T14:51:43) — عرض قراءة فقط</div>
+<h2>الشركة</h2><div class='card'><div class='row'><span class='k'>الاسم</span><span class='v'>الشركة 1</span></div><div class='row'><span class='k'>الرمز / العملة</span><span class='v'>COMPANY1 — YER</span></div></div>
+<h2>الكتالوج الحقيقي (16 منتجاً)</h2><div class='card'><table><tr><th>SKU</th><th>المنتج</th><th>السعر</th></tr><tr><td>SEED-001</td><td>منتج بادئ ١</td><td></td></tr><tr><td>SEED-002</td><td>منتج بادئ ٢</td><td></td></tr><tr><td>SEED-003</td><td>منتج بادئ ٣</td><td></td></tr><tr><td>ALA-MCCM-001</td><td>كوكتيل الشعر MCCM</td><td></td></tr><tr><td>ALA-MCCM-002</td><td>MCCM Exosome Hair</td><td></td></tr><tr><td>ALA-MCCM-003</td><td>MCCM Dutasteride</td><td></td></tr><tr><td>ALA-MCCM-004</td><td>كوكتيل ميلانو أوت MCCM</td><td></td></tr><tr><td>ALA-MCCM-005</td><td>MCCM Exosome TRX</td><td></td></tr><tr><td>ALA-MCCM-006</td><td>كوكتيل التفتيح MCCM</td><td></td></tr><tr><td>ALA-MCCM-007</td><td>إكسوزوم السلمون PDRN من MCCM</td><td></td></tr><tr><td>ALA-MCCM-008</td><td>PDRN + Hyaluronic Acid 1% من MCCM</td><td></td></tr><tr><td>ALA-MCCM-009</td><td>PDRN + Hyaluronic Acid 2% من MCCM</td><td></td></tr><tr><td>ALA-MCCM-010</td><td>كوكتيل MCCM لإصلاح البشرة</td><td></td></tr><tr><td>ALA-MCCM-011</td><td>كوكتيل الكولاجين وتجديد البشرة MCCM</td><td></td></tr><tr><td>ALA-MCCM-012</td><td>MCCM Deoxycholic</td><td></td></tr><tr><td>ALA-MCCM-013</td><td>MCCM Out Contour</td><td></td></tr></table></div>
+<h2>صور المنتجات</h2><div class='card'><div class='imgs'><img src='images/07bfcb4316413e58986347060b2a2a73fcab8808c27bc4aed365091d7c20795b.jpeg'><img src='images/104c16c6fde4349157d2ee77275ac6f07e1f4a1c996aed9d7e0b1221a9925122.jpeg'><img src='images/386fcec998c0dfd5735c7adf5b5693c8cdd3f33d4cfce58f060d5cfcfaf2604b.jpeg'><img src='images/7a337ff363bd1bf07e862622f19f491609ab2d2625c5e92a34375f679c27fe9a.jpeg'><img src='images/878698f9c846454a39faeaa0478636b2a55fbf2cd2f2103d9509b8dccc2b3d39.jpeg'><img src='images/b10e3c0cdf2451847105a060e7587a7373a9246f246489beb3e518d49b594132.jpeg'><img src='images/df07291d17b79dde9e8f9954154cd6ee8a8821ba4560513faff779cff2051dc0.jpeg'></div></div>
+<h2>العملاء (2) والمستودعات (1)</h2><div class='card'><div class='row'><span class='k'></span><span class='v'>771235789</span></div><div class='row'><span class='k'></span><span class='v'>777997846</span></div><div class='row'><span class='k'>المستودع</span><span class='v ok'>المستودع الرئيسي</span></div></div>
+<h2>البيانات المحاسبية والتشغيلية</h2><div class='card'><div class='row'><span class='k'>حسابات دفتر الأستاذ</span><span class='v'>68</span></div><div class='row'><span class='k'>حركات مخزون / قيود</span><span class='v'>18 / 21</span></div><div class='row'><span class='k'>فواتير بيع محفوظة</span><span class='v'>1</span></div><div class='row'><span class='k'>تسويات جرد</span><span class='v'>13</span></div></div>
+<div style="margin-top:22px;font-size:12px;opacity:.6">نسخة معاينة مستقلة — المهمة: إقناع العميل بإمكانيات النظام من بياناته الجاهزة (قراءة فقط، بلا ربط بالسيرفر)</div>
 </body></html>
