@@ -158,3 +158,14 @@ test('authorized company profile sync commits once with its audit and event', as
   assert.equal(count('audit_log', 'action=? AND entity_id=?', 'company.profile_updated', 'company-1'), 1);
   assert.equal(count('sync_events', 'entity_type=? AND entity_id=? AND company_id=?', 'company_profile', 'company-1', 'company-1'), 1);
 });
+
+test('sync pull accepts numeric HTTP query limits and enforces their bounds', async () => {
+  const base = '/sync/pull?deviceId=sync-device-a&limit=';
+  const ok = await request(`${base}1`, { headers });
+  assert.equal(ok.response.status, 200, JSON.stringify(ok.body));
+  assert.equal(ok.body.entities.length, 1);
+  for (const limit of ['0', '501', '1.5', 'invalid']) {
+    const bad = await request(`${base}${limit}`, { headers });
+    assert.equal(bad.response.status, 400, limit);
+  }
+});

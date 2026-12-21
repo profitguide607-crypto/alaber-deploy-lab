@@ -20,7 +20,7 @@ export class SyncPushDto {
 export class SyncPullQueryDto {
   @IsOptional() @IsString() @MaxLength(160) cursor?: string;
   @IsOptional() @IsString() @MinLength(1) @MaxLength(160) deviceId?: string;
-  @IsOptional() @IsInt() @Min(1) @Max(500) limit?: number;
+  @IsOptional() @Type(() => Number) @IsInt() @Min(1) @Max(500) limit?: number;
 }
 
 export class SyncResolveDto {
