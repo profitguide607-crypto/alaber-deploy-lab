@@ -53,8 +53,9 @@ void main() {
         reason: 'test',
       );
 
-      database.resetLocalBusinessData();
+      database.resetLocalBusinessData(suspendSync: true);
 
+      expect(database.requiresRestoreReview, isTrue);
       expect(database.syncMetadata('device_id'), 'device-test');
       expect(database.syncMetadata('local_workspace_import_v1'), 'complete');
       expect(database.syncMetadata('cursor'), isNull);
@@ -259,13 +260,8 @@ void main() {
       expect(warehouses, hasLength(1));
       expect(warehouses.single['company_id'], defaultAdminCompanyId);
       expect(warehouses.single['code'], 'MAIN');
-      // البذرة تُنشئ 3 منتجات بادئة (SEED-001..003) للشركة المحلية — سلوك متعمد.
-      final products = store.list('product');
-      expect(products.map((r) => r['sku']?.toString()).toSet(), const {
-        'SEED-001',
-        'SEED-002',
-        'SEED-003',
-      });
+      // The default build seeds structure, not demo products.
+      expect(store.list('product'), isEmpty);
       expect(store.list('category'), isEmpty);
       expect(store.list('order'), isEmpty);
     },
