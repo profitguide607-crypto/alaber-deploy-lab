@@ -2,6 +2,7 @@ import { Body, CanActivate, Controller, ExecutionContext, ForbiddenException, In
 import { IsIn, IsString, Matches, MaxLength, MinLength } from 'class-validator';
 import { AccessTokenGuard } from '../auth/access-token.guard';
 import { DevicePairingService } from './device-pairing.service';
+import { hasTrustedPairingHttps, pairingProxyPeers } from '../http/pairing-ingress';
 
 class InviteDto {
   @IsString() @MinLength(2) @MaxLength(80) programId!: string;
@@ -19,11 +20,12 @@ class RevokeDto {
 }
 @Injectable()
 export class PairingTransportGuard implements CanActivate {
+  private readonly peers = pairingProxyPeers(process.env.PAIRING_HTTPS_PROXY_PEERS);
   canActivate(context: ExecutionContext) {
     const request = context.switchToHttp().getRequest();
-    const ip = request.ip;
+    const ip = request.raw?.socket?.remoteAddress;
     const socket = request.raw?.socket;
-    const encrypted = socket?.encrypted === true;
+    const encrypted = hasTrustedPairingHttps(socket, request.headers['x-forwarded-proto'], this.peers);
     const local = ['127.0.0.1','::1','::ffff:127.0.0.1'].includes(ip) &&
       /^(localhost|127\.0\.0\.1|\[::1\])(:[0-9]+)?$/.test(request.headers.host ?? '');
     if (!encrypted && !local) throw new ForbiddenException('pairing_requires_trusted_tls');

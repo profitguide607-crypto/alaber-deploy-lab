@@ -68,7 +68,7 @@ test('pairing transport rejects unencrypted LAN and spoofed forwarded TLS', () =
   const guard=new PairingTransportGuard();
   const context=r=>({switchToHttp:()=>({getRequest:()=>r})});
   assert.throws(()=>guard.canActivate(context({ip:'192.168.1.5',raw:{socket:{}},headers:{host:'192.168.1.7','x-forwarded-proto':'https'}})));
-  assert.equal(guard.canActivate(context({ip:'127.0.0.1',raw:{socket:{}},headers:{host:'127.0.0.1:3000'}})),true);
+  assert.equal(guard.canActivate(context({ip:'127.0.0.1',raw:{socket:{remoteAddress:'127.0.0.1'}},headers:{host:'127.0.0.1:3000'}})),true);
   assert.equal(guard.canActivate(context({ip:'192.168.1.5',raw:{socket:{encrypted:true}},headers:{host:'local.example'}})),true);
 });
 
@@ -120,3 +120,35 @@ test('main device registration persists neither row if device storage fails', ()
   db.exec('DROP TRIGGER reject_registration_device');
   assert.equal(devices.register('owner', input).status,'active');
 }));
+
+test('forwarded HTTPS requires the explicitly configured immediate ingress peer', async () => {
+  const {pairingProxyPeers, hasTrustedPairingHttps} = await import('../dist/http/pairing-ingress.js');
+  const peers = pairingProxyPeers('192.0.2.10');
+  const ingress = {remoteAddress:'::ffff:192.0.2.10'};
+  assert.equal(hasTrustedPairingHttps(ingress, 'https', peers), true);
+  assert.equal(hasTrustedPairingHttps({remoteAddress:'192.0.2.11'}, 'https', peers), false);
+  assert.equal(hasTrustedPairingHttps(ingress, 'https', pairingProxyPeers(undefined)), false);
+  for (const header of ['http', 'https,http', ['https'], undefined]) {
+    assert.equal(hasTrustedPairingHttps(ingress, header, peers), false);
+  }
+  for (const entry of ['*', '192.0.2.0/24', '0.0.0.0', '::']) {
+    assert.throws(() => pairingProxyPeers(entry));
+  }
+});
+
+test('pairing guard checks the socket peer rather than forwarded client identity', () => {
+  const previous = process.env.PAIRING_HTTPS_PROXY_PEERS;
+  try {
+    process.env.PAIRING_HTTPS_PROXY_PEERS = '192.0.2.10';
+    const guard = new PairingTransportGuard();
+    const context = (peer) => ({switchToHttp: () => ({getRequest: () => ({
+      ip: '192.0.2.10', raw: {socket: {remoteAddress: peer}},
+      headers: {host: 'app.example.test', 'x-forwarded-proto': 'https'},
+    })})});
+    assert.throws(() => guard.canActivate(context('192.0.2.11')), /pairing_requires_trusted_tls/);
+    assert.equal(guard.canActivate(context('192.0.2.10')), true);
+  } finally {
+    if (previous === undefined) delete process.env.PAIRING_HTTPS_PROXY_PEERS;
+    else process.env.PAIRING_HTTPS_PROXY_PEERS = previous;
+  }
+});
