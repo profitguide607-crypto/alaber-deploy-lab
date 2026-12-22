@@ -11,7 +11,7 @@ export class HealthController {
     return {
       service: 'alaber-api',
       status: this.database.health() ? 'ok' : 'degraded',
-      database: process.env.POSTGRES_DATABASE_URL ? 'postgres' : 'sqlite',
+      database: this.database.engine,
       ...(process.env.EMBEDDED_HOST === 'true' ? {
         nativeHost: { launchProof: process.env.HOST_LAUNCH_PROOF, authorityReady: false,
           ...(process.env.EMBEDDED_MOBILE_HOST === 'true' ? { runtime: { version: process.version,

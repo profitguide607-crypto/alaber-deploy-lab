@@ -204,6 +204,7 @@ export function validateMigrationHistory(
 
 @Injectable()
 export class DatabaseService implements OnModuleDestroy {
+  readonly engine = 'sqlite' as const;
   readonly database: DatabaseSync;
 
   constructor(
