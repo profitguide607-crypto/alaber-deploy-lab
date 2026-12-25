@@ -220,7 +220,8 @@ export class DatabaseService implements OnModuleDestroy {
     }
     const absolutePath = configuredPath === ':memory:' ? configuredPath : resolve(configuredPath);
     const ephemeralRoots = ['/tmp', '/var/tmp', '/dev/shm'];
-    if (production && ephemeralRoots.some((root) => absolutePath === root || absolutePath.startsWith(`${root}/`))) {
+    const embeddedHost = process.env.EMBEDDED_HOST === 'true';
+    if (production && !embeddedHost && ephemeralRoots.some((root) => absolutePath === root || absolutePath.startsWith(`${root}/`))) {
       throw new Error('Production SQLite path must not use ephemeral storage');
     }
     this.inMemory = absolutePath === ':memory:';
