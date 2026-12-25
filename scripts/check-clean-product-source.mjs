@@ -18,7 +18,7 @@ function files(directory) {
 }
 const tenantNames = /company-(?:alaber|novaclear)|cmp-(?:alaber|novaclear)|Nova\s*Clear|نوفا\s*كلير|نوفاكلير|شركة\s+العابر/i;
 const automaticSeed = /seedDemoCommerce|ensureDemoCatalog|DEMO_SEED|features\/demo\/|assets\/demo\//;
-for (const directory of ['app/lib', 'server/src', '.github/workflows']) {
+for (const directory of ['app/lib', 'src', '.github/workflows']) {
   for (const path of files(resolve(root,directory))) {
     if (!/\.(?:dart|ts|yml|yaml)$/.test(path)) continue;
     inspected++;
@@ -70,7 +70,7 @@ if (!fallback || !/tiers:\s*\[\]/.test(fallback[1]) || !/freeAboveMinor:\s*0/.te
 }
 const setup = readFileSync(resolve(root,'app/lib/core/local_offline/local_offline_seed.dart'),'utf8');
 if (/DeliveryCategories\.seedDefaults/.test(setup)) errors.push('Startup seeds delivery prices');
-const compatibility = readFileSync(resolve(root,'server/src/migration-compatibility.ts'),'utf8');
+const compatibility = readFileSync(resolve(root,'src/migration-compatibility.ts'),'utf8');
 if (!compatibility.includes('expected===cleanBootstrapChecksum') || !compatibility.includes("id==='009_companies_accounts'")) {
   errors.push('Historical checksum exception is not pinned to the neutral canonical version');
 }

@@ -5,7 +5,7 @@ import os
 import sys
 
 ROOT = Path(os.environ.get("LINE_LIMITS_ROOT") or Path(__file__).resolve().parents[1]).resolve()
-ROOTS = (ROOT / "app", ROOT / "server", ROOT / "scripts", ROOT / ".githooks")
+ROOTS = (ROOT / "app", ROOT / "src", ROOT / "scripts", ROOT / ".githooks")
 EXTENSIONS = {".dart", ".ts", ".tsx", ".js", ".mjs", ".cjs", ".py", ".sh"}
 EXCLUDED = {".git", "node_modules", "dist", "build", ".dart_tool", ".pub-cache", "coverage"}
 WARNING_AT = 450
