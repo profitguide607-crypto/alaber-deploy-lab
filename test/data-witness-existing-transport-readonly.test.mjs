@@ -42,7 +42,7 @@ for(const protocol of ['data-witness-read-v1','data-witness-commit-v1','data-wit
 test('no existing runtime entrypoint binds the witness; configured cloud URL is not native-channel authority',async()=>{
  const module=await readFile(new URL('../src/app.module.ts',import.meta.url),'utf8');
  const route=await readFile(new URL('../src/http/native-identity-route.ts',import.meta.url),'utf8');
- const transport=await readFile(new URL('../../app/lib/core/networking/native_identity_transport_io.dart',import.meta.url),'utf8');
+ const transport=await readFile(new URL('../app/lib/core/networking/native_identity_transport_io.dart',import.meta.url),'utf8');
  assert.equal(/WitnessService|data-witness/.test(module),false);
  assert.equal(/WitnessService|data-witness/.test(route),false);
  assert.ok(transport.includes("endpoint.host != '127.0.0.1'"));
