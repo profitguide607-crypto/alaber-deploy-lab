@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, test } from 'node:test';
 import { DatabaseService, MIGRATIONS, MIGRATION_MANIFEST } from '../dist/database.service.js';
+import { HealthController } from '../dist/health.controller.js';
 
 const services = [];
 function createDatabase() {
@@ -226,4 +227,35 @@ test('production bootstrap does not seed credentials, admin roles, PostgreSQL, o
   assert.doesNotMatch(bootstrap, /OTP_PEPPER|TOKEN_SECRET|POSTGRES_DATABASE_URL|DATABASE_URL|db-url\.txt/);
   assert.doesNotMatch(bootstrap, /BOOTSTRAP_ADMIN_EMAIL|bootstrap-admin|UPDATE companies SET|INSERT INTO/);
   assert.doesNotMatch(bootstrap, /\/tmp\/alaber\.sqlite/);
+});
+
+test('health reports the connected SQLite engine even when a PostgreSQL URL is present', () => {
+  const service = new DatabaseService(':memory:');
+  const previous = process.env.POSTGRES_DATABASE_URL;
+  process.env.POSTGRES_DATABASE_URL = 'postgres://ignored.invalid/not-used';
+  try {
+    const health = new HealthController(service).check();
+    assert.equal(health.database, 'sqlite');
+    assert.equal(health.journalMode, 'memory');
+    assert.equal(health.status, 'ok');
+  } finally {
+    if (previous === undefined) delete process.env.POSTGRES_DATABASE_URL;
+    else process.env.POSTGRES_DATABASE_URL = previous;
+    service.onModuleDestroy();
+  }
+});
+
+test('production refuses in-memory, relative, and ephemeral SQLite paths', () => {
+  const previous = process.env.NODE_ENV;
+  process.env.NODE_ENV = 'production';
+  try {
+    assert.throws(() => new DatabaseService(':memory:'), /absolute persistent file path/);
+    assert.throws(() => new DatabaseService('data/alaber.sqlite'), /absolute persistent file path/);
+    assert.throws(() => new DatabaseService('/tmp/alaber.sqlite'), /ephemeral storage/);
+    assert.throws(() => new DatabaseService('/var/tmp/alaber.sqlite'), /ephemeral storage/);
+    assert.throws(() => new DatabaseService('/dev/shm/alaber.sqlite'), /ephemeral storage/);
+  } finally {
+    if (previous === undefined) delete process.env.NODE_ENV;
+    else process.env.NODE_ENV = previous;
+  }
 });

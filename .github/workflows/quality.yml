@@ -18,22 +18,18 @@ jobs:
         run: node scripts/check-clean-product-source.mjs
       - name: Check source file limits
         run: python3 scripts/check-line-limits.py
-  server:
+  sqlite-backend:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: server
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22.13.0'
           cache: npm
-          cache-dependency-path: server/package-lock.json
+          cache-dependency-path: package-lock.json
       - run: npm ci --no-audit --no-fund
-      - run: npm run postgres:contract:check
-      - run: npm run postgres:schema:check
       - run: npm run lint
+      - run: npm test
       - run: npm audit --audit-level=high --no-fund
   flutter:
     runs-on: ubuntu-latest
