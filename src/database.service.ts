@@ -29,7 +29,7 @@ import { accountContactAliasesMigration } from './migrations/063_account_contact
 import { customerReceiptsMigration } from './migrations/062_customer_receipts';
 import { createHash } from 'node:crypto';
 import { mkdirSync } from 'node:fs';
-import { dirname, resolve } from 'node:path';
+import { dirname, isAbsolute, resolve } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 
 import { Inject, Injectable, OnModuleDestroy, Optional } from '@nestjs/common';
@@ -206,14 +206,33 @@ export function validateMigrationHistory(
 export class DatabaseService implements OnModuleDestroy {
   readonly database: DatabaseSync;
 
+  readonly engine = 'sqlite' as const;
+  readonly journalMode: string;
+  readonly inMemory: boolean;
+
   constructor(
     @Optional() @Inject('SQLITE_PATH') filePath?: string,
   ) {
-    filePath ??= process.env.SQLITE_DATABASE_PATH ?? './data/alaber.sqlite';
-    const absolutePath = filePath === ':memory:' ? filePath : resolve(process.cwd(), filePath);
-    if (absolutePath !== ':memory:') mkdirSync(dirname(absolutePath), { recursive: true });
+    const configuredPath = filePath ?? process.env.SQLITE_DATABASE_PATH ?? resolve(process.cwd(), 'data/alaber.sqlite');
+    const production = process.env.NODE_ENV === 'production';
+    if (production && (configuredPath === ':memory:' || !isAbsolute(configuredPath))) {
+      throw new Error('Production SQLite requires an absolute persistent file path');
+    }
+    const absolutePath = configuredPath === ':memory:' ? configuredPath : resolve(configuredPath);
+    if (production && /^\\/(?:tmp|var\\/tmp|dev\\/shm)(?:\\/|$)/.test(absolutePath)) {
+      throw new Error('Production SQLite path must not use ephemeral storage');
+    }
+    this.inMemory = absolutePath === ':memory:';
+    if (!this.inMemory) mkdirSync(dirname(absolutePath), { recursive: true });
     this.database = new DatabaseSync(absolutePath);
     this.database.exec('PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000;');
+    const journal = this.database.prepare('PRAGMA journal_mode = WAL').get() as { journal_mode: string };
+    this.journalMode = String(journal.journal_mode).toLowerCase();
+    if (!this.inMemory && this.journalMode !== 'wal') {
+      this.database.close();
+      throw new Error('Persistent SQLite must support WAL journaling');
+    }
+    this.database.exec('PRAGMA synchronous = FULL; PRAGMA wal_autocheckpoint = 1000;');
     this.migrate();
   }
 
@@ -279,7 +298,8 @@ export class DatabaseService implements OnModuleDestroy {
   health(): boolean {
     const result = this.database.prepare('PRAGMA integrity_check').get() as { integrity_check: string };
     const foreignKeys = this.database.prepare('PRAGMA foreign_keys').get() as { foreign_keys: number };
-    return result.integrity_check === 'ok' && foreignKeys.foreign_keys === 1;
+    return result.integrity_check === 'ok' && foreignKeys.foreign_keys === 1 &&
+      (this.inMemory || this.journalMode === 'wal');
   }
 
   onModuleDestroy(): void {

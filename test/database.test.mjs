@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { afterEach, test } from 'node:test';
 import { DatabaseService, MIGRATIONS, MIGRATION_MANIFEST } from '../dist/database.service.js';
 
@@ -191,4 +193,37 @@ test('database rejects unbalanced posting and freezes posted entries', () => {
     VALUES('j1','j2','correction')`).run();
   assert.throws(()=>db.prepare(`INSERT INTO journal_reversals(original_entry_id,reversal_entry_id,reason)
     VALUES('j1','j2','duplicate')`).run());
+});
+
+test('file-backed SQLite uses WAL and FULL synchronous and survives close/reopen', () => {
+  const directory = mkdtempSync(join(tmpdir(), 'alaber-sqlite-durable-'));
+  const file = join(directory, 'alaber.sqlite');
+  try {
+    const first = new DatabaseService(file);
+    assert.equal(first.engine, 'sqlite');
+    assert.equal(first.journalMode, 'wal');
+    assert.equal(first.database.prepare('PRAGMA synchronous').get().synchronous, 2);
+    first.database.prepare('UPDATE companies SET name_en=? WHERE id=?').run('Durability Marker', 'company-1');
+    assert.equal(first.health(), true);
+    first.onModuleDestroy();
+
+    const reopened = new DatabaseService(file);
+    assert.equal(reopened.journalMode, 'wal');
+    assert.equal(reopened.database.prepare('SELECT name_en FROM companies WHERE id=?').get('company-1').name_en,
+      'Durability Marker');
+    assert.equal(reopened.health(), true);
+    reopened.onModuleDestroy();
+  } finally {
+    rmSync(directory, { recursive: true, force: true });
+  }
+});
+
+test('production bootstrap does not seed credentials, admin roles, PostgreSQL, or business data', () => {
+  const bootstrap = readFileSync(new URL('../bootstrap.js', import.meta.url), 'utf8');
+  assert.match(bootstrap, /SQLITE_DATABASE_PATH/);
+  assert.match(bootstrap, /path\.resolve\(configuredDatabasePath\)/);
+  assert.doesNotMatch(bootstrap, /AUTH_JWT_SECRET\s*=\s*process\.env\.AUTH_JWT_SECRET\s*\|\|/);
+  assert.doesNotMatch(bootstrap, /OTP_PEPPER|TOKEN_SECRET|POSTGRES_DATABASE_URL|DATABASE_URL|db-url\.txt/);
+  assert.doesNotMatch(bootstrap, /BOOTSTRAP_ADMIN_EMAIL|bootstrap-admin|UPDATE companies SET|INSERT INTO/);
+  assert.doesNotMatch(bootstrap, /\/tmp\/alaber\.sqlite/);
 });
