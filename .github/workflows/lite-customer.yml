@@ -16,6 +16,7 @@ concurrency:
 
 jobs:
   lite:
+    if: vars.ALABER_CANDIDATES_APPROVED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:

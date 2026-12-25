@@ -18,6 +18,7 @@ concurrency:
 
 jobs:
   build:
+    if: vars.ALABER_CANDIDATES_APPROVED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 55
     env:
@@ -114,6 +115,7 @@ jobs:
           fail_on_unmatched_files: true
 
   windows:
+    if: vars.ALABER_CANDIDATES_APPROVED == 'true'
     runs-on: windows-latest
     timeout-minutes: 55
     steps:

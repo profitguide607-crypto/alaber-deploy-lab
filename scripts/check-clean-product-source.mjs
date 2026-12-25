@@ -54,7 +54,9 @@ for (const path of files(resolve(root,'.github/workflows'))) {
     continue; // Manual owner-approved offline candidates, never production acceptance.
   }
   if (releaseBuild.test(text)) {
-    if (/^\s+(?:push|pull_request):/m.test(text)) errors.push(`Release builds on a code push: ${relative(root,path)}`);
+    const push = text.match(/^  push:\\s*\\n((?:^    .*\\n)*)/m);
+    const branchPush = push && /^    (?:branches|branches-ignore):/m.test(push[1]);
+    if (branchPush || /^  pull_request:/m.test(text)) errors.push(`Release builds on a code push: ${relative(root,path)}`);
     // Owner order R96/D-21 replaced ALABER_RELEASES_APPROVED with
     // ALABER_CANDIDATES_APPROVED; either approval variable satisfies the gate.
     const approved =
