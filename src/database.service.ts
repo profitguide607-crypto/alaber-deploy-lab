@@ -219,7 +219,8 @@ export class DatabaseService implements OnModuleDestroy {
       throw new Error('Production SQLite requires an absolute persistent file path');
     }
     const absolutePath = configuredPath === ':memory:' ? configuredPath : resolve(configuredPath);
-    if (production && /^\\/(?:tmp|var\\/tmp|dev\\/shm)(?:\\/|$)/.test(absolutePath)) {
+    const ephemeralRoots = ['/tmp', '/var/tmp', '/dev/shm'];
+    if (production && ephemeralRoots.some((root) => absolutePath === root || absolutePath.startsWith(`${root}/`))) {
       throw new Error('Production SQLite path must not use ephemeral storage');
     }
     this.inMemory = absolutePath === ':memory:';
